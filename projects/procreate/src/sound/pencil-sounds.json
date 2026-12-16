@@ -1,0 +1,15 @@
+{
+  "name": "pencil-sounds",
+  "url": "https://opengameart.org/content/pencil-sounds",
+  "assets": [
+    "https://opengameart.org/sites/default/files/pencil.zip"
+  ],
+  "description": "avorites (Textures) ❤ Donate Search Pencil Sounds Author: AntumDeluge Monday, November 29, 2021 - 14:40 Art Type: Sound Effect Tags: pencil write erase flac ogg vorbis License(s): CC0 Collections: Sound Effect Favorites: 4 Preview: Description: Writing & erasing pencil sounds. Details: Format: FLAC (lossless) OGG/Vorbis Bit rate (OGG): 96k Sample rate: 44100Hz Channels: 2 Amplitude: -6db max Licensing: Creative Commons Zero (CC0) Sources: pencil_erase by damsur pencil_write by NachtmahrTV Canonical link: https://opengameart.org/node/132692 File(s): pencil.zip 279.8 Kb [ 576 download(s)] Log in or register to post comments ",
+  "inventory": {
+    "pencil-sounds-0.zip": {
+      "source": "https://opengameart.org/sites/default/files/pencil.zip",
+      "sha256": "e944c3a6261b4eda793247e90e0905a9b3a2bec48a4fab44fdd63a08109cd28a",
+      "size": 279813
+    }
+  }
+}

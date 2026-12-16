@@ -1,0 +1,28 @@
+{
+  "name": "beach-ocean-waves",
+  "url": "https://opengameart.org/content/beach-ocean-waves",
+  "assets": [
+    "https://opengameart.org/sites/default/files/wave_01_cc0-18363__jasinski__alkaibeach.flac",
+    "https://opengameart.org/sites/default/files/wave_02_cc0-18363__jasinski__alkaibeach.flac",
+    "https://opengameart.org/sites/default/files/wave_03_cc0-18363__jasinski__alkaibeach.flac",
+    "https://opengameart.org/sites/default/files/wave_04_cc0-18363__jasinski__alkaibeach.flac"
+  ],
+  "description": "ites (Textures) ❤ Donate Search Beach Ocean Waves Author: jasinski (Submitted by qubodup ) Wednesday, July 4, 2012 - 10:25 Art Type: Sound Effect Tags: ocean water wave splash liquid beach swimming License(s): CC0 Collections: 2D Fantasy Survival Horror AK Game Audio Assorted_Audio_Assets_Collection Bal Ental Ambience/Music CC0 Sounds Library DnD Style Fantasy Game Sound Effects Horror game Key Pan Blah Me See By Say He She May Game Co MySFX Nawia qubodup Audio (CC0) SFX Sound Effect Sound effects Favorites: 38 Preview: Extracted from http://www.freesound.org/people/jasinski/sounds/18363/ File(s): wave_01_cc0-18363__jasinski__alkaibeach.flac 626.2 Kb [ 4103 download(s)] wave_02_cc0-18363__jasinski__alkaibeach.flac 404.5 Kb [ 2682 download(s)] wave_03_cc0-18363__jasinski__alkaibeach.flac 367.6 Kb [ 2501 download(s)] wave_04_cc0-18363__jasinski__alkaibeach.flac 591.8 Kb [ 2402 download(s)] Log in or register to post comments Comments Four Bidden joined 11 years 2 months ago 09/29/2015 - 03:56 how things work here? is it download and use? Log in or register to post comments Raassh joined 11 years 5 months ago 07/09/2017 - 23:38 i used this for my game, check it out https://play.google.com/store/apps/details?id=com.raasshgames.straitwar Log in or register to post comments 2DPIXX joined 12 years 6 months ago 03/24/2021 - 02:30 Thanks for these really great sounds :) used them in my last video on yt and gave credit: https://www.youtube.com/watch?v=NhwGLMIkLZk Log in or register to post comments Ozymiandias joined 3 years 5 months ago 07/13/2023 - 04:40 Thanks for this! Log in or register to post comments PFNienow joined 11 years 3 months ago 07/25/",
+  "inventory": {
+    "beach-ocean-waves-0.flac": {
+      "source": "https://opengameart.org/sites/default/files/wave_01_cc0-18363__jasinski__alkaibeach.flac",
+      "sha256": "fcfca178eca2eac536e8c2a4ed5cf8096e44c921acd587047b3d9f1d7845435c",
+      "size": 626248
+    },
+    "beach-ocean-waves-2.flac": {
+      "source": "https://opengameart.org/sites/default/files/wave_03_cc0-18363__jasinski__alkaibeach.flac",
+      "sha256": "fc795f95f352b354867d69a587daecb8815334e28e3b56a7798c5f3005349054",
+      "size": 367584
+    },
+    "beach-ocean-waves-3.flac": {
+      "source": "https://opengameart.org/sites/default/files/wave_04_cc0-18363__jasinski__alkaibeach.flac",
+      "sha256": "3c490e736365fdd617ce8405470d8878fc6146d9a8dba448d622addb01cfff3b",
+      "size": 591767
+    }
+  }
+}

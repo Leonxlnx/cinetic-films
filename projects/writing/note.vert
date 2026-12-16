@@ -1,0 +1,36 @@
+in vec3 pos;
+in vec3 normal;
+in vec2 code;
+out vec2 ui;
+out vec3 world;
+out vec3 aim;
+uniform mat3 spin;
+uniform vec3 move;
+uniform vec3 eye;
+uniform float lens;
+uniform vec2 focus;
+uniform float clock;
+uniform float pivot;
+uniform float em;
+void main(){
+  float lane=pos.z;
+  float x=(pos.x-pivot)*em;
+  float y=pos.y*em;
+  float shift=normal.x;
+  float wave=x*.00213+clock*3.-.43*abs(lane);
+  float away=sin(.96*wave);
+  float face=cos(.96*wave);
+  float z=-541.+332.*away;
+  float edge=abs(lane);
+  float dy=cos(wave*.84);
+  x+=lane*90.*cos(1.2*wave)+shift*633.;
+  y+=sign(lane)*(195.+239.*edge+142.*dy);
+  z+=pos.y*em*away*.47;
+  vec3 pen=vec3(x,y,z);
+  world=spin*pen+move;
+  vec3 p=world-eye;
+  ui=code;
+  aim=vec3(away,face,dy);
+  float w=lens-p.z;
+  gl_Position=vec4((p.xy*lens+focus*w)/vec2(960.,540.),-p.z*.345,w);
+}

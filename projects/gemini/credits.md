@@ -1,0 +1,20 @@
+# Gemini · The lineup
+
+An independent motion study using a fictional concert lineup. Google, Gemini and Google Sheets are trademarks of Google LLC. No endorsement is implied. The act names, stages, showtimes, question and response are an original demonstration. The moving concert typography and transitions illustrate the thought behind the export.
+
+[Gemini Apps Help](https://support.google.com/gemini/answer/14184041?hl=en) describes exporting a response table to a new spreadsheet in Drive. This example uses a text-only table. The feature requires sign-in and can vary by app and account settings. The reconstructed dark desktop table follows the placement visible in Figure 4 on page 18 of [The L&D Professional’s Complete Guide to Google Gemini](https://learningupgraded.com/resources/ld-guide-to-google-gemini-2026-06.pdf#page=18). That screenshot places the export control below the table at left and Copy at right. The current help text describes an alternative lower-right location.
+
+The export, creation notice and follow-up action are an interface reconstruction. [A published example of the action and resulting spreadsheet](https://www.tomsguide.com/news/i-just-used-google-bards-new-ai-sheets-feature-and-its-a-serious-time-saver) shows the prompt in the file title and unstyled data. A [current export guide](https://exploreaitogether.com/export-download-gemini-guide/) also describes prompt-based names and values without the source styling. The example title uses the opening line of this film’s prompt. Title length, font settings and exact spacing are illustrative. The user selects row 2 after opening the sheet.
+
+The final lockup comes from [Google Gemini](https://gemini.google/about/). Its website header provides the inline SVG at 288 × 65. The in-app [spark](https://www.gstatic.com/images/branding/productlogos/gemini_2025/v1/web-96dp/logo_gemini_2025_color_2x_web_96dp.png) and [Sheets symbol](https://www.gstatic.com/images/branding/productlogos/sheets_2026q3/v1/web/192px.svg) come from Google’s [Workspace materials](https://workspace.google.com/intl/en/products/sheets/). Rendering the two vectors in Skia required treating opaque shapes inside their alpha masks as white. The original source files are intact. The website lockup uses dark text on white.
+
+[Google Material Icons](https://github.com/google/material-design-icons) are used under [Apache 2.0](https://github.com/google/material-design-icons/blob/master/LICENSE). The interface scales and tints them to fit the controls. The export symbol, cursor, progress spinner, formula bar and grid are vector reconstructions.
+
+[Google Sans](https://github.com/google/fonts/tree/main/ofl/googlesans), [Archivo](https://github.com/google/fonts/tree/main/ofl/archivo), [Anton](https://github.com/google/fonts/tree/main/ofl/anton) and [Roboto](https://github.com/google/fonts/tree/main/ofl/roboto) are used under the SIL Open Font License 1.1. Roboto stands in for the default spreadsheet text. The act lettering, line patterns, event details and moving type are original.
+
+‘Origami’ by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au
+
+The [recording](https://www.scottbuckley.com.au/library/origami/) is credited under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and [the musician’s attribution guidance](https://www.scottbuckley.com.au/library/using-this-music/). This edit starts at 2 min 17.884 s of the original recording. It uses a continuous excerpt with a shaped entrance, exit and level automation. Keep the music credit with the video description when publishing.
+
+The sound design uses Kenney’s [Interface Sounds](https://kenney.nl/assets/interface-sounds), [Impact Sounds](https://kenney.nl/assets/impact-sounds), [RPG Audio](https://kenney.nl/assets/rpg-audio), [UI Audio](https://kenney.nl/assets/ui-audio) and [Sci-Fi Sounds](https://kenney.nl/assets/sci-fi-sounds) under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The plucks, switches, cloth, wood and glass are layered, pitched, filtered, placed in stereo and given short room reflections. Source recordings stay in the local working copy.
+

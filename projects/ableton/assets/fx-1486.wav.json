@@ -1,0 +1,13 @@
+{
+  "title": "Cinematic tunnel reverb woosh",
+  "role": "air",
+  "align_ms": 1040,
+  "audio": {
+    "codec_name": "pcm_s24le",
+    "sample_rate": "44100",
+    "channels": 2
+  },
+  "seconds": 6.746984,
+  "sha256": "0c5943e1f934e51d6d40f62ce6448f38be1cbaada103fe6e4ce95c82b660733b",
+  "license": "Mixkit Sound Effects Free License"
+}

@@ -1,0 +1,742 @@
+[
+  {
+    "frame": 4,
+    "action": "Loop starts on C"
+  },
+  {
+    "frame": 4,
+    "action": "Along the two counters 1"
+  },
+  {
+    "frame": 16,
+    "action": "Along the two counters 2"
+  },
+  {
+    "frame": 28,
+    "action": "Along the two counters 3"
+  },
+  {
+    "frame": 39,
+    "action": "The word pulls out under the loops"
+  },
+  {
+    "frame": 52,
+    "action": "The first poster opens"
+  },
+  {
+    "frame": 53,
+    "action": "Loft runs onto the rule"
+  },
+  {
+    "frame": 77,
+    "action": "First echo"
+  },
+  {
+    "frame": 100,
+    "action": "Loop answers on the minor third"
+  },
+  {
+    "frame": 112,
+    "action": "A glint over the F"
+  },
+  {
+    "frame": 148,
+    "action": "One more turn under the last O"
+  },
+  {
+    "frame": 169,
+    "action": "Turn toward the counter"
+  },
+  {
+    "frame": 177,
+    "action": "The negative opens"
+  },
+  {
+    "frame": 183,
+    "action": "Sun through the counter"
+  },
+  {
+    "frame": 190,
+    "action": "The first half of the title drops"
+  },
+  {
+    "frame": 200,
+    "action": "The other half rises"
+  },
+  {
+    "frame": 207,
+    "action": "Kick 1"
+  },
+  {
+    "frame": 207,
+    "action": "Accent on the sliced K 1"
+  },
+  {
+    "frame": 207,
+    "action": "First edge of the kick 1"
+  },
+  {
+    "frame": 257,
+    "action": "Kick 2"
+  },
+  {
+    "frame": 257,
+    "action": "Accent on the sliced K 2"
+  },
+  {
+    "frame": 257,
+    "action": "First edge of the kick 2"
+  },
+  {
+    "frame": 298,
+    "action": "Kick 3"
+  },
+  {
+    "frame": 298,
+    "action": "Accent on the sliced K 3"
+  },
+  {
+    "frame": 298,
+    "action": "First edge of the kick 3"
+  },
+  {
+    "frame": 343,
+    "action": "A short scratch across the bottom rule"
+  },
+  {
+    "frame": 360,
+    "action": "The carrier moves up"
+  },
+  {
+    "frame": 366,
+    "action": "Tune the last act"
+  },
+  {
+    "frame": 380,
+    "action": "HUSH catches"
+  },
+  {
+    "frame": 395,
+    "action": "Under the four rules"
+  },
+  {
+    "frame": 422,
+    "action": "FM settles on the upper C"
+  },
+  {
+    "frame": 435,
+    "action": "The curve returns"
+  },
+  {
+    "frame": 458,
+    "action": "The waves go quiet"
+  },
+  {
+    "frame": 500,
+    "action": "The frequency springs loose"
+  },
+  {
+    "frame": 510,
+    "action": "Up under FM"
+  },
+  {
+    "frame": 513,
+    "action": "The second poster rides up"
+  },
+  {
+    "frame": 521,
+    "action": "The first horizontal slot"
+  },
+  {
+    "frame": 530,
+    "action": "Ribbon catches"
+  },
+  {
+    "frame": 542,
+    "action": "Top row in place"
+  },
+  {
+    "frame": 544,
+    "action": "The three times"
+  },
+  {
+    "frame": 600,
+    "action": "Time, name, stage in plain text 1"
+  },
+  {
+    "frame": 607,
+    "action": "Time, name, stage in plain text 2"
+  },
+  {
+    "frame": 610,
+    "action": "Type comes through the stack"
+  },
+  {
+    "frame": 614,
+    "action": "Time, name, stage in plain text 3"
+  },
+  {
+    "frame": 650,
+    "action": "Into the prompt"
+  },
+  {
+    "frame": 666,
+    "action": "Paste the concert 1"
+  },
+  {
+    "frame": 671,
+    "action": "Paste the concert 2"
+  },
+  {
+    "frame": 676,
+    "action": "Paste the concert 3"
+  },
+  {
+    "frame": 683,
+    "action": "Earliest first"
+  },
+  {
+    "frame": 756,
+    "action": "Insertion point"
+  },
+  {
+    "frame": 793,
+    "action": "Read the whole question"
+  },
+  {
+    "frame": 817,
+    "action": "Pointer enters"
+  },
+  {
+    "frame": 847,
+    "action": "Move toward Send"
+  },
+  {
+    "frame": 879,
+    "action": "Send the prompt"
+  },
+  {
+    "frame": 883,
+    "action": "Release Send"
+  },
+  {
+    "frame": 886,
+    "action": "The question lifts"
+  },
+  {
+    "frame": 897,
+    "action": "The question returns"
+  },
+  {
+    "frame": 915,
+    "action": "The Gemini spark"
+  },
+  {
+    "frame": 929,
+    "action": "Words gain space"
+  },
+  {
+    "frame": 961,
+    "action": "The dark rules take color"
+  },
+  {
+    "frame": 968,
+    "action": "The lineup returns"
+  },
+  {
+    "frame": 1023,
+    "action": "Time lifts 18:00"
+  },
+  {
+    "frame": 1025,
+    "action": "The earlier time crosses"
+  },
+  {
+    "frame": 1029,
+    "action": "KICK SUN · time crosses"
+  },
+  {
+    "frame": 1043,
+    "action": "KICK SUN · name crosses"
+  },
+  {
+    "frame": 1048,
+    "action": "Stage moves with the act"
+  },
+  {
+    "frame": 1054,
+    "action": "KICK SUN · stage crosses"
+  },
+  {
+    "frame": 1059,
+    "action": "The crossed strips return to rest"
+  },
+  {
+    "frame": 1066,
+    "action": "Last string in register"
+  },
+  {
+    "frame": 1102,
+    "action": "Time lifts 19:15"
+  },
+  {
+    "frame": 1104,
+    "action": "The earlier time crosses"
+  },
+  {
+    "frame": 1109,
+    "action": "HUSH FM · time crosses"
+  },
+  {
+    "frame": 1123,
+    "action": "HUSH FM · name crosses"
+  },
+  {
+    "frame": 1127,
+    "action": "Stage moves with the act"
+  },
+  {
+    "frame": 1134,
+    "action": "HUSH FM · stage crosses"
+  },
+  {
+    "frame": 1139,
+    "action": "The crossed strips return to rest"
+  },
+  {
+    "frame": 1146,
+    "action": "Last string in register"
+  },
+  {
+    "frame": 1175,
+    "action": "Turn down each column 1"
+  },
+  {
+    "frame": 1180,
+    "action": "Rows reveal the response"
+  },
+  {
+    "frame": 1180,
+    "action": "Turn down each column 2"
+  },
+  {
+    "frame": 1186,
+    "action": "Turn down each column 3"
+  },
+  {
+    "frame": 1218,
+    "action": "Each word descends into its field"
+  },
+  {
+    "frame": 1240,
+    "action": "Column rule 1"
+  },
+  {
+    "frame": 1244,
+    "action": "Column rule 2"
+  },
+  {
+    "frame": 1248,
+    "action": "Column rule 3"
+  },
+  {
+    "frame": 1256,
+    "action": "A sorted response"
+  },
+  {
+    "frame": 1354,
+    "action": "The pointer returns"
+  },
+  {
+    "frame": 1394,
+    "action": "Across the bottom rule"
+  },
+  {
+    "frame": 1449,
+    "action": "Over Export to Sheets"
+  },
+  {
+    "frame": 1468,
+    "action": "Click Export to Sheets"
+  },
+  {
+    "frame": 1468,
+    "action": "The grid catches the click"
+  },
+  {
+    "frame": 1471,
+    "action": "Release Export to Sheets"
+  },
+  {
+    "frame": 1482,
+    "action": "The receipt slides up"
+  },
+  {
+    "frame": 1494,
+    "action": "First turn of the progress ring"
+  },
+  {
+    "frame": 1519,
+    "action": "The new spreadsheet is ready"
+  },
+  {
+    "frame": 1522,
+    "action": "A little answer above the button"
+  },
+  {
+    "frame": 1548,
+    "action": "Toward Open Sheets"
+  },
+  {
+    "frame": 1572,
+    "action": "The highlighted action"
+  },
+  {
+    "frame": 1588,
+    "action": "Open Sheets"
+  },
+  {
+    "frame": 1592,
+    "action": "Release Open Sheets"
+  },
+  {
+    "frame": 1599,
+    "action": "Sheets takes the foreground"
+  },
+  {
+    "frame": 1613,
+    "action": "The blue letter grows"
+  },
+  {
+    "frame": 1632,
+    "action": "The crossbar opens"
+  },
+  {
+    "frame": 1636,
+    "action": "Around the loop of the e"
+  },
+  {
+    "frame": 1642,
+    "action": "Down one printed line"
+  },
+  {
+    "frame": 1645,
+    "action": "Four printed threads 1"
+  },
+  {
+    "frame": 1648,
+    "action": "Four printed threads 2"
+  },
+  {
+    "frame": 1651,
+    "action": "Four printed threads 3"
+  },
+  {
+    "frame": 1652,
+    "action": "Four wires take tension"
+  },
+  {
+    "frame": 1654,
+    "action": "Four printed threads 4"
+  },
+  {
+    "frame": 1659,
+    "action": "Weave up column A"
+  },
+  {
+    "frame": 1661,
+    "action": "Printed string for column A"
+  },
+  {
+    "frame": 1665,
+    "action": "Turn across the middle line on A"
+  },
+  {
+    "frame": 1674,
+    "action": "The cap on column A"
+  },
+  {
+    "frame": 1682,
+    "action": "Weave up column B"
+  },
+  {
+    "frame": 1684,
+    "action": "Printed string for column B"
+  },
+  {
+    "frame": 1687,
+    "action": "Turn across the middle line on B"
+  },
+  {
+    "frame": 1696,
+    "action": "The cap on column B"
+  },
+  {
+    "frame": 1705,
+    "action": "Weave up column C"
+  },
+  {
+    "frame": 1707,
+    "action": "Printed string for column C"
+  },
+  {
+    "frame": 1710,
+    "action": "Turn across the middle line on C"
+  },
+  {
+    "frame": 1719,
+    "action": "The cap on column C"
+  },
+  {
+    "frame": 1732,
+    "action": "The columns meet"
+  },
+  {
+    "frame": 1747,
+    "action": "Print the column letter A"
+  },
+  {
+    "frame": 1755,
+    "action": "Print the data under A"
+  },
+  {
+    "frame": 1758,
+    "action": "Print the column letter B"
+  },
+  {
+    "frame": 1765,
+    "action": "Print the data under B"
+  },
+  {
+    "frame": 1770,
+    "action": "Print the column letter C"
+  },
+  {
+    "frame": 1776,
+    "action": "Print the data under C"
+  },
+  {
+    "frame": 1782,
+    "action": "Last intersection"
+  },
+  {
+    "frame": 1825,
+    "action": "The letterforms narrow"
+  },
+  {
+    "frame": 1845,
+    "action": "Letters become cells"
+  },
+  {
+    "frame": 1850,
+    "action": "Ink reaches the sheet A"
+  },
+  {
+    "frame": 1855,
+    "action": "Ink reaches the sheet B"
+  },
+  {
+    "frame": 1862,
+    "action": "Ink reaches the sheet C"
+  },
+  {
+    "frame": 1876,
+    "action": "A1 is in focus"
+  },
+  {
+    "frame": 1932,
+    "action": "Read the new sheet"
+  },
+  {
+    "frame": 1951,
+    "action": "The Sheets mark"
+  },
+  {
+    "frame": 2005,
+    "action": "Pointer returns on the sheet"
+  },
+  {
+    "frame": 2028,
+    "action": "Find the first act"
+  },
+  {
+    "frame": 2075,
+    "action": "Over row two"
+  },
+  {
+    "frame": 2086,
+    "action": "Select the earliest show"
+  },
+  {
+    "frame": 2088,
+    "action": "The row comes into focus"
+  },
+  {
+    "frame": 2089,
+    "action": "Release row two"
+  },
+  {
+    "frame": 2095,
+    "action": "KICK SUN at eighteen hundred"
+  },
+  {
+    "frame": 2162,
+    "action": "The selected row takes tension"
+  },
+  {
+    "frame": 2167,
+    "action": "KICK SUN returns on the downbeat"
+  },
+  {
+    "frame": 2167,
+    "action": "Off the blue edge"
+  },
+  {
+    "frame": 2176,
+    "action": "The first show opens"
+  },
+  {
+    "frame": 2193,
+    "action": "The first time and stage"
+  },
+  {
+    "frame": 2194,
+    "action": "Sun catches at the top"
+  },
+  {
+    "frame": 2208,
+    "action": "The FM color comes back"
+  },
+  {
+    "frame": 2212,
+    "action": "The rest of the lineup returns"
+  },
+  {
+    "frame": 2217,
+    "action": "Loop at the foot of the sheet 1"
+  },
+  {
+    "frame": 2224,
+    "action": "Loop at the foot of the sheet 2"
+  },
+  {
+    "frame": 2225,
+    "action": "All three acts"
+  },
+  {
+    "frame": 2233,
+    "action": "Loop at the foot of the sheet 3"
+  },
+  {
+    "frame": 2242,
+    "action": "The first rib turns"
+  },
+  {
+    "frame": 2257,
+    "action": "Printed face to reverse"
+  },
+  {
+    "frame": 2265,
+    "action": "Turn 1 · strip 1"
+  },
+  {
+    "frame": 2268,
+    "action": "Turn 1 · strip 2"
+  },
+  {
+    "frame": 2268,
+    "action": "Turn 2 · strip 1"
+  },
+  {
+    "frame": 2271,
+    "action": "Turn 1 · strip 3"
+  },
+  {
+    "frame": 2271,
+    "action": "Turn 2 · strip 2"
+  },
+  {
+    "frame": 2273,
+    "action": "Turn 1 · strip 4"
+  },
+  {
+    "frame": 2274,
+    "action": "Turn 2 · strip 3"
+  },
+  {
+    "frame": 2277,
+    "action": "Turn 2 · strip 4"
+  },
+  {
+    "frame": 2277,
+    "action": "Turn 3 · strip 1"
+  },
+  {
+    "frame": 2280,
+    "action": "Turn 3 · strip 2"
+  },
+  {
+    "frame": 2283,
+    "action": "Turn 3 · strip 3"
+  },
+  {
+    "frame": 2286,
+    "action": "Turn 3 · strip 4"
+  },
+  {
+    "frame": 2290,
+    "action": "Fold leaves the frame"
+  },
+  {
+    "frame": 2304,
+    "action": "The last blue band locks"
+  },
+  {
+    "frame": 2314,
+    "action": "Three printed acts"
+  },
+  {
+    "frame": 2363,
+    "action": "Three impressions lift"
+  },
+  {
+    "frame": 2372,
+    "action": "Along the face of the letters"
+  },
+  {
+    "frame": 2395,
+    "action": "One"
+  },
+  {
+    "frame": 2408,
+    "action": "Three edges run into one"
+  },
+  {
+    "frame": 2433,
+    "action": "Sheet"
+  },
+  {
+    "frame": 2441,
+    "action": "Terminal point"
+  },
+  {
+    "frame": 2445,
+    "action": "One sheet in hand"
+  },
+  {
+    "frame": 2529,
+    "action": "Four rules come together"
+  },
+  {
+    "frame": 2539,
+    "action": "The printed seam"
+  },
+  {
+    "frame": 2555,
+    "action": "Spark"
+  },
+  {
+    "frame": 2563,
+    "action": "A short answer in the spark"
+  }
+]

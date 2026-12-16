@@ -1,0 +1,706 @@
+[
+  {
+    "frame": 10,
+    "action": "Read the engraving"
+  },
+  {
+    "frame": 27,
+    "action": "First word"
+  },
+  {
+    "frame": 42,
+    "action": "Three units across"
+  },
+  {
+    "frame": 42,
+    "action": "Three across, octave"
+  },
+  {
+    "frame": 48,
+    "action": "Second word"
+  },
+  {
+    "frame": 58,
+    "action": "Four units up"
+  },
+  {
+    "frame": 58,
+    "action": "Four up, octave"
+  },
+  {
+    "frame": 169,
+    "action": "Along the empty side"
+  },
+  {
+    "frame": 180,
+    "action": "The dot inverts"
+  },
+  {
+    "frame": 181,
+    "action": "Through the counter"
+  },
+  {
+    "frame": 203,
+    "action": "Vertical stroke"
+  },
+  {
+    "frame": 216,
+    "action": "Enter '@'"
+  },
+  {
+    "frame": 220,
+    "action": "Enter 's'"
+  },
+  {
+    "frame": 225,
+    "action": "Enter 't'"
+  },
+  {
+    "frame": 230,
+    "action": "Enter 'u'"
+  },
+  {
+    "frame": 235,
+    "action": "Enter 'd'"
+  },
+  {
+    "frame": 240,
+    "action": "Enter 'y'"
+  },
+  {
+    "frame": 245,
+    "action": "Suggestion"
+  },
+  {
+    "frame": 312,
+    "action": "Choose Study"
+  },
+  {
+    "frame": 312,
+    "action": "Press"
+  },
+  {
+    "frame": 321,
+    "action": "Into the composer"
+  },
+  {
+    "frame": 331,
+    "action": "Study is active"
+  },
+  {
+    "frame": 359,
+    "action": "Prompt 'L'"
+  },
+  {
+    "frame": 363,
+    "action": "Prompt 's'"
+  },
+  {
+    "frame": 366,
+    "action": "Prompt '3'"
+  },
+  {
+    "frame": 370,
+    "action": "Prompt 'an'"
+  },
+  {
+    "frame": 375,
+    "action": "Prompt '4'"
+  },
+  {
+    "frame": 382,
+    "action": "Prompt 'W'"
+  },
+  {
+    "frame": 384,
+    "action": "Prompt 'h'"
+  },
+  {
+    "frame": 389,
+    "action": "Prompt 'i'"
+  },
+  {
+    "frame": 392,
+    "action": "Prompt 'th'"
+  },
+  {
+    "frame": 394,
+    "action": "Prompt 'e'"
+  },
+  {
+    "frame": 399,
+    "action": "Prompt 'p'"
+  },
+  {
+    "frame": 403,
+    "action": "Prompt 't'"
+  },
+  {
+    "frame": 405,
+    "action": "Prompt 'en'"
+  },
+  {
+    "frame": 409,
+    "action": "Prompt 's'"
+  },
+  {
+    "frame": 416,
+    "action": "Prompt '5'"
+  },
+  {
+    "frame": 420,
+    "action": "Prompt '?'"
+  },
+  {
+    "frame": 490,
+    "action": "Pull back"
+  },
+  {
+    "frame": 528,
+    "action": "Send question"
+  },
+  {
+    "frame": 528,
+    "action": "Send arrow"
+  },
+  {
+    "frame": 541,
+    "action": "First turn"
+  },
+  {
+    "frame": 553,
+    "action": "Fit"
+  },
+  {
+    "frame": 595,
+    "action": "How much"
+  },
+  {
+    "frame": 617,
+    "action": "Left"
+  },
+  {
+    "frame": 736,
+    "action": "Move into the dimensions"
+  },
+  {
+    "frame": 750,
+    "action": "Set the frame"
+  },
+  {
+    "frame": 768,
+    "action": "Tip the sevens"
+  },
+  {
+    "frame": 784,
+    "action": "Cross turns"
+  },
+  {
+    "frame": 790,
+    "action": "Ruling 1"
+  },
+  {
+    "frame": 793,
+    "action": "Ruling 2"
+  },
+  {
+    "frame": 796,
+    "action": "Ruling 3"
+  },
+  {
+    "frame": 799,
+    "action": "Ruling 4"
+  },
+  {
+    "frame": 802,
+    "action": "Ruling 5"
+  },
+  {
+    "frame": 804,
+    "action": "Draw the grid"
+  },
+  {
+    "frame": 805,
+    "action": "Ruling 6"
+  },
+  {
+    "frame": 808,
+    "action": "Ruling 7"
+  },
+  {
+    "frame": 820,
+    "action": "Seventh mark"
+  },
+  {
+    "frame": 841,
+    "action": "Open the face"
+  },
+  {
+    "frame": 851,
+    "action": "Foot"
+  },
+  {
+    "frame": 860,
+    "action": "Upright"
+  },
+  {
+    "frame": 870,
+    "action": "Question returns"
+  },
+  {
+    "frame": 927,
+    "action": "Lift one copy"
+  },
+  {
+    "frame": 937,
+    "action": "Half turn"
+  },
+  {
+    "frame": 960,
+    "action": "First pair lands"
+  },
+  {
+    "frame": 960,
+    "action": "Third harmonic at rest"
+  },
+  {
+    "frame": 999,
+    "action": "Lift a pair"
+  },
+  {
+    "frame": 1015,
+    "action": "Quarter turn"
+  },
+  {
+    "frame": 1032,
+    "action": "Second pair lands"
+  },
+  {
+    "frame": 1032,
+    "action": "Fourth harmonic at rest"
+  },
+  {
+    "frame": 1049,
+    "action": "Three by three"
+  },
+  {
+    "frame": 1056,
+    "action": "Four by four"
+  },
+  {
+    "frame": 1091,
+    "action": "Half-turn 3 row 1"
+  },
+  {
+    "frame": 1094,
+    "action": "Half-turn 3 row 2"
+  },
+  {
+    "frame": 1097,
+    "action": "Half-turn 3 row 3"
+  },
+  {
+    "frame": 1100,
+    "action": "Half-turn 3 row 4"
+  },
+  {
+    "frame": 1102,
+    "action": "Half-turn 3 row 5"
+  },
+  {
+    "frame": 1109,
+    "action": "Half-turn 4 row 1"
+  },
+  {
+    "frame": 1112,
+    "action": "Half-turn 4 row 2"
+  },
+  {
+    "frame": 1114,
+    "action": "Nine"
+  },
+  {
+    "frame": 1116,
+    "action": "Half-turn 4 row 3"
+  },
+  {
+    "frame": 1119,
+    "action": "Half-turn 4 row 4"
+  },
+  {
+    "frame": 1122,
+    "action": "Half-turn 4 row 5"
+  },
+  {
+    "frame": 1125,
+    "action": "Half-turn 4 row 6"
+  },
+  {
+    "frame": 1128,
+    "action": "Half-turn 4 row 7"
+  },
+  {
+    "frame": 1141,
+    "action": "Sixteen"
+  },
+  {
+    "frame": 1165,
+    "action": "Unthread the corners"
+  },
+  {
+    "frame": 1168,
+    "action": "Change type weight"
+  },
+  {
+    "frame": 1189,
+    "action": "Addition"
+  },
+  {
+    "frame": 1209,
+    "action": "Reply '='"
+  },
+  {
+    "frame": 1216,
+    "action": "Reply '2'"
+  },
+  {
+    "frame": 1222,
+    "action": "Reply '5'"
+  },
+  {
+    "frame": 1226,
+    "action": "Reply '.'"
+  },
+  {
+    "frame": 1274,
+    "action": "Return"
+  },
+  {
+    "frame": 1284,
+    "action": "Answer leaves"
+  },
+  {
+    "frame": 1296,
+    "action": "Can you"
+  },
+  {
+    "frame": 1312,
+    "action": "One square"
+  },
+  {
+    "frame": 1324,
+    "action": "Instead"
+  },
+  {
+    "frame": 1404,
+    "action": "Keep the thought"
+  },
+  {
+    "frame": 1420,
+    "action": "One last square"
+  },
+  {
+    "frame": 1429,
+    "action": "Register"
+  },
+  {
+    "frame": 1447,
+    "action": "Nine cells"
+  },
+  {
+    "frame": 1471,
+    "action": "Sixteen cells"
+  },
+  {
+    "frame": 1514,
+    "action": "Equation retracts"
+  },
+  {
+    "frame": 1530,
+    "action": "Same"
+  },
+  {
+    "frame": 1542,
+    "action": "Pieces"
+  },
+  {
+    "frame": 1606,
+    "action": "Three strides away"
+  },
+  {
+    "frame": 1623,
+    "action": "Four strides out"
+  },
+  {
+    "frame": 1627,
+    "action": "Corner locks 3"
+  },
+  {
+    "frame": 1627,
+    "action": "Length 3"
+  },
+  {
+    "frame": 1649,
+    "action": "Corner locks 4"
+  },
+  {
+    "frame": 1649,
+    "action": "Length 4"
+  },
+  {
+    "frame": 1676,
+    "action": "Passing row 1"
+  },
+  {
+    "frame": 1686,
+    "action": "Passing row 2"
+  },
+  {
+    "frame": 1693,
+    "action": "Parallel slide"
+  },
+  {
+    "frame": 1694,
+    "action": "Passing row 3"
+  },
+  {
+    "frame": 1702,
+    "action": "Passing row 4"
+  },
+  {
+    "frame": 1713,
+    "action": "Passing row 5"
+  },
+  {
+    "frame": 1728,
+    "action": "Diagonal fits"
+  },
+  {
+    "frame": 1728,
+    "action": "Long side rings"
+  },
+  {
+    "frame": 1729,
+    "action": "Octave reflection"
+  },
+  {
+    "frame": 1797,
+    "action": "Straighten"
+  },
+  {
+    "frame": 1825,
+    "action": "Rows reset"
+  },
+  {
+    "frame": 1853,
+    "action": "Column 1"
+  },
+  {
+    "frame": 1861,
+    "action": "Column 2"
+  },
+  {
+    "frame": 1869,
+    "action": "Column 3"
+  },
+  {
+    "frame": 1872,
+    "action": "Axle 1"
+  },
+  {
+    "frame": 1874,
+    "action": "Axle 2"
+  },
+  {
+    "frame": 1876,
+    "action": "Axle 3"
+  },
+  {
+    "frame": 1876,
+    "action": "Two turns"
+  },
+  {
+    "frame": 1878,
+    "action": "Axle 4"
+  },
+  {
+    "frame": 1878,
+    "action": "Column 4"
+  },
+  {
+    "frame": 1879,
+    "action": "Axle 5"
+  },
+  {
+    "frame": 1886,
+    "action": "Column 5"
+  },
+  {
+    "frame": 1893,
+    "action": "Row 1"
+  },
+  {
+    "frame": 1898,
+    "action": "Factor"
+  },
+  {
+    "frame": 1899,
+    "action": "Multiplication sign"
+  },
+  {
+    "frame": 1901,
+    "action": "Row 2"
+  },
+  {
+    "frame": 1910,
+    "action": "Row 3"
+  },
+  {
+    "frame": 1918,
+    "action": "Row 4"
+  },
+  {
+    "frame": 1926,
+    "action": "Row 5"
+  },
+  {
+    "frame": 1995,
+    "action": "Split the product"
+  },
+  {
+    "frame": 2017,
+    "action": "Upper edge"
+  },
+  {
+    "frame": 2019,
+    "action": "Right edge"
+  },
+  {
+    "frame": 2053,
+    "action": "Read along the ruled edge"
+  },
+  {
+    "frame": 2070,
+    "action": "Change of ink"
+  },
+  {
+    "frame": 2070,
+    "action": "The diagonal"
+  },
+  {
+    "frame": 2112,
+    "action": "Return to four"
+  },
+  {
+    "frame": 2132,
+    "action": "I see it"
+  },
+  {
+    "frame": 2199,
+    "action": "Separate the edge"
+  },
+  {
+    "frame": 2200,
+    "action": "Base leaves"
+  },
+  {
+    "frame": 2207,
+    "action": "Upright leaves"
+  },
+  {
+    "frame": 2215,
+    "action": "The weight of a sentence"
+  },
+  {
+    "frame": 2239,
+    "action": "Back at the keyboard"
+  },
+  {
+    "frame": 2244,
+    "action": "Answer 'T'"
+  },
+  {
+    "frame": 2246,
+    "action": "Answer 'he'"
+  },
+  {
+    "frame": 2250,
+    "action": "Answer 'hy'"
+  },
+  {
+    "frame": 2253,
+    "action": "Answer 'po'"
+  },
+  {
+    "frame": 2257,
+    "action": "Answer 'te'"
+  },
+  {
+    "frame": 2260,
+    "action": "Answer 'nu'"
+  },
+  {
+    "frame": 2263,
+    "action": "Answer 'se'"
+  },
+  {
+    "frame": 2268,
+    "action": "Answer 'i'"
+  },
+  {
+    "frame": 2272,
+    "action": "Answer 's'"
+  },
+  {
+    "frame": 2293,
+    "action": "Ink rolls off"
+  },
+  {
+    "frame": 2304,
+    "action": "Length becomes text"
+  },
+  {
+    "frame": 2304,
+    "action": "Found"
+  },
+  {
+    "frame": 2305,
+    "action": "Overtone"
+  },
+  {
+    "frame": 2314,
+    "action": "Period"
+  },
+  {
+    "frame": 2377,
+    "action": "Last return"
+  },
+  {
+    "frame": 2378,
+    "action": "Sent"
+  },
+  {
+    "frame": 2415,
+    "action": "The leaf opens"
+  },
+  {
+    "frame": 2436,
+    "action": "Book"
+  },
+  {
+    "frame": 2448,
+    "action": "Page"
+  },
+  {
+    "frame": 2464,
+    "action": "Turn a page"
+  },
+  {
+    "frame": 2477,
+    "action": "ChatGPT"
+  },
+  {
+    "frame": 2477,
+    "action": "Low fifth"
+  }
+]

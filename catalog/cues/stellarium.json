@@ -1,0 +1,498 @@
+[
+  {
+    "frame": 0,
+    "action": "The first eight piano bars give way to the string figures"
+  },
+  {
+    "frame": 0,
+    "action": "Distant street bed below the roofs"
+  },
+  {
+    "frame": 8,
+    "action": "Climb past the edge of a tower"
+  },
+  {
+    "frame": 8,
+    "action": "Initial sweep across the skyline"
+  },
+  {
+    "frame": 18,
+    "action": "Roof glint"
+  },
+  {
+    "frame": 59,
+    "action": "Split the skyline at the seam"
+  },
+  {
+    "frame": 79,
+    "action": "The drive starts"
+  },
+  {
+    "frame": 101,
+    "action": "Air displaced by the leaves 1"
+  },
+  {
+    "frame": 108,
+    "action": "Time board contact 1.1"
+  },
+  {
+    "frame": 112,
+    "action": "Time board contact 1.2"
+  },
+  {
+    "frame": 116,
+    "action": "Time board contact 1.3"
+  },
+  {
+    "frame": 119,
+    "action": "Time board contact 1.4"
+  },
+  {
+    "frame": 123,
+    "action": "Time board contact 1.5"
+  },
+  {
+    "frame": 127,
+    "action": "Time board contact 1.6"
+  },
+  {
+    "frame": 128,
+    "action": "Stop bar 1"
+  },
+  {
+    "frame": 152,
+    "action": "The clock advances"
+  },
+  {
+    "frame": 193,
+    "action": "Engage the return"
+  },
+  {
+    "frame": 219,
+    "action": "Air displaced by the leaves 2"
+  },
+  {
+    "frame": 219,
+    "action": "Time board contact 2.1"
+  },
+  {
+    "frame": 222,
+    "action": "Time board contact 2.2"
+  },
+  {
+    "frame": 225,
+    "action": "Time board contact 2.3"
+  },
+  {
+    "frame": 227,
+    "action": "Time board contact 2.4"
+  },
+  {
+    "frame": 230,
+    "action": "Time board contact 2.5"
+  },
+  {
+    "frame": 233,
+    "action": "Time board contact 2.6"
+  },
+  {
+    "frame": 239,
+    "action": "Stop bar 2"
+  },
+  {
+    "frame": 280,
+    "action": "The point lights up"
+  },
+  {
+    "frame": 323,
+    "action": "The point fills the lens"
+  },
+  {
+    "frame": 342,
+    "action": "The point becomes a star"
+  },
+  {
+    "frame": 360,
+    "action": "The desktop mark finds focus"
+  },
+  {
+    "frame": 405,
+    "action": "Open Stellarium"
+  },
+  {
+    "frame": 427,
+    "action": "The moon on the icon admits the daylight sky"
+  },
+  {
+    "frame": 461,
+    "action": "The image opens into the instrument"
+  },
+  {
+    "frame": 496,
+    "action": "Catch the cursor at the far left"
+  },
+  {
+    "frame": 534,
+    "action": "Open the Date/time window"
+  },
+  {
+    "frame": 535,
+    "action": "Bezel release"
+  },
+  {
+    "frame": 556,
+    "action": "Pull focus from window to year"
+  },
+  {
+    "frame": 622,
+    "action": "Roll back one year"
+  },
+  {
+    "frame": 622,
+    "action": "Year escapement"
+  },
+  {
+    "frame": 660,
+    "action": "Set April 8, 2024"
+  },
+  {
+    "frame": 660,
+    "action": "Release the shape of the new year"
+  },
+  {
+    "frame": 679,
+    "action": "Lens elements swing forward"
+  },
+  {
+    "frame": 679,
+    "action": "Dismiss the dialog with F5"
+  },
+  {
+    "frame": 695,
+    "action": "The counter catches a ray"
+  },
+  {
+    "frame": 698,
+    "action": "Iris lock"
+  },
+  {
+    "frame": 769,
+    "action": "Break through the zero"
+  },
+  {
+    "frame": 824,
+    "action": "The orchestral rise and the release into silence"
+  },
+  {
+    "frame": 827,
+    "action": "Pan down the monitor"
+  },
+  {
+    "frame": 899,
+    "action": "The camera follows the time control"
+  },
+  {
+    "frame": 930,
+    "action": "Increase time speed to 10 times"
+  },
+  {
+    "frame": 930,
+    "action": "Escapement step 1"
+  },
+  {
+    "frame": 960,
+    "action": "Increase time speed to 100 times"
+  },
+  {
+    "frame": 960,
+    "action": "Escapement step 2"
+  },
+  {
+    "frame": 974,
+    "action": "Release of the optical bank"
+  },
+  {
+    "frame": 988,
+    "action": "The image starts running"
+  },
+  {
+    "frame": 1001,
+    "action": "Sun in the first filter"
+  },
+  {
+    "frame": 1033,
+    "action": "Rack through twenty-three images"
+  },
+  {
+    "frame": 1058,
+    "action": "Twenty-three minutes lock into register"
+  },
+  {
+    "frame": 1118,
+    "action": "One sweep of the filter"
+  },
+  {
+    "frame": 1157,
+    "action": "The edge of the Sun crosses the text"
+  },
+  {
+    "frame": 1198,
+    "action": "Fourteen seconds come into view"
+  },
+  {
+    "frame": 1198,
+    "action": "Lock the short exposure"
+  },
+  {
+    "frame": 1249,
+    "action": "A final tick"
+  },
+  {
+    "frame": 1278,
+    "action": "Advance into the numeral"
+  },
+  {
+    "frame": 1310,
+    "action": "The first holes open"
+  },
+  {
+    "frame": 1327,
+    "action": "Aperture strike 1"
+  },
+  {
+    "frame": 1332,
+    "action": "The print runs down the 4"
+  },
+  {
+    "frame": 1334,
+    "action": "Aperture strike 2"
+  },
+  {
+    "frame": 1342,
+    "action": "Aperture strike 3"
+  },
+  {
+    "frame": 1392,
+    "action": "The shaft clears the opening"
+  },
+  {
+    "frame": 1392,
+    "action": "The aperture fills the gate"
+  },
+  {
+    "frame": 1429,
+    "action": "Track the beam across the room"
+  },
+  {
+    "frame": 1450,
+    "action": "Overtake the shadow"
+  },
+  {
+    "frame": 1502,
+    "action": "Light through the perforations"
+  },
+  {
+    "frame": 1503,
+    "action": "The dry edge of the perforator"
+  },
+  {
+    "frame": 1541,
+    "action": "Pull out from one solar crescent"
+  },
+  {
+    "frame": 1561,
+    "action": "The first word catches"
+  },
+  {
+    "frame": 1594,
+    "action": "Shadow crosses the N"
+  },
+  {
+    "frame": 1624,
+    "action": "Lens in"
+  },
+  {
+    "frame": 1641,
+    "action": "The solar image becomes sky"
+  },
+  {
+    "frame": 1668,
+    "action": "Air between buildings"
+  },
+  {
+    "frame": 1680,
+    "action": "The second word locks"
+  },
+  {
+    "frame": 1738,
+    "action": "Rise from the street"
+  },
+  {
+    "frame": 1766,
+    "action": "Motion of the light"
+  },
+  {
+    "frame": 1798,
+    "action": "The last bead vanishes"
+  },
+  {
+    "frame": 1806,
+    "action": "The word falls into shadow"
+  },
+  {
+    "frame": 1865,
+    "action": "K restores normal time during totality"
+  },
+  {
+    "frame": 1913,
+    "action": "The city holds"
+  },
+  {
+    "frame": 2018,
+    "action": "Return to the desktop"
+  },
+  {
+    "frame": 2044,
+    "action": "Reach the reverse control"
+  },
+  {
+    "frame": 2068,
+    "action": "Pause"
+  },
+  {
+    "frame": 2068,
+    "action": "Return gear 1"
+  },
+  {
+    "frame": 2083,
+    "action": "Reverse to real time"
+  },
+  {
+    "frame": 2083,
+    "action": "Return gear 2"
+  },
+  {
+    "frame": 2098,
+    "action": "Reverse to 10 times"
+  },
+  {
+    "frame": 2098,
+    "action": "Return gear 3"
+  },
+  {
+    "frame": 2113,
+    "action": "Reverse to 100 times"
+  },
+  {
+    "frame": 2113,
+    "action": "Return gear 4"
+  },
+  {
+    "frame": 2128,
+    "action": "Reverse to 1000 times"
+  },
+  {
+    "frame": 2128,
+    "action": "Return gear 5"
+  },
+  {
+    "frame": 2131,
+    "action": "Time rolls back"
+  },
+  {
+    "frame": 2158,
+    "action": "Follow the arrow out"
+  },
+  {
+    "frame": 2173,
+    "action": "The second triangle separates"
+  },
+  {
+    "frame": 2204,
+    "action": "Swing over the caps"
+  },
+  {
+    "frame": 2217,
+    "action": "The sign swings back into view"
+  },
+  {
+    "frame": 2233,
+    "action": "Traffic below the sign"
+  },
+  {
+    "frame": 2235,
+    "action": "First bank in place"
+  },
+  {
+    "frame": 2318,
+    "action": "Turn the bank 1"
+  },
+  {
+    "frame": 2318,
+    "action": "Concealed drive 1"
+  },
+  {
+    "frame": 2323,
+    "action": "Sign stop 1.5"
+  },
+  {
+    "frame": 2328,
+    "action": "Sign stop 1.4"
+  },
+  {
+    "frame": 2334,
+    "action": "Sign stop 1.3"
+  },
+  {
+    "frame": 2339,
+    "action": "Sign stop 1.2"
+  },
+  {
+    "frame": 2344,
+    "action": "Sign stop 1.1"
+  },
+  {
+    "frame": 2367,
+    "action": "Daylight at the last letter"
+  },
+  {
+    "frame": 2442,
+    "action": "Turn the bank 2"
+  },
+  {
+    "frame": 2442,
+    "action": "Concealed drive 2"
+  },
+  {
+    "frame": 2447,
+    "action": "Sign stop 2.1"
+  },
+  {
+    "frame": 2453,
+    "action": "Sign stop 2.2"
+  },
+  {
+    "frame": 2460,
+    "action": "Sign stop 2.3"
+  },
+  {
+    "frame": 2466,
+    "action": "Sign stop 2.4"
+  },
+  {
+    "frame": 2470,
+    "action": "The sign locks"
+  },
+  {
+    "frame": 2472,
+    "action": "Sign stop 2.5"
+  },
+  {
+    "frame": 2548,
+    "action": "The glint crosses the name"
+  },
+  {
+    "frame": 2548,
+    "action": "One star remains"
+  }
+]

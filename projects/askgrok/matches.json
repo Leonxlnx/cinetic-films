@@ -1,0 +1,1634 @@
+[
+  {
+    "frame": 0,
+    "action": "The leading edge of the Bot mark catches the light",
+    "delay_ms": 0.0,
+    "correlation": 0.5749,
+    "next_peak": 0.0784,
+    "evidence": "match"
+  },
+  {
+    "frame": 6,
+    "action": "The camera clears the first plane",
+    "delay_ms": 0.0,
+    "correlation": 0.3626,
+    "next_peak": 0.0624,
+    "evidence": "match"
+  },
+  {
+    "frame": 11,
+    "action": "The near edge passes the lens",
+    "delay_ms": 0.0,
+    "correlation": 0.3666,
+    "next_peak": 0.1199,
+    "evidence": "match"
+  },
+  {
+    "frame": 21,
+    "action": "Light sweeps across the cutouts",
+    "delay_ms": 0.0,
+    "correlation": 0.5277,
+    "next_peak": 0.108,
+    "evidence": "match"
+  },
+  {
+    "frame": 26,
+    "action": "Glint on the rim",
+    "delay_ms": 0.0,
+    "correlation": 0.761,
+    "next_peak": 0.2018,
+    "evidence": "match"
+  },
+  {
+    "frame": 31,
+    "action": "The mark settles",
+    "delay_ms": 0.0,
+    "correlation": 0.3534,
+    "next_peak": 0.0843,
+    "evidence": "match"
+  },
+  {
+    "frame": 54,
+    "action": "The mark slides left",
+    "delay_ms": 0.0,
+    "correlation": 0.2061,
+    "next_peak": 0.0423,
+    "evidence": "match"
+  },
+  {
+    "frame": 60,
+    "action": "Grok comes into focus",
+    "delay_ms": 0.0,
+    "correlation": 0.6724,
+    "next_peak": 0.0968,
+    "evidence": "match"
+  },
+  {
+    "frame": 67,
+    "action": "Bot settles beside it",
+    "delay_ms": 0.0,
+    "correlation": 0.7707,
+    "next_peak": 0.1747,
+    "evidence": "match"
+  },
+  {
+    "frame": 100,
+    "action": "The name folds back",
+    "delay_ms": 0.0,
+    "correlation": 0.214,
+    "next_peak": 0.0611,
+    "evidence": "match"
+  },
+  {
+    "frame": 109,
+    "action": "The mark changes ink",
+    "delay_ms": 0.0,
+    "correlation": 0.3505,
+    "next_peak": 0.1114,
+    "evidence": "match"
+  },
+  {
+    "frame": 115,
+    "action": "Profile pass 1",
+    "delay_ms": 0.0,
+    "correlation": 0.2471,
+    "next_peak": 0.1496,
+    "evidence": "match"
+  },
+  {
+    "frame": 116,
+    "action": "The top row arcs into view",
+    "delay_ms": 0.0,
+    "correlation": 0.2516,
+    "next_peak": 0.0407,
+    "evidence": "match"
+  },
+  {
+    "frame": 117,
+    "action": "Profile pass 2",
+    "delay_ms": 0.0,
+    "correlation": 0.2959,
+    "next_peak": 0.1355,
+    "evidence": "match"
+  },
+  {
+    "frame": 119,
+    "action": "Profile pass 3",
+    "delay_ms": 0.0,
+    "correlation": 0.4547,
+    "next_peak": 0.0954,
+    "evidence": "match"
+  },
+  {
+    "frame": 122,
+    "action": "Profile pass 4",
+    "delay_ms": 0.0,
+    "correlation": 0.4124,
+    "next_peak": 0.0895,
+    "evidence": "match"
+  },
+  {
+    "frame": 125,
+    "action": "Profile pass 5",
+    "delay_ms": 0.0,
+    "correlation": 0.3041,
+    "next_peak": 0.1154,
+    "evidence": "match"
+  },
+  {
+    "frame": 126,
+    "action": "The lower row follows",
+    "delay_ms": 0.0,
+    "correlation": 0.0909,
+    "next_peak": 0.0253,
+    "evidence": "weak"
+  },
+  {
+    "frame": 127,
+    "action": "Profile pass 6",
+    "delay_ms": 0.0,
+    "correlation": 0.2294,
+    "next_peak": 0.089,
+    "evidence": "match"
+  },
+  {
+    "frame": 129,
+    "action": "Profile pass 7",
+    "delay_ms": 0.0,
+    "correlation": 0.328,
+    "next_peak": 0.0861,
+    "evidence": "match"
+  },
+  {
+    "frame": 130,
+    "action": "Profile highlight 1",
+    "delay_ms": 0.0,
+    "correlation": 0.1391,
+    "next_peak": 0.0334,
+    "evidence": "match"
+  },
+  {
+    "frame": 132,
+    "action": "Profile pass 8",
+    "delay_ms": 0.0,
+    "correlation": 0.3873,
+    "next_peak": 0.0737,
+    "evidence": "match"
+  },
+  {
+    "frame": 135,
+    "action": "Profile highlight 2",
+    "delay_ms": 0.0,
+    "correlation": 0.0614,
+    "next_peak": 0.0442,
+    "evidence": "weak"
+  },
+  {
+    "frame": 138,
+    "action": "Profile highlight 3",
+    "delay_ms": 0.0,
+    "correlation": 0.1806,
+    "next_peak": 0.111,
+    "evidence": "match"
+  },
+  {
+    "frame": 143,
+    "action": "Profile highlight 4",
+    "delay_ms": 0.0,
+    "correlation": 0.1839,
+    "next_peak": 0.1359,
+    "evidence": "match"
+  },
+  {
+    "frame": 144,
+    "action": "The second half of the title arrives",
+    "delay_ms": 0.0,
+    "correlation": 0.0902,
+    "next_peak": 0.0355,
+    "evidence": "weak"
+  },
+  {
+    "frame": 151,
+    "action": "The phrase resolves",
+    "delay_ms": 0.0,
+    "correlation": 0.2803,
+    "next_peak": 0.0471,
+    "evidence": "match"
+  },
+  {
+    "frame": 189,
+    "action": "The profiles peel away",
+    "delay_ms": 0.0,
+    "correlation": 0.0903,
+    "next_peak": 0.0228,
+    "evidence": "weak"
+  },
+  {
+    "frame": 195,
+    "action": "Three stay in the shot",
+    "delay_ms": 0.0,
+    "correlation": 0.1025,
+    "next_peak": 0.0492,
+    "evidence": "match"
+  },
+  {
+    "frame": 203,
+    "action": "The three marks line up vertically",
+    "delay_ms": 0.0,
+    "correlation": 0.6159,
+    "next_peak": 0.0645,
+    "evidence": "match"
+  },
+  {
+    "frame": 213,
+    "action": "Media Bot slides into position",
+    "delay_ms": 0.0,
+    "correlation": 0.1342,
+    "next_peak": 0.0695,
+    "evidence": "match"
+  },
+  {
+    "frame": 226,
+    "action": "The selected Bot comes forward",
+    "delay_ms": 0.0,
+    "correlation": 0.164,
+    "next_peak": 0.1047,
+    "evidence": "match"
+  },
+  {
+    "frame": 231,
+    "action": "The grouped list comes into focus",
+    "delay_ms": 0.0,
+    "correlation": 0.2238,
+    "next_peak": 0.0269,
+    "evidence": "match"
+  },
+  {
+    "frame": 241,
+    "action": "The selection takes its full width",
+    "delay_ms": 0.0,
+    "correlation": 0.3224,
+    "next_peak": 0.0497,
+    "evidence": "match"
+  },
+  {
+    "frame": 269,
+    "action": "Space opens on the right",
+    "delay_ms": 0.0,
+    "correlation": 0.1422,
+    "next_peak": 0.0841,
+    "evidence": "match"
+  },
+  {
+    "frame": 282,
+    "action": "Demo Day art clears the edge",
+    "delay_ms": 0.0,
+    "correlation": 0.2347,
+    "next_peak": 0.1056,
+    "evidence": "match"
+  },
+  {
+    "frame": 288,
+    "action": "The invitation question becomes sharp",
+    "delay_ms": 0.0,
+    "correlation": 0.3528,
+    "next_peak": 0.0324,
+    "evidence": "match"
+  },
+  {
+    "frame": 322,
+    "action": "Move into the active field",
+    "delay_ms": 0.0,
+    "correlation": 0.226,
+    "next_peak": 0.0406,
+    "evidence": "match"
+  },
+  {
+    "frame": 340,
+    "action": "The insertion point",
+    "delay_ms": 0.0,
+    "correlation": 0.4362,
+    "next_peak": 0.1773,
+    "evidence": "match"
+  },
+  {
+    "frame": 341,
+    "action": "The brief starts",
+    "delay_ms": 0.0,
+    "correlation": 0.7063,
+    "next_peak": 0.0569,
+    "evidence": "match"
+  },
+  {
+    "frame": 360,
+    "action": "Type across the line",
+    "delay_ms": 0.0,
+    "correlation": 0.0745,
+    "next_peak": 0.0269,
+    "evidence": "weak"
+  },
+  {
+    "frame": 378,
+    "action": "Last keystroke",
+    "delay_ms": 0.0,
+    "correlation": 0.3709,
+    "next_peak": 0.0938,
+    "evidence": "match"
+  },
+  {
+    "frame": 406,
+    "action": "Focus on the up arrow",
+    "delay_ms": 0.0,
+    "correlation": 0.2183,
+    "next_peak": 0.1876,
+    "evidence": "match"
+  },
+  {
+    "frame": 413,
+    "action": "Send presses in",
+    "delay_ms": 0.0,
+    "correlation": 0.6543,
+    "next_peak": 0.0552,
+    "evidence": "match"
+  },
+  {
+    "frame": 418,
+    "action": "The field clears",
+    "delay_ms": 0.0,
+    "correlation": 0.3022,
+    "next_peak": 0.069,
+    "evidence": "match"
+  },
+  {
+    "frame": 428,
+    "action": "Reply moves into the transcript",
+    "delay_ms": 0.0,
+    "correlation": 0.5686,
+    "next_peak": 0.0385,
+    "evidence": "match"
+  },
+  {
+    "frame": 437,
+    "action": "The sent bubble fills the frame",
+    "delay_ms": 0.0,
+    "correlation": 0.124,
+    "next_peak": 0.0497,
+    "evidence": "match"
+  },
+  {
+    "frame": 449,
+    "action": "One task at the center",
+    "delay_ms": 0.0,
+    "correlation": 0.1905,
+    "next_peak": 0.0767,
+    "evidence": "match"
+  },
+  {
+    "frame": 454,
+    "action": "The task breaks into tiny squares",
+    "delay_ms": 0.0,
+    "correlation": 0.274,
+    "next_peak": 0.2098,
+    "evidence": "weak"
+  },
+  {
+    "frame": 463,
+    "action": "The squares shear left for Data Bot",
+    "delay_ms": 0.0,
+    "correlation": 0.1167,
+    "next_peak": 0.0256,
+    "evidence": "match"
+  },
+  {
+    "frame": 470,
+    "action": "The banks fan open in stereo",
+    "delay_ms": 0.0,
+    "correlation": 0.2766,
+    "next_peak": 0.0331,
+    "evidence": "match"
+  },
+  {
+    "frame": 474,
+    "action": "The right half turns towards Media Bot",
+    "delay_ms": 0.0,
+    "correlation": 0.1711,
+    "next_peak": 0.028,
+    "evidence": "match"
+  },
+  {
+    "frame": 493,
+    "action": "Data Bot comes into focus",
+    "delay_ms": 0.0,
+    "correlation": 0.1246,
+    "next_peak": 0.0692,
+    "evidence": "match"
+  },
+  {
+    "frame": 496,
+    "action": "Media Bot takes shape",
+    "delay_ms": 0.0,
+    "correlation": 0.2868,
+    "next_peak": 0.1257,
+    "evidence": "match"
+  },
+  {
+    "frame": 505,
+    "action": "The two marks press into place",
+    "delay_ms": 0.021,
+    "correlation": 0.3915,
+    "next_peak": 0.1964,
+    "evidence": "weak"
+  },
+  {
+    "frame": 511,
+    "action": "The soft shadows settle",
+    "delay_ms": 0.0,
+    "correlation": 0.1673,
+    "next_peak": 0.0254,
+    "evidence": "match"
+  },
+  {
+    "frame": 529,
+    "action": "Data Bot label arrives",
+    "delay_ms": 0.0,
+    "correlation": 0.0894,
+    "next_peak": 0.0234,
+    "evidence": "weak"
+  },
+  {
+    "frame": 532,
+    "action": "Media Bot label arrives",
+    "delay_ms": 0.0,
+    "correlation": 0.1122,
+    "next_peak": 0.0654,
+    "evidence": "match"
+  },
+  {
+    "frame": 542,
+    "action": "The middle line extends",
+    "delay_ms": 0.0,
+    "correlation": 0.107,
+    "next_peak": 0.0325,
+    "evidence": "match"
+  },
+  {
+    "frame": 557,
+    "action": "The two roles hold",
+    "delay_ms": 0.0,
+    "correlation": 0.0538,
+    "next_peak": 0.0196,
+    "evidence": "weak"
+  },
+  {
+    "frame": 572,
+    "action": "Bot names lift",
+    "delay_ms": 0.0,
+    "correlation": 0.1187,
+    "next_peak": 0.0504,
+    "evidence": "match"
+  },
+  {
+    "frame": 582,
+    "action": "Waitlist row 1 rises",
+    "delay_ms": 0.0,
+    "correlation": 0.2582,
+    "next_peak": 0.0519,
+    "evidence": "match"
+  },
+  {
+    "frame": 587,
+    "action": "Waitlist row 2 rises",
+    "delay_ms": 0.0,
+    "correlation": 0.1341,
+    "next_peak": 0.105,
+    "evidence": "match"
+  },
+  {
+    "frame": 591,
+    "action": "Waitlist row 3 rises",
+    "delay_ms": 0.0,
+    "correlation": 0.1432,
+    "next_peak": 0.0726,
+    "evidence": "match"
+  },
+  {
+    "frame": 595,
+    "action": "Waitlist row 4 rises",
+    "delay_ms": 0.0,
+    "correlation": 0.232,
+    "next_peak": 0.1038,
+    "evidence": "match"
+  },
+  {
+    "frame": 598,
+    "action": "Waitlist row 5 rises",
+    "delay_ms": 0.0,
+    "correlation": 0.2161,
+    "next_peak": 0.0574,
+    "evidence": "match"
+  },
+  {
+    "frame": 599,
+    "action": "The list settles",
+    "delay_ms": 0.0,
+    "correlation": 0.1678,
+    "next_peak": 0.02,
+    "evidence": "match"
+  },
+  {
+    "frame": 601,
+    "action": "Waitlist row 6 rises",
+    "delay_ms": 0.0,
+    "correlation": 0.1394,
+    "next_peak": 0.0589,
+    "evidence": "match"
+  },
+  {
+    "frame": 608,
+    "action": "Artwork strips tighten",
+    "delay_ms": 0.0,
+    "correlation": 0.1533,
+    "next_peak": 0.0313,
+    "evidence": "match"
+  },
+  {
+    "frame": 609,
+    "action": "An edge passes over the type",
+    "delay_ms": 0.0,
+    "correlation": 0.1764,
+    "next_peak": 0.0315,
+    "evidence": "match"
+  },
+  {
+    "frame": 619,
+    "action": "The artwork locks together",
+    "delay_ms": 0.0,
+    "correlation": 0.1483,
+    "next_peak": 0.0981,
+    "evidence": "match"
+  },
+  {
+    "frame": 638,
+    "action": "Data Bot finds a match",
+    "delay_ms": 0.0,
+    "correlation": 0.5219,
+    "next_peak": 0.1096,
+    "evidence": "match"
+  },
+  {
+    "frame": 643,
+    "action": "The second address lights up",
+    "delay_ms": 0.0,
+    "correlation": 0.6735,
+    "next_peak": 0.1051,
+    "evidence": "match"
+  },
+  {
+    "frame": 660,
+    "action": "Focus crosses to the two matching rows",
+    "delay_ms": 0.0,
+    "correlation": 0.1671,
+    "next_peak": 0.0849,
+    "evidence": "weak"
+  },
+  {
+    "frame": 674,
+    "action": "The pair floats clear of the list",
+    "delay_ms": 0.0,
+    "correlation": 0.1827,
+    "next_peak": 0.1454,
+    "evidence": "weak"
+  },
+  {
+    "frame": 690,
+    "action": "Duplicate rows come together",
+    "delay_ms": 0.0,
+    "correlation": 0.1609,
+    "next_peak": 0.0735,
+    "evidence": "match"
+  },
+  {
+    "frame": 699,
+    "action": "Single contact",
+    "delay_ms": 0.0,
+    "correlation": 0.4173,
+    "next_peak": 0.0625,
+    "evidence": "match"
+  },
+  {
+    "frame": 703,
+    "action": "A highlight travels to the initials",
+    "delay_ms": 0.0,
+    "correlation": 0.3129,
+    "next_peak": 0.0843,
+    "evidence": "match"
+  },
+  {
+    "frame": 714,
+    "action": "Contact leaves the row",
+    "delay_ms": 0.0,
+    "correlation": 0.153,
+    "next_peak": 0.0595,
+    "evidence": "match"
+  },
+  {
+    "frame": 727,
+    "action": "The field fills with registrations",
+    "delay_ms": 0.0,
+    "correlation": 0.2345,
+    "next_peak": 0.0321,
+    "evidence": "match"
+  },
+  {
+    "frame": 731,
+    "action": "Drop to the surface of the list",
+    "delay_ms": 0.0,
+    "correlation": 0.1638,
+    "next_peak": 0.1109,
+    "evidence": "weak"
+  },
+  {
+    "frame": 744,
+    "action": "Focus travels across the badges",
+    "delay_ms": 0.0,
+    "correlation": 0.1715,
+    "next_peak": 0.0203,
+    "evidence": "match"
+  },
+  {
+    "frame": 751,
+    "action": "The matches join",
+    "delay_ms": 0.0,
+    "correlation": 0.0668,
+    "next_peak": 0.0238,
+    "evidence": "weak"
+  },
+  {
+    "frame": 759,
+    "action": "The duplicate count becomes clear",
+    "delay_ms": 0.0,
+    "correlation": 0.1417,
+    "next_peak": 0.0796,
+    "evidence": "match"
+  },
+  {
+    "frame": 782,
+    "action": "The last column lights up",
+    "delay_ms": 0.0,
+    "correlation": 0.2555,
+    "next_peak": 0.217,
+    "evidence": "match"
+  },
+  {
+    "frame": 799,
+    "action": "Tilt to the dark side of the list",
+    "delay_ms": 0.0,
+    "correlation": 0.1635,
+    "next_peak": 0.0202,
+    "evidence": "match"
+  },
+  {
+    "frame": 814,
+    "action": "The final count comes into focus",
+    "delay_ms": 0.0,
+    "correlation": 0.1745,
+    "next_peak": 0.0746,
+    "evidence": "match"
+  },
+  {
+    "frame": 822,
+    "action": "Guests in the light",
+    "delay_ms": 0.0,
+    "correlation": 0.4304,
+    "next_peak": 0.3614,
+    "evidence": "weak"
+  },
+  {
+    "frame": 835,
+    "action": "Rows roll across the horizon",
+    "delay_ms": 0.0,
+    "correlation": 0.2193,
+    "next_peak": 0.0309,
+    "evidence": "match"
+  },
+  {
+    "frame": 851,
+    "action": "First edge catches the light",
+    "delay_ms": 0.0,
+    "correlation": 0.361,
+    "next_peak": 0.2757,
+    "evidence": "match"
+  },
+  {
+    "frame": 877,
+    "action": "The count clears the upper edge",
+    "delay_ms": 0.0,
+    "correlation": 0.174,
+    "next_peak": 0.0387,
+    "evidence": "match"
+  },
+  {
+    "frame": 893,
+    "action": "Initials turn to rays",
+    "delay_ms": 0.0,
+    "correlation": 0.4792,
+    "next_peak": 0.273,
+    "evidence": "match"
+  },
+  {
+    "frame": 901,
+    "action": "The illuminated edge appears",
+    "delay_ms": 0.0,
+    "correlation": 0.7949,
+    "next_peak": 0.6554,
+    "evidence": "match"
+  },
+  {
+    "frame": 916,
+    "action": "Media Bot enters in pink",
+    "delay_ms": 0.0,
+    "correlation": 0.3295,
+    "next_peak": 0.1382,
+    "evidence": "match"
+  },
+  {
+    "frame": 936,
+    "action": "The verb slides into the gap",
+    "delay_ms": 0.0,
+    "correlation": 0.1421,
+    "next_peak": 0.0303,
+    "evidence": "match"
+  },
+  {
+    "frame": 951,
+    "action": "The invitation line settles",
+    "delay_ms": 0.0,
+    "correlation": 0.1493,
+    "next_peak": 0.0259,
+    "evidence": "match"
+  },
+  {
+    "frame": 997,
+    "action": "The headline slips below the horizon",
+    "delay_ms": 0.0,
+    "correlation": 0.2214,
+    "next_peak": 0.118,
+    "evidence": "match"
+  },
+  {
+    "frame": 1017,
+    "action": "Type emerges from the light",
+    "delay_ms": 0.0,
+    "correlation": 0.5254,
+    "next_peak": 0.0591,
+    "evidence": "match"
+  },
+  {
+    "frame": 1033,
+    "action": "Pass through the bowl of the letter",
+    "delay_ms": 0.0,
+    "correlation": 0.2542,
+    "next_peak": 0.0518,
+    "evidence": "match"
+  },
+  {
+    "frame": 1044,
+    "action": "Camera clears the o",
+    "delay_ms": 0.0,
+    "correlation": 0.5791,
+    "next_peak": 0.1058,
+    "evidence": "match"
+  },
+  {
+    "frame": 1057,
+    "action": "Demo Day comes into register",
+    "delay_ms": 0.0,
+    "correlation": 0.2742,
+    "next_peak": 0.1174,
+    "evidence": "match"
+  },
+  {
+    "frame": 1075,
+    "action": "The date prints below the title",
+    "delay_ms": 0.0,
+    "correlation": 0.4269,
+    "next_peak": 0.0606,
+    "evidence": "match"
+  },
+  {
+    "frame": 1127,
+    "action": "The paper edge crosses the picture",
+    "delay_ms": 0.0,
+    "correlation": 0.3167,
+    "next_peak": 0.041,
+    "evidence": "match"
+  },
+  {
+    "frame": 1141,
+    "action": "Pull back to the full invitation",
+    "delay_ms": 0.0,
+    "correlation": 0.4341,
+    "next_peak": 0.056,
+    "evidence": "match"
+  },
+  {
+    "frame": 1151,
+    "action": "The greeting rises from the paper",
+    "delay_ms": 0.0,
+    "correlation": 0.2378,
+    "next_peak": 0.2012,
+    "evidence": "match"
+  },
+  {
+    "frame": 1166,
+    "action": "The button arrives underneath",
+    "delay_ms": 0.0,
+    "correlation": 0.6127,
+    "next_peak": 0.0781,
+    "evidence": "match"
+  },
+  {
+    "frame": 1181,
+    "action": "Step into the address line",
+    "delay_ms": 0.0,
+    "correlation": 0.8016,
+    "next_peak": 0.0778,
+    "evidence": "match"
+  },
+  {
+    "frame": 1194,
+    "action": "Slide the address for Mia",
+    "delay_ms": 0.0,
+    "correlation": 0.6622,
+    "next_peak": 0.0706,
+    "evidence": "match"
+  },
+  {
+    "frame": 1200,
+    "action": "The greeting changes to Mia",
+    "delay_ms": 0.0,
+    "correlation": 0.7991,
+    "next_peak": 0.1249,
+    "evidence": "match"
+  },
+  {
+    "frame": 1229,
+    "action": "Slide the address for Theo",
+    "delay_ms": 0.0,
+    "correlation": 0.8398,
+    "next_peak": 0.063,
+    "evidence": "match"
+  },
+  {
+    "frame": 1235,
+    "action": "The greeting changes to Theo",
+    "delay_ms": 0.0,
+    "correlation": 0.6493,
+    "next_peak": 0.1387,
+    "evidence": "match"
+  },
+  {
+    "frame": 1256,
+    "action": "Slide the address for Nora",
+    "delay_ms": 0.0,
+    "correlation": 0.7904,
+    "next_peak": 0.073,
+    "evidence": "match"
+  },
+  {
+    "frame": 1262,
+    "action": "The greeting changes to Nora",
+    "delay_ms": 0.0,
+    "correlation": 0.8034,
+    "next_peak": 0.1128,
+    "evidence": "match"
+  },
+  {
+    "frame": 1281,
+    "action": "The greeting changes to Izzy",
+    "delay_ms": 0.0,
+    "correlation": 0.7743,
+    "next_peak": 0.1075,
+    "evidence": "match"
+  },
+  {
+    "frame": 1290,
+    "action": "Slide the address for Jack",
+    "delay_ms": 0.0,
+    "correlation": 0.948,
+    "next_peak": 0.08,
+    "evidence": "match"
+  },
+  {
+    "frame": 1296,
+    "action": "The greeting changes to Jack",
+    "delay_ms": 0.0,
+    "correlation": 0.8382,
+    "next_peak": 0.1959,
+    "evidence": "match"
+  },
+  {
+    "frame": 1309,
+    "action": "The greeting changes to Jules",
+    "delay_ms": 0.0,
+    "correlation": 0.801,
+    "next_peak": 0.2526,
+    "evidence": "match"
+  },
+  {
+    "frame": 1322,
+    "action": "The greeting changes to Ana",
+    "delay_ms": 0.0,
+    "correlation": 0.6519,
+    "next_peak": 0.1711,
+    "evidence": "match"
+  },
+  {
+    "frame": 1338,
+    "action": "The recipient rail drops away",
+    "delay_ms": 0.0,
+    "correlation": 0.4622,
+    "next_peak": 0.0406,
+    "evidence": "match"
+  },
+  {
+    "frame": 1351,
+    "action": "The first new copies unfold",
+    "delay_ms": 0.0,
+    "correlation": 0.5853,
+    "next_peak": 0.0869,
+    "evidence": "match"
+  },
+  {
+    "frame": 1379,
+    "action": "Sheets sweep across the frame",
+    "delay_ms": 0.0,
+    "correlation": 0.2273,
+    "next_peak": 0.0362,
+    "evidence": "match"
+  },
+  {
+    "frame": 1392,
+    "action": "The surface rolls under the lens",
+    "delay_ms": 0.0,
+    "correlation": 0.2254,
+    "next_peak": 0.0765,
+    "evidence": "match"
+  },
+  {
+    "frame": 1407,
+    "action": "The last row opens the space above",
+    "delay_ms": 0.021,
+    "correlation": 0.1276,
+    "next_peak": 0.0305,
+    "evidence": "match"
+  },
+  {
+    "frame": 1419,
+    "action": "One for every guest",
+    "delay_ms": 0.0,
+    "correlation": 0.3493,
+    "next_peak": 0.0725,
+    "evidence": "match"
+  },
+  {
+    "frame": 1446,
+    "action": "The blue light crosses the copies",
+    "delay_ms": 0.0,
+    "correlation": 0.4105,
+    "next_peak": 0.2931,
+    "evidence": "match"
+  },
+  {
+    "frame": 1487,
+    "action": "One invitation breaks from the group",
+    "delay_ms": 0.0,
+    "correlation": 0.2385,
+    "next_peak": 0.0461,
+    "evidence": "match"
+  },
+  {
+    "frame": 1504,
+    "action": "The invitation moves into the chat",
+    "delay_ms": 0.0,
+    "correlation": 0.3449,
+    "next_peak": 0.0558,
+    "evidence": "match"
+  },
+  {
+    "frame": 1518,
+    "action": "The thumbnail takes its place",
+    "delay_ms": 0.0,
+    "correlation": 0.3306,
+    "next_peak": 0.0954,
+    "evidence": "match"
+  },
+  {
+    "frame": 1530,
+    "action": "The approval options open",
+    "delay_ms": 0.0,
+    "correlation": 0.4392,
+    "next_peak": 0.0824,
+    "evidence": "match"
+  },
+  {
+    "frame": 1549,
+    "action": "Move closer to the decision",
+    "delay_ms": 0.0,
+    "correlation": 0.2259,
+    "next_peak": 0.0291,
+    "evidence": "match"
+  },
+  {
+    "frame": 1571,
+    "action": "Edit first highlights",
+    "delay_ms": 0.0,
+    "correlation": 0.3296,
+    "next_peak": 0.0745,
+    "evidence": "match"
+  },
+  {
+    "frame": 1582,
+    "action": "Press Edit first",
+    "delay_ms": 0.0,
+    "correlation": 0.7109,
+    "next_peak": 0.0664,
+    "evidence": "match"
+  },
+  {
+    "frame": 1587,
+    "action": "Release Edit first",
+    "delay_ms": 0.0,
+    "correlation": 0.5387,
+    "next_peak": 0.1218,
+    "evidence": "match"
+  },
+  {
+    "frame": 1595,
+    "action": "Slide to the message field",
+    "delay_ms": 0.0,
+    "correlation": 0.3151,
+    "next_peak": 0.0752,
+    "evidence": "match"
+  },
+  {
+    "frame": 1603,
+    "action": "Launch Bot asks for the change",
+    "delay_ms": 0.0,
+    "correlation": 0.1804,
+    "next_peak": 0.1057,
+    "evidence": "match"
+  },
+  {
+    "frame": 1608,
+    "action": "Type the change to the button",
+    "delay_ms": 0.0,
+    "correlation": 0.8899,
+    "next_peak": 0.0719,
+    "evidence": "match"
+  },
+  {
+    "frame": 1636,
+    "action": "The last period is typed",
+    "delay_ms": 0.0,
+    "correlation": 0.4355,
+    "next_peak": 0.1236,
+    "evidence": "match"
+  },
+  {
+    "frame": 1668,
+    "action": "Press the second send arrow",
+    "delay_ms": 0.0,
+    "correlation": 0.4398,
+    "next_peak": 0.0387,
+    "evidence": "match"
+  },
+  {
+    "frame": 1673,
+    "action": "The second send arrow releases",
+    "delay_ms": 0.0,
+    "correlation": 0.2516,
+    "next_peak": 0.1084,
+    "evidence": "match"
+  },
+  {
+    "frame": 1681,
+    "action": "The brief moves into the chat",
+    "delay_ms": 0.0,
+    "correlation": 0.1956,
+    "next_peak": 0.0237,
+    "evidence": "match"
+  },
+  {
+    "frame": 1691,
+    "action": "The message lifts out",
+    "delay_ms": 0.0,
+    "correlation": 0.5076,
+    "next_peak": 0.205,
+    "evidence": "match"
+  },
+  {
+    "frame": 1706,
+    "action": "The message comes into focus",
+    "delay_ms": 0.0,
+    "correlation": 0.1572,
+    "next_peak": 0.0693,
+    "evidence": "match"
+  },
+  {
+    "frame": 1716,
+    "action": "Blue becomes the ink",
+    "delay_ms": 0.0,
+    "correlation": 0.5225,
+    "next_peak": 0.3654,
+    "evidence": "match"
+  },
+  {
+    "frame": 1724,
+    "action": "The first blade turns",
+    "delay_ms": 0.0,
+    "correlation": 0.3139,
+    "next_peak": 0.057,
+    "evidence": "match"
+  },
+  {
+    "frame": 1733,
+    "action": "Sixty-one blades turn right to left",
+    "delay_ms": 0.0,
+    "correlation": 0.82,
+    "next_peak": 0.1952,
+    "evidence": "match"
+  },
+  {
+    "frame": 1739,
+    "action": "Sapphire crosses the button",
+    "delay_ms": 0.0,
+    "correlation": 0.3795,
+    "next_peak": 0.26,
+    "evidence": "match"
+  },
+  {
+    "frame": 1751,
+    "action": "The lettering comes through",
+    "delay_ms": 0.0,
+    "correlation": 0.2148,
+    "next_peak": 0.112,
+    "evidence": "match"
+  },
+  {
+    "frame": 1761,
+    "action": "The last blade falls into place",
+    "delay_ms": 0.0,
+    "correlation": 0.7188,
+    "next_peak": 0.069,
+    "evidence": "match"
+  },
+  {
+    "frame": 1779,
+    "action": "Reveal the whole message",
+    "delay_ms": 0.0,
+    "correlation": 0.3199,
+    "next_peak": 0.0766,
+    "evidence": "match"
+  },
+  {
+    "frame": 1790,
+    "action": "The name returns",
+    "delay_ms": 0.0,
+    "correlation": 0.364,
+    "next_peak": 0.1145,
+    "evidence": "match"
+  },
+  {
+    "frame": 1805,
+    "action": "The button lets go",
+    "delay_ms": 0.0,
+    "correlation": 0.1824,
+    "next_peak": 0.052,
+    "evidence": "match"
+  },
+  {
+    "frame": 1815,
+    "action": "You stays on the baseline",
+    "delay_ms": 0.0,
+    "correlation": 0.3006,
+    "next_peak": 0.1587,
+    "evidence": "match"
+  },
+  {
+    "frame": 1829,
+    "action": "Make the call comes into focus",
+    "delay_ms": 0.0,
+    "correlation": 0.2159,
+    "next_peak": 0.1,
+    "evidence": "match"
+  },
+  {
+    "frame": 1863,
+    "action": "The blue selection opens",
+    "delay_ms": 0.0,
+    "correlation": 0.3675,
+    "next_peak": 0.0349,
+    "evidence": "match"
+  },
+  {
+    "frame": 1871,
+    "action": "Selection passes over You",
+    "delay_ms": 0.0,
+    "correlation": 0.4432,
+    "next_peak": 0.0708,
+    "evidence": "match"
+  },
+  {
+    "frame": 1877,
+    "action": "The third letter is selected",
+    "delay_ms": 0.0,
+    "correlation": 0.3832,
+    "next_peak": 0.1061,
+    "evidence": "match"
+  },
+  {
+    "frame": 1895,
+    "action": "The word changes into the button",
+    "delay_ms": 0.0,
+    "correlation": 0.4848,
+    "next_peak": 0.0537,
+    "evidence": "match"
+  },
+  {
+    "frame": 1908,
+    "action": "The updated approval returns",
+    "delay_ms": 0.0,
+    "correlation": 0.8626,
+    "next_peak": 0.0648,
+    "evidence": "match"
+  },
+  {
+    "frame": 1923,
+    "action": "The changed invite is ready",
+    "delay_ms": 0.0,
+    "correlation": 0.5715,
+    "next_peak": 0.4791,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1951,
+    "action": "The cursor enters the shot",
+    "delay_ms": 0.0,
+    "correlation": 0.7592,
+    "next_peak": 0.0779,
+    "evidence": "match"
+  },
+  {
+    "frame": 1971,
+    "action": "Cut to the decision",
+    "delay_ms": 0.0,
+    "correlation": 0.773,
+    "next_peak": 0.0643,
+    "evidence": "match"
+  },
+  {
+    "frame": 2003,
+    "action": "The pointer enters Schedule it",
+    "delay_ms": 0.0,
+    "correlation": 0.9836,
+    "next_peak": 0.2221,
+    "evidence": "match"
+  },
+  {
+    "frame": 2016,
+    "action": "The button settles under the pointer",
+    "delay_ms": 0.0,
+    "correlation": 0.9152,
+    "next_peak": 0.8599,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2024,
+    "action": "Press Schedule it",
+    "delay_ms": 0.0,
+    "correlation": 0.3574,
+    "next_peak": 0.0719,
+    "evidence": "match"
+  },
+  {
+    "frame": 2029,
+    "action": "The schedule button springs back",
+    "delay_ms": 0.0,
+    "correlation": 0.328,
+    "next_peak": 0.1206,
+    "evidence": "match"
+  },
+  {
+    "frame": 2036,
+    "action": "The approval card slides away",
+    "delay_ms": 0.0,
+    "correlation": 0.1009,
+    "next_peak": 0.0341,
+    "evidence": "match"
+  },
+  {
+    "frame": 2046,
+    "action": "Launch Bot confirms Thursday",
+    "delay_ms": 0.0,
+    "correlation": 0.1441,
+    "next_peak": 0.0574,
+    "evidence": "match"
+  },
+  {
+    "frame": 2099,
+    "action": "The sentence falls out of focus",
+    "delay_ms": 0.0,
+    "correlation": 0.1311,
+    "next_peak": 0.0451,
+    "evidence": "match"
+  },
+  {
+    "frame": 2115,
+    "action": "The name of the day stays sharp",
+    "delay_ms": 0.0,
+    "correlation": 0.3101,
+    "next_peak": 0.0726,
+    "evidence": "match"
+  },
+  {
+    "frame": 2128,
+    "action": "The first time appears",
+    "delay_ms": 0.0,
+    "correlation": 0.5079,
+    "next_peak": 0.0549,
+    "evidence": "match"
+  },
+  {
+    "frame": 2144,
+    "action": "8:58 on the morning clock",
+    "delay_ms": 0.0,
+    "correlation": 0.5309,
+    "next_peak": 0.1088,
+    "evidence": "match"
+  },
+  {
+    "frame": 2159,
+    "action": "8:59 on the morning clock",
+    "delay_ms": 0.0,
+    "correlation": 0.4613,
+    "next_peak": 0.0315,
+    "evidence": "match"
+  },
+  {
+    "frame": 2174,
+    "action": "Ones on the morning clock",
+    "delay_ms": 0.0,
+    "correlation": 0.2838,
+    "next_peak": 0.0655,
+    "evidence": "match"
+  },
+  {
+    "frame": 2177,
+    "action": "Tens on the morning clock",
+    "delay_ms": 0.0,
+    "correlation": 0.2611,
+    "next_peak": 0.1356,
+    "evidence": "match"
+  },
+  {
+    "frame": 2180,
+    "action": "Nine on the morning clock",
+    "delay_ms": 0.0,
+    "correlation": 0.5564,
+    "next_peak": 0.0617,
+    "evidence": "match"
+  },
+  {
+    "frame": 2184,
+    "action": "The final zero settles",
+    "delay_ms": 0.0,
+    "correlation": 0.2182,
+    "next_peak": 0.0506,
+    "evidence": "match"
+  },
+  {
+    "frame": 2194,
+    "action": "The light breaks over the edge",
+    "delay_ms": 0.0,
+    "correlation": 0.7975,
+    "next_peak": 0.5516,
+    "evidence": "match"
+  },
+  {
+    "frame": 2212,
+    "action": "The time clears the horizon",
+    "delay_ms": 0.0,
+    "correlation": 0.4792,
+    "next_peak": 0.073,
+    "evidence": "match"
+  },
+  {
+    "frame": 2227,
+    "action": "The edge becomes a fold",
+    "delay_ms": 0.0,
+    "correlation": 0.3192,
+    "next_peak": 0.0387,
+    "evidence": "match"
+  },
+  {
+    "frame": 2241,
+    "action": "One envelope seals",
+    "delay_ms": 0.0,
+    "correlation": 0.2918,
+    "next_peak": 0.0521,
+    "evidence": "match"
+  },
+  {
+    "frame": 2250,
+    "action": "The leading edge releases",
+    "delay_ms": 0.0,
+    "correlation": 0.4674,
+    "next_peak": 0.2179,
+    "evidence": "match"
+  },
+  {
+    "frame": 2263,
+    "action": "The fan of letters sweeps to the right",
+    "delay_ms": 0.0,
+    "correlation": 0.0584,
+    "next_peak": 0.0492,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2275,
+    "action": "Twelve hundred letters in flight",
+    "delay_ms": 0.0,
+    "correlation": 0.5721,
+    "next_peak": 0.0593,
+    "evidence": "match"
+  },
+  {
+    "frame": 2285,
+    "action": "The nearest row passes the lens",
+    "delay_ms": 0.0,
+    "correlation": 0.1459,
+    "next_peak": 0.0744,
+    "evidence": "match"
+  },
+  {
+    "frame": 2307,
+    "action": "The last columns close up",
+    "delay_ms": 0.0,
+    "correlation": 0.0566,
+    "next_peak": 0.0173,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2316,
+    "action": "The ink closes on digit 1",
+    "delay_ms": 0.0,
+    "correlation": 0.0671,
+    "next_peak": 0.0566,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2322,
+    "action": "The ink closes on digit 2",
+    "delay_ms": 0.0,
+    "correlation": 0.3294,
+    "next_peak": 0.0801,
+    "evidence": "match"
+  },
+  {
+    "frame": 2327,
+    "action": "The ink closes on digit 3",
+    "delay_ms": 0.0,
+    "correlation": 0.1382,
+    "next_peak": 0.0381,
+    "evidence": "match"
+  },
+  {
+    "frame": 2333,
+    "action": "The ink closes on digit 4",
+    "delay_ms": 0.0,
+    "correlation": 0.1534,
+    "next_peak": 0.0906,
+    "evidence": "match"
+  },
+  {
+    "frame": 2349,
+    "action": "The number moves to the start of the line",
+    "delay_ms": 0.0,
+    "correlation": 0.142,
+    "next_peak": 0.0478,
+    "evidence": "match"
+  },
+  {
+    "frame": 2363,
+    "action": "The invitations line resolves",
+    "delay_ms": 0.0,
+    "correlation": 0.218,
+    "next_peak": 0.136,
+    "evidence": "match"
+  },
+  {
+    "frame": 2371,
+    "action": "Sent becomes sharp",
+    "delay_ms": 0.0,
+    "correlation": 0.2067,
+    "next_peak": 0.0568,
+    "evidence": "match"
+  },
+  {
+    "frame": 2407,
+    "action": "The last light recedes",
+    "delay_ms": 0.0,
+    "correlation": 0.1253,
+    "next_peak": 0.0802,
+    "evidence": "match"
+  },
+  {
+    "frame": 2419,
+    "action": "Cut back to the three teammates",
+    "delay_ms": 0.0,
+    "correlation": 0.6004,
+    "next_peak": 0.4028,
+    "evidence": "match"
+  },
+  {
+    "frame": 2429,
+    "action": "Pull back from the profiles",
+    "delay_ms": 0.0,
+    "correlation": 0.2269,
+    "next_peak": 0.0363,
+    "evidence": "match"
+  },
+  {
+    "frame": 2440,
+    "action": "The first words arrive",
+    "delay_ms": 0.0,
+    "correlation": 0.2477,
+    "next_peak": 0.0622,
+    "evidence": "match"
+  },
+  {
+    "frame": 2449,
+    "action": "The team fits in the line",
+    "delay_ms": 0.0,
+    "correlation": 0.2419,
+    "next_peak": 0.1319,
+    "evidence": "match"
+  },
+  {
+    "frame": 2463,
+    "action": "The words one chat settle",
+    "delay_ms": 0.0,
+    "correlation": 0.1377,
+    "next_peak": 0.0756,
+    "evidence": "match"
+  },
+  {
+    "frame": 2515,
+    "action": "The two profiles recede",
+    "delay_ms": 0.0,
+    "correlation": 0.2841,
+    "next_peak": 0.0316,
+    "evidence": "match"
+  },
+  {
+    "frame": 2527,
+    "action": "The center profile turns to silver",
+    "delay_ms": 0.0,
+    "correlation": 0.1095,
+    "next_peak": 0.0306,
+    "evidence": "match"
+  },
+  {
+    "frame": 2535,
+    "action": "The last reflection leaves the mark",
+    "delay_ms": 0.0,
+    "correlation": 0.4012,
+    "next_peak": 0.2637,
+    "evidence": "match"
+  },
+  {
+    "frame": 2549,
+    "action": "Grok in black ink",
+    "delay_ms": 0.0,
+    "correlation": 0.2078,
+    "next_peak": 0.0994,
+    "evidence": "match"
+  },
+  {
+    "frame": 2560,
+    "action": "Bot in black ink",
+    "delay_ms": 0.0,
+    "correlation": 0.2754,
+    "next_peak": 0.0717,
+    "evidence": "match"
+  },
+  {
+    "frame": 2588,
+    "action": "The Grok Bot lockup holds",
+    "delay_ms": 0.0,
+    "correlation": 0.2483,
+    "next_peak": 0.1098,
+    "evidence": "match"
+  }
+]

@@ -1,0 +1,278 @@
+{
+  "music": {
+    "title": "Too Fly",
+    "released": "2025-04-13",
+    "credit": "Music by Ketsa.uk",
+    "artist": {
+      "url": "https://ketsa.uk/",
+      "sha256": "c94be354dafcfd675cbc43ecac5f06a6dd09b85f725a468daaae4efd4989f0b2",
+      "bytes": 354409
+    },
+    "attribution_guidance": {
+      "url": "https://ketsa.uk/contact/",
+      "sha256": "f4c4bf2d0f5e252ee8d387ac491b332ab29f06ce4e441c54bd9f627ea83d52d2",
+      "bytes": 284569
+    },
+    "author": "Ketsa",
+    "release": {
+      "url": "https://freemusicarchive.org/music/Ketsa/cc-by-free-to-use-for-anything/too-fly/",
+      "sha256": "3f825aa68d012f1456c4dfe925af47c48827dccd510b1559ed2cdb8e9d827a04",
+      "bytes": 48611
+    },
+    "recording": {
+      "url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/DuMCQ7geQ4We0bI0HrMYdHDmgAuyWWDEKnd1dsK1.mp3",
+      "sha256": "ed8b973cc1f87f586b25ba85563f0dbd2317dde4c3f4a52587ef011cd836bcd8",
+      "bytes": 7468974
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Six passages, crossfades, level changes, 16/15 playback rate and synchronization",
+    "source_bars_zero_based_half_open": [
+      [
+        0,
+        1
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        28,
+        32
+      ],
+      [
+        56,
+        60
+      ],
+      [
+        68,
+        70
+      ]
+    ],
+    "bpm": 96
+  },
+  "effects": [
+    {
+      "id": "1727",
+      "title": "Slow MacBook keyboard #2",
+      "author": "Joseph SARDIN",
+      "release": {
+        "url": "https://bigsoundbank.com/slow-macbook-keyboard-2-s1727.html",
+        "sha256": "b45de574f0987c78866aba7a86749c2ad5ca659728a479e58565f72eb49d8591",
+        "bytes": 62685
+      },
+      "recording": {
+        "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1727.wav",
+        "sha256": "821d4d02b2f986113fdf9cf0abe1a8f5bf2903ffd87b5a132487c7f929520f6b",
+        "bytes": 3100948
+      },
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Edited, filtered, retimed and mixed"
+    },
+    {
+      "id": "1738",
+      "title": "MacBook Pro trackpad, single click",
+      "author": "Joseph SARDIN",
+      "release": {
+        "url": "https://bigsoundbank.com/macbook-pro-trackpad-single-click-s1738.html",
+        "sha256": "9a8f07e77f8621c2cc0b4dbd4998a76062a37251fa815da5963dcd5b00b7e027",
+        "bytes": 62187
+      },
+      "recording": {
+        "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1738.wav",
+        "sha256": "095a8dd391651e62f69d3c9feb9de45c97fe7f8731bca8b449b801d659107d79",
+        "bytes": 66300
+      },
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Edited, filtered, retimed and mixed"
+    },
+    {
+      "id": "2891",
+      "title": "Flight Bird #1",
+      "author": "Joseph SARDIN",
+      "release": {
+        "url": "https://bigsoundbank.com/flight-bird-1-s2891.html",
+        "sha256": "f33dbb424b4ee9489f30e06b59f52db0db604515eb9cec97118d5c97a5467276",
+        "bytes": 63555
+      },
+      "recording": {
+        "url": "https://bigsoundbank.com/UPLOAD/bwf-en/2891.wav",
+        "sha256": "5ec60d7de3e085642484a0aefdc75d0d7932cd3009a23395d6d1ef19a51ebd2f",
+        "bytes": 384352
+      },
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Edited, filtered, retimed and mixed"
+    }
+  ],
+  "visual_references_only": {
+    "air": {
+      "url": "https://www.apple.com/macbook-air/",
+      "sha256": "4b38ebf036dcdb8f13ebacfa84b69d3d9f5dce9173e853604738dd943c26104b",
+      "bytes": 466086
+    },
+    "news": {
+      "url": "https://www.apple.com/newsroom/2026/03/apple-introduces-the-new-macbook-air-with-m5/",
+      "sha256": "7d9e7d216c12cd01a98b26ea6a191bfc20e66dbce8b0b95d21ff552f0e852798",
+      "bytes": 233256
+    },
+    "guide2": {
+      "url": "https://www.apple.com/macbook-air/specs/",
+      "sha256": "966abf23928e3a067596302e7d3e947651c21993f6a835a1a6554ffe5f662678",
+      "bytes": 324431
+    },
+    "air.usdz": {
+      "url": "https://www.apple.com/105/media/us/macbook-air/2026/ff11cb38-708e-4c28-9653-1b01a2f8fd2b/ar/macbook-air-13in-sky-blue.usdz",
+      "sha256": "49568d2b739a3416fad12d0fd923b19c8afc65dc02befd49c236cd8ff173380e",
+      "bytes": 4900226
+    },
+    "kbd": {
+      "url": "https://support.apple.com/guide/macbook-air/magic-keyboard-apdab672d5e9/mac",
+      "sha256": "f2048e3e563a759ccda4e81842d85d7bceecb22dd9a1ba141fd1965dee9f9cb8",
+      "bytes": 168926
+    },
+    "keyboard.jpg": {
+      "url": "https://ipcdn-web.apple.com/assets/v2/web/c7bf1256-ba69-47da-8f3e-2e01c4fc2f16",
+      "sha256": "a835be4708613bb57eb18078f42c56c9e6efca979a1468b6d7a4b77ab73a327e",
+      "bytes": 605828
+    },
+    "spot": {
+      "url": "https://support.apple.com/guide/mac-help/narrow-search-results-in-spotlight-mchl4d69efd3/26/mac/26",
+      "sha256": "33fe88a9e362c356744a7de52c6ada0e1495fed3913f275ef640c47b3bf3ca1c",
+      "bytes": 302286
+    },
+    "spot.png": {
+      "url": "https://help.apple.com/assets/69DD569682238CF8EC0621E2/69DD569982238CF8EC0621E9/en_US/f8089fdb2636b44ae46523e940d261dc.png",
+      "sha256": "eb3c7e6d94f606fca109f2e2b5e02c0f43ef8f7d8dad80c46c915a674988e327",
+      "bytes": 436350
+    },
+    "fullspot": {
+      "url": "https://support.apple.com/guide/mac-help/mchlp1008/26/mac/26",
+      "sha256": "2e246b84a03d149b25b920d8c793ffc2ea7c5195745f746ebcdd2f1c41b81ac0",
+      "bytes": 305286
+    },
+    "fullspot1.png": {
+      "url": "https://help.apple.com/assets/69DD569682238CF8EC0621E2/69DD569982238CF8EC0621E9/en_US/fe66109d1c446abfb01861b47ef61791.png",
+      "sha256": "b606d40014824d72767fd1b1b4885c6e82a0a11fe3e8db0630a208ae9e1b2486",
+      "bytes": 645801
+    },
+    "search-ref.jpg": {
+      "url": "https://www.apple.com/newsroom/videos/2025/autoplay/06/macos-tahoe-26-makes-the-mac-more-capable-productive-and-intelligent-than-ever/apple-wwdc25-macos-tahoe-26-spotlight-search/posters/Apple-WWDC25-macOS-Tahoe-26-Spotlight-search-250609.jpg.large_2x.jpg",
+      "sha256": "7b92ca8ec9f18a1b4a4dbe30de49203fcdaa132ad0867c4f934d7691bae00ccb",
+      "bytes": 213666
+    },
+    "icon": {
+      "url": "https://support.apple.com/guide/mac-help/mchldaafb302/26/mac/26",
+      "sha256": "72f377577d35a1be1d75987ad107d43f90204d587fb1d4b08569fbcc13cbe675",
+      "bytes": 307603
+    },
+    "icon1.png": {
+      "url": "https://help.apple.com/assets/69DD569682238CF8EC0621E2/69DD569982238CF8EC0621E9/en_US/7fb70a823f0cc981d03298f1aa59d36c.png",
+      "sha256": "a7ecb6278e475c23e9021a4334eef4770b3c33454bb1e027cb89c0cf4ce7a7aa",
+      "bytes": 772348
+    },
+    "finderbar": {
+      "url": "https://support.apple.com/guide/mac-help/mchlp3011/26/mac/26",
+      "sha256": "b338ebfd030bfeb50321be32daba2902ea6807c41d3cae43018b43e503e80386",
+      "bytes": 303386
+    },
+    "quick": {
+      "url": "https://support.apple.com/guide/mac-help/mh14119/26/mac/26",
+      "sha256": "41a81cee6d154c6854501ebb18ec710ba9b79f692d527edef8787f516dcc3701",
+      "bytes": 306441
+    },
+    "quick.png": {
+      "url": "https://help.apple.com/assets/69DD569682238CF8EC0621E2/69DD569982238CF8EC0621E9/en_US/d8d639a4f74fed613b88ce14cdd1d020.png",
+      "sha256": "bf0e09982e647868d92940a6181099433614d73b220eea3e6e49bee510056711",
+      "bytes": 1335374
+    },
+    "quick7.png": {
+      "url": "https://help.apple.com/assets/69DD569682238CF8EC0621E2/69DD569982238CF8EC0621E9/en_US/7de7c7c340214916d346c9487f2d3cb1.png",
+      "sha256": "e57ac5eb979ad726a3d29004669c303d3a7e6bd01fadf3bae8f1dbc7dbe30dd7",
+      "bytes": 889
+    },
+    "fcmain": {
+      "url": "https://support.apple.com/guide/final-cut-pro/ver2a27194eb/12.4/mac/26.6",
+      "sha256": "0648b76ec5cdb16986209b5d07127be6063c19eab7b09e61494e2f833130d961",
+      "bytes": 629832
+    },
+    "fcmain0.png": {
+      "url": "https://help.apple.com/assets/6A29F5537442EFE69C0CD4F3/6A29F558FEEBDB01270C8EF2/en_US/2b445d858e1885107ef05b16a9592b9e.png",
+      "sha256": "cadcb29576e3fba3f591fc934203fda993560801f4faaaf246dca9cccaf9b754",
+      "bytes": 619236
+    },
+    "fcconnect": {
+      "url": "https://support.apple.com/guide/final-cut-pro/ver7a77ef9e/12.4/mac/26.6",
+      "sha256": "b0ab778fc62e0e9e2edd9a01a988de8e872a28288a2e0469fb301ad6cc559160",
+      "bytes": 636244
+    },
+    "fcconnect1.png": {
+      "url": "https://help.apple.com/assets/6A29F5537442EFE69C0CD4F3/6A29F558FEEBDB01270C8EF2/en_US/41f56fbf0426f94cf1659dabe8ad0ddc.png",
+      "sha256": "59fa7fe0b34212342f6566b6d7baf2dd9cf9ecd9a83e8b22e8c402549bc86e72",
+      "bytes": 568735
+    },
+    "fcadd": {
+      "url": "https://support.apple.com/guide/final-cut-pro/ver9f5631358/12.4/mac/26.6",
+      "sha256": "a8db188d6d7ad244a6fd55631e91e3287a56ff2061073dd4f20f4bdfacc6eb5f",
+      "bytes": 636455
+    },
+    "fcwheel": {
+      "url": "https://support.apple.com/guide/final-cut-pro/verd5e1fdffd/12.4/mac/26.6",
+      "sha256": "780aa31d1c8af83a084fd46371a2b47e0595a608dbccb55dbce609d520674a0c",
+      "bytes": 633240
+    },
+    "fcwheel0.png": {
+      "url": "https://help.apple.com/assets/6A29F5537442EFE69C0CD4F3/6A29F558FEEBDB01270C8EF2/en_US/5576087f773c1eb77652e5c539c98931.png",
+      "sha256": "018e8772f205f06fdf4050e37dfcea3873ad6345ce2d473997e1bd859b515e5a",
+      "bytes": 256995
+    },
+    "fcwheel3.png": {
+      "url": "https://help.apple.com/assets/6A29F5537442EFE69C0CD4F3/6A29F558FEEBDB01270C8EF2/en_US/67b59ef248daab8ba8fc293e2ceedbdb.png",
+      "sha256": "b2049c28166731bfc95a75a8d2276b25cae1ccbf4893ccbf080dbf7053ccfd2e",
+      "bytes": 88210
+    },
+    "fcplay": {
+      "url": "https://support.apple.com/guide/final-cut-pro/ver90ba4ef0/12.4/mac/26.6",
+      "sha256": "45074dbf8fa6d33d631fd325291f905f5c3014882ebfbe288a8e49e925a247dd",
+      "bytes": 633568
+    },
+    "fcimport": {
+      "url": "https://support.apple.com/guide/final-cut-pro/ver418155a4/12.4/mac/26.6",
+      "sha256": "feba26b9f427ed6f4df6daade8e5b5ed9c04624976d63077bb4195c53e4d610d",
+      "bytes": 634091
+    },
+    "fctimeline": {
+      "url": "https://support.apple.com/guide/final-cut-pro/ver4e30143/12.4/mac/26.6",
+      "sha256": "fb35e633c5731b601a4d5eaa58f3908054094ca006442752d9590f2af827493d",
+      "bytes": 627978
+    },
+    "jst": {
+      "url": "https://www.flickr.com/photos/jsjgeology/23472421299/",
+      "sha256": "1263403e083e5b7fd4abae67aec4c0b002a79ca5d5edde950c5d929bb3c548fc",
+      "bytes": 487253
+    },
+    "dorsal.jpg": {
+      "url": "https://live.staticflickr.com/606/23472421299_5ace2cf4dc_b.jpg",
+      "sha256": "4dfad16aceaa5570a61888b1061c703c58cbdd74aa0ae4ce5b16f44013a20a88",
+      "bytes": 210564
+    }
+  },
+  "physical_mark": {
+    "source": "Cinetic logo collection",
+    "owner": "Apple Inc.",
+    "file": "apple.svg"
+  },
+  "lettering": {
+    "source": "https://rsms.me/inter/",
+    "creator": "Rasmus Andersson",
+    "license": "https://github.com/rsms/inter/blob/master/LICENSE.txt"
+  },
+  "common_files": {
+    "apple.svg": "b486156446f1c0928769dd4b3f2f1788a5775ce6c7c519a14642577bf8ca5d60",
+    "Text.ttf": "21989814093edd2bdc788644c4c157a276a534d650a7eca9a93ac5771cdc843a",
+    "Book.ttf": "5f62aa28795ffedd936e1f96595724952575421f74536cace14e0341326970d3",
+    "Display.ttf": "ba94fb4b71490841448e8f032d7cfa5879fde28fe7ffb81ae99317f4cb4b4364"
+  }
+}

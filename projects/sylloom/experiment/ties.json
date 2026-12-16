@@ -1,0 +1,131 @@
+{
+  "pressure": {
+    "mean_delta": 4.316,
+    "mean_area": 9.41,
+    "softest": 0.98,
+    "contacts": [
+      {
+        "contact": 0,
+        "mean": 3.83,
+        "area": 8.82
+      },
+      {
+        "contact": 29,
+        "mean": 5.65,
+        "area": 11.67
+      },
+      {
+        "contact": 43,
+        "mean": 6.66,
+        "area": 13.14
+      },
+      {
+        "contact": 58,
+        "mean": 6.6,
+        "area": 13.22
+      },
+      {
+        "contact": 86,
+        "mean": 6.1,
+        "area": 12.84
+      }
+    ],
+    "collisions": [],
+    "minimum_margins": [
+      143.79,
+      277.0,
+      143.79,
+      352.42
+    ],
+    "minimum_gap": [
+      14.304718017578125,
+      29
+    ]
+  },
+  "silk": {
+    "mean_delta": 4.601,
+    "mean_area": 10.08,
+    "softest": 1.04,
+    "contacts": [
+      {
+        "contact": 0,
+        "mean": 3.78,
+        "area": 8.82
+      },
+      {
+        "contact": 29,
+        "mean": 6.43,
+        "area": 13.27
+      },
+      {
+        "contact": 43,
+        "mean": 6.66,
+        "area": 13.14
+      },
+      {
+        "contact": 58,
+        "mean": 6.56,
+        "area": 13.22
+      },
+      {
+        "contact": 86,
+        "mean": 6.88,
+        "area": 14.45
+      }
+    ],
+    "collisions": [],
+    "minimum_margins": [
+      144,
+      276,
+      144,
+      224
+    ],
+    "minimum_gap": [
+      14.304718017578125,
+      29
+    ]
+  },
+  "furl": {
+    "mean_delta": 4.527,
+    "mean_area": 9.9,
+    "softest": 1.04,
+    "contacts": [
+      {
+        "contact": 0,
+        "mean": 3.78,
+        "area": 8.82
+      },
+      {
+        "contact": 29,
+        "mean": 6.02,
+        "area": 12.41
+      },
+      {
+        "contact": 43,
+        "mean": 6.66,
+        "area": 13.14
+      },
+      {
+        "contact": 58,
+        "mean": 6.56,
+        "area": 13.22
+      },
+      {
+        "contact": 86,
+        "mean": 6.47,
+        "area": 13.6
+      }
+    ],
+    "collisions": [],
+    "minimum_margins": [
+      144,
+      276,
+      144,
+      242
+    ],
+    "minimum_gap": [
+      14.304718017578125,
+      29
+    ]
+  }
+}

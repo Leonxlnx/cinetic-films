@@ -1,0 +1,526 @@
+{
+  "data": {
+    "name": "lineup.csv",
+    "sha256": "c44e65b1e94d2a06869b5aeed5cf0283caac0c8c94e3c9eaf7d723a971e26220",
+    "credit": "Original fictional lineup"
+  },
+  "production": {
+    "audio/bong_001.ogg": {
+      "origin": "https://kenney.nl/assets/interface-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710",
+      "bytes": 4848,
+      "license_file": "audio/interface-sounds-LICENSE.txt",
+      "license_sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "pack_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+    },
+    "audio/bookFlip2.ogg": {
+      "origin": "https://kenney.nl/assets/rpg-audio",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "3409042acbfaebc24c1a6327dc073e36f9250841712e96c5040da566a97df73c",
+      "bytes": 12393,
+      "license_file": "audio/rpg-audio-LICENSE.txt",
+      "license_sha256": "5735dfd72cb64cbbceda4ebc00c380c41ca680edb82ff153aa7c9ab97614c539",
+      "pack_sha256": "6dbeaf8544da958d8f2adcb4a4a4b76c1ade34a05f8ab9edccd327da7375f38b"
+    },
+    "audio/bookFlip3.ogg": {
+      "origin": "https://kenney.nl/assets/rpg-audio",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "c85db5dceb3f1df073e960630277eaa88a5afda0477c1ddd68dad707621767be",
+      "bytes": 9077,
+      "license_file": "audio/rpg-audio-LICENSE.txt",
+      "license_sha256": "5735dfd72cb64cbbceda4ebc00c380c41ca680edb82ff153aa7c9ab97614c539",
+      "pack_sha256": "6dbeaf8544da958d8f2adcb4a4a4b76c1ade34a05f8ab9edccd327da7375f38b"
+    },
+    "audio/click_002.ogg": {
+      "origin": "https://kenney.nl/assets/interface-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "adcd1f4adc35f1b41bc1b5bbefeff7aa44f2f3f0d96d3199b544140c7c1e761c",
+      "bytes": 4275,
+      "license_file": "audio/interface-sounds-LICENSE.txt",
+      "license_sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "pack_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+    },
+    "audio/cloth1.ogg": {
+      "origin": "https://kenney.nl/assets/rpg-audio",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "ddb93a3671233f95da0e0b10367f082f7eb42fa6caaddcf776410aa8833c747d",
+      "bytes": 16508,
+      "license_file": "audio/rpg-audio-LICENSE.txt",
+      "license_sha256": "5735dfd72cb64cbbceda4ebc00c380c41ca680edb82ff153aa7c9ab97614c539",
+      "pack_sha256": "6dbeaf8544da958d8f2adcb4a4a4b76c1ade34a05f8ab9edccd327da7375f38b"
+    },
+    "audio/cloth2.ogg": {
+      "origin": "https://kenney.nl/assets/rpg-audio",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "8a7451193c38bc05483aec25dd193e163a15d44cf7fff04ac7912573231b0201",
+      "bytes": 11787,
+      "license_file": "audio/rpg-audio-LICENSE.txt",
+      "license_sha256": "5735dfd72cb64cbbceda4ebc00c380c41ca680edb82ff153aa7c9ab97614c539",
+      "pack_sha256": "6dbeaf8544da958d8f2adcb4a4a4b76c1ade34a05f8ab9edccd327da7375f38b"
+    },
+    "audio/cloth3.ogg": {
+      "origin": "https://kenney.nl/assets/rpg-audio",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "a48632d17a4f1416541d261a32a31612e01267144c407fa3ecab3ff410f0085b",
+      "bytes": 12432,
+      "license_file": "audio/rpg-audio-LICENSE.txt",
+      "license_sha256": "5735dfd72cb64cbbceda4ebc00c380c41ca680edb82ff153aa7c9ab97614c539",
+      "pack_sha256": "6dbeaf8544da958d8f2adcb4a4a4b76c1ade34a05f8ab9edccd327da7375f38b"
+    },
+    "audio/cloth4.ogg": {
+      "origin": "https://kenney.nl/assets/rpg-audio",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "e7ab9a6c4466dea874196c61f59bf1da05cfe58748f42fadd695d441a154a99b",
+      "bytes": 11043,
+      "license_file": "audio/rpg-audio-LICENSE.txt",
+      "license_sha256": "5735dfd72cb64cbbceda4ebc00c380c41ca680edb82ff153aa7c9ab97614c539",
+      "pack_sha256": "6dbeaf8544da958d8f2adcb4a4a4b76c1ade34a05f8ab9edccd327da7375f38b"
+    },
+    "audio/clothBelt.ogg": {
+      "origin": "https://kenney.nl/assets/rpg-audio",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "f29560a2aea95bbfeb643e1e8f56ec2b6f7e32f32ce4e140645a36db81de3253",
+      "bytes": 21491,
+      "license_file": "audio/rpg-audio-LICENSE.txt",
+      "license_sha256": "5735dfd72cb64cbbceda4ebc00c380c41ca680edb82ff153aa7c9ab97614c539",
+      "pack_sha256": "6dbeaf8544da958d8f2adcb4a4a4b76c1ade34a05f8ab9edccd327da7375f38b"
+    },
+    "audio/clothBelt2.ogg": {
+      "origin": "https://kenney.nl/assets/rpg-audio",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "d545b1d9f20e6188140aaf551a96f1e82fe0d15f7ca066fac8b065e1231e0038",
+      "bytes": 20013,
+      "license_file": "audio/rpg-audio-LICENSE.txt",
+      "license_sha256": "5735dfd72cb64cbbceda4ebc00c380c41ca680edb82ff153aa7c9ab97614c539",
+      "pack_sha256": "6dbeaf8544da958d8f2adcb4a4a4b76c1ade34a05f8ab9edccd327da7375f38b"
+    },
+    "audio/computerNoise_003.ogg": {
+      "origin": "https://kenney.nl/assets/sci-fi-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "5b1b73bbe6e6ad1b1d39422f640f1bbee3376e8e18916f9305b04b9d143f5cf3",
+      "bytes": 123515,
+      "license_file": "audio/sci-fi-sounds-LICENSE.txt",
+      "license_sha256": "a9767b25c3533f69d03af136480efad08efba19a9f0d89616992b34c79fd6186",
+      "pack_sha256": "119340f351a5098ad814f78719438c0da355a9ce8a4c8a3af6a8d48aa3d49e04"
+    },
+    "audio/engineCircular_001.ogg": {
+      "origin": "https://kenney.nl/assets/sci-fi-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "e1df3a942842a24f7c4056db3177e8008edd73d4f3985fd95f55362bc85058bc",
+      "bytes": 199100,
+      "license_file": "audio/sci-fi-sounds-LICENSE.txt",
+      "license_sha256": "a9767b25c3533f69d03af136480efad08efba19a9f0d89616992b34c79fd6186",
+      "pack_sha256": "119340f351a5098ad814f78719438c0da355a9ce8a4c8a3af6a8d48aa3d49e04"
+    },
+    "audio/glass_002.ogg": {
+      "origin": "https://kenney.nl/assets/interface-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "08e972c73e53c91d6d310e107e80db60edce78ae47225889a028e628a6f3da49",
+      "bytes": 4917,
+      "license_file": "audio/interface-sounds-LICENSE.txt",
+      "license_sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "pack_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+    },
+    "audio/glass_005.ogg": {
+      "origin": "https://kenney.nl/assets/interface-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "1f6c88008d0d9fe449197512811785e1d4638daf408a96a4a02756530e019172",
+      "bytes": 6206,
+      "license_file": "audio/interface-sounds-LICENSE.txt",
+      "license_sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "pack_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+    },
+    "audio/impactGlass_medium_004.ogg": {
+      "origin": "https://kenney.nl/assets/impact-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "853fe77ad46bd0cf106e40e741b039e15b90f73edecd92cde524fbad9e3ebe00",
+      "bytes": 8397,
+      "license_file": "audio/impact-sounds-LICENSE.txt",
+      "license_sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "pack_sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8"
+    },
+    "audio/impactMetal_light_003.ogg": {
+      "origin": "https://kenney.nl/assets/impact-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "92d5db6bfc672d9dc1b4f390b2900504f013187fa36335472554fafefa9050b1",
+      "bytes": 9023,
+      "license_file": "audio/impact-sounds-LICENSE.txt",
+      "license_sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "pack_sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8"
+    },
+    "audio/impactPlank_medium_001.ogg": {
+      "origin": "https://kenney.nl/assets/impact-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "d7c304319f8beac616231b62041fa8da74045b62d7155965516efb9b19303df4",
+      "bytes": 12082,
+      "license_file": "audio/impact-sounds-LICENSE.txt",
+      "license_sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "pack_sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8"
+    },
+    "audio/impactPlank_medium_004.ogg": {
+      "origin": "https://kenney.nl/assets/impact-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "6a51318c1c63821ea757622b57fafbf44c16c28129f6d39406a784260d87c447",
+      "bytes": 12084,
+      "license_file": "audio/impact-sounds-LICENSE.txt",
+      "license_sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "pack_sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8"
+    },
+    "audio/impactSoft_heavy_001.ogg": {
+      "origin": "https://kenney.nl/assets/impact-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "4d0096364ba9e46119d2ff6df493fdc101bd2e1efae061da5e5f77a53b3fdcb6",
+      "bytes": 6689,
+      "license_file": "audio/impact-sounds-LICENSE.txt",
+      "license_sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "pack_sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8"
+    },
+    "audio/impactSoft_heavy_004.ogg": {
+      "origin": "https://kenney.nl/assets/impact-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "e008f0b6b14f62339c8fe9f9b45cbd6317ba4f66604c4899053b8017020a36f0",
+      "bytes": 6478,
+      "license_file": "audio/impact-sounds-LICENSE.txt",
+      "license_sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "pack_sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8"
+    },
+    "audio/impactSoft_medium_003.ogg": {
+      "origin": "https://kenney.nl/assets/impact-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "5c4a1f35fde7e14046931da7bc3d1b23736541b7190ba107e08a379c4ca43cd6",
+      "bytes": 5392,
+      "license_file": "audio/impact-sounds-LICENSE.txt",
+      "license_sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "pack_sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8"
+    },
+    "audio/impactTin_medium_001.ogg": {
+      "origin": "https://kenney.nl/assets/impact-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "84253095543c094d83cd749f42ecfbc96e356b60385f18a192c18eafb25b3cc6",
+      "bytes": 6603,
+      "license_file": "audio/impact-sounds-LICENSE.txt",
+      "license_sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "pack_sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8"
+    },
+    "audio/impactWood_light_003.ogg": {
+      "origin": "https://kenney.nl/assets/impact-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "cdfbe8af2fe7ff9ee28f337a0a989deee0f327620da456c8413644880e9d0004",
+      "bytes": 6381,
+      "license_file": "audio/impact-sounds-LICENSE.txt",
+      "license_sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "pack_sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8"
+    },
+    "audio/impactWood_medium_002.ogg": {
+      "origin": "https://kenney.nl/assets/impact-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "3f3f1917428b828f733a963167833c707bf88296ff158e1559c57c5cb813d799",
+      "bytes": 6607,
+      "license_file": "audio/impact-sounds-LICENSE.txt",
+      "license_sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+      "pack_sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8"
+    },
+    "audio/mouseclick1.ogg": {
+      "origin": "https://kenney.nl/assets/ui-audio",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "ece1210c62ccae6c9ea4f4c59466d9d453d6b357c7d4b1a6c31196e5e6fea1bf",
+      "bytes": 4686,
+      "license_file": "audio/ui-audio-LICENSE.txt",
+      "license_sha256": "4f88ab3c885c87874834441a0d009cea8942f57461d7b870be65cf4e31362073",
+      "pack_sha256": "946fc23a63d535d693eb31b2eabb80c8c28d6351e2186b344ceb71b2cb1d5eb6"
+    },
+    "audio/mouserelease1.ogg": {
+      "origin": "https://kenney.nl/assets/ui-audio",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "23cb78cea76d8f1bb1266af228101a09b5d62063f4ac87ead15b1d395c6181f0",
+      "bytes": 4775,
+      "license_file": "audio/ui-audio-LICENSE.txt",
+      "license_sha256": "4f88ab3c885c87874834441a0d009cea8942f57461d7b870be65cf4e31362073",
+      "pack_sha256": "946fc23a63d535d693eb31b2eabb80c8c28d6351e2186b344ceb71b2cb1d5eb6"
+    },
+    "audio/origami.mp3": {
+      "origin": "https://www.scottbuckley.com.au/library/origami/",
+      "credit": "Scott Buckley, Origami, CC BY 4.0",
+      "sha256": "8b8edd81ee2110a62169b48e3233e1556c0f9de10003b21f41a28e5b4bcbfe14",
+      "bytes": 7572590
+    },
+    "audio/pluck_001.ogg": {
+      "origin": "https://kenney.nl/assets/interface-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "be97ec4893a02d6eccfb678daa76c83e34cb2583b834ec2593d2641def739fa4",
+      "bytes": 6317,
+      "license_file": "audio/interface-sounds-LICENSE.txt",
+      "license_sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "pack_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+    },
+    "audio/pluck_002.ogg": {
+      "origin": "https://kenney.nl/assets/interface-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "c977fe249ff42d1c93a552b33abc13a8399df3879fa510475426e5c4bbac1da9",
+      "bytes": 6941,
+      "license_file": "audio/interface-sounds-LICENSE.txt",
+      "license_sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "pack_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+    },
+    "audio/rollover1.ogg": {
+      "origin": "https://kenney.nl/assets/ui-audio",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "4eb47e2e1540c44847b47a89825e21335c820a4e54cacf8c4c1eb5100e36af42",
+      "bytes": 5932,
+      "license_file": "audio/ui-audio-LICENSE.txt",
+      "license_sha256": "4f88ab3c885c87874834441a0d009cea8942f57461d7b870be65cf4e31362073",
+      "pack_sha256": "946fc23a63d535d693eb31b2eabb80c8c28d6351e2186b344ceb71b2cb1d5eb6"
+    },
+    "audio/rollover2.ogg": {
+      "origin": "https://kenney.nl/assets/ui-audio",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "d0bc0fcba496d73df1da8c145e5330df75f87ab5a4f33a9b71461b006b5c338e",
+      "bytes": 4701,
+      "license_file": "audio/ui-audio-LICENSE.txt",
+      "license_sha256": "4f88ab3c885c87874834441a0d009cea8942f57461d7b870be65cf4e31362073",
+      "pack_sha256": "946fc23a63d535d693eb31b2eabb80c8c28d6351e2186b344ceb71b2cb1d5eb6"
+    },
+    "audio/scratch_002.ogg": {
+      "origin": "https://kenney.nl/assets/interface-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "2b07edafc1f3f49c4813f2b0ae9481c566c1f9962a22d5f5b79da7111e058e56",
+      "bytes": 9319,
+      "license_file": "audio/interface-sounds-LICENSE.txt",
+      "license_sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "pack_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+    },
+    "audio/scratch_004.ogg": {
+      "origin": "https://kenney.nl/assets/interface-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "26009c67ef90ee7a5a2bc458ef9e7f5a9da83da9397a830cff9e4a1813914687",
+      "bytes": 16478,
+      "license_file": "audio/interface-sounds-LICENSE.txt",
+      "license_sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "pack_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+    },
+    "audio/select_006.ogg": {
+      "origin": "https://kenney.nl/assets/interface-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "b44550fa8d3276c072ce7c3c1315d949f7a28a95bc22b3618ad4eea62eac8abe",
+      "bytes": 8101,
+      "license_file": "audio/interface-sounds-LICENSE.txt",
+      "license_sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "pack_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+    },
+    "audio/tick_001.ogg": {
+      "origin": "https://kenney.nl/assets/interface-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230",
+      "bytes": 4497,
+      "license_file": "audio/interface-sounds-LICENSE.txt",
+      "license_sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "pack_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+    },
+    "audio/tick_002.ogg": {
+      "origin": "https://kenney.nl/assets/interface-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b",
+      "bytes": 4514,
+      "license_file": "audio/interface-sounds-LICENSE.txt",
+      "license_sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "pack_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+    },
+    "audio/tick_004.ogg": {
+      "origin": "https://kenney.nl/assets/interface-sounds",
+      "credit": "Kenney, CC0 1.0",
+      "sha256": "0253d5f7d8d2afbbc370eac2a4539bb844239f0c98343e516d376b137c06d27c",
+      "bytes": 5031,
+      "license_file": "audio/interface-sounds-LICENSE.txt",
+      "license_sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9",
+      "pack_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+    },
+    "source/gemini.png": {
+      "origin": "https://www.gstatic.com/images/branding/productlogos/gemini_2025/v1/web-96dp/logo_gemini_2025_color_2x_web_96dp.png",
+      "credit": "Google brand material. Product identification in this independent study.",
+      "sha256": "81cede6427ce0435ee492be395161044038c7cfdc9e0640c68174b06a9499efd",
+      "bytes": 15741
+    },
+    "source/lockup.svg": {
+      "origin": "https://gemini.google/about/",
+      "credit": "Google brand material. Product identification in this independent study.",
+      "sha256": "cf3bb151155d0715ea20a2252eba9b3f6e228c62b2660c9118d6ae0879d66d92",
+      "bytes": 15703,
+      "locator": "Inline 288 × 65 SVG from the product website header"
+    },
+    "source/sheets.svg": {
+      "origin": "https://www.gstatic.com/images/branding/productlogos/sheets_2026q3/v1/web/192px.svg",
+      "credit": "Google brand material. Product identification in this independent study.",
+      "sha256": "3dd989706d03cf9ed780beb45af592bb46aa777edcc18543ea0764463ec936d2",
+      "bytes": 1825
+    },
+    "type/anton.ttf": {
+      "origin": "https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf",
+      "credit": "SIL Open Font License 1.1",
+      "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+      "bytes": 170812,
+      "license_file": "type/anton-OFL.txt",
+      "license_sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4"
+    },
+    "type/archivo.ttf": {
+      "origin": "https://raw.githubusercontent.com/google/fonts/main/ofl/archivo/Archivo%5Bwdth%2Cwght%5D.ttf",
+      "credit": "SIL Open Font License 1.1",
+      "sha256": "0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053",
+      "bytes": 658596,
+      "license_file": "type/archivo-OFL.txt",
+      "license_sha256": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b"
+    },
+    "type/googlesans.ttf": {
+      "origin": "https://raw.githubusercontent.com/google/fonts/main/ofl/googlesans/GoogleSans%5BGRAD%2Copsz%2Cwght%5D.ttf",
+      "credit": "SIL Open Font License 1.1",
+      "sha256": "d0a87d835a944b8b40d0e82a5651bb59ab97b936a2aeed5946eb57e7b2a3a90a",
+      "bytes": 4974940,
+      "license_file": "type/googlesans-OFL.txt",
+      "license_sha256": "2b75ef20f13d83a7514aee452c4782c20cdc9ff2dee17600f44d37a06d4fb958"
+    },
+    "type/icons/add.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/content/add/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "670df546c8e7b8f19fb262ec89156108f87fcbcb57b19a40f37244b980cb7b53",
+      "bytes": 175,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/arrow_drop_down.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/navigation/arrow_drop_down/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "2ba90b2254aa2ea918ac86758f42e9fb0a646e66507fc4e0e75b1b232a50d882",
+      "bytes": 156,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/attach_money.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/editor/attach_money/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "917d4f7f1f14a982583ab26319cac7dfa4aa1da78b590877bf522cc54730760f",
+      "bytes": 485,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/cloud_done.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/file/cloud_done/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "caf0833bd77383c1563845de795e6c559ac76d989648f938aae80b214d2c4b55",
+      "bytes": 526,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/content_copy.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/content/content_copy/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "a978f7983cb6c8abffb09a1c71081ef2a038003114bccc7a06c1026198b17888",
+      "bytes": 267,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/drive_file_move.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/file/drive_file_move/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "4053e7288d5e009b3209c31e50b619a8e8565bc9e4dbdfbf8fb1ada27e457f45",
+      "bytes": 401,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/format_paint.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/editor/format_paint/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "4d6e65857e8f3e8f56eedebadddb495d187cbd09b0e0fd222b9b700f6804999e",
+      "bytes": 288,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/fullscreen.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/navigation/fullscreen/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "e747e6c90436010a4d2521a8280a9cd45f21863343e2c9587678464dcf81cc05",
+      "bytes": 218,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/keyboard_arrow_down.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/hardware/keyboard_arrow_down/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "680870053d36b699868cddae3b34e8ae5ce454c8ec4bfe0aeeb5cff79c69e10e",
+      "bytes": 195,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/print.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/action/print/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "f8bf90e3d2b8777f5e992df68771687c5b559829b053df19e862177cab22e87b",
+      "bytes": 330,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/redo.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/content/redo/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "addb186e64dfc70a2647cbd3350fdfc7d102206cf712f5e4a32845e7234384fa",
+      "bytes": 283,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/remove.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/content/remove/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "4df7c07e6d4c0b63b928fa85f9d2ca9a20b7a2a2bab22a65998ce3cc08a0ef06",
+      "bytes": 157,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/search.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/action/search/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "4679a3ccd253f707eeacf7edbb2fb3e395174b690a9ca55ab5fe8a3826002625",
+      "bytes": 374,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/send.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/content/send/materialicons/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "9b8c4252dd3956aa029ef1395e1b7c0627e908b98fb74dd36394458ac8f152db",
+      "bytes": 175,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/star_border.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/toggle/star_border/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "09df6ad9485ea3d9934e89d2de29ec91a614c5913ab9eb1133cb29d6315ee401",
+      "bytes": 332,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/tune.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/image/tune/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "f8e07b768e504bf5fe300e1b588532d5abd6e38dc7f06de8cef660946a75747d",
+      "bytes": 259,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/icons/undo.svg": {
+      "origin": "https://raw.githubusercontent.com/google/material-design-icons/master/src/content/undo/materialiconsoutlined/24px.svg",
+      "credit": "Google Material Icons, Apache 2.0",
+      "sha256": "1d0d4bb983e715a552d40aad301d78c2c3a8172c4ba59517bf19d3175a04d931",
+      "bytes": 282,
+      "license_file": "type/icons/LICENSE",
+      "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    "type/roboto.ttf": {
+      "origin": "https://raw.githubusercontent.com/google/fonts/main/ofl/roboto/Roboto%5Bwdth%2Cwght%5D.ttf",
+      "credit": "SIL Open Font License 1.1",
+      "sha256": "d7598e12c5dbef095ff8272cfc55da0250bd07fbdecbac8a530b9b277872a134",
+      "bytes": 488584,
+      "license_file": "type/roboto-OFL.txt",
+      "license_sha256": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41"
+    }
+  }
+}

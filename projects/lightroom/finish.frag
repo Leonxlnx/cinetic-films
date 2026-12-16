@@ -1,0 +1,93 @@
+#include "hardware.glsl"
+uniform sampler2D monogram;
+uniform float pass,readout;
+vec3 linearLight(vec3 c){
+    return mix(c/12.92,pow(max((c+.055)/1.055,vec3(.0)),vec3(2.4)),step(vec3(.04045),c));
+}
+void main(){
+    float j=abs(blade)-1.;
+    float s=sign(blade);
+    float l=s*(slot.y-divider)-j*H;
+    float x=slot.x;
+    float over=j<.5?.046:.011;
+    float bottom=j>5.5?H*9.:H+.124;
+    float overlap=min(l+over,bottom-l);
+    float scale=length(vec2(dFdx(slot.x),dFdy(slot.y)))*.7071;
+    float pixel=max(.001,scale);
+    float alpha=smoothstep(-pixel*.54,pixel*.54,overlap);
+    if(overlap<-pixel)discard;
+    vec3 v=normalize((transpose(camRot)*vec3(0.,0.,-camLens.x)+camAim)-localPos);
+    vec3 n=normalize(faceNormal);
+    vec2 micro=texture(etched,(slot+vec2(.0,blade*2.513))*vec2(.164,.371)).rg;
+    float grain=micro.r;
+    float polish=micro.g-.5;
+    float bevel=max(.029,.70*pixel);
+    float roll=exp(-max(.0,overlap)/bevel);
+    float rib=abs(bottom-l);
+    vec2 tangent=vec2(0.,l<H*.5?s:-s);
+    n.xy+=.016*(micro-vec2(.5));
+    n.y+=.016*sin(.62*slot.y+.095*x)+.052*polish;
+    n.xy-=tangent*(.618*roll);
+    n=normalize(n);
+    vec2 screw=rivet(vec2(slot.x,l-.53*H),14.03-.11*j);
+    float edge=roll*.114+.36*screw.x;
+    vec3 coat=plated(n,v,localPos.xy,j,rib,grain,edge);
+    coat=mix(coat,coat*.64+vec3(.003,.004,.012),screw.y);
+    float shade=1.-.62*exp(-abs(l-.037)*8.)*(j>.5?.9:.05);
+    coat*=shade*.53;
+    float spot=pow(max(0.,cos(.133*x+.64*time+.17*s)),14.);
+    coat+=screw.x*(.041+.26*spot+.096*grain)*vec3(.42,.61,.89);
+    float leak=exp(-abs(slot.y-divider)*.63);
+    vec3 image=textureLod(summit,vec2(.56+.027*x,.421+.059*localPos.y*s),2.6+grain*3.).rgb;
+    coat+=leak*image*image*vec3(.23,.41,.69)*(.43+.331*grain);
+    float gapLight=exp(-max(.0,l)/(.032+pixel*.27))*float(j<.5);
+    float brush=exp(-abs(x+16.8-39.*(time-.18))*.64);
+    coat+=vec3(.32,.68,1.24)*gapLight*(.52+.39*brush+flash*1.13);
+    coat+=vec3(.116,.219,.358)*leak*brush*(.65+.37*flash);
+    // The L's short foot shares its centerline with the original horizon.
+    // The second photograph is compressed into the open window in the metal.
+    vec2 mark=vec2(x,slot.y+3.249)/5.088+.5;
+    vec4 stamp=texture(monogram,mark);
+    float crop=.5-max(abs(mark.x-.5),abs(mark.y-.5));
+    float icon=stamp.a*smoothstep(-.55,.55,crop*5.088/pixel);
+    vec3 lr=linearLight(stamp.rgb);
+    float letter=smoothstep(.04,.973,(stamp.g-.117647)*1.73913);
+    vec2 box=(slot-vec2(0.,2.016))/vec2(18.,4.5)+.5;
+    float d=texture(title,box).r/142.;
+    float textAlpha=smoothstep(-pixel*.561,pixel*.561,d);
+    float lip=exp(-abs(d)/max(.023,pixel*.5));
+    float lock=bell(time-.348,.082);
+    vec2 here=gl_FragCoord.xy/res;
+    here=vec2(.596,.417)+(here-vec2(.596,.417))*(1.-.104*smoothstep(-.012,.362,time));
+    vec2 inset=vec2((mark.x-.5)*.753+.537,(mark.y-.5)+.5);
+    float compress=smoothstep(.241,.685,time);
+    vec2 look=mix(here,inset,compress);
+    vec3 chip=linearLight(textureLod(summit,look,1.28+compress*1.676).rgb);
+    vec3 blue=vec3(.182,.546,1.349);
+    vec3 layer=chip+lock*vec3(.154,.251,.43);
+    float open=smoothstep(.431,.724,time-(1.-mark.y)*.154);
+    float printTime=time-.106*mark.x+.086*mark.y;
+    float print=smoothstep(.693,1.14,printTime);
+    float expose=bell(printTime-.789,.138);
+    vec3 positive=layer*(.73+.27*letter)+blue*letter*(.17+.84*expose);
+    positive=mix(positive,lr,open*print);
+    float rule=exp(-abs(slot.y-divider)/.064);
+    vec3 strip=rule*blue*exp(-abs(x)*.13)*(.127+flash*1.63);
+    vec3 under=vec3(.0048,.0092,.023);
+    float gentle=bell((x+1.6*slot.y+9.3-5.8*time),13.1);
+    float center=bell(x,10.)*bell(slot.y+3.1,7.23);
+    vec3 background=under+center*(.63+.37*gentle)*vec3(.049,.084,.173);
+    background+=vec3(.001,.001,.002)*grain;
+    if(direction==1)background=vec3(.806,.864,.974)+(.013+.022*grain)*center;
+    if(direction==2)background+=coat*.114;
+    vec3 c=mix(coat+strip,background,pass);
+    // Exposed letters are apertures through the same polished blade.
+    float write=smoothstep(.278,.74,time-.011*x);
+    vec3 ink=vec3(.864,.918,1.01);
+    if(direction==1)ink=vec3(.002,.011,.033);
+    c=mix(c,positive,icon);
+    vec3 lettering=mix(chip,ink,write);
+    c=mix(c,lettering,textAlpha);
+    c+=blue*lip*(.123+.051*grain+.62*brush)*(1.-pass);
+    color=vec4(c,alpha);
+}

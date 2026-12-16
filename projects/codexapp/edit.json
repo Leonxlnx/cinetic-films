@@ -1,0 +1,355 @@
+[
+  {
+    "frame": 0,
+    "kind": "product",
+    "label": "The static Aster mark in the browser",
+    "carry": "the six blue shapes",
+    "motion": "approach",
+    "feature": "In-app browser"
+  },
+  {
+    "frame": 17,
+    "kind": "result",
+    "label": "A preview of the requested hover behavior",
+    "carry": "the pointer tip",
+    "motion": "open",
+    "feature": "Hover",
+    "readable": 40,
+    "read_until": 62
+  },
+  {
+    "frame": 62,
+    "kind": "copy",
+    "label": "The six surfaces part around the first line",
+    "carry": "the last word of the line",
+    "motion": "separate",
+    "readable": 88,
+    "read_until": 178,
+    "line": "Point to it in Codex.",
+    "role": "promise"
+  },
+  {
+    "frame": 178,
+    "kind": "product",
+    "label": "The last word lines up with the real sidebar title",
+    "carry": "the Codex label",
+    "motion": "match",
+    "feature": "Codex desktop",
+    "readable": 184,
+    "read_until": 211
+  },
+  {
+    "frame": 206,
+    "kind": "product",
+    "label": "The browser and chat share the window",
+    "carry": "the toolbar pointer",
+    "motion": "reveal",
+    "feature": "In-app browser",
+    "readable": 244,
+    "read_until": 262
+  },
+  {
+    "frame": 260,
+    "kind": "action",
+    "label": "The pointer finds the annotation control",
+    "carry": "the corner and arrow glyph",
+    "motion": "isolate",
+    "feature": "Annotate",
+    "readable": 280,
+    "read_until": 330,
+    "line": "Annotate",
+    "role": "tool"
+  },
+  {
+    "frame": 326,
+    "kind": "action",
+    "label": "The control opens into a blue selection",
+    "carry": "the same blue corners",
+    "motion": "extend",
+    "feature": "Choose an element",
+    "readable": 357,
+    "read_until": 394
+  },
+  {
+    "frame": 394,
+    "kind": "action",
+    "label": "A click pins the requested change to the symbol",
+    "carry": "the numbered comment",
+    "motion": "type",
+    "feature": "Browser comment",
+    "readable": 467,
+    "read_until": 529,
+    "line": "Make it bloom on hover.",
+    "role": "request"
+  },
+  {
+    "frame": 529,
+    "kind": "action",
+    "label": "A saved pin travels into the chat composer",
+    "carry": "the numeral in the comment chip",
+    "motion": "glide",
+    "feature": "Send a comment",
+    "readable": 564,
+    "read_until": 602,
+    "line": "Apply this.",
+    "role": "instruction"
+  },
+  {
+    "frame": 602,
+    "kind": "action",
+    "label": "The user submits the comment",
+    "carry": "the white arrow",
+    "motion": "narrow",
+    "feature": "Send",
+    "readable": 622,
+    "read_until": 639
+  },
+  {
+    "frame": 635,
+    "kind": "result",
+    "label": "The arrow turns into the addition count in the change summary",
+    "carry": "the green plus",
+    "motion": "turn",
+    "feature": "Review changes",
+    "readable": 658,
+    "read_until": 711,
+    "line": "2 files changed",
+    "role": "evidence"
+  },
+  {
+    "frame": 700,
+    "kind": "effect",
+    "label": "The two file rows open to reveal the source",
+    "carry": "the gap between rows",
+    "motion": "unfold",
+    "readable": 726,
+    "read_until": 808,
+    "line": "Your comment becomes code.",
+    "role": "benefit"
+  },
+  {
+    "frame": 818,
+    "kind": "result",
+    "label": "The pointer entry handler rises into focus",
+    "carry": "the highlighted handler",
+    "motion": "focus",
+    "feature": "Source diff",
+    "readable": 826,
+    "read_until": 935,
+    "line": "mark.onpointerenter = logo.open;",
+    "role": "proof"
+  },
+  {
+    "frame": 906,
+    "kind": "effect",
+    "label": "Lines of the actual diff pair off and form the symbol",
+    "carry": "the blue letters on the curved surface",
+    "motion": "fold"
+  },
+  {
+    "frame": 1013,
+    "kind": "result",
+    "label": "The pointer leaves at the edge of the hit area",
+    "carry": "the flat silhouette",
+    "motion": "close",
+    "feature": "Hover",
+    "readable": 1083,
+    "read_until": 1184
+  },
+  {
+    "frame": 1093,
+    "kind": "copy",
+    "label": "The prompt and live browser come into the same view",
+    "carry": "the pointer moving to the mark",
+    "motion": "rack focus",
+    "readable": 1099,
+    "read_until": 1164,
+    "line": "Try it right here.",
+    "role": "invitation"
+  },
+  {
+    "frame": 1170,
+    "kind": "action",
+    "label": "The pointer enters the same element",
+    "carry": "the cursor hotspot",
+    "motion": "cross",
+    "feature": "Browser preview"
+  },
+  {
+    "frame": 1184,
+    "kind": "result",
+    "label": "The revised symbol opens and tilts with the pointer",
+    "carry": "the pointer moving through the center",
+    "motion": "tilt",
+    "feature": "Hover",
+    "readable": 1212,
+    "read_until": 1352
+  },
+  {
+    "frame": 1352,
+    "kind": "action",
+    "label": "The pointer leaves the mark and heads into chat",
+    "carry": "the moving pointer",
+    "motion": "arc",
+    "feature": "Follow-up"
+  },
+  {
+    "frame": 1420,
+    "kind": "action",
+    "label": "The next request adds a second input method",
+    "carry": "the final punctuation",
+    "motion": "type",
+    "feature": "Follow-up",
+    "readable": 1479,
+    "read_until": 1562,
+    "line": "On tap, too.",
+    "role": "follow-up"
+  },
+  {
+    "frame": 1543,
+    "kind": "action",
+    "label": "The request lands in the thread at the same scale",
+    "carry": "the same sentence in its bubble",
+    "motion": "match",
+    "feature": "Send"
+  },
+  {
+    "frame": 1603,
+    "kind": "result",
+    "label": "The updated change summary appears beside the site",
+    "carry": "the new file count",
+    "motion": "arrive",
+    "feature": "Review changes",
+    "readable": 1618,
+    "read_until": 1638
+  },
+  {
+    "frame": 1636,
+    "kind": "action",
+    "label": "The second change opens in the workspace",
+    "carry": "the selected source row",
+    "motion": "reveal",
+    "feature": "Source diff"
+  },
+  {
+    "frame": 1694,
+    "kind": "action",
+    "label": "The user narrows the browser beside the new handler",
+    "carry": "the dividing edge",
+    "motion": "drag",
+    "feature": "Resize browser",
+    "line": "mark.onclick = () => {",
+    "role": "mechanism",
+    "readable": 1768,
+    "read_until": 1846
+  },
+  {
+    "frame": 1786,
+    "kind": "result",
+    "label": "The mobile breakpoint and click handler share the frame",
+    "carry": "the narrow browser",
+    "motion": "focus",
+    "feature": "Responsive site"
+  },
+  {
+    "frame": 1846,
+    "kind": "effect",
+    "label": "The narrow page carries the change into the touch example",
+    "carry": "the same flat symbol",
+    "motion": "advance"
+  },
+  {
+    "frame": 1928,
+    "kind": "action",
+    "label": "The first touch presses into the button",
+    "carry": "the single point of contact",
+    "motion": "compress",
+    "feature": "Tap"
+  },
+  {
+    "frame": 1937,
+    "kind": "result",
+    "label": "Release opens the symbol on the touch page",
+    "carry": "the blue light from the site",
+    "motion": "open",
+    "feature": "Touch interaction",
+    "readable": 1967,
+    "read_until": 2005
+  },
+  {
+    "frame": 1981,
+    "kind": "effect",
+    "label": "The reflected light expands to the edges of the frame",
+    "carry": "the nearest glass surface",
+    "motion": "travel"
+  },
+  {
+    "frame": 2044,
+    "kind": "effect",
+    "label": "The click handler appears inside the moving surface",
+    "carry": "the line of source code",
+    "motion": "refocus",
+    "readable": 2046,
+    "read_until": 2103,
+    "line": "mark.onclick",
+    "role": "detail"
+  },
+  {
+    "frame": 2113,
+    "kind": "result",
+    "label": "The touch page comes back into view",
+    "carry": "the narrow page",
+    "motion": "recede",
+    "feature": "Touch interaction",
+    "readable": 2161,
+    "read_until": 2201
+  },
+  {
+    "frame": 2201,
+    "kind": "action",
+    "label": "The next tap closes the same mark",
+    "carry": "the shrinking silhouette",
+    "motion": "close",
+    "feature": "Tap to close"
+  },
+  {
+    "frame": 2244,
+    "kind": "product",
+    "label": "The browser returns to the workspace with the updated files",
+    "carry": "the active conversation",
+    "motion": "restore",
+    "feature": "Codex desktop",
+    "readable": 2305,
+    "read_until": 2332
+  },
+  {
+    "frame": 2329,
+    "kind": "action",
+    "label": "The user focuses the follow-up field",
+    "carry": "the blue insertion point",
+    "motion": "lift",
+    "feature": "Chat composer",
+    "readable": 2368,
+    "read_until": 2458,
+    "line": "Ask for follow-up changes",
+    "role": "invitation"
+  },
+  {
+    "frame": 2458,
+    "kind": "effect",
+    "label": "The insertion point rotates into the icon’s underscore",
+    "carry": "the same blue stroke",
+    "motion": "turn"
+  },
+  {
+    "frame": 2503,
+    "kind": "brand",
+    "label": "The official app icon and name settle at center",
+    "carry": "the app icon",
+    "motion": "settle",
+    "readable": 2598,
+    "read_until": 2700,
+    "line": "Codex",
+    "role": "identity"
+  }
+]

@@ -1,0 +1,2963 @@
+[
+  {
+    "frame": 0,
+    "action": "The first eight piano bars give way to the string figures",
+    "role": "music",
+    "source": "climb.mp3",
+    "source_s": 194.008,
+    "duration_s": 14.162,
+    "source_sync_s": 0.0,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 0,
+    "peak_db": -4.1,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.057,
+      0.398
+    ],
+    "pan": 0.0,
+    "automation": [
+      [
+        0.0,
+        -2.0
+      ],
+      [
+        0.32,
+        0.43
+      ],
+      [
+        4.5,
+        -0.88
+      ],
+      [
+        6.2,
+        -2.14
+      ],
+      [
+        7.81,
+        -2.7
+      ],
+      [
+        8.2,
+        -0.91
+      ],
+      [
+        8.793,
+        -1.03
+      ],
+      [
+        8.896,
+        -1.92
+      ],
+      [
+        9.071,
+        -1.0
+      ],
+      [
+        9.23,
+        -0.81
+      ],
+      [
+        10.29,
+        -3.11
+      ],
+      [
+        11.3,
+        -1.23
+      ],
+      [
+        11.64,
+        0.18
+      ],
+      [
+        13.59,
+        -0.84
+      ],
+      [
+        14.16,
+        -1.23
+      ]
+    ]
+  },
+  {
+    "frame": 0,
+    "action": "Distant street bed below the roofs",
+    "role": "effect",
+    "source": "traffic.mp3",
+    "source_s": 0.75,
+    "duration_s": 3.8,
+    "source_sync_s": 0.0,
+    "rate": 1.14,
+    "reverse": false,
+    "timeline_sample": 0,
+    "peak_db": -19.5,
+    "hp": 76,
+    "lp": 1941,
+    "fades": [
+      0.015,
+      0.892
+    ],
+    "pan": [
+      0.22,
+      -0.13
+    ],
+    "automation": null
+  },
+  {
+    "frame": 8,
+    "action": "Climb past the edge of a tower",
+    "role": "effect",
+    "source": "flyby.mp3",
+    "source_s": 1.291,
+    "duration_s": 2.13,
+    "source_sync_s": 0.54,
+    "rate": 1.52,
+    "reverse": false,
+    "timeline_sample": -10653,
+    "peak_db": -13.7,
+    "hp": 57,
+    "lp": 4641,
+    "fades": [
+      0.31,
+      0.64
+    ],
+    "pan": [
+      -0.52,
+      0.49
+    ],
+    "automation": null
+  },
+  {
+    "frame": 8,
+    "action": "Initial sweep across the skyline",
+    "role": "effect",
+    "source": "tube.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.689,
+    "source_sync_s": 0.346,
+    "rate": 0.792,
+    "reverse": false,
+    "timeline_sample": -14570,
+    "peak_db": -13.54,
+    "hp": 89,
+    "lp": 5712,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.37,
+      0.11
+    ],
+    "automation": null
+  },
+  {
+    "frame": 18,
+    "action": "Roof glint",
+    "role": "effect",
+    "source": "glass_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.279,
+    "source_sync_s": 0.0,
+    "rate": 0.61,
+    "reverse": false,
+    "timeline_sample": 14400,
+    "peak_db": -21.76,
+    "hp": 542,
+    "lp": 12440,
+    "fades": [
+      0.0003,
+      0.068
+    ],
+    "pan": 0.19,
+    "automation": null
+  },
+  {
+    "frame": 59,
+    "action": "Split the skyline at the seam",
+    "role": "effect",
+    "source": "slide.mp3",
+    "source_s": 4.727,
+    "duration_s": 0.509,
+    "source_sync_s": 0.103,
+    "rate": 0.773,
+    "reverse": false,
+    "timeline_sample": 40804,
+    "peak_db": -12.18,
+    "hp": 163,
+    "lp": 6506,
+    "fades": [
+      0.047,
+      0.098
+    ],
+    "pan": [
+      -0.29,
+      0.17
+    ],
+    "automation": null
+  },
+  {
+    "frame": 79,
+    "action": "The drive starts",
+    "role": "effect",
+    "source": "cine.mp3",
+    "source_s": 1.52,
+    "duration_s": 1.441,
+    "source_sync_s": 0.258,
+    "rate": 1.138,
+    "reverse": false,
+    "timeline_sample": 52318,
+    "peak_db": -17.4,
+    "hp": 119,
+    "lp": 6860,
+    "fades": [
+      0.102,
+      0.297
+    ],
+    "pan": [
+      -0.47,
+      0.31
+    ],
+    "automation": null
+  },
+  {
+    "frame": 101,
+    "action": "Air displaced by the leaves 1",
+    "role": "effect",
+    "source": "wash.mp3",
+    "source_s": 0.025,
+    "duration_s": 0.698,
+    "source_sync_s": 0.327,
+    "rate": 0.811,
+    "reverse": false,
+    "timeline_sample": 61446,
+    "peak_db": -16.51,
+    "hp": 81,
+    "lp": 3428,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.38,
+      0.31
+    ],
+    "automation": null
+  },
+  {
+    "frame": 108,
+    "action": "Time board contact 1.1",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.146,
+    "duration_s": 0.273,
+    "source_sync_s": 0.066,
+    "rate": 0.693,
+    "reverse": false,
+    "timeline_sample": 81829,
+    "peak_db": -17.81,
+    "hp": 202,
+    "lp": 6934,
+    "fades": [
+      0.024,
+      0.061
+    ],
+    "pan": -0.482,
+    "automation": null
+  },
+  {
+    "frame": 112,
+    "action": "Time board contact 1.2",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.146,
+    "duration_s": 0.273,
+    "source_sync_s": 0.066,
+    "rate": 0.7859999999999999,
+    "reverse": false,
+    "timeline_sample": 85569,
+    "peak_db": -21.966981707450817,
+    "hp": 202,
+    "lp": 6934,
+    "fades": [
+      0.024,
+      0.061
+    ],
+    "pan": -0.28919999999999996,
+    "automation": null
+  },
+  {
+    "frame": 116,
+    "action": "Time board contact 1.3",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.146,
+    "duration_s": 0.273,
+    "source_sync_s": 0.066,
+    "rate": 0.879,
+    "reverse": false,
+    "timeline_sample": 89196,
+    "peak_db": -21.089538114220773,
+    "hp": 202,
+    "lp": 6934,
+    "fades": [
+      0.024,
+      0.061
+    ],
+    "pan": -0.09639999999999997,
+    "automation": null
+  },
+  {
+    "frame": 119,
+    "action": "Time board contact 1.4",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.146,
+    "duration_s": 0.273,
+    "source_sync_s": 0.066,
+    "rate": 0.693,
+    "reverse": false,
+    "timeline_sample": 90629,
+    "peak_db": -21.487570906268832,
+    "hp": 202,
+    "lp": 6934,
+    "fades": [
+      0.024,
+      0.061
+    ],
+    "pan": 0.09639999999999997,
+    "automation": null
+  },
+  {
+    "frame": 123,
+    "action": "Time board contact 1.5",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.146,
+    "duration_s": 0.273,
+    "source_sync_s": 0.066,
+    "rate": 0.7859999999999999,
+    "reverse": false,
+    "timeline_sample": 94369,
+    "peak_db": -21.98169244535009,
+    "hp": 202,
+    "lp": 6934,
+    "fades": [
+      0.024,
+      0.061
+    ],
+    "pan": 0.2892,
+    "automation": null
+  },
+  {
+    "frame": 127,
+    "action": "Time board contact 1.6",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.146,
+    "duration_s": 0.273,
+    "source_sync_s": 0.066,
+    "rate": 0.879,
+    "reverse": false,
+    "timeline_sample": 97996,
+    "peak_db": -17.39780015844685,
+    "hp": 202,
+    "lp": 6934,
+    "fades": [
+      0.024,
+      0.061
+    ],
+    "pan": 0.482,
+    "automation": null
+  },
+  {
+    "frame": 128,
+    "action": "Stop bar 1",
+    "role": "effect",
+    "source": "space.mp3",
+    "source_s": 0.042,
+    "duration_s": 0.503,
+    "source_sync_s": 0.114,
+    "rate": 0.727,
+    "reverse": false,
+    "timeline_sample": 94873,
+    "peak_db": -13.17,
+    "hp": 94,
+    "lp": 5901,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.32,
+    "automation": null
+  },
+  {
+    "frame": 152,
+    "action": "The clock advances",
+    "role": "effect",
+    "source": "clock.mp3",
+    "source_s": 0.061,
+    "duration_s": 0.57,
+    "source_sync_s": 0.21,
+    "rate": 0.797,
+    "reverse": false,
+    "timeline_sample": 108953,
+    "peak_db": -15.07,
+    "hp": 129,
+    "lp": 6131,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.16,
+    "automation": null
+  },
+  {
+    "frame": 193,
+    "action": "Engage the return",
+    "role": "effect",
+    "source": "slide.mp3",
+    "source_s": 18.063,
+    "duration_s": 0.965,
+    "source_sync_s": 0.323,
+    "rate": 1.12,
+    "reverse": false,
+    "timeline_sample": 140557,
+    "peak_db": -13.7,
+    "hp": 92,
+    "lp": 4865,
+    "fades": [
+      0.142,
+      0.238
+    ],
+    "pan": [
+      0.37,
+      -0.31
+    ],
+    "automation": null
+  },
+  {
+    "frame": 219,
+    "action": "Air displaced by the leaves 2",
+    "role": "effect",
+    "source": "wash.mp3",
+    "source_s": 0.025,
+    "duration_s": 0.698,
+    "source_sync_s": 0.327,
+    "rate": 1.028,
+    "reverse": false,
+    "timeline_sample": 159932,
+    "peak_db": -16.51,
+    "hp": 81,
+    "lp": 3428,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.26,
+      -0.42
+    ],
+    "automation": null
+  },
+  {
+    "frame": 219,
+    "action": "Time board contact 2.1",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.146,
+    "duration_s": 0.273,
+    "source_sync_s": 0.066,
+    "rate": 0.8109999999999999,
+    "reverse": false,
+    "timeline_sample": 171294,
+    "peak_db": -17.81,
+    "hp": 202,
+    "lp": 6934,
+    "fades": [
+      0.024,
+      0.061
+    ],
+    "pan": 0.496,
+    "automation": null
+  },
+  {
+    "frame": 222,
+    "action": "Time board contact 2.2",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.146,
+    "duration_s": 0.273,
+    "source_sync_s": 0.066,
+    "rate": 0.9039999999999999,
+    "reverse": false,
+    "timeline_sample": 174096,
+    "peak_db": -21.966981707450817,
+    "hp": 202,
+    "lp": 6934,
+    "fades": [
+      0.024,
+      0.061
+    ],
+    "pan": 0.2976,
+    "automation": null
+  },
+  {
+    "frame": 225,
+    "action": "Time board contact 2.3",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.146,
+    "duration_s": 0.273,
+    "source_sync_s": 0.066,
+    "rate": 0.997,
+    "reverse": false,
+    "timeline_sample": 176822,
+    "peak_db": -21.089538114220773,
+    "hp": 202,
+    "lp": 6934,
+    "fades": [
+      0.024,
+      0.061
+    ],
+    "pan": 0.09919999999999998,
+    "automation": null
+  },
+  {
+    "frame": 227,
+    "action": "Time board contact 2.4",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.146,
+    "duration_s": 0.273,
+    "source_sync_s": 0.066,
+    "rate": 0.8109999999999999,
+    "reverse": false,
+    "timeline_sample": 177694,
+    "peak_db": -21.487570906268832,
+    "hp": 202,
+    "lp": 6934,
+    "fades": [
+      0.024,
+      0.061
+    ],
+    "pan": -0.09919999999999998,
+    "automation": null
+  },
+  {
+    "frame": 230,
+    "action": "Time board contact 2.5",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.146,
+    "duration_s": 0.273,
+    "source_sync_s": 0.066,
+    "rate": 0.9039999999999999,
+    "reverse": false,
+    "timeline_sample": 180496,
+    "peak_db": -21.98169244535009,
+    "hp": 202,
+    "lp": 6934,
+    "fades": [
+      0.024,
+      0.061
+    ],
+    "pan": -0.29760000000000003,
+    "automation": null
+  },
+  {
+    "frame": 233,
+    "action": "Time board contact 2.6",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.146,
+    "duration_s": 0.273,
+    "source_sync_s": 0.066,
+    "rate": 0.997,
+    "reverse": false,
+    "timeline_sample": 183222,
+    "peak_db": -17.39780015844685,
+    "hp": 202,
+    "lp": 6934,
+    "fades": [
+      0.024,
+      0.061
+    ],
+    "pan": -0.496,
+    "automation": null
+  },
+  {
+    "frame": 239,
+    "action": "Stop bar 2",
+    "role": "effect",
+    "source": "space.mp3",
+    "source_s": 0.042,
+    "duration_s": 0.503,
+    "source_sync_s": 0.114,
+    "rate": 0.841,
+    "reverse": false,
+    "timeline_sample": 184693,
+    "peak_db": -13.17,
+    "hp": 94,
+    "lp": 5901,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.21,
+    "automation": null
+  },
+  {
+    "frame": 280,
+    "action": "The point lights up",
+    "role": "effect",
+    "source": "glass_004.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.577,
+    "source_sync_s": 0.0,
+    "rate": 1.069,
+    "reverse": false,
+    "timeline_sample": 224000,
+    "peak_db": -18.68,
+    "hp": 534,
+    "lp": 13310,
+    "fades": [
+      0.001,
+      0.052
+    ],
+    "pan": 0.336,
+    "automation": null
+  },
+  {
+    "frame": 323,
+    "action": "The point fills the lens",
+    "role": "effect",
+    "source": "wash.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.802,
+    "source_sync_s": 0.35,
+    "rate": 0.519,
+    "reverse": true,
+    "timeline_sample": 226030,
+    "peak_db": -14.58,
+    "hp": 41,
+    "lp": 4983,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.33,
+      0.036
+    ],
+    "automation": null
+  },
+  {
+    "frame": 342,
+    "action": "The point becomes a star",
+    "role": "effect",
+    "source": "tube.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.799,
+    "source_sync_s": 0.346,
+    "rate": 1.037,
+    "reverse": false,
+    "timeline_sample": 257585,
+    "peak_db": -13.77,
+    "hp": 95,
+    "lp": 7182,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.321,
+      0.427
+    ],
+    "automation": null
+  },
+  {
+    "frame": 360,
+    "action": "The desktop mark finds focus",
+    "role": "effect",
+    "source": "clock.mp3",
+    "source_s": 5.04,
+    "duration_s": 0.498,
+    "source_sync_s": 0.228,
+    "rate": 1.124,
+    "reverse": false,
+    "timeline_sample": 278263,
+    "peak_db": -16.44,
+    "hp": 132,
+    "lp": 8037,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.02,
+    "automation": null
+  },
+  {
+    "frame": 405,
+    "action": "Open Stellarium",
+    "role": "effect",
+    "source": "click_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.28,
+    "source_sync_s": 0.0,
+    "rate": 0.85,
+    "reverse": false,
+    "timeline_sample": 324000,
+    "peak_db": -12.31,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.00028,
+      0.008
+    ],
+    "pan": -0.27,
+    "automation": null
+  },
+  {
+    "frame": 427,
+    "action": "The moon on the icon admits the daylight sky",
+    "role": "effect",
+    "source": "flyby.mp3",
+    "source_s": 1.029,
+    "duration_s": 2.47,
+    "source_sync_s": 0.582,
+    "rate": 1.66,
+    "reverse": false,
+    "timeline_sample": 324771,
+    "peak_db": -17.12,
+    "hp": 81,
+    "lp": 4796,
+    "fades": [
+      0.313,
+      0.669
+    ],
+    "pan": [
+      -0.22,
+      0.16
+    ],
+    "automation": null
+  },
+  {
+    "frame": 461,
+    "action": "The image opens into the instrument",
+    "role": "effect",
+    "source": "traffic.mp3",
+    "source_s": 6.82,
+    "duration_s": 8.48,
+    "source_sync_s": 0.0,
+    "rate": 0.777,
+    "reverse": false,
+    "timeline_sample": 368800,
+    "peak_db": -25.9,
+    "hp": 47,
+    "lp": 1163,
+    "fades": [
+      0.92,
+      1.35
+    ],
+    "pan": [
+      0.26,
+      -0.12
+    ],
+    "automation": null
+  },
+  {
+    "frame": 496,
+    "action": "Catch the cursor at the far left",
+    "role": "effect",
+    "source": "tube.mp3",
+    "source_s": 0.01,
+    "duration_s": 0.71,
+    "source_sync_s": 0.338,
+    "rate": 1.23,
+    "reverse": false,
+    "timeline_sample": 383610,
+    "peak_db": -15.65,
+    "hp": 151,
+    "lp": 5698,
+    "fades": [
+      0.153,
+      0.144
+    ],
+    "pan": [
+      0.53,
+      -0.68
+    ],
+    "automation": null
+  },
+  {
+    "frame": 534,
+    "action": "Open the Date/time window",
+    "role": "effect",
+    "source": "click_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.28,
+    "source_sync_s": 0.0,
+    "rate": 0.91,
+    "reverse": false,
+    "timeline_sample": 427200,
+    "peak_db": -10.59,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.00028,
+      0.008
+    ],
+    "pan": -0.27,
+    "automation": null
+  },
+  {
+    "frame": 535,
+    "action": "Bezel release",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 0.213,
+    "duration_s": 0.26,
+    "source_sync_s": 0.066,
+    "rate": 0.78,
+    "reverse": false,
+    "timeline_sample": 423938,
+    "peak_db": -15.23,
+    "hp": 314,
+    "lp": 7023,
+    "fades": [
+      0.013,
+      0.071
+    ],
+    "pan": 0.04,
+    "automation": null
+  },
+  {
+    "frame": 556,
+    "action": "Pull focus from window to year",
+    "role": "effect",
+    "source": "wash.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.71,
+    "source_sync_s": 0.36,
+    "rate": 0.83,
+    "reverse": false,
+    "timeline_sample": 423981,
+    "peak_db": -17.2,
+    "hp": 134,
+    "lp": 2735,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.26,
+      0.45
+    ],
+    "automation": null
+  },
+  {
+    "frame": 622,
+    "action": "Roll back one year",
+    "role": "effect",
+    "source": "click_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.28,
+    "source_sync_s": 0.0,
+    "rate": 0.84,
+    "reverse": false,
+    "timeline_sample": 497600,
+    "peak_db": -11.04,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.00028,
+      0.008
+    ],
+    "pan": -0.23,
+    "automation": null
+  },
+  {
+    "frame": 622,
+    "action": "Year escapement",
+    "role": "effect",
+    "source": "clock.mp3",
+    "source_s": 0.066,
+    "duration_s": 0.527,
+    "source_sync_s": 0.205,
+    "rate": 1.23,
+    "reverse": false,
+    "timeline_sample": 489600,
+    "peak_db": -17.13,
+    "hp": 188,
+    "lp": 7362,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.11,
+    "automation": null
+  },
+  {
+    "frame": 660,
+    "action": "Set April 8, 2024",
+    "role": "effect",
+    "source": "click_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.28,
+    "source_sync_s": 0.0,
+    "rate": 0.71,
+    "reverse": false,
+    "timeline_sample": 528000,
+    "peak_db": -9.932,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.00028,
+      0.008
+    ],
+    "pan": -0.1,
+    "automation": null
+  },
+  {
+    "frame": 660,
+    "action": "Release the shape of the new year",
+    "role": "effect",
+    "source": "clock.mp3",
+    "source_s": 0.062,
+    "duration_s": 0.479,
+    "source_sync_s": 0.209,
+    "rate": 0.788,
+    "reverse": false,
+    "timeline_sample": 515269,
+    "peak_db": -14.21,
+    "hp": 131,
+    "lp": 8156,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.03,
+    "automation": null
+  },
+  {
+    "frame": 679,
+    "action": "Lens elements swing forward",
+    "role": "effect",
+    "source": "tube.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.8,
+    "source_sync_s": 0.342,
+    "rate": 0.52,
+    "reverse": false,
+    "timeline_sample": 511631,
+    "peak_db": -12.85,
+    "hp": 53,
+    "lp": 5733,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.36,
+      0.41
+    ],
+    "automation": null
+  },
+  {
+    "frame": 679,
+    "action": "Dismiss the dialog with F5",
+    "role": "effect",
+    "source": "click_004.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.28,
+    "source_sync_s": 0.0,
+    "rate": 1.01,
+    "reverse": false,
+    "timeline_sample": 543200,
+    "peak_db": -19.85,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.00028,
+      0.008
+    ],
+    "pan": 0.0,
+    "automation": null
+  },
+  {
+    "frame": 695,
+    "action": "The counter catches a ray",
+    "role": "effect",
+    "source": "glass_004.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.452,
+    "source_sync_s": 0.0,
+    "rate": 0.733,
+    "reverse": false,
+    "timeline_sample": 556000,
+    "peak_db": -15.23,
+    "hp": 312,
+    "lp": 12642,
+    "fades": [
+      0.001,
+      0.07
+    ],
+    "pan": -0.18,
+    "automation": null
+  },
+  {
+    "frame": 698,
+    "action": "Iris lock",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 1.58,
+    "duration_s": 0.44,
+    "source_sync_s": 0.22,
+    "rate": 0.711,
+    "reverse": false,
+    "timeline_sample": 543548,
+    "peak_db": -12.38,
+    "hp": 172,
+    "lp": 5823,
+    "fades": [
+      0.03,
+      0.095
+    ],
+    "pan": 0.23,
+    "automation": null
+  },
+  {
+    "frame": 769,
+    "action": "Break through the zero",
+    "role": "effect",
+    "source": "wash.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.821,
+    "source_sync_s": 0.387,
+    "rate": 0.58,
+    "reverse": false,
+    "timeline_sample": 583172,
+    "peak_db": -13.1,
+    "hp": 72,
+    "lp": 5283,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.38,
+      -0.16
+    ],
+    "automation": null
+  },
+  {
+    "frame": 824,
+    "action": "The orchestral rise and the release into silence",
+    "role": "music",
+    "source": "climb.mp3",
+    "source_s": 281.7413333333,
+    "duration_s": 31.0,
+    "source_sync_s": 0.0,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 659200,
+    "peak_db": -3.1,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.37,
+      0.77
+    ],
+    "pan": 0.0,
+    "automation": [
+      [
+        0.0,
+        -1.17
+      ],
+      [
+        0.59,
+        -1.8
+      ],
+      [
+        1.72,
+        -3.84
+      ],
+      [
+        2.252,
+        -4.531
+      ],
+      [
+        2.338,
+        -4.23
+      ],
+      [
+        2.609,
+        -1.67
+      ],
+      [
+        3.1,
+        -0.44
+      ],
+      [
+        3.741,
+        -0.39
+      ],
+      [
+        3.87,
+        -1.721
+      ],
+      [
+        4.113,
+        -1.21
+      ],
+      [
+        4.36,
+        -0.323
+      ],
+      [
+        5.481,
+        -0.284
+      ],
+      [
+        6.05,
+        -0.27
+      ],
+      [
+        6.187,
+        -2.14
+      ],
+      [
+        6.356,
+        -1.66
+      ],
+      [
+        6.613,
+        -0.63
+      ],
+      [
+        6.77,
+        -0.21
+      ],
+      [
+        8.095,
+        -0.69
+      ],
+      [
+        8.396,
+        -1.97
+      ],
+      [
+        8.734,
+        -1.48
+      ],
+      [
+        9.027,
+        -0.75
+      ],
+      [
+        10.73,
+        -1.8
+      ],
+      [
+        11.267,
+        -1.0
+      ],
+      [
+        11.449,
+        -3.6
+      ],
+      [
+        11.907,
+        -1.7
+      ],
+      [
+        12.267,
+        -0.7
+      ],
+      [
+        13.547,
+        -2.0
+      ],
+      [
+        14.077,
+        -0.4
+      ],
+      [
+        15.017,
+        0.0
+      ],
+      [
+        16.227,
+        -1.37
+      ],
+      [
+        16.887,
+        -0.52
+      ],
+      [
+        19.267,
+        -0.15
+      ],
+      [
+        22.0,
+        -0.8
+      ],
+      [
+        23.17,
+        -2.28
+      ],
+      [
+        24.65,
+        0.91
+      ],
+      [
+        29.3,
+        -0.88
+      ],
+      [
+        30.21,
+        -4.0
+      ]
+    ]
+  },
+  {
+    "frame": 827,
+    "action": "Pan down the monitor",
+    "role": "effect",
+    "source": "flyby.mp3",
+    "source_s": 2.263,
+    "duration_s": 1.51,
+    "source_sync_s": 0.742,
+    "rate": 1.49,
+    "reverse": false,
+    "timeline_sample": 637697,
+    "peak_db": -18.54,
+    "hp": 100,
+    "lp": 2510,
+    "fades": [
+      0.28,
+      0.39
+    ],
+    "pan": [
+      -0.4,
+      0.51
+    ],
+    "automation": null
+  },
+  {
+    "frame": 899,
+    "action": "The camera follows the time control",
+    "role": "effect",
+    "source": "tube.mp3",
+    "source_s": 0.03,
+    "duration_s": 0.736,
+    "source_sync_s": 0.326,
+    "rate": 1.07,
+    "reverse": false,
+    "timeline_sample": 704576,
+    "peak_db": -15.2,
+    "hp": 132,
+    "lp": 5583,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.55,
+      0.03
+    ],
+    "automation": null
+  },
+  {
+    "frame": 930,
+    "action": "Increase time speed to 10 times",
+    "role": "effect",
+    "source": "click_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.28,
+    "source_sync_s": 0.0,
+    "rate": 0.97,
+    "reverse": false,
+    "timeline_sample": 744000,
+    "peak_db": -11.27,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.00028,
+      0.008
+    ],
+    "pan": 0.17,
+    "automation": null
+  },
+  {
+    "frame": 930,
+    "action": "Escapement step 1",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 0.217,
+    "duration_s": 0.39,
+    "source_sync_s": 0.066,
+    "rate": 0.773,
+    "reverse": false,
+    "timeline_sample": 739902,
+    "peak_db": -14.41,
+    "hp": 183,
+    "lp": 7711,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.07,
+    "automation": null
+  },
+  {
+    "frame": 960,
+    "action": "Increase time speed to 100 times",
+    "role": "effect",
+    "source": "click_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.28,
+    "source_sync_s": 0.0,
+    "rate": 1.1,
+    "reverse": false,
+    "timeline_sample": 768000,
+    "peak_db": -10.408999999999999,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.00028,
+      0.008
+    ],
+    "pan": 0.05000000000000002,
+    "automation": null
+  },
+  {
+    "frame": 960,
+    "action": "Escapement step 2",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 0.217,
+    "duration_s": 0.39,
+    "source_sync_s": 0.066,
+    "rate": 0.88,
+    "reverse": false,
+    "timeline_sample": 764400,
+    "peak_db": -14.05,
+    "hp": 183,
+    "lp": 7711,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.07,
+    "automation": null
+  },
+  {
+    "frame": 974,
+    "action": "Release of the optical bank",
+    "role": "effect",
+    "source": "slide.mp3",
+    "source_s": 17.84,
+    "duration_s": 1.3,
+    "source_sync_s": 0.387,
+    "rate": 1.19,
+    "reverse": false,
+    "timeline_sample": 763590,
+    "peak_db": -12.49,
+    "hp": 93,
+    "lp": 7631,
+    "fades": [
+      0.188,
+      0.117
+    ],
+    "pan": [
+      0.22,
+      -0.29
+    ],
+    "automation": null
+  },
+  {
+    "frame": 988,
+    "action": "The image starts running",
+    "role": "effect",
+    "source": "cine.mp3",
+    "source_s": 1.714,
+    "duration_s": 2.227,
+    "source_sync_s": 0.728,
+    "rate": 1.474,
+    "reverse": false,
+    "timeline_sample": 766693,
+    "peak_db": -15.86,
+    "hp": 138,
+    "lp": 5901,
+    "fades": [
+      0.072,
+      0.454
+    ],
+    "pan": [
+      0.31,
+      -0.42
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1001,
+    "action": "Sun in the first filter",
+    "role": "effect",
+    "source": "glass_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.279,
+    "source_sync_s": 0.0,
+    "rate": 0.54,
+    "reverse": false,
+    "timeline_sample": 800800,
+    "peak_db": -16.73,
+    "hp": 353,
+    "lp": 8381,
+    "fades": [
+      0.002,
+      0.066
+    ],
+    "pan": 0.33,
+    "automation": null
+  },
+  {
+    "frame": 1033,
+    "action": "Rack through twenty-three images",
+    "role": "effect",
+    "source": "tube.mp3",
+    "source_s": 0.01,
+    "duration_s": 0.724,
+    "source_sync_s": 0.305,
+    "rate": 0.64,
+    "reverse": false,
+    "timeline_sample": 803525,
+    "peak_db": -12.93,
+    "hp": 73,
+    "lp": 6432,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.56,
+      -0.44
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1058,
+    "action": "Twenty-three minutes lock into register",
+    "role": "effect",
+    "source": "space.mp3",
+    "source_s": 0.04,
+    "duration_s": 0.529,
+    "source_sync_s": 0.116,
+    "rate": 0.796,
+    "reverse": false,
+    "timeline_sample": 839405,
+    "peak_db": -10.93,
+    "hp": 82,
+    "lp": 5101,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.16,
+    "automation": null
+  },
+  {
+    "frame": 1118,
+    "action": "One sweep of the filter",
+    "role": "effect",
+    "source": "flyby.mp3",
+    "source_s": 0.676,
+    "duration_s": 2.506,
+    "source_sync_s": 1.046,
+    "rate": 1.18,
+    "reverse": false,
+    "timeline_sample": 851851,
+    "peak_db": -16.76,
+    "hp": 84,
+    "lp": 2904,
+    "fades": [
+      0.291,
+      0.29
+    ],
+    "pan": [
+      -0.26,
+      0.416
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1157,
+    "action": "The edge of the Sun crosses the text",
+    "role": "effect",
+    "source": "wash.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.77,
+    "source_sync_s": 0.377,
+    "rate": 0.787,
+    "reverse": false,
+    "timeline_sample": 902606,
+    "peak_db": -14.22,
+    "hp": 146,
+    "lp": 7357,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.64,
+      -0.33
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1198,
+    "action": "Fourteen seconds come into view",
+    "role": "effect",
+    "source": "slide.mp3",
+    "source_s": 27.751,
+    "duration_s": 1.326,
+    "source_sync_s": 1.099,
+    "rate": 1.346,
+    "reverse": false,
+    "timeline_sample": 919208,
+    "peak_db": -14.4,
+    "hp": 135,
+    "lp": 6710,
+    "fades": [
+      0.317,
+      0.086
+    ],
+    "pan": [
+      0.23,
+      -0.33
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1198,
+    "action": "Lock the short exposure",
+    "role": "effect",
+    "source": "clock.mp3",
+    "source_s": 0.056,
+    "duration_s": 0.411,
+    "source_sync_s": 0.215,
+    "rate": 0.848,
+    "reverse": false,
+    "timeline_sample": 946230,
+    "peak_db": -12.27,
+    "hp": 162,
+    "lp": 7317,
+    "fades": [
+      0.017,
+      0.082
+    ],
+    "pan": 0.182,
+    "automation": null
+  },
+  {
+    "frame": 1249,
+    "action": "A final tick",
+    "role": "effect",
+    "source": "clock.mp3",
+    "source_s": 5.04,
+    "duration_s": 0.498,
+    "source_sync_s": 0.228,
+    "rate": 0.84,
+    "reverse": false,
+    "timeline_sample": 986171,
+    "peak_db": -16.78,
+    "hp": 143,
+    "lp": 5417,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.15,
+    "automation": null
+  },
+  {
+    "frame": 1278,
+    "action": "Advance into the numeral",
+    "role": "effect",
+    "source": "tube.mp3",
+    "source_s": 0.01,
+    "duration_s": 0.71,
+    "source_sync_s": 0.349,
+    "rate": 1.24,
+    "reverse": false,
+    "timeline_sample": 1008890,
+    "peak_db": -14.28,
+    "hp": 113,
+    "lp": 6731,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.42,
+      0.24
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1310,
+    "action": "The first holes open",
+    "role": "effect",
+    "source": "slide.mp3",
+    "source_s": 17.91,
+    "duration_s": 1.081,
+    "source_sync_s": 0.307,
+    "rate": 0.973,
+    "reverse": false,
+    "timeline_sample": 1032855,
+    "peak_db": -14.96,
+    "hp": 244,
+    "lp": 7662,
+    "fades": [
+      0.211,
+      0.141
+    ],
+    "pan": [
+      0.37,
+      -0.25
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1327,
+    "action": "Aperture strike 1",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 0.212,
+    "duration_s": 0.221,
+    "source_sync_s": 0.068,
+    "rate": 0.912,
+    "reverse": false,
+    "timeline_sample": 1058021,
+    "peak_db": -15.91,
+    "hp": 232,
+    "lp": 8342,
+    "fades": [
+      0.013,
+      0.071
+    ],
+    "pan": -0.11,
+    "automation": null
+  },
+  {
+    "frame": 1332,
+    "action": "The print runs down the 4",
+    "role": "effect",
+    "source": "cine.mp3",
+    "source_s": 0.67,
+    "duration_s": 1.477,
+    "source_sync_s": 0.741,
+    "rate": 1.29,
+    "reverse": false,
+    "timeline_sample": 1038028,
+    "peak_db": -16.32,
+    "hp": 181,
+    "lp": 5478,
+    "fades": [
+      0.247,
+      0.372
+    ],
+    "pan": [
+      -0.17,
+      0.23
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1334,
+    "action": "Aperture strike 2",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 0.212,
+    "duration_s": 0.221,
+    "source_sync_s": 0.068,
+    "rate": 0.789,
+    "reverse": false,
+    "timeline_sample": 1063063,
+    "peak_db": -16.42,
+    "hp": 232,
+    "lp": 8342,
+    "fades": [
+      0.013,
+      0.071
+    ],
+    "pan": 0.020000000000000004,
+    "automation": null
+  },
+  {
+    "frame": 1342,
+    "action": "Aperture strike 3",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 0.212,
+    "duration_s": 0.221,
+    "source_sync_s": 0.068,
+    "rate": 0.666,
+    "reverse": false,
+    "timeline_sample": 1068699,
+    "peak_db": -16.93,
+    "hp": 232,
+    "lp": 8342,
+    "fades": [
+      0.013,
+      0.071
+    ],
+    "pan": 0.15000000000000002,
+    "automation": null
+  },
+  {
+    "frame": 1392,
+    "action": "The shaft clears the opening",
+    "role": "effect",
+    "source": "glass_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.253,
+    "source_sync_s": 0.191,
+    "rate": 0.657,
+    "reverse": true,
+    "timeline_sample": 1099646,
+    "peak_db": -17.91,
+    "hp": 407,
+    "lp": 9423,
+    "fades": [
+      0.151,
+      0.048
+    ],
+    "pan": [
+      0.05,
+      -0.28
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1392,
+    "action": "The aperture fills the gate",
+    "role": "effect",
+    "source": "wash.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.767,
+    "source_sync_s": 0.311,
+    "rate": 0.686,
+    "reverse": false,
+    "timeline_sample": 1091839,
+    "peak_db": -15.67,
+    "hp": 91,
+    "lp": 5784,
+    "fades": [
+      0.147,
+      0.265
+    ],
+    "pan": [
+      0.39,
+      0.017
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1429,
+    "action": "Track the beam across the room",
+    "role": "effect",
+    "source": "flyby.mp3",
+    "source_s": 1.646,
+    "duration_s": 3.713,
+    "source_sync_s": 1.077,
+    "rate": 1.416,
+    "reverse": false,
+    "timeline_sample": 1106692,
+    "peak_db": -14.69,
+    "hp": 44,
+    "lp": 3753,
+    "fades": [
+      0.58,
+      1.14
+    ],
+    "pan": [
+      -0.68,
+      0.73
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1450,
+    "action": "Overtake the shadow",
+    "role": "effect",
+    "source": "tube.mp3",
+    "source_s": 0.016,
+    "duration_s": 0.751,
+    "source_sync_s": 0.337,
+    "rate": 0.7,
+    "reverse": false,
+    "timeline_sample": 1136891,
+    "peak_db": -14.46,
+    "hp": 89,
+    "lp": 6834,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.44,
+      0.38
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1502,
+    "action": "Light through the perforations",
+    "role": "effect",
+    "source": "clock.mp3",
+    "source_s": 0.082,
+    "duration_s": 0.46,
+    "source_sync_s": 0.191,
+    "rate": 1.27,
+    "reverse": false,
+    "timeline_sample": 1194381,
+    "peak_db": -17.5,
+    "hp": 410,
+    "lp": 8900,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.16,
+    "automation": null
+  },
+  {
+    "frame": 1503,
+    "action": "The dry edge of the perforator",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 0.225,
+    "duration_s": 0.31,
+    "source_sync_s": 0.057,
+    "rate": 0.69,
+    "reverse": false,
+    "timeline_sample": 1198435,
+    "peak_db": -10.65,
+    "hp": 198,
+    "lp": 11300,
+    "fades": [
+      0.015,
+      0.057
+    ],
+    "pan": -0.085,
+    "automation": null
+  },
+  {
+    "frame": 1541,
+    "action": "Pull out from one solar crescent",
+    "role": "effect",
+    "source": "tube.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.77,
+    "source_sync_s": 0.33,
+    "rate": 0.72,
+    "reverse": false,
+    "timeline_sample": 1210800,
+    "peak_db": -14.5,
+    "hp": 56,
+    "lp": 7210,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.44,
+      0.38
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1561,
+    "action": "The first word catches",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 0.211,
+    "duration_s": 0.468,
+    "source_sync_s": 0.073,
+    "rate": 0.68,
+    "reverse": false,
+    "timeline_sample": 1243647,
+    "peak_db": -16.2,
+    "hp": 241,
+    "lp": 8000,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.1,
+    "automation": null
+  },
+  {
+    "frame": 1594,
+    "action": "Shadow crosses the N",
+    "role": "effect",
+    "source": "traffic.mp3",
+    "source_s": 3.24,
+    "duration_s": 2.4,
+    "source_sync_s": 1.21,
+    "rate": 0.69,
+    "reverse": false,
+    "timeline_sample": 1191026,
+    "peak_db": -20.4,
+    "hp": 83,
+    "lp": 714,
+    "fades": [
+      0.69,
+      0.67
+    ],
+    "pan": [
+      -0.43,
+      0.34
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1624,
+    "action": "Lens in",
+    "role": "effect",
+    "source": "wash.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.77,
+    "source_sync_s": 0.355,
+    "rate": 0.92,
+    "reverse": false,
+    "timeline_sample": 1280678,
+    "peak_db": -16.8,
+    "hp": 96,
+    "lp": 3881,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.49,
+      -0.13
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1641,
+    "action": "The solar image becomes sky",
+    "role": "effect",
+    "source": "clock.mp3",
+    "source_s": 1.17,
+    "duration_s": 0.23,
+    "source_sync_s": 0.1,
+    "rate": 0.79,
+    "reverse": false,
+    "timeline_sample": 1306724,
+    "peak_db": -13.7,
+    "hp": 223,
+    "lp": 7600,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.0,
+    "automation": null
+  },
+  {
+    "frame": 1668,
+    "action": "Air between buildings",
+    "role": "effect",
+    "source": "flyby.mp3",
+    "source_s": 1.03,
+    "duration_s": 4.52,
+    "source_sync_s": 0.604,
+    "rate": 1.45,
+    "reverse": false,
+    "timeline_sample": 1314406,
+    "peak_db": -16.4,
+    "hp": 103,
+    "lp": 7800,
+    "fades": [
+      0.39,
+      0.86
+    ],
+    "pan": [
+      -0.36,
+      0.27
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1680,
+    "action": "The second word locks",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 1.592,
+    "duration_s": 0.58,
+    "source_sync_s": 0.213,
+    "rate": 1.13,
+    "reverse": false,
+    "timeline_sample": 1334952,
+    "peak_db": -15.4,
+    "hp": 178,
+    "lp": 5191,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.16,
+    "automation": null
+  },
+  {
+    "frame": 1738,
+    "action": "Rise from the street",
+    "role": "effect",
+    "source": "tube.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.84,
+    "source_sync_s": 0.33,
+    "rate": 0.48,
+    "reverse": false,
+    "timeline_sample": 1357400,
+    "peak_db": -13.8,
+    "hp": 53,
+    "lp": 5128,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.33,
+      -0.14
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1766,
+    "action": "Motion of the light",
+    "role": "effect",
+    "source": "wash.mp3",
+    "source_s": 0.01,
+    "duration_s": 0.67,
+    "source_sync_s": 0.38,
+    "rate": 0.55,
+    "reverse": true,
+    "timeline_sample": 1379636,
+    "peak_db": -16.6,
+    "hp": 97,
+    "lp": 4018,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.35,
+      0.04
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1798,
+    "action": "The last bead vanishes",
+    "role": "effect",
+    "source": "clock.mp3",
+    "source_s": 5.04,
+    "duration_s": 0.498,
+    "source_sync_s": 0.228,
+    "rate": 0.61,
+    "reverse": false,
+    "timeline_sample": 1420459,
+    "peak_db": -12.1,
+    "hp": 96,
+    "lp": 5697,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.0,
+    "automation": null
+  },
+  {
+    "frame": 1806,
+    "action": "The word falls into shadow",
+    "role": "effect",
+    "source": "flyby.mp3",
+    "source_s": 0.5,
+    "duration_s": 1.51,
+    "source_sync_s": 0.52,
+    "rate": 0.52,
+    "reverse": false,
+    "timeline_sample": 1396800,
+    "peak_db": -17.3,
+    "hp": 38,
+    "lp": 381,
+    "fades": [
+      0.72,
+      0.967
+    ],
+    "pan": 0.0,
+    "automation": null
+  },
+  {
+    "frame": 1865,
+    "action": "K restores normal time during totality",
+    "role": "effect",
+    "source": "tick_004.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.28,
+    "source_sync_s": 0.0,
+    "rate": 0.84,
+    "reverse": false,
+    "timeline_sample": 1492000,
+    "peak_db": -17.41,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.00028,
+      0.008
+    ],
+    "pan": -0.04,
+    "automation": null
+  },
+  {
+    "frame": 1913,
+    "action": "The city holds",
+    "role": "effect",
+    "source": "traffic.mp3",
+    "source_s": 12.15,
+    "duration_s": 5.43,
+    "source_sync_s": 1.25,
+    "rate": 1.29,
+    "reverse": false,
+    "timeline_sample": 1483888,
+    "peak_db": -26.8,
+    "hp": 171,
+    "lp": 4600,
+    "fades": [
+      0.64,
+      0.42
+    ],
+    "pan": 0.0,
+    "automation": null
+  },
+  {
+    "frame": 2018,
+    "action": "Return to the desktop",
+    "role": "effect",
+    "source": "wash.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.719,
+    "source_sync_s": 0.397,
+    "rate": 0.718,
+    "reverse": false,
+    "timeline_sample": 1587860,
+    "peak_db": -18.54,
+    "hp": 89,
+    "lp": 4753,
+    "fades": [
+      0.162,
+      0.237
+    ],
+    "pan": [
+      -0.26,
+      0.41
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2044,
+    "action": "Reach the reverse control",
+    "role": "effect",
+    "source": "tube.mp3",
+    "source_s": 0.02,
+    "duration_s": 0.715,
+    "source_sync_s": 0.321,
+    "rate": 1.139,
+    "reverse": false,
+    "timeline_sample": 1621672,
+    "peak_db": -16.13,
+    "hp": 147,
+    "lp": 5962,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.34,
+      -0.31
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2068,
+    "action": "Pause",
+    "role": "effect",
+    "source": "click_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.28,
+    "source_sync_s": 0.0,
+    "rate": 0.89,
+    "reverse": false,
+    "timeline_sample": 1654400,
+    "peak_db": -13.1,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.00028,
+      0.008
+    ],
+    "pan": -0.23,
+    "automation": null
+  },
+  {
+    "frame": 2068,
+    "action": "Return gear 1",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 0.214,
+    "duration_s": 0.196,
+    "source_sync_s": 0.071,
+    "rate": 1.11,
+    "reverse": false,
+    "timeline_sample": 1651330,
+    "peak_db": -19.52,
+    "hp": 186,
+    "lp": 7017,
+    "fades": [
+      0.012,
+      0.037
+    ],
+    "pan": -0.267,
+    "automation": null
+  },
+  {
+    "frame": 2083,
+    "action": "Reverse to real time",
+    "role": "effect",
+    "source": "click_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.28,
+    "source_sync_s": 0.0,
+    "rate": 0.988,
+    "reverse": false,
+    "timeline_sample": 1666400,
+    "peak_db": -12.66,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.00028,
+      0.008
+    ],
+    "pan": -0.17500000000000002,
+    "automation": null
+  },
+  {
+    "frame": 2083,
+    "action": "Return gear 2",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 0.214,
+    "duration_s": 0.196,
+    "source_sync_s": 0.071,
+    "rate": 1.0270000000000001,
+    "reverse": false,
+    "timeline_sample": 1663082,
+    "peak_db": -19.06,
+    "hp": 186,
+    "lp": 7017,
+    "fades": [
+      0.012,
+      0.037
+    ],
+    "pan": -0.229,
+    "automation": null
+  },
+  {
+    "frame": 2098,
+    "action": "Reverse to 10 times",
+    "role": "effect",
+    "source": "click_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.28,
+    "source_sync_s": 0.0,
+    "rate": 1.086,
+    "reverse": false,
+    "timeline_sample": 1678400,
+    "peak_db": -12.219999999999999,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.00028,
+      0.008
+    ],
+    "pan": -0.12000000000000001,
+    "automation": null
+  },
+  {
+    "frame": 2098,
+    "action": "Return gear 3",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 0.214,
+    "duration_s": 0.196,
+    "source_sync_s": 0.071,
+    "rate": 0.9440000000000001,
+    "reverse": false,
+    "timeline_sample": 1674790,
+    "peak_db": -18.599999999999998,
+    "hp": 186,
+    "lp": 7017,
+    "fades": [
+      0.012,
+      0.037
+    ],
+    "pan": -0.191,
+    "automation": null
+  },
+  {
+    "frame": 2113,
+    "action": "Reverse to 100 times",
+    "role": "effect",
+    "source": "click_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.28,
+    "source_sync_s": 0.0,
+    "rate": 1.1840000000000002,
+    "reverse": false,
+    "timeline_sample": 1690400,
+    "peak_db": -11.78,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.00028,
+      0.008
+    ],
+    "pan": -0.065,
+    "automation": null
+  },
+  {
+    "frame": 2113,
+    "action": "Return gear 4",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 0.214,
+    "duration_s": 0.196,
+    "source_sync_s": 0.071,
+    "rate": 0.8610000000000001,
+    "reverse": false,
+    "timeline_sample": 1686442,
+    "peak_db": -18.14,
+    "hp": 186,
+    "lp": 7017,
+    "fades": [
+      0.012,
+      0.037
+    ],
+    "pan": -0.15300000000000002,
+    "automation": null
+  },
+  {
+    "frame": 2128,
+    "action": "Reverse to 1000 times",
+    "role": "effect",
+    "source": "click_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.28,
+    "source_sync_s": 0.0,
+    "rate": 1.282,
+    "reverse": false,
+    "timeline_sample": 1702400,
+    "peak_db": -11.34,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.00028,
+      0.008
+    ],
+    "pan": -0.010000000000000009,
+    "automation": null
+  },
+  {
+    "frame": 2128,
+    "action": "Return gear 5",
+    "role": "effect",
+    "source": "winder.mp3",
+    "source_s": 0.214,
+    "duration_s": 0.196,
+    "source_sync_s": 0.071,
+    "rate": 0.778,
+    "reverse": false,
+    "timeline_sample": 1698020,
+    "peak_db": -17.68,
+    "hp": 186,
+    "lp": 7017,
+    "fades": [
+      0.012,
+      0.037
+    ],
+    "pan": -0.11500000000000002,
+    "automation": null
+  },
+  {
+    "frame": 2131,
+    "action": "Time rolls back",
+    "role": "effect",
+    "source": "cine.mp3",
+    "source_s": 1.33,
+    "duration_s": 1.639,
+    "source_sync_s": 0.657,
+    "rate": 1.272,
+    "reverse": true,
+    "timeline_sample": 1680008,
+    "peak_db": -15.58,
+    "hp": 158,
+    "lp": 3891,
+    "fades": [
+      0.263,
+      0.29
+    ],
+    "pan": [
+      -0.24,
+      0.08
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2158,
+    "action": "Follow the arrow out",
+    "role": "effect",
+    "source": "slide.mp3",
+    "source_s": 0.65,
+    "duration_s": 1.121,
+    "source_sync_s": 0.614,
+    "rate": 0.981,
+    "reverse": true,
+    "timeline_sample": 1696357,
+    "peak_db": -14.53,
+    "hp": 93,
+    "lp": 4183,
+    "fades": [
+      0.168,
+      0.306
+    ],
+    "pan": [
+      -0.32,
+      0.19
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2173,
+    "action": "The second triangle separates",
+    "role": "effect",
+    "source": "space.mp3",
+    "source_s": 0.042,
+    "duration_s": 0.503,
+    "source_sync_s": 0.114,
+    "rate": 0.664,
+    "reverse": false,
+    "timeline_sample": 1730159,
+    "peak_db": -13.1,
+    "hp": 111,
+    "lp": 4349,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.19,
+    "automation": null
+  },
+  {
+    "frame": 2204,
+    "action": "Swing over the caps",
+    "role": "effect",
+    "source": "flyby.mp3",
+    "source_s": 1.483,
+    "duration_s": 2.911,
+    "source_sync_s": 1.109,
+    "rate": 1.489,
+    "reverse": false,
+    "timeline_sample": 1727450,
+    "peak_db": -15.8,
+    "hp": 79,
+    "lp": 6307,
+    "fades": [
+      0.21,
+      0.64
+    ],
+    "pan": [
+      -0.43,
+      0.563
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2217,
+    "action": "The sign swings back into view",
+    "role": "effect",
+    "source": "wash.mp3",
+    "source_s": 0.01,
+    "duration_s": 0.692,
+    "source_sync_s": 0.373,
+    "rate": 0.739,
+    "reverse": false,
+    "timeline_sample": 1749373,
+    "peak_db": -12.86,
+    "hp": 63,
+    "lp": 5367,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.53,
+      -0.24
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2233,
+    "action": "Traffic below the sign",
+    "role": "effect",
+    "source": "traffic.mp3",
+    "source_s": 2.583,
+    "duration_s": 6.17,
+    "source_sync_s": 1.123,
+    "rate": 0.932,
+    "reverse": false,
+    "timeline_sample": 1728563,
+    "peak_db": -20.3,
+    "hp": 83,
+    "lp": 2681,
+    "fades": [
+      0.51,
+      1.25
+    ],
+    "pan": [
+      0.17,
+      -0.28
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2235,
+    "action": "First bank in place",
+    "role": "effect",
+    "source": "clock.mp3",
+    "source_s": 0.063,
+    "duration_s": 0.493,
+    "source_sync_s": 0.21,
+    "rate": 0.537,
+    "reverse": false,
+    "timeline_sample": 1769229,
+    "peak_db": -15.32,
+    "hp": 93,
+    "lp": 5438,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.12,
+    "automation": null
+  },
+  {
+    "frame": 2318,
+    "action": "Turn the bank 1",
+    "role": "effect",
+    "source": "tube.mp3",
+    "source_s": 0.013,
+    "duration_s": 0.751,
+    "source_sync_s": 0.331,
+    "rate": 0.763,
+    "reverse": false,
+    "timeline_sample": 1833577,
+    "peak_db": -14.16,
+    "hp": 93,
+    "lp": 6593,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.48,
+      -0.41
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2318,
+    "action": "Concealed drive 1",
+    "role": "effect",
+    "source": "cine.mp3",
+    "source_s": 1.172,
+    "duration_s": 1.28,
+    "source_sync_s": 0.68,
+    "rate": 1.16,
+    "reverse": false,
+    "timeline_sample": 1826262,
+    "peak_db": -17.25,
+    "hp": 113,
+    "lp": 4663,
+    "fades": [
+      0.237,
+      0.322
+    ],
+    "pan": [
+      0.21,
+      -0.19
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2323,
+    "action": "Sign stop 1.5",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.147,
+    "duration_s": 0.247,
+    "source_sync_s": 0.063,
+    "rate": 0.8658967154250291,
+    "reverse": false,
+    "timeline_sample": 1854908,
+    "peak_db": -20.28,
+    "hp": 139,
+    "lp": 5998,
+    "fades": [
+      0.012,
+      0.058
+    ],
+    "pan": 0.47,
+    "automation": null
+  },
+  {
+    "frame": 2328,
+    "action": "Sign stop 1.4",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.147,
+    "duration_s": 0.247,
+    "source_sync_s": 0.063,
+    "rate": 0.47698671732815034,
+    "reverse": false,
+    "timeline_sample": 1856060,
+    "peak_db": -19.88,
+    "hp": 139,
+    "lp": 5998,
+    "fades": [
+      0.012,
+      0.058
+    ],
+    "pan": 0.235,
+    "automation": null
+  },
+  {
+    "frame": 2334,
+    "action": "Sign stop 1.3",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.147,
+    "duration_s": 0.247,
+    "source_sync_s": 0.063,
+    "rate": 0.7888890336279075,
+    "reverse": false,
+    "timeline_sample": 1863367,
+    "peak_db": -19.48,
+    "hp": 139,
+    "lp": 5998,
+    "fades": [
+      0.012,
+      0.058
+    ],
+    "pan": 0.0,
+    "automation": null
+  },
+  {
+    "frame": 2339,
+    "action": "Sign stop 1.2",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.147,
+    "duration_s": 0.247,
+    "source_sync_s": 0.063,
+    "rate": 0.5873322455303446,
+    "reverse": false,
+    "timeline_sample": 1866051,
+    "peak_db": -19.88,
+    "hp": 139,
+    "lp": 5998,
+    "fades": [
+      0.012,
+      0.058
+    ],
+    "pan": -0.235,
+    "automation": null
+  },
+  {
+    "frame": 2344,
+    "action": "Sign stop 1.1",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.147,
+    "duration_s": 0.247,
+    "source_sync_s": 0.063,
+    "rate": 0.657,
+    "reverse": false,
+    "timeline_sample": 1870597,
+    "peak_db": -20.28,
+    "hp": 139,
+    "lp": 5998,
+    "fades": [
+      0.012,
+      0.058
+    ],
+    "pan": -0.47,
+    "automation": null
+  },
+  {
+    "frame": 2367,
+    "action": "Daylight at the last letter",
+    "role": "effect",
+    "source": "glass_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.253,
+    "source_sync_s": 0.0,
+    "rate": 0.842,
+    "reverse": false,
+    "timeline_sample": 1893600,
+    "peak_db": -23.87,
+    "hp": 342,
+    "lp": 6783,
+    "fades": [
+      0.001,
+      0.101
+    ],
+    "pan": 0.31,
+    "automation": null
+  },
+  {
+    "frame": 2442,
+    "action": "Turn the bank 2",
+    "role": "effect",
+    "source": "tube.mp3",
+    "source_s": 0.013,
+    "duration_s": 0.751,
+    "source_sync_s": 0.331,
+    "rate": 0.642,
+    "reverse": false,
+    "timeline_sample": 1928852,
+    "peak_db": -14.78,
+    "hp": 93,
+    "lp": 6593,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.4,
+      0.51
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2442,
+    "action": "Concealed drive 2",
+    "role": "effect",
+    "source": "cine.mp3",
+    "source_s": 1.172,
+    "duration_s": 1.28,
+    "source_sync_s": 0.68,
+    "rate": 1.3499999999999999,
+    "reverse": false,
+    "timeline_sample": 1929422,
+    "peak_db": -18.02,
+    "hp": 113,
+    "lp": 4663,
+    "fades": [
+      0.237,
+      0.322
+    ],
+    "pan": [
+      0.21,
+      -0.19
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2447,
+    "action": "Sign stop 2.1",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.147,
+    "duration_s": 0.247,
+    "source_sync_s": 0.063,
+    "rate": 0.8339453787530157,
+    "reverse": false,
+    "timeline_sample": 1953974,
+    "peak_db": -20.28,
+    "hp": 139,
+    "lp": 5998,
+    "fades": [
+      0.012,
+      0.058
+    ],
+    "pan": -0.47,
+    "automation": null
+  },
+  {
+    "frame": 2453,
+    "action": "Sign stop 2.2",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.147,
+    "duration_s": 0.247,
+    "source_sync_s": 0.063,
+    "rate": 0.4495552225411227,
+    "reverse": false,
+    "timeline_sample": 1955673,
+    "peak_db": -19.88,
+    "hp": 139,
+    "lp": 5998,
+    "fades": [
+      0.012,
+      0.058
+    ],
+    "pan": -0.235,
+    "automation": null
+  },
+  {
+    "frame": 2460,
+    "action": "Sign stop 2.3",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.147,
+    "duration_s": 0.247,
+    "source_sync_s": 0.063,
+    "rate": 0.8727713298373908,
+    "reverse": false,
+    "timeline_sample": 1964535,
+    "peak_db": -19.48,
+    "hp": 139,
+    "lp": 5998,
+    "fades": [
+      0.012,
+      0.058
+    ],
+    "pan": 0.0,
+    "automation": null
+  },
+  {
+    "frame": 2466,
+    "action": "Sign stop 2.4",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.147,
+    "duration_s": 0.247,
+    "source_sync_s": 0.063,
+    "rate": 0.4559649521293977,
+    "reverse": false,
+    "timeline_sample": 1966168,
+    "peak_db": -19.88,
+    "hp": 139,
+    "lp": 5998,
+    "fades": [
+      0.012,
+      0.058
+    ],
+    "pan": 0.235,
+    "automation": null
+  },
+  {
+    "frame": 2470,
+    "action": "The sign locks",
+    "role": "effect",
+    "source": "space.mp3",
+    "source_s": 0.042,
+    "duration_s": 0.503,
+    "source_sync_s": 0.114,
+    "rate": 0.612,
+    "reverse": false,
+    "timeline_sample": 1967059,
+    "peak_db": -14.46,
+    "hp": 67,
+    "lp": 5211,
+    "fades": [
+      0.019,
+      0.127
+    ],
+    "pan": 0.16,
+    "automation": null
+  },
+  {
+    "frame": 2472,
+    "action": "Sign stop 2.5",
+    "role": "effect",
+    "source": "key.mp3",
+    "source_s": 0.147,
+    "duration_s": 0.247,
+    "source_sync_s": 0.063,
+    "rate": 0.8218110269621596,
+    "reverse": false,
+    "timeline_sample": 1973920,
+    "peak_db": -20.28,
+    "hp": 139,
+    "lp": 5998,
+    "fades": [
+      0.012,
+      0.058
+    ],
+    "pan": 0.47,
+    "automation": null
+  },
+  {
+    "frame": 2548,
+    "action": "The glint crosses the name",
+    "role": "effect",
+    "source": "glass_001.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.278,
+    "source_sync_s": 0.264,
+    "rate": 0.441,
+    "reverse": true,
+    "timeline_sample": 2009665,
+    "peak_db": -25.17,
+    "hp": 611,
+    "lp": 5931,
+    "fades": [
+      0.247,
+      0.054
+    ],
+    "pan": [
+      0.381,
+      -0.417
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2548,
+    "action": "One star remains",
+    "role": "effect",
+    "source": "glass_004.ogg",
+    "source_s": 0.0,
+    "duration_s": 0.603,
+    "source_sync_s": 0.0,
+    "rate": 0.78,
+    "reverse": false,
+    "timeline_sample": 2038400,
+    "peak_db": -19.21,
+    "hp": 436,
+    "lp": 8112,
+    "fades": [
+      0.001,
+      0.181
+    ],
+    "pan": -0.303,
+    "automation": null
+  }
+]

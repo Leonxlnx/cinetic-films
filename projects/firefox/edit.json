@@ -1,0 +1,387 @@
+[
+  {
+    "frame": 0,
+    "kind": "product",
+    "label": "Firefox on a custom New Tab",
+    "feature": "New Tab shortcuts",
+    "sample": 23
+  },
+  {
+    "frame": 47,
+    "kind": "action",
+    "label": "The pointer reaches Dive films",
+    "feature": "New Tab shortcuts",
+    "sample": 80
+  },
+  {
+    "frame": 88,
+    "kind": "product",
+    "label": "The shortcut icon becomes the live tab icon",
+    "feature": "New Tab shortcuts",
+    "sample": 97
+  },
+  {
+    "frame": 110,
+    "kind": "result",
+    "label": "Name this jelly in a film from the Marianas",
+    "feature": "New Tab shortcuts",
+    "sample": 159
+  },
+  {
+    "frame": 218,
+    "kind": "context",
+    "label": "A closer look at the two lengths of tentacles",
+    "feature": "",
+    "sample": 247
+  },
+  {
+    "frame": 298,
+    "kind": "product",
+    "label": "The angle changes while the video control appears",
+    "feature": "Picture-in-Picture",
+    "sample": 320
+  },
+  {
+    "frame": 333,
+    "kind": "action",
+    "label": "Pop out this video",
+    "feature": "Picture-in-Picture",
+    "sample": 375
+  },
+  {
+    "frame": 384,
+    "kind": "action",
+    "label": "The playing area leaves the page",
+    "feature": "Picture-in-Picture",
+    "sample": 414
+  },
+  {
+    "frame": 433,
+    "kind": "result",
+    "label": "An independent player remains live",
+    "feature": "Picture-in-Picture",
+    "sample": 450
+  },
+  {
+    "frame": 465,
+    "kind": "action",
+    "label": "Right-click the toolbar",
+    "feature": "Vertical tabs",
+    "sample": 490
+  },
+  {
+    "frame": 516,
+    "kind": "action",
+    "label": "Turn on Vertical Tabs",
+    "feature": "Vertical tabs",
+    "sample": 559
+  },
+  {
+    "frame": 573,
+    "kind": "action",
+    "label": "Move the same favicons and pages around the corner",
+    "feature": "Vertical tabs",
+    "sample": 617
+  },
+  {
+    "frame": 645,
+    "kind": "result",
+    "label": "The row becomes a sidebar",
+    "feature": "Vertical tabs",
+    "sample": 655
+  },
+  {
+    "frame": 666,
+    "kind": "action",
+    "label": "Expand Field guides",
+    "feature": "Tab groups",
+    "sample": 681
+  },
+  {
+    "frame": 708,
+    "kind": "action",
+    "label": "Choose Ocean zones",
+    "feature": "Tab groups",
+    "sample": 730
+  },
+  {
+    "frame": 749,
+    "kind": "context",
+    "label": "Descend into the water column",
+    "feature": "",
+    "sample": 778
+  },
+  {
+    "frame": 782,
+    "kind": "result",
+    "label": "3,700 metres lies in the midnight zone",
+    "feature": "Picture-in-Picture",
+    "sample": 823
+  },
+  {
+    "frame": 863,
+    "kind": "action",
+    "label": "Rule out the colonial siphonophore",
+    "feature": "Tab groups",
+    "sample": 882
+  },
+  {
+    "frame": 917,
+    "kind": "action",
+    "label": "A different red jelly appears beside the film",
+    "feature": "Tab groups",
+    "sample": 961
+  },
+  {
+    "frame": 970,
+    "kind": "action",
+    "label": "Choose a French reference plate",
+    "feature": "Tab groups",
+    "sample": 1016
+  },
+  {
+    "frame": 1047,
+    "kind": "action",
+    "label": "Reach the address bar translation action",
+    "feature": "Translations",
+    "sample": 1118
+  },
+  {
+    "frame": 1134,
+    "kind": "product",
+    "label": "Choose French to English",
+    "feature": "Translations",
+    "sample": 1184
+  },
+  {
+    "frame": 1210,
+    "kind": "action",
+    "label": "Translate the current page",
+    "feature": "Translations",
+    "sample": 1252
+  },
+  {
+    "frame": 1262,
+    "kind": "product",
+    "label": "Return to the French heading",
+    "feature": "Translations",
+    "sample": 1278
+  },
+  {
+    "frame": 1284,
+    "kind": "effect",
+    "label": "Replace only the ink of the headline",
+    "feature": "",
+    "sample": 1290
+  },
+  {
+    "frame": 1296,
+    "kind": "result",
+    "label": "Read the English labels and title",
+    "feature": "Translations",
+    "sample": 1324
+  },
+  {
+    "frame": 1351,
+    "kind": "action",
+    "label": "Back to tab",
+    "feature": "Picture-in-Picture",
+    "sample": 1419
+  },
+  {
+    "frame": 1429,
+    "kind": "result",
+    "label": "The real bell returns beneath the player",
+    "feature": "Picture-in-Picture",
+    "sample": 1438
+  },
+  {
+    "frame": 1460,
+    "kind": "action",
+    "label": "Collapse the sidebar",
+    "feature": "Vertical tabs",
+    "sample": 1494
+  },
+  {
+    "frame": 1519,
+    "kind": "action",
+    "label": "Open the tab menu",
+    "feature": "Split View",
+    "sample": 1559
+  },
+  {
+    "frame": 1573,
+    "kind": "action",
+    "label": "Add Split View",
+    "feature": "Split View",
+    "sample": 1618
+  },
+  {
+    "frame": 1627,
+    "kind": "action",
+    "label": "Open the tab picker in the second pane",
+    "feature": "Split View",
+    "sample": 1663
+  },
+  {
+    "frame": 1689,
+    "kind": "action",
+    "label": "Choose the translated field guide",
+    "feature": "Split View",
+    "sample": 1706
+  },
+  {
+    "frame": 1722,
+    "kind": "result",
+    "label": "The two sites share one window",
+    "feature": "Split View",
+    "sample": 1749
+  },
+  {
+    "frame": 1757,
+    "kind": "action",
+    "label": "Drag the divider and release it",
+    "feature": "Split View",
+    "sample": 1789
+  },
+  {
+    "frame": 1800,
+    "kind": "context",
+    "label": "Focus on the live bell",
+    "feature": "",
+    "sample": 1827
+  },
+  {
+    "frame": 1830,
+    "kind": "context",
+    "label": "The guide identifies red canals and yellow spots",
+    "feature": "",
+    "sample": 1842
+  },
+  {
+    "frame": 1883,
+    "kind": "result",
+    "label": "Compare the crooked tips at equal scale",
+    "feature": "Split View",
+    "sample": 1902
+  },
+  {
+    "frame": 1927,
+    "kind": "action",
+    "label": "Pause the film in the left pane",
+    "feature": "Split View",
+    "sample": 1938
+  },
+  {
+    "frame": 1958,
+    "kind": "action",
+    "label": "Follow the pointer between the crooked tentacles",
+    "feature": "Split View",
+    "sample": 1981
+  },
+  {
+    "frame": 1991,
+    "kind": "action",
+    "label": "Ask the right page to reveal the genus",
+    "feature": "Split View",
+    "sample": 2014
+  },
+  {
+    "frame": 2023,
+    "kind": "result",
+    "label": "The answer is Crossota",
+    "feature": "Split View",
+    "sample": 2050
+  },
+  {
+    "frame": 2096,
+    "kind": "action",
+    "label": "Frame the field plate for capture",
+    "feature": "Firefox Screenshots",
+    "sample": 2107
+  },
+  {
+    "frame": 2114,
+    "kind": "action",
+    "label": "Choose the toolbar camera",
+    "feature": "Firefox Screenshots",
+    "sample": 2150
+  },
+  {
+    "frame": 2155,
+    "kind": "product",
+    "label": "Firefox offers a visible area or a full page",
+    "feature": "Firefox Screenshots",
+    "sample": 2174
+  },
+  {
+    "frame": 2181,
+    "kind": "action",
+    "label": "Position the crosshair for a custom area",
+    "feature": "Firefox Screenshots",
+    "sample": 2193
+  },
+  {
+    "frame": 2202,
+    "kind": "action",
+    "label": "Drag diagonally to select the plate",
+    "feature": "Firefox Screenshots",
+    "sample": 2237
+  },
+  {
+    "frame": 2265,
+    "kind": "result",
+    "label": "A square selection surrounds the entire plate",
+    "feature": "Firefox Screenshots",
+    "sample": 2274
+  },
+  {
+    "frame": 2284,
+    "kind": "action",
+    "label": "Copy the selection to the clipboard",
+    "feature": "Firefox Screenshots",
+    "sample": 2355
+  },
+  {
+    "frame": 2367,
+    "kind": "action",
+    "label": "Open the Dive log tab",
+    "feature": "Vertical tabs",
+    "sample": 2396
+  },
+  {
+    "frame": 2406,
+    "kind": "context",
+    "label": "Find the actual dive on the chart",
+    "feature": "",
+    "sample": 2424
+  },
+  {
+    "frame": 2446,
+    "kind": "action",
+    "label": "Put the insertion point in a field note",
+    "feature": "Firefox Screenshots",
+    "sample": 2460
+  },
+  {
+    "frame": 2475,
+    "kind": "action",
+    "label": "Paste the capture into the entry",
+    "feature": "Firefox Screenshots",
+    "sample": 2482
+  },
+  {
+    "frame": 2489,
+    "kind": "result",
+    "label": "The same plate sits at the end of the dive track",
+    "feature": "Firefox Screenshots",
+    "sample": 2545
+  },
+  {
+    "frame": 2616,
+    "kind": "brand",
+    "label": "Firefox",
+    "feature": "",
+    "sample": 2648
+  }
+]

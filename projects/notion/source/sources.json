@@ -1,0 +1,210 @@
+{
+  "source/favicon.svg": {
+    "url": "https://calendar.notion.so/notion-calendar-favicon.svg",
+    "sha256": "8e7d8e2af0549127fd168507666e384af58deee861352e8db369654c9e5d7030"
+  },
+  "source/og-image.png": {
+    "url": "https://calendar.notion.so/notion-calendar-og-image.png",
+    "sha256": "ecec031adb115a2bb55a0ece2239dee167f89c19ffa60689d57552cf8dba8518"
+  },
+  "source/calendar.html": {
+    "url": "https://www.notion.com/product/calendar",
+    "sha256": "dd5a41e582acc5a5d3b3bae0a7763b6000c4f1844199358818d45d7bc6a4f09a"
+  },
+  "source/notion-db-integration.png": {
+    "url": "https://images.ctfassets.net/spoqsaf9291f/gkcayL4vNST8B6DESuxHG/ed9a881ac193f2b57e3b7257aa68bd03/notion-db-integration.png",
+    "sha256": "edcef9a9e5821708944d3e5dbc0d7f555594207c0d1c17341daaaeaa6a254c9b"
+  },
+  "source/connect-docs.png": {
+    "url": "https://images.ctfassets.net/spoqsaf9291f/tjfBU988Yt1GbizqyKgTI/3b4bd91ddb03b2dcc8446dad31104ff4/connect-docs.png",
+    "sha256": "f338176ac11348fa5ef71dda7d32a5222dd95e273239c0271426ddd2d54ba182"
+  },
+  "source/time-drag.png": {
+    "url": "https://images.ctfassets.net/spoqsaf9291f/3gsh1imLdjdG5xSZ3Tuq7L/c74e3b3cb334171f0b2e296a44850a67/time-drag.png",
+    "sha256": "5108b1ca3f53d431374cd6547149d7f3c4521a84ec28ea639040c4ccd7df5d2d"
+  },
+  "source/personal-block-events.png": {
+    "url": "https://images.ctfassets.net/spoqsaf9291f/7EWqLAfUzISdAyar5OfCmC/8bb13a2cfa74b429be771d66f1cc6570/personal-block-events.png",
+    "sha256": "0d334460799289c754e7a3d81c2cb641813e8706b18b884b4ba9fcbaab7eb00a"
+  },
+  "source/notion-calendar-desktop-v2.png": {
+    "url": "https://www.notion.com/front-static/pages/calendar/notion-calendar-desktop-v2.png",
+    "sha256": "f6ea99f031eb23161bbf0953c30d9880f1b04d5d3cd02cb34080a07239c235c8"
+  },
+  "source/notion-calendar-mobile-v3.png": {
+    "url": "https://www.notion.com/front-static/pages/calendar/notion-calendar-mobile-v3.png",
+    "sha256": "23fed62ae99919d02900164fb29e0e0feb4454258d2dd03742132296f9402983"
+  },
+  "audio/fx-1530.wav": {
+    "sha256": "2e945267f56208884153867d062838888e6bddc92b512e130aa9566255ad36bb",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 1530
+  },
+  "audio/fx-1104.wav": {
+    "sha256": "d1ccce088b96216c6ed725c1b56333722ba77c658d2327fc7aef3e7f3b98640f",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 1104
+  },
+  "audio/fx-2380.wav": {
+    "sha256": "a6cf4c34aaeb090641b3464b9a76af2f1b7d0140a306797d46ccd9daf6cdb74d",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 2380
+  },
+  "audio/fx-1101.wav": {
+    "sha256": "aee109c3ba12c3c62cefd93de0b24b9e507f309a4be6320d927fd39d8b147573",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 1101
+  },
+  "audio/fx-3194.wav": {
+    "sha256": "3698a52a1c74fb10c1a46bc01b407632ab65b0bced8bb8ba7f8bf5af3b2291a4",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 3194
+  },
+  "audio/fx-2369.wav": {
+    "sha256": "a90c05f557ef3334c4666b70de5e66cc5112bafcad8164573b932aa7380b31f5",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 2369
+  },
+  "audio/fx-1105.wav": {
+    "sha256": "5d72362b8084f98936f68d06c1b09b3f34718baededee190a6dc109a29188d79",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 1105
+  },
+  "audio/fx-2384.wav": {
+    "sha256": "12cbaf57684bd8657b66a6174d642af4eb19d410e022ac1fb51604faeee491ed",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 2384
+  },
+  "audio/fx-2368.wav": {
+    "sha256": "74b3a69c93dbb0b9e97b5f1cd193c1812f47eb0f31c2df5828cd1e3678fa2b1b",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 2368
+  },
+  "audio/fx-2378.wav": {
+    "sha256": "96965b2553e0d18d7bc9a43da7e7bd1489b0e6d067ca3b503845e4ca90e5709c",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 2378
+  },
+  "audio/fx-1102.wav": {
+    "sha256": "e925688d8d1fef4bd01781c1351a8ecb48dc9655eb72e3748389ce1eba7c3a37",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 1102
+  },
+  "audio/fx-741.wav": {
+    "sha256": "25ae028b9e27d2e958d191c1daf34277a45270676cd2fed5bc8211374cb7d299",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 741
+  },
+  "audio/fx-55.wav": {
+    "sha256": "8bd60072cc2ccd7e1ab7b9a2a2a349071904c375c385087905c7a85b619b09be",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 55
+  },
+  "audio/fx-2427.wav": {
+    "sha256": "6c296823df198334cb2e96cecefa7c2492590cbbbbc2baf69e4f22bcb183373f",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 2427
+  },
+  "audio/fx-17.wav": {
+    "sha256": "46d5fbe7a713077c813816f2e5637c51d062f185da2a45904c0784d39404d624",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 17
+  },
+  "audio/fx-67.wav": {
+    "sha256": "a124fdf14ee4cf326b3e8284ff8ed7db7389cb6aa9d9cfc22fc80dfe316443b6",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 67
+  },
+  "audio/fx-1920.wav": {
+    "sha256": "b12a352009d7ad6510cfaad273c4a25f9cd74b2035694c91241366b3775748d0",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 1920
+  },
+  "audio/fx-532.wav": {
+    "sha256": "ee8664b534dea3178de2b1ad6370af73d4f1a3c1f713116f20f6758277dcd697",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 532
+  },
+  "audio/fx-1461.wav": {
+    "sha256": "f73778bcf9804e48772ef4d4a026433ebac414b4746cd2b84f99f8c813e44ba3",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 1461
+  },
+  "audio/fx-2607.wav": {
+    "sha256": "6a99dc51cadd967bd542f47a04ea9589665dffd06cb22e7b477940a21b2ed716",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 2607
+  },
+  "audio/fx-2605.wav": {
+    "sha256": "b8726a1f1026101b2b3982e067074c1d8dee9bd3516ff0e0ef5e674dc100ace5",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 2605
+  },
+  "audio/fx-1117.wav": {
+    "sha256": "2209c1f25aacf19083cde9c0d4448a84da2e5c5b8e44071690a7837bff37fdb9",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 1117
+  },
+  "type/Fraunces-VF.ttf": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/Fraunces%5BSOFT,WONK,opsz,wght%5D.ttf",
+    "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb"
+  },
+  "type/OFL.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/fraunces/OFL.txt",
+    "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b"
+  },
+  "source/icon-raw.svg": {
+    "url": "https://raw.githubusercontent.com/gilbarbara/logos/main/logos/notion-icon.svg",
+    "sha256": "cc6ff11b366b2b24e29d2eb5cdfd2d916fb3c034da6f3626614a893f234338fb"
+  },
+  "audio/fx-2385.wav": {
+    "sha256": "b794dee512711e6a7cbb12159ca193abc41ebefcd3c0d9170742f1f88b7f27b4",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 2385
+  },
+  "audio/fx-2996.wav": {
+    "sha256": "c8fb179dd5ac79ade827f93ce123e4aa247e8f434c572c1fe1bceffe5a960a7a",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 2996
+  },
+  "audio/fx-3102.wav": {
+    "sha256": "0f2ca8743b8e6dfbe7feb9de9008661f7f7a650635ebe93baaf1ddcaf20c0358",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 3102
+  },
+  "audio/fx-1103.wav": {
+    "sha256": "c8ae3898502ec9bc54807adf7d0aa4551dfe92c4e67eed4c6712708b0e161293",
+    "library": "Mixkit",
+    "license": "Sound Effects Free License",
+    "item": 1103
+  },
+  "source/list-panel.png": {
+    "url": "https://images.ctfassets.net/spoqsaf9291f/3YlG8rC5bev3bSWBH84iX/8e0c1ea633425569c627136d8fefd160/Reference_Visuals_Group_162.png",
+    "sha256": "f0951b18e707f0375638166765f82853725c22d8523edb84495eb17b759ea295"
+  }
+}

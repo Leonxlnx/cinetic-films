@@ -1,0 +1,92 @@
+uniform sampler2D spacingMap;
+uniform sampler2D message;
+uniform sampler2D palette;
+uniform sampler2D paths;
+out vec2 st;
+flat out vec4 paintCell;
+flat out vec4 detail;
+flat out vec4 optics;
+vec3 cameraAt(vec3 q,float roll,float pitch,float yaw){
+    q.xy=rot(roll)*q.xy;
+    q.xz=rot(-yaw)*q.xz;
+    q.yz=rot(pitch)*q.yz;
+    return q;
+}
+vec4 readPos(float t,int id){
+    float s=clamp((t-408.)*4.,.0,1375.);
+    return mix(texelFetch(paths,ivec2(id,int(s)),0),texelFetch(paths,ivec2(id,int(s)+1),0),fract(s));
+}
+void main(){
+    int n=textureSize(spacingMap,0).x;
+    int i=gl_InstanceID%n;
+    int id=gl_InstanceID/n;
+    vec4 route=texelFetch(spacingMap,ivec2(i,id),0);
+    float side=float(id*2-1);
+    vec2 from=route.xy;
+    vec2 to=route.zw;
+    vec2 tc=from/vec2(1920.,1080.)+.5;
+    float f=frame;
+    float seed=hash21(route.zw*57.);
+    // First a colour plate under the unchanged letterforms, then a firm break
+    // along the pixel seam. Keep the two columns at the origin until the fold.
+    float row=from.y/94.4;
+    float col=abs(from.x)/470.;
+    float offsetId=float(id);
+    float drift=8.15*(1.-col)+.53*row+1.4*offsetId;
+    float local=f-drift;
+    float alight=curve(451.,459.5,local,1.63);
+    float slide=curve(455.,474.,f-.38*drift,1.82);
+    float up=curve(463.,474.,f-2.52*offsetId+.76*row,2.48);
+    float ring=win(457.,468.,475.,495.,f);
+    float land0=ss(478.,496.,f-2.9*offsetId);
+    float peak=bell(f-465.,5.14)*ss(473.,470.,f);
+    float m=curve(475.,503.,f-offsetId*.89,1.42);
+    vec4 path=readPos(f,id);
+    vec2 base=path.xy*(1536./(1536.-path.z));
+    vec2 gridPos=mix(vec2(side*414.,-16.-side*73.),vec2(side*345.,-22.),curve(480.,503.,f,1.37));
+    vec2 endPos=mix(gridPos,base,sm(481.,496.,f));
+    float wd=(116.+105.*ss(483.,505.,f))*(1.+.62*path.z/1500.);
+    float shift=ss(496.,521.,f)*13.;
+    float cell=9.79;
+    float scale=mix(627.,wd,m)*(1.-.086*bell(f-493.-2.4*offsetId,2.38));
+    vec2 dest=endPos-vec2(.0,shift)+to*scale;
+    float pitch=ring*.578;
+    float yaw=ring*.213;
+    float roll=-.116*ring;
+    float progress=sin(alight*PI);
+    float span=sin(up*PI);
+    vec3 loc=vec3(mix(from,dest,up),0.);
+    loc.xy+=vec2(side*(101.+90.*col),row*151.)*sin(PI*slide)*(1.-up);
+    loc.z+=41.*progress+89.*span*(1.-2.*col)+26.*side*ring;
+    loc.y+=26.*ring;
+    loc=cameraAt(loc,roll,pitch,yaw);
+    float lens=1774.;
+    float depth=1.-loc.z/lens;
+    float focus=39.*ring;
+    float defocus=clamp(abs(loc.z-focus)*.0063,.0,18.)*ring;
+    float halfsize=mix(cell,cell*.793,alight)+3.6*peak;
+    halfsize=mix(halfsize,scale*mix(.02295,.02048,offsetId),up);
+    halfsize*=1.+.08*land0;
+    float spike=bell(alight-.412,.154);
+    float light=ss(450.,457.,local);
+    vec3 target=texelFetch(palette,ivec2(id==0?4:13,0),0).rgb;
+    vec3 orig=min(textureLod(message,tc,0.).rgb,vec3(.62));
+    vec3 dyed=mix(orig,target,light*(.92+.08*up));
+    dyed+=.336*spike*vec3(.67,.75,.91)+span*target*(seed-.4)*.102;
+    float nearEdge=bell(f-481.-to.y*13.+to.x*9.-offsetId*2.7,1.17);
+    dyed=mix(dyed,vec3(.992,.967,1.),nearEdge*(.336+seed*.216));
+    float accent=ring*ss(462.,475.,f)*(1.-land0);
+    dyed=dyed*(1.+(-.238*to.y+.069*to.x)*accent)+accent*(.073*bell(to.y+.26,.12)+.047*(seed-.56));;
+    float edge=.058+.108*up;
+    float wgt=ss(450.,453.,local)*(1.-ss(497.,505.6,f-1.6*offsetId));
+    vec2 corner=vec2(gl_VertexID%2,gl_VertexID/2)*2.-1.;
+    float radius=halfsize*1.6+defocus*2.+3.;
+    st=corner*radius;
+    float tilt=ring*(.61+.126*side);
+    vec3 e=cameraAt(vec3(st,.0),roll,tilt,.25*ring);
+    vec3 real=loc+e;
+    paintCell=vec4(dyed,wgt);
+    detail=vec4(halfsize,defocus,edge,depth);
+    optics=vec4(spike,nearEdge,ring,seed);
+    gl_Position=vec4(real.xy/vec2(960.,540.),.0,1.-real.z/lens);
+}

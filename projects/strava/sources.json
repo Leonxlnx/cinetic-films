@@ -1,0 +1,556 @@
+{
+  "picture_inputs": {
+    "cache/strava.html": {
+      "url": "https://www.strava.com/",
+      "sha256": "a26d3ad623904653f075d129a053664b7de24a1d64837bcb40f16b9acb8b3b9b"
+    },
+    "cache/routesample.json": {
+      "url": "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=p_bz-TransportNetwork:LinksSequences-Queryable&bbox=611500,5153700,612100,5154100&outputFormat=application%2Fjson",
+      "sha256": "181cfbb1eca1d23443452094c07a268041c1df69dd45089ce2d476941d5feedd"
+    },
+    "assets/terrain.tif": {
+      "url": "https://geoservices9.civis.bz.it/geoserver/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=p_bz-Elevation__DigitalTerrainModel-2.5m&format=image/tiff&subset=E(608000,618240)&subset=N(5148800,5159040)",
+      "sha256": "3db22d487e4f617b0258ed0ceca4adaa1a6c94c400c5c81c8c655db67f5e4ca0"
+    },
+    "assets/outer-0-0.jpg": {
+      "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=609280,5155200,613120,5159040&format=image/jpeg&width=1920&height=1920",
+      "sha256": "a4e9d6873dd1d674d0f69ab248da514f2cefe757fc371ece0d9aa59439e06f02"
+    },
+    "assets/outer-0-1.jpg": {
+      "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=613120,5155200,616960,5159040&format=image/jpeg&width=1920&height=1920",
+      "sha256": "d90a7146d09dc04a4f27c88bfac934549a40dba1786700551415ffae0d7ba6a5"
+    },
+    "assets/outer-1-0.jpg": {
+      "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=609280,5151360,613120,5155200&format=image/jpeg&width=1920&height=1920",
+      "sha256": "c61e65be52a2b9baefddd0d0c2d8094c1d6f77b02630ae0cb704e70fc02f3131"
+    },
+    "assets/outer-1-1.jpg": {
+      "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=613120,5151360,616960,5155200&format=image/jpeg&width=1920&height=1920",
+      "sha256": "8ed4de88ecf5b196a8a0eea46f23f9cba33094c770e4bc8e49379e2cfba3a6c4"
+    },
+    "assets/pass-0-0.jpg": {
+      "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=610800,5154848,611824,5155872&format=image/jpeg&width=1920&height=1920",
+      "sha256": "b75e77c028dcebf8f6f157ef2d3e3fae1d61368bae5b07367dfa19585fe8b5fe"
+    },
+    "assets/pass-0-1.jpg": {
+      "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=611824,5154848,612848,5155872&format=image/jpeg&width=1920&height=1920",
+      "sha256": "9c74d832570647f40588fc74b10cb84950c72b2afdabf5f1c86711a2d4e54ddd"
+    },
+    "assets/pass-0-2.jpg": {
+      "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=612848,5154848,613872,5155872&format=image/jpeg&width=1920&height=1920",
+      "sha256": "a064f24a2bfa44d663f4d6e6d8642571019bb701f0966629d989aeb8fde64a4e"
+    },
+    "assets/pass-1-0.jpg": {
+      "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=610800,5153824,611824,5154848&format=image/jpeg&width=1920&height=1920",
+      "sha256": "63ea9782af317d46a702a24a97059996884463432091db7b0832395616d96ebc"
+    },
+    "assets/pass-1-1.jpg": {
+      "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=611824,5153824,612848,5154848&format=image/jpeg&width=1920&height=1920",
+      "sha256": "1c58ef30810d1ae2af16058555722e7985b0ae1cdf89aba41621d6c3d9516438"
+    },
+    "assets/pass-1-2.jpg": {
+      "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=612848,5153824,613872,5154848&format=image/jpeg&width=1920&height=1920",
+      "sha256": "f1e3178e9e96b6440efad9b163830106c222ab8184f9158925a2f4349a138e5a"
+    },
+    "assets/pass-2-0.jpg": {
+      "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=610800,5152800,611824,5153824&format=image/jpeg&width=1920&height=1920",
+      "sha256": "70096471f0450f59b8b161350013f16e56e404283a423a559d7fc8eb13d8128c"
+    },
+    "assets/pass-2-1.jpg": {
+      "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=611824,5152800,612848,5153824&format=image/jpeg&width=1920&height=1920",
+      "sha256": "437ae89db0774f71b9c5b9c134e64d31d85ab37291106619aa8b73f89ec093bb"
+    },
+    "assets/pass-2-2.jpg": {
+      "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=612848,5152800,613872,5153824&format=image/jpeg&width=1920&height=1920",
+      "sha256": "cbf00daf237c9f481a4011447d5a61265c55184a8f5b5c918d8b20f76f18f9d1"
+    },
+    "cache/bg-1081-721.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1081/721.png",
+      "sha256": "2ceb024f8b6b5e39c74a6bc6325b73111bc52e916ca73b7ea78687926d3e7738"
+    },
+    "cache/bg-1082-721.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1082/721.png",
+      "sha256": "97092e9207ac83320d2a6a764c2e08269c2c03e48397d88db2a67ab887e25efa"
+    },
+    "cache/bg-1083-721.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1083/721.png",
+      "sha256": "bef6797c8ffab9303d399150ba80c43b1cce213ba75e437397df504417749a69"
+    },
+    "cache/bg-1084-721.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1084/721.png",
+      "sha256": "1b259236d3a8d9565cef9aea75e38294da8054cced9750f10b8c80fc1b8c3963"
+    },
+    "cache/bg-1085-721.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1085/721.png",
+      "sha256": "a4d0cc46121915d1dacf9ae271cde86a3db742b4048d02f7e2e29eee1719ff3e"
+    },
+    "cache/bg-1081-722.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1081/722.png",
+      "sha256": "e52dc268775ccc0fac3df3d5077658c3fd183b5e37e519abcc3fe30fa1f5fb45"
+    },
+    "cache/bg-1082-722.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1082/722.png",
+      "sha256": "a5e514ddb8f1138650539c735da4441aa1e59082ab363d66005dd9e752dfa120"
+    },
+    "cache/bg-1083-722.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1083/722.png",
+      "sha256": "2f91dfaa9f5cebd29cad0f0594f633a882fb8bb5dcb16c12cbc2fe8f16d1606d"
+    },
+    "cache/bg-1084-722.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1084/722.png",
+      "sha256": "b9bd7328b245e3e35a25a877ae23430946a963afc1b03a879b39224a1d4bad5a"
+    },
+    "cache/bg-1085-722.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1085/722.png",
+      "sha256": "d09a3fdf6a9b2f7f16b1ad9d6c3996a9f4e1ab9c6402c3a0b1234e06be3c9c3f"
+    },
+    "cache/bg-1081-723.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1081/723.png",
+      "sha256": "250bf53e4477246dcd0fac6d00710c991e1d9bb32011075a1dc320b8361772d8"
+    },
+    "cache/bg-1082-723.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1082/723.png",
+      "sha256": "1c68c108b843f91827d412551ea7b764d053d86a3e8bae2c0494ee84af9a3e53"
+    },
+    "cache/bg-1083-723.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1083/723.png",
+      "sha256": "5e5b5269302cda7a9fe96cd136898217f6874f840b275ce69ee83f20a0cda396"
+    },
+    "cache/bg-1084-723.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1084/723.png",
+      "sha256": "123752227bdc85017d79898e9d4f56440b2d8558b69c7422810492586f871488"
+    },
+    "cache/bg-1085-723.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1085/723.png",
+      "sha256": "53777eb3dc2652b992852c5107cfaf2289ca402714afd16c3f73057503e94460"
+    },
+    "cache/bg-1081-724.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1081/724.png",
+      "sha256": "395e4f1d28d4b86320d6d435e0433eceaa31f53c0c80a6d079c6b9f93eaf82d8"
+    },
+    "cache/bg-1082-724.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1082/724.png",
+      "sha256": "64cd0fa2fd48b033c0fb3e9ff279907d5d77f4646895f5d005cb1e3585f55dbe"
+    },
+    "cache/bg-1083-724.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1083/724.png",
+      "sha256": "1c63d2108bb7bf20ec4c5940bfbf4b39462b10671a7677e95ce5f6f8e0b621ce"
+    },
+    "cache/bg-1084-724.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1084/724.png",
+      "sha256": "506fc6f2a2d1c3f4692fdca96d40d11e4309d6fb3744cb7ab62357ad6671337d"
+    },
+    "cache/bg-1085-724.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1085/724.png",
+      "sha256": "60e0b446379e28c232d97e1384b38b37f56f5412f2810873d6a03c52d18b407a"
+    },
+    "cache/bg-1081-725.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1081/725.png",
+      "sha256": "07a56bc9993e6aaa23d72e705f840c861bf294c06dcf54ac147bc7954b9bf834"
+    },
+    "cache/bg-1082-725.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1082/725.png",
+      "sha256": "b85ceaddb2e1ff307d991d6f947448d2588d95760a800f41c661a3c555ac4296"
+    },
+    "cache/bg-1083-725.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1083/725.png",
+      "sha256": "67beb274ee5e7b5c8c58b56dbe2551ba1f4c5ac812df65b3e6b5bee28e7ec21d"
+    },
+    "cache/bg-1084-725.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1084/725.png",
+      "sha256": "bb19b810c9fde042d9564948b61b8ed7f4aaf796e6f5f8613c36afb41f34ea71"
+    },
+    "cache/bg-1085-725.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1085/725.png",
+      "sha256": "84acfb995028063b603f5aa521b440071746dd9c9debddf29264a44eb44895ad"
+    },
+    "cache/bg-1081-726.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1081/726.png",
+      "sha256": "c2dcaab962df13122530ab7258eadafd1ee147dc47b0d3273769a8462db8f1a3"
+    },
+    "cache/bg-1082-726.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1082/726.png",
+      "sha256": "5816d9d0095b31707df6ea9d376c8e986a471cca078e1896dd2f2b9710a821c3"
+    },
+    "cache/bg-1083-726.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1083/726.png",
+      "sha256": "09d14bdecdd46d090538f7f371790e6959d6f7ba9584d8e3b3c829af7007df2b"
+    },
+    "cache/bg-1084-726.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1084/726.png",
+      "sha256": "44dd95eec392020583f5b69f3ab70aa3f615e12afecf073e63d9ef8ae099560d"
+    },
+    "cache/bg-1085-726.png": {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1085/726.png",
+      "sha256": "1a22770edb18171af5dd84a564bc5f514c498318edd809c22be820ed52b63fa4"
+    },
+    "cache/roads.json": {
+      "url": "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=p_bz-TransportNetwork:LinksSequences-Queryable&bbox=610500,5153000,622100,5164100&outputFormat=application%2Fjson",
+      "sha256": "bb81f42327b883e8b52bfa036d18775bbe8aed5a1f0bb626e74b8c05a052e681"
+    },
+    "cache/water.json": {
+      "url": "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=p_bz-Hydrology:Watercourses&bbox=610500,5153000,622100,5164100&outputFormat=application%2Fjson",
+      "sha256": "31c7142586b3184abcf8943f2f08902afd17da59c6afab485aaf80ac1de10b44"
+    },
+    "assets/Race.ttf": {
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-BlackItalic.ttf",
+      "sha256": "e1ed5d7e50c6a4498454d40509ce2362384a2c7870df3418fdbd010f81dffad3"
+    },
+    "assets/Drive.ttf": {
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-ExtraBoldItalic.ttf",
+      "sha256": "331783dae9ec0c398f4d32c9fd5a56d4c602caa0c1628c2b9cbfe93f48eb68c9"
+    },
+    "assets/Barlow-OFL.txt": {
+      "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/OFL.txt",
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+    }
+  },
+  "app_reference_only": {
+    "stats1.jpg": {
+      "url": "https://stories.strava.com/articles/new-add-stats-to-your-flyovers",
+      "sha256": "b0b1926f1d49316b98d6a5005c6800b68389c70a11c247f338870caeaab2999b"
+    },
+    "stats3.jpg": {
+      "url": "https://stories.strava.com/articles/new-add-stats-to-your-flyovers",
+      "sha256": "e1e9bbdc32a755027634724b67327f4fa9b7743fc57fd8da44d306974a4720eb"
+    },
+    "release1.jpg": {
+      "url": "https://press.strava.com/en-gb/articles/strava-releases-flyover-transforming-how-athletes-look-back-at-adventures",
+      "sha256": "19deb485a28de75ac656a31372fbb9ba1c4e8eecf1b1648ae35a1ff2b0a91ca5"
+    },
+    "ride-reference1.jpg": {
+      "url": "https://support.strava.com/en-us/articles/15401797-how-do-i-invite-a-friend-to-my-activity",
+      "sha256": "44cc60816da3e1d4916ed0a41e942aea51731c2815298c2bc276830c6b8327ef"
+    },
+    "fly1.jpg": {
+      "url": "https://support.strava.com/en-us/articles/15401641-flyover",
+      "sha256": "7c7ab19c96908e588141c50c70c14795e2381962c7a21a2c26111ebac1b9e8d0"
+    }
+  },
+  "recordings": {
+    "breath.mp3": {
+      "title": "Freesound - Female Breathing heavily by OwlStorm",
+      "artist": "OwlStorm",
+      "page": "https://freesound.org/people/OwlStorm/sounds/151206/",
+      "url": "https://cdn.freesound.org/previews/151/151206_140737-hq.mp3",
+      "license": "CC0",
+      "sha256": "e509b1ff3165b79de03a71940e390f8c51c30dcd604641c3b841d62d6605da55",
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "44100",
+            "channels": 2,
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "duration": "16.117347"
+        }
+      }
+    },
+    "freewheel.mp3": {
+      "title": "Freesound - freewheel.wav by stib",
+      "artist": "stib",
+      "page": "https://freesound.org/people/stib/sounds/494328/",
+      "url": "https://cdn.freesound.org/previews/494/494328_470543-hq.mp3",
+      "license": "CC0",
+      "sha256": "a61a7a02bf37490cc0977552877d5fb4bcfc5255027ef46e4ff93dbe8a76cbbe",
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "48000",
+            "channels": 1,
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "duration": "16.136958"
+        }
+      }
+    },
+    "fx-1471.wav": {
+      "title": "Cinematic wind swoosh",
+      "role": "air",
+      "align_ms": 430,
+      "audio": {
+        "codec_name": "pcm_s24le",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 1.451995,
+      "sha256": "4b1372bb5caf024d854a657a23d6c55a0bf18b408785190acd937858cc3bd5bf",
+      "provider": "Mixkit",
+      "identifier": 1471,
+      "license": "Sound Effects Free License. Use as an integrated part of the finished film. No standalone redistribution or inclusion of the recording in shared source packages."
+    },
+    "fx-1482.wav": {
+      "title": "Ending wind swoosh",
+      "role": "air",
+      "align_ms": 960,
+      "audio": {
+        "codec_name": "pcm_s24le",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 2.386463,
+      "sha256": "eeee9e9a55d230ed1802d49f3d702e503016d9a47a25b273c87077926e4ee79a",
+      "provider": "Mixkit",
+      "identifier": 1482,
+      "license": "Sound Effects Free License. Use as an integrated part of the finished film. No standalone redistribution or inclusion of the recording in shared source packages."
+    },
+    "fx-1486.wav": {
+      "title": "Cinematic tunnel reverb woosh",
+      "role": "air",
+      "align_ms": 1040,
+      "audio": {
+        "codec_name": "pcm_s24le",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 6.746984,
+      "sha256": "0c5943e1f934e51d6d40f62ce6448f38be1cbaada103fe6e4ce95c82b660733b",
+      "provider": "Mixkit",
+      "identifier": 1486,
+      "license": "Sound Effects Free License. Use as an integrated part of the finished film. No standalone redistribution or inclusion of the recording in shared source packages."
+    },
+    "fx-166.wav": {
+      "title": "Fast small sweep transition",
+      "role": "air",
+      "align_ms": 330,
+      "audio": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 0.781383,
+      "sha256": "ca5a0206a7e6b12893a5727cb98a9d43ab02893153465eb21d43fb7b9e6616c3",
+      "provider": "Mixkit",
+      "identifier": 166,
+      "license": "Sound Effects Free License. Use as an integrated part of the finished film. No standalone redistribution or inclusion of the recording in shared source packages."
+    },
+    "fx-1830.wav": {
+      "title": "Metal button push",
+      "role": "click.hard",
+      "align_ms": 108.6,
+      "audio": {
+        "codec_name": "pcm_s24le",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 0.60898,
+      "sha256": "aa0835fa6c332f3c0c877d5e1274662d4658c75c011ed0adf3833f8571224819",
+      "provider": "Mixkit",
+      "identifier": 1830,
+      "license": "Sound Effects Free License. Use as an integrated part of the finished film. No standalone redistribution or inclusion of the recording in shared source packages."
+    },
+    "fx-2857.wav": {
+      "title": "Gear fast lock tap",
+      "role": "click.hard",
+      "align_ms": 14.3,
+      "audio": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 1.137778,
+      "sha256": "c05e7e46c1d5b9d18e9fe64161d1cc567ebfcfc2674959b6e3dd4947904cc2af",
+      "provider": "Mixkit",
+      "identifier": 2857,
+      "license": "Sound Effects Free License. Use as an integrated part of the finished film. No standalone redistribution or inclusion of the recording in shared source packages."
+    },
+    "fx-563.wav": {
+      "title": "Drum deep impact",
+      "role": "impact",
+      "align_ms": 160,
+      "audio": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 5.5,
+      "sha256": "a1e85c7ebe28188a4f1d4f909b9fd7aa09cb3a5a1563e39f072eff41c1550676",
+      "provider": "Mixkit",
+      "identifier": 563,
+      "license": "Sound Effects Free License. Use as an integrated part of the finished film. No standalone redistribution or inclusion of the recording in shared source packages."
+    },
+    "music-620.mp3": {
+      "title": "B.O.R.N",
+      "artist": "Eugenio Mininni",
+      "bpm": 132.0,
+      "grid_start_s": 0.23,
+      "tags": "trance, propulsive, building, restless",
+      "audio": {
+        "codec_name": "mp3",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "seconds": 217.615374,
+      "sha256": "ddce9b9a71ebe1f0383821cb8c62b49fa1f2d449d4d9cdfa48f7bfe143fae373",
+      "measured_source_start_s": 0.002663,
+      "provider": "Mixkit",
+      "identifier": 620,
+      "license": "Stock Music Free License. Incorporated online advertising and social video permitted. Broadcast, CD, DVD, music-only, remix and video game uses excluded."
+    },
+    "pedal.mp3": {
+      "title": "Freesound - Bicycle Pedalling Rolling Braking_01 by Rudmer_Rotteveel",
+      "artist": "Rudmer_Rotteveel",
+      "page": "https://freesound.org/people/Rudmer_Rotteveel/sounds/719482/",
+      "url": "https://cdn.freesound.org/previews/719/719482_4921277-hq.mp3",
+      "license": "CC0",
+      "sha256": "2e250bf84570b779e2d492f99364ebdc4d4051ecf6c511a11a958d564a79cc6f",
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "44100",
+            "channels": 2,
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "duration": "27.737574"
+        }
+      }
+    },
+    "road.wav": {
+      "title": "Bike on a road (MTB) — Free Sound Effect Download | BigSoundBank",
+      "artist": "Joseph Sardin",
+      "page": "https://bigsoundbank.com/bike-on-a-road-mtb-s1282.html",
+      "url": "https://bigsoundbank.com/UPLOAD/bwf-en/1282.wav",
+      "license": "CC0",
+      "sha256": "486b7ab569072d9a076e1965c1bbbe976a91b172ca23f02bcea6679d274bb994",
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s24le",
+            "sample_rate": "48000",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "53.667938"
+        }
+      }
+    },
+    "wheel.wav": {
+      "title": "Bicycle Rear Wheel — Free Download WAV & MP3 | BigSoundBank",
+      "artist": "Joseph Sardin",
+      "page": "https://bigsoundbank.com/bicycle-rear-wheel-s0140.html",
+      "url": "https://bigsoundbank.com/UPLOAD/bwf-en/0140.wav",
+      "license": "CC0",
+      "sha256": "8176acf0c3e850a5ad21289ec092fa41acf638de52b84217487121c9d53499f8",
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "sample_rate": "44100",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "duration": "59.058027"
+        }
+      }
+    },
+    "wind.wav": {
+      "title": "Mountain, evening #2 — Free Sound Effect Download | BigSoundBank",
+      "artist": "Joseph Sardin",
+      "page": "https://bigsoundbank.com/mountain-evening-2-s3204.html",
+      "url": "https://bigsoundbank.com/UPLOAD/bwf-en/3204.wav",
+      "license": "CC0",
+      "sha256": "22c26662b7f366674f315518d175260f5d1f8821bba3fd96f1ad13e7cd0a46cb",
+      "metadata": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s24le",
+            "sample_rate": "48000",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "duration": "102.458854"
+        }
+      }
+    }
+  },
+  "derived_assets": {
+    "assets/logo.svg": {
+      "sha256": "ed12727d6f00acd92276beee2ed767780ff9a462fa514a636c3cd0b18cf9865a",
+      "bytes": 1724
+    },
+    "assets/echelon.svg": {
+      "sha256": "931c5ba0d24e0b63cf148f3ac0507bdac6036214c1671b572aac25f3e6c84b3b",
+      "bytes": 473
+    },
+    "assets/ss38.npy": {
+      "sha256": "21c58e8fd470e1c43a09a0009e79200d942a2207cf5b73b730684e8411265bfc",
+      "bytes": 400128
+    },
+    "assets/horizon.npy": {
+      "sha256": "87f254d48b8d36e31053565fc1fe713b0b21f4b0bd2a73ec8ddd8ff35f394efb",
+      "bytes": 16777344
+    },
+    "cache/route.npy": {
+      "sha256": "3c897a1ba4fb692f57d275b61fa5fe8071b8893259670540722dff6d49e5dc3c",
+      "bytes": 295940
+    },
+    "cache/registration.npy": {
+      "sha256": "6afe232120ca4633411c1b27fb138f3e1ae4e79fc5bcede3e0ccfbfd169a6fd1",
+      "bytes": 295940
+    },
+    "cache/height.npy": {
+      "sha256": "25905906cf93f5368efe5278286ca262a4c3341464613269601682122c8218e2",
+      "bytes": 33554560
+    },
+    "cache/ao.npy": {
+      "sha256": "d976ab9bc43e94dcff5b875c6aa7c5c3345384c0fbae99ea4f62f8b28f158a80",
+      "bytes": 16777344
+    },
+    "cache/roofs.npy": {
+      "sha256": "d4716b7f17351f38c70cb6f926afef5f88a28c9ba7b860814507d0d22f76afe2",
+      "bytes": 3211392
+    }
+  },
+  "shared_typefaces": {
+    "Text.ttf": "21989814093edd2bdc788644c4c157a276a534d650a7eca9a93ac5771cdc843a",
+    "Semibold.ttf": "ade2bb74b1ccc6cabcb542879052b39e6ee5a8f22121f0bc6ed1b51a39514e17",
+    "Strong.ttf": "977e9b40552892d9c8ea34dd00b25df6edf80d74cc4a265c5b65f5557b5cf31d"
+  },
+  "libraries": {
+    "moderngl": "5.13.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "opencv-python-headless": "5.1.0.95",
+    "skia-python": "144.1",
+    "Pillow": "13.0.0",
+    "uharfbuzz": "0.57.0",
+    "soundfile": "0.14.0",
+    "beautifulsoup4": "4.15.0",
+    "requests": "2.34.2",
+    "psutil": "7.2.2",
+    "shapely": "2.2.0",
+    "pyproj": "3.8.0"
+  },
+  "cues_count": 56,
+  "unique_recordings_used": 14
+}

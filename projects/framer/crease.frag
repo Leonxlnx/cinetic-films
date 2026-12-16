@@ -1,0 +1,43 @@
+#version 430
+uniform sampler2D editor,pulp;
+uniform float clock,dim;
+uniform vec4 ridge;
+uniform vec2 fold;
+in vec2 uv;
+in vec2 panel;
+in vec3 local,point;
+out vec4 color;
+void main(){
+    float a=local.x,w=local.y,z=local.z;
+    float h=ridge.w;
+    float wave=a/fold.y;
+    float base=1.-smoothstep(.72,1.29,abs(wave));
+    float amplitude=w*min(1.,h*.39);
+    vec3 paper=texture(editor,uv).rgb;
+    vec3 prior=paper;
+    vec3 normal=normalize(cross(dFdy(point),dFdx(point)));
+    float light=dot(normal,normalize(vec3(-.2,-.81,.61)));
+    float up=smoothstep(-.086,.034,wave);
+    float horizontal=smoothstep(14.53,14.92,clock);
+    float kink=exp(-abs(a)*2.91);
+    float edge=exp(-abs(a-.112)*2.3);
+    float rim=exp(-abs(a+.617)*2.15);
+    float deep=(1.-smoothstep(.18,1.99,wave))*up;
+    float shadow=exp(-pow(abs(wave-1.144)*1.48,2.));
+    float fibre=texture(pulp,panel*.092).r-.5;
+    vec3 stock=vec3(.444,.718,1.);
+    vec3 tip=mix(vec3(.69,.89,1.),vec3(1.,.823,.577),horizontal);
+    vec3 reflected=mix(stock,vec3(1.,.237,.039),smoothstep(14.712,15.17,clock));
+    float ink=smoothstep(.04,.39,dot(paper,vec3(.25,.55,.2)));
+    vec3 lit=paper*mix(1.,.61+.56*light,base);
+    lit+=base*(.058+fibre*.052)*(1.-up);
+    lit+=tip*rim*.31;
+    lit+=reflected*pow(base,2.)*(.018+.182*(1.-up));
+    lit*=1.-.487*shadow-.18*deep;
+    lit=mix(lit,tip,.702*max(kink,edge));
+    float transfer=smoothstep(15.,15.29,clock)*(1.-smoothstep(15.51,15.68,clock));
+    float line=w*exp(-abs(a)*2.61)*transfer;
+    vec3 result=mix(paper,lit,amplitude);
+    result=mix(result,mix(reflected,tip,.15),line*.67);
+    color=vec4(mix(result,result*vec3(.15,.16,.17),dim),1.);
+}

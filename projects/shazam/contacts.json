@@ -1,0 +1,236 @@
+[
+  {
+    "frame": 0,
+    "seconds": 0.0,
+    "beat": 0.0,
+    "action": "Six panes catch the light"
+  },
+  {
+    "frame": 57,
+    "seconds": 0.95,
+    "beat": 1.77333,
+    "action": "Catch the word in the next wave"
+  },
+  {
+    "frame": 129,
+    "seconds": 2.15,
+    "beat": 4.01333,
+    "action": "A song appears on the glass"
+  },
+  {
+    "frame": 221,
+    "seconds": 3.683333,
+    "beat": 6.87556,
+    "action": "The water runs backward"
+  },
+  {
+    "frame": 281,
+    "seconds": 4.683333,
+    "beat": 8.74222,
+    "action": "Slips"
+  },
+  {
+    "frame": 351,
+    "seconds": 5.85,
+    "beat": 10.92,
+    "action": "Away?"
+  },
+  {
+    "frame": 421,
+    "seconds": 7.016667,
+    "beat": 13.09778,
+    "action": "The dot leaves the question mark"
+  },
+  {
+    "frame": 452,
+    "seconds": 7.533333,
+    "beat": 14.06222,
+    "action": "Shazam"
+  },
+  {
+    "frame": 547,
+    "seconds": 9.116667,
+    "beat": 17.01778,
+    "action": "A drop taps the button"
+  },
+  {
+    "frame": 554,
+    "seconds": 9.233333,
+    "beat": 17.23556,
+    "action": "Listening"
+  },
+  {
+    "frame": 624,
+    "seconds": 10.4,
+    "beat": 19.41333,
+    "action": "The mark opens into two channels"
+  },
+  {
+    "frame": 716,
+    "seconds": 11.933333,
+    "beat": 22.27556,
+    "action": "Follow the tide around the bend"
+  },
+  {
+    "frame": 780,
+    "seconds": 13.0,
+    "beat": 24.26667,
+    "action": "Cold rises out of the blue water"
+  },
+  {
+    "frame": 932,
+    "seconds": 15.533333,
+    "beat": 28.99556,
+    "action": "The four letters strike together"
+  },
+  {
+    "frame": 977,
+    "seconds": 16.283333,
+    "beat": 30.39556,
+    "action": "Through the ice"
+  },
+  {
+    "frame": 1029,
+    "seconds": 17.15,
+    "beat": 32.01333,
+    "action": "The guitar answers in warmer light"
+  },
+  {
+    "frame": 1125,
+    "seconds": 18.75,
+    "beat": 35.0,
+    "action": "Funk lands on the backbeat"
+  },
+  {
+    "frame": 1254,
+    "seconds": 20.9,
+    "beat": 39.01333,
+    "action": "The cover crops the moving letters"
+  },
+  {
+    "frame": 1286,
+    "seconds": 21.433333,
+    "beat": 40.00889,
+    "action": "Shazam identifies Cold Funk"
+  },
+  {
+    "frame": 1330,
+    "seconds": 22.166667,
+    "beat": 41.37778,
+    "action": "Kevin MacLeod"
+  },
+  {
+    "frame": 1449,
+    "seconds": 24.15,
+    "beat": 45.08,
+    "action": "The artist name lifts off the display"
+  },
+  {
+    "frame": 1543,
+    "seconds": 25.716667,
+    "beat": 48.00444,
+    "action": "Cut the lacquer"
+  },
+  {
+    "frame": 1619,
+    "seconds": 26.983333,
+    "beat": 50.36889,
+    "action": "Follow the needle"
+  },
+  {
+    "frame": 1672,
+    "seconds": 27.866667,
+    "beat": 52.01778,
+    "action": "The jacket wraps around the record"
+  },
+  {
+    "frame": 1760,
+    "seconds": 29.333333,
+    "beat": 54.75556,
+    "action": "The sleeve closes"
+  },
+  {
+    "frame": 1806,
+    "seconds": 30.1,
+    "beat": 56.18667,
+    "action": "The song appears under Recently Found"
+  },
+  {
+    "frame": 1940,
+    "seconds": 32.333333,
+    "beat": 60.35556,
+    "action": "Open Library"
+  },
+  {
+    "frame": 1988,
+    "seconds": 33.133333,
+    "beat": 61.84889,
+    "action": "The song appears under Today"
+  },
+  {
+    "frame": 2082,
+    "seconds": 34.7,
+    "beat": 64.77333,
+    "action": "The Library rolls into a paper wave"
+  },
+  {
+    "frame": 2118,
+    "seconds": 35.3,
+    "beat": 65.89333,
+    "action": "Found"
+  },
+  {
+    "frame": 2208,
+    "seconds": 36.8,
+    "beat": 68.69333,
+    "action": "Inside the wave"
+  },
+  {
+    "frame": 2269,
+    "seconds": 37.816667,
+    "beat": 70.59111,
+    "action": "Open onto the sun"
+  },
+  {
+    "frame": 2297,
+    "seconds": 38.283333,
+    "beat": 71.46222,
+    "action": "Saved"
+  },
+  {
+    "frame": 2335,
+    "seconds": 38.916667,
+    "beat": 72.64444,
+    "action": "The final dot lands"
+  },
+  {
+    "frame": 2416,
+    "seconds": 40.266667,
+    "beat": 75.16444,
+    "action": "A bead of light lifts from the page"
+  },
+  {
+    "frame": 2450,
+    "seconds": 40.833333,
+    "beat": 76.22222,
+    "action": "The first hook forms"
+  },
+  {
+    "frame": 2460,
+    "seconds": 41.0,
+    "beat": 76.53333,
+    "action": "The second hook forms"
+  },
+  {
+    "frame": 2524,
+    "seconds": 42.066667,
+    "beat": 78.52444,
+    "action": "Shazam signs off"
+  },
+  {
+    "frame": 2699,
+    "seconds": 44.983333,
+    "beat": 83.96889,
+    "action": "Last frame"
+  }
+]

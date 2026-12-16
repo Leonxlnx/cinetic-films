@@ -1,0 +1,15 @@
+{
+  "name": "fabric-rustling",
+  "url": "https://opengameart.org/content/fabric-rustling",
+  "assets": [
+    "https://opengameart.org/sites/default/files/rustling.ogg"
+  ],
+  "description": "orites (Textures) ❤ Donate Search Fabric Rustling Author: Iochi Glaucus Tuesday, March 8, 2022 - 10:02 Support Iochi Glaucus on Patreon Art Type: Sound Effect Tags: rustle fabric License(s): CC0 Collections: Favorites: 1 Preview: I took a leg warmer I had laying around and rustled it around; it's compressed and has noise reduced but it's multiple clips worth and has gaps between rustles so you should probably edit it. I initially recorded this because there weren't any that fit my criteria (at least on cc0) and thought I might as well make it available to others :P so here you go! Feel free to use for whatever, I don't care if you credit (really, it took a few seconds to record and edit). Recorded with an AT2020 on Audacity. File(s): rustling.ogg 337.3 Kb [ 116 download(s)] Log in or register to post comments ",
+  "inventory": {
+    "fabric-rustling-0.ogg": {
+      "source": "https://opengameart.org/sites/default/files/rustling.ogg",
+      "sha256": "897c0937041afdf3581427b80a7546f99d219d0008e12ff5500c2afdfa4b7a1e",
+      "size": 337262
+    }
+  }
+}

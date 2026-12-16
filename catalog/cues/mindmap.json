@@ -1,0 +1,334 @@
+[
+  {
+    "frame": 2,
+    "action": "yellow unfurls"
+  },
+  {
+    "frame": 55,
+    "action": "red"
+  },
+  {
+    "frame": 77,
+    "action": "green"
+  },
+  {
+    "frame": 105,
+    "action": "aperture"
+  },
+  {
+    "frame": 171,
+    "action": "through"
+  },
+  {
+    "frame": 181,
+    "action": "stripes"
+  },
+  {
+    "frame": 235,
+    "action": "red cell"
+  },
+  {
+    "frame": 276,
+    "action": "turn"
+  },
+  {
+    "frame": 278,
+    "action": "green cell"
+  },
+  {
+    "frame": 320,
+    "action": "where"
+  },
+  {
+    "frame": 337,
+    "action": "yellow"
+  },
+  {
+    "frame": 414,
+    "action": "turn"
+  },
+  {
+    "frame": 422,
+    "action": "scan"
+  },
+  {
+    "frame": 427,
+    "action": "paper"
+  },
+  {
+    "frame": 470,
+    "action": "source 1"
+  },
+  {
+    "frame": 476,
+    "action": "source 2"
+  },
+  {
+    "frame": 481,
+    "action": "source 3"
+  },
+  {
+    "frame": 559,
+    "action": "board"
+  },
+  {
+    "frame": 619,
+    "action": "into chip"
+  },
+  {
+    "frame": 711,
+    "action": "generate Mind Map"
+  },
+  {
+    "frame": 711,
+    "action": "Pointer press · generate Mind Map"
+  },
+  {
+    "frame": 712,
+    "action": "map"
+  },
+  {
+    "frame": 714,
+    "action": "Pointer release · generate Mind Map"
+  },
+  {
+    "frame": 717,
+    "action": "leaves"
+  },
+  {
+    "frame": 718,
+    "action": "inside the map"
+  },
+  {
+    "frame": 724,
+    "action": "open"
+  },
+  {
+    "frame": 760,
+    "action": "light 1"
+  },
+  {
+    "frame": 764,
+    "action": "light 2"
+  },
+  {
+    "frame": 765,
+    "action": "hinge"
+  },
+  {
+    "frame": 767,
+    "action": "light 3"
+  },
+  {
+    "frame": 804,
+    "action": "in Studio"
+  },
+  {
+    "frame": 871,
+    "action": "open map"
+  },
+  {
+    "frame": 871,
+    "action": "Pointer press · open map"
+  },
+  {
+    "frame": 873,
+    "action": "Pointer release · open map"
+  },
+  {
+    "frame": 879,
+    "action": "skim"
+  },
+  {
+    "frame": 946,
+    "action": "node"
+  },
+  {
+    "frame": 974,
+    "action": "branches"
+  },
+  {
+    "frame": 1026,
+    "action": "branch 1"
+  },
+  {
+    "frame": 1031,
+    "action": "branch 2"
+  },
+  {
+    "frame": 1036,
+    "action": "branch 3"
+  },
+  {
+    "frame": 1106,
+    "action": "arrive"
+  },
+  {
+    "frame": 1166,
+    "action": "expand Mixing light"
+  },
+  {
+    "frame": 1166,
+    "action": "Pointer press · expand Mixing light"
+  },
+  {
+    "frame": 1169,
+    "action": "Pointer release · expand Mixing light"
+  },
+  {
+    "frame": 1173,
+    "action": "turn arrow"
+  },
+  {
+    "frame": 1180,
+    "action": "line"
+  },
+  {
+    "frame": 1182,
+    "action": "thread 1"
+  },
+  {
+    "frame": 1187,
+    "action": "thread 2"
+  },
+  {
+    "frame": 1195,
+    "action": "thread 3"
+  },
+  {
+    "frame": 1265,
+    "action": "leaf 1"
+  },
+  {
+    "frame": 1271,
+    "action": "leaf 2"
+  },
+  {
+    "frame": 1277,
+    "action": "leaf 3"
+  },
+  {
+    "frame": 1386,
+    "action": "choose Yellow"
+  },
+  {
+    "frame": 1386,
+    "action": "Yellow"
+  },
+  {
+    "frame": 1386,
+    "action": "Pointer press · choose Yellow"
+  },
+  {
+    "frame": 1389,
+    "action": "Pointer release · choose Yellow"
+  },
+  {
+    "frame": 1437,
+    "action": "prompt"
+  },
+  {
+    "frame": 1468,
+    "action": "question"
+  },
+  {
+    "frame": 1483,
+    "action": "thinking 1"
+  },
+  {
+    "frame": 1487,
+    "action": "thinking 2"
+  },
+  {
+    "frame": 1491,
+    "action": "thinking 3"
+  },
+  {
+    "frame": 1578,
+    "action": "answer"
+  },
+  {
+    "frame": 1611,
+    "action": "reply"
+  },
+  {
+    "frame": 1769,
+    "action": "Red"
+  },
+  {
+    "frame": 1777,
+    "action": "off the page"
+  },
+  {
+    "frame": 1793,
+    "action": "green"
+  },
+  {
+    "frame": 1882,
+    "action": "Red shutters"
+  },
+  {
+    "frame": 1888,
+    "action": "red fold"
+  },
+  {
+    "frame": 1889,
+    "action": "green shutters"
+  },
+  {
+    "frame": 1896,
+    "action": "green fold"
+  },
+  {
+    "frame": 1972,
+    "action": "in phase"
+  },
+  {
+    "frame": 1975,
+    "action": "see the o"
+  },
+  {
+    "frame": 2037,
+    "action": "yellow comes back"
+  },
+  {
+    "frame": 2040,
+    "action": "lift"
+  },
+  {
+    "frame": 2181,
+    "action": "flatten"
+  },
+  {
+    "frame": 2327,
+    "action": "first l"
+  },
+  {
+    "frame": 2347,
+    "action": "second l"
+  },
+  {
+    "frame": 2378,
+    "action": "fold again"
+  },
+  {
+    "frame": 2390,
+    "action": "white"
+  },
+  {
+    "frame": 2426,
+    "action": "shut"
+  },
+  {
+    "frame": 2493,
+    "action": "map icon"
+  },
+  {
+    "frame": 2510,
+    "action": "Mind Maps"
+  },
+  {
+    "frame": 2542,
+    "action": "NotebookLM"
+  }
+]

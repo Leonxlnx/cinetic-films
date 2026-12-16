@@ -1,0 +1,2036 @@
+[
+  {
+    "frame": 0,
+    "time": 0.0,
+    "source": "EscapeVelocity.mp3",
+    "trim": 186.0,
+    "length": 24.5,
+    "action": "Escape Velocity, continuous excerpt"
+  },
+  {
+    "frame": 1,
+    "time": 0.024,
+    "action": "Air inside the open curtain",
+    "source": "park_ambience_wind.wav",
+    "trim": 15.5,
+    "length": 2.03,
+    "speed": 1.19,
+    "pan": -0.08,
+    "reverse": false,
+    "band": [
+      130,
+      13100
+    ],
+    "fade": [
+      0.16,
+      0.41
+    ],
+    "pin": 0.06,
+    "start_sample": -1728,
+    "source_gain_db": 15.55881
+  },
+  {
+    "frame": 7,
+    "time": 0.1167,
+    "action": "Shutter lever",
+    "source": "switch_007",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.644,
+    "pan": 0.28,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0011458333333333333,
+    "start_sample": 5547,
+    "source_gain_db": -9.39304
+  },
+  {
+    "frame": 22,
+    "time": 0.368,
+    "action": "Brush against the rail",
+    "source": "scratch_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.33,
+    "pan": -0.14,
+    "reverse": true,
+    "band": [
+      630,
+      10500
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.26539583333333333,
+    "start_sample": 4925,
+    "source_gain_db": -16.76201
+  },
+  {
+    "frame": 28,
+    "time": 0.469,
+    "action": "Close leaf 1",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.476,
+    "pan": 0.63,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00025,
+    "start_sample": 22500,
+    "source_gain_db": -14.36465
+  },
+  {
+    "frame": 32,
+    "time": 0.527,
+    "action": "Close leaf 2",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.5469999999999999,
+    "pan": 0.35,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.08677083333333334,
+    "start_sample": 21131,
+    "source_gain_db": -14.05785
+  },
+  {
+    "frame": 35,
+    "time": 0.585,
+    "action": "Close leaf 3",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.618,
+    "pan": 0.06999999999999995,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00020833333333333335,
+    "start_sample": 28070,
+    "source_gain_db": -10.81754
+  },
+  {
+    "frame": 39,
+    "time": 0.643,
+    "action": "Close leaf 4",
+    "source": "tick_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.689,
+    "pan": -0.21000000000000008,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0008333333333333334,
+    "start_sample": 30824,
+    "source_gain_db": -12.75555
+  },
+  {
+    "frame": 42,
+    "time": 0.701,
+    "action": "Close leaf 5",
+    "source": "click_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.76,
+    "pan": -0.4900000000000001,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00175,
+    "start_sample": 33564,
+    "source_gain_db": -13.94796
+  },
+  {
+    "frame": 49,
+    "time": 0.812,
+    "action": "The fraction comes to rest",
+    "source": "photo.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.84,
+    "pan": 0.0,
+    "reverse": false,
+    "band": [
+      93,
+      10300
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.16316666666666665,
+    "start_sample": 31144,
+    "source_gain_db": -6.89814
+  },
+  {
+    "frame": 50,
+    "time": 0.836,
+    "action": "Focal plane seats",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.41,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0036458333333333334,
+    "start_sample": 39953,
+    "source_gain_db": -13.26255
+  },
+  {
+    "frame": 67,
+    "time": 1.123,
+    "action": "Light along the fraction",
+    "source": "glass_006",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.71,
+    "pan": -0.07,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00125,
+    "start_sample": 53844,
+    "source_gain_db": -18.89246
+  },
+  {
+    "frame": 146,
+    "time": 2.426,
+    "action": "Opening leaf",
+    "source": "switch_006",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.83,
+    "pan": -0.16,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0028125,
+    "start_sample": 116313,
+    "source_gain_db": -10.62802
+  },
+  {
+    "frame": 147,
+    "time": 2.45,
+    "action": "Release the shutter",
+    "source": "park_ambience_wind.wav",
+    "trim": 38.7,
+    "length": 4.74,
+    "speed": 1.72,
+    "pan": 0.0,
+    "reverse": true,
+    "band": null,
+    "fade": [
+      0.476,
+      0.57
+    ],
+    "pin": 0.591,
+    "start_sample": 89232,
+    "source_gain_db": 11.53038
+  },
+  {
+    "frame": 147,
+    "time": 2.441667,
+    "action": "Metallic stop on the moving shutter",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.329,
+    "pan": -0.085,
+    "reverse": false,
+    "band": [
+      312,
+      4320
+    ],
+    "fade": [
+      0.0,
+      0.004
+    ],
+    "pin": 0.0008958333333333333,
+    "start_sample": 117157,
+    "source_gain_db": -6.90716
+  },
+  {
+    "frame": 147,
+    "time": 2.454167,
+    "action": "Body resonance",
+    "source": "switch_002",
+    "trim": 0.0,
+    "length": 0.057,
+    "speed": 0.411,
+    "pan": 0.093,
+    "reverse": false,
+    "band": [
+      281,
+      1990
+    ],
+    "fade": [
+      0.0,
+      0.046
+    ],
+    "pin": 0.0031875,
+    "start_sample": 117647,
+    "source_gain_db": -11.3951
+  },
+  {
+    "frame": 148,
+    "time": 2.469,
+    "action": "Release the second curtain",
+    "source": "switch_007",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.571,
+    "pan": 0.086,
+    "reverse": false,
+    "band": [
+      0,
+      870
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.191625,
+    "start_sample": 109314,
+    "source_gain_db": -9.9729
+  },
+  {
+    "frame": 149,
+    "time": 2.477,
+    "action": "Drag on the second curtain",
+    "source": "photo.ogg",
+    "trim": 0.107,
+    "length": 0.182,
+    "speed": 0.438,
+    "pan": 0.0,
+    "reverse": false,
+    "band": [
+      102,
+      2770
+    ],
+    "fade": [
+      0.029,
+      0.11
+    ],
+    "pin": 0.06864583333333334,
+    "start_sample": 115601,
+    "source_gain_db": -11.52151
+  },
+  {
+    "frame": 150,
+    "time": 2.502,
+    "action": "Pass the film gate",
+    "source": "scratch_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.56,
+    "pan": 0.13,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.06145833333333333,
+    "start_sample": 117146,
+    "source_gain_db": -14.31822
+  },
+  {
+    "frame": 155,
+    "time": 2.589,
+    "action": "Rebound in the housing",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.376,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0039791666666666664,
+    "start_sample": 124081,
+    "source_gain_db": -12.9241
+  },
+  {
+    "frame": 191,
+    "time": 3.179,
+    "action": "Unfold \u201cWhat\u201d",
+    "source": "glass_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.931,
+    "pan": -0.62,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.049708333333333334,
+    "start_sample": 150206,
+    "source_gain_db": -19.85577
+  },
+  {
+    "frame": 196,
+    "time": 3.2609999999999997,
+    "action": "Unfold \u201cwould\u201d",
+    "source": "glass_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8390000000000001,
+    "pan": -0.355,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.05516666666666667,
+    "start_sample": 153880,
+    "source_gain_db": -19.48544
+  },
+  {
+    "frame": 199,
+    "time": 3.31,
+    "action": "Spindrift",
+    "source": "park_ambience_wind.wav",
+    "trim": 7.55,
+    "length": 4.3,
+    "speed": 0.8,
+    "pan": 0.085,
+    "reverse": false,
+    "band": [
+      258,
+      9300
+    ],
+    "fade": [
+      0.826,
+      0.93
+    ],
+    "pin": 1.34,
+    "start_sample": 94560,
+    "source_gain_db": 16.65865
+  },
+  {
+    "frame": 201,
+    "time": 3.343,
+    "action": "Unfold \u201cyou\u201d",
+    "source": "glass_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.7470000000000001,
+    "pan": -0.08999999999999997,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.06195833333333333,
+    "start_sample": 157490,
+    "source_gain_db": -18.96949
+  },
+  {
+    "frame": 203,
+    "time": 3.386,
+    "action": "Turn the c",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.451,
+    "pan": -0.69,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0012916666666666667,
+    "start_sample": 162466,
+    "source_gain_db": -20.20401
+  },
+  {
+    "frame": 206,
+    "time": 3.427,
+    "action": "Turn the h",
+    "source": "tick_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.527,
+    "pan": -0.479,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0011041666666666667,
+    "start_sample": 164443,
+    "source_gain_db": -18.83554
+  },
+  {
+    "frame": 208,
+    "time": 3.468,
+    "action": "Turn the a",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.603,
+    "pan": -0.26799999999999996,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.07872916666666667,
+    "start_sample": 162685,
+    "source_gain_db": -16.69728
+  },
+  {
+    "frame": 211,
+    "time": 3.5090000000000003,
+    "action": "Turn the n",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.679,
+    "pan": -0.05699999999999994,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0008541666666666667,
+    "start_sample": 168391,
+    "source_gain_db": -17.43854
+  },
+  {
+    "frame": 213,
+    "time": 3.5500000000000003,
+    "action": "Turn the g",
+    "source": "tick_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.755,
+    "pan": 0.15400000000000003,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0007708333333333333,
+    "start_sample": 170363,
+    "source_gain_db": -16.97385
+  },
+  {
+    "frame": 215,
+    "time": 3.591,
+    "action": "Turn the e",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.831,
+    "pan": 0.365,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.057125,
+    "start_sample": 169626,
+    "source_gain_db": -14.74116
+  },
+  {
+    "frame": 218,
+    "time": 3.632,
+    "action": "Turn the ?",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.907,
+    "pan": 0.5760000000000001,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0006458333333333333,
+    "start_sample": 174305,
+    "source_gain_db": -17.72435
+  },
+  {
+    "frame": 224,
+    "time": 3.741,
+    "action": "Question dot locks",
+    "source": "drop_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.644,
+    "pan": 0.27,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0009791666666666666,
+    "start_sample": 179521,
+    "source_gain_db": -13.82441
+  },
+  {
+    "frame": 235,
+    "time": 3.921,
+    "action": "Paper recoil",
+    "source": "switch_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.15,
+    "pan": 0.0,
+    "reverse": false,
+    "band": [
+      42,
+      5220
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0133125,
+    "start_sample": 187569,
+    "source_gain_db": -11.39605
+  },
+  {
+    "frame": 349,
+    "time": 5.816,
+    "action": "Enter the punctuation",
+    "source": "scratch_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.686,
+    "pan": 0.08,
+    "reverse": true,
+    "band": [
+      122,
+      8350
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.4179791666666667,
+    "start_sample": 259105,
+    "source_gain_db": -14.69363
+  },
+  {
+    "frame": 359,
+    "time": 5.986,
+    "action": "A solid dot of ink",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.392,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0038125,
+    "start_sample": 287145,
+    "source_gain_db": -10.82224
+  },
+  {
+    "frame": 360,
+    "time": 6.007,
+    "action": "Open mask row 1",
+    "source": "glass_006",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.757,
+    "pan": -0.25,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0011875,
+    "start_sample": 288279,
+    "source_gain_db": -17.04985
+  },
+  {
+    "frame": 363,
+    "time": 6.042,
+    "action": "Open mask row 2",
+    "source": "glass_006",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.87,
+    "pan": -0.094,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0010208333333333332,
+    "start_sample": 289967,
+    "source_gain_db": -17.0639
+  },
+  {
+    "frame": 365,
+    "time": 6.077,
+    "action": "Open mask row 3",
+    "source": "glass_006",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.983,
+    "pan": 0.062,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0009166666666666666,
+    "start_sample": 291652,
+    "source_gain_db": -17.5488
+  },
+  {
+    "frame": 367,
+    "time": 6.112,
+    "action": "Open mask row 4",
+    "source": "glass_006",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.096,
+    "pan": 0.21799999999999997,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0008125,
+    "start_sample": 293337,
+    "source_gain_db": -18.76584
+  },
+  {
+    "frame": 374,
+    "time": 6.229,
+    "action": "Mask tool comes into view",
+    "source": "switch_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.931,
+    "pan": 0.26,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0015416666666666667,
+    "start_sample": 298918,
+    "source_gain_db": -12.27663
+  },
+  {
+    "frame": 387,
+    "time": 6.441667,
+    "action": "Masking tool press",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8509199999999999,
+    "pan": 0.29,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0,
+      0.003
+    ],
+    "pin": 0.000125,
+    "start_sample": 309194,
+    "source_gain_db": -8.71027
+  },
+  {
+    "frame": 392,
+    "time": 6.526667,
+    "action": "Masking tool release",
+    "source": "toggle_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.5926049999999999,
+    "pan": 0.29,
+    "reverse": false,
+    "band": [
+      136,
+      1790
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0008333333333333334,
+    "start_sample": 313240,
+    "source_gain_db": -11.88995
+  },
+  {
+    "frame": 415,
+    "time": 6.919,
+    "action": "Open the panel",
+    "source": "scratch_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.392,
+    "pan": 0.13,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.050958333333333335,
+    "start_sample": 329666,
+    "source_gain_db": -16.47691
+  },
+  {
+    "frame": 450,
+    "time": 7.501,
+    "action": "Hover over Sky",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.759,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0007708333333333333,
+    "start_sample": 360011,
+    "source_gain_db": -15.30248
+  },
+  {
+    "frame": 478,
+    "time": 7.968333,
+    "action": "Select Sky press",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.9693599999999999,
+    "pan": 0.063,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0,
+      0.003
+    ],
+    "pin": 0.000125,
+    "start_sample": 382474,
+    "source_gain_db": -7.8113
+  },
+  {
+    "frame": 483,
+    "time": 8.051667,
+    "action": "Select Sky release",
+    "source": "toggle_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.6750899999999999,
+    "pan": 0.063,
+    "reverse": false,
+    "band": [
+      136,
+      1790
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0007708333333333333,
+    "start_sample": 386443,
+    "source_gain_db": -10.87727
+  },
+  {
+    "frame": 490,
+    "time": 8.174,
+    "action": "Add a sky mask",
+    "source": "switch_007",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.151,
+    "pan": 0.143,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0006458333333333333,
+    "start_sample": 392321,
+    "source_gain_db": -12.51214
+  },
+  {
+    "frame": 500,
+    "time": 8.336667,
+    "action": "Sky boundary",
+    "source": "park_ambience_wind.wav",
+    "trim": 32.4,
+    "length": 2.17,
+    "speed": 1.285,
+    "pan": -0.14,
+    "reverse": true,
+    "band": [
+      508,
+      12400
+    ],
+    "fade": [
+      0.43,
+      0.68
+    ],
+    "pin": 0.39,
+    "start_sample": 381440,
+    "source_gain_db": 21.23152
+  },
+  {
+    "frame": 511,
+    "time": 8.523667,
+    "action": "Place the pin",
+    "source": "glass_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.847,
+    "pan": -0.37,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0007708333333333333,
+    "start_sample": 409099,
+    "source_gain_db": -15.65628
+  },
+  {
+    "frame": 610,
+    "time": 10.174,
+    "action": "Move to Light",
+    "source": "scratch_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.368,
+    "pan": 0.28,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.14129166666666668,
+    "start_sample": 481570,
+    "source_gain_db": -16.6706
+  },
+  {
+    "frame": 656,
+    "time": 10.937,
+    "action": "Exposure track comes forward",
+    "source": "switch_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.735,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.001958333333333333,
+    "start_sample": 524882,
+    "source_gain_db": -13.56192
+  },
+  {
+    "frame": 693,
+    "time": 11.552,
+    "action": "Exposure press",
+    "source": "click_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.731,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0,
+      0.003
+    ],
+    "pin": 0.0018125,
+    "start_sample": 554409,
+    "source_gain_db": -8.20343
+  },
+  {
+    "frame": 696,
+    "time": 11.604,
+    "action": "Clear the overlay",
+    "source": "switch_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.83,
+    "pan": 0.0,
+    "reverse": false,
+    "band": [
+      126,
+      10200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.12941666666666668,
+    "start_sample": 550780,
+    "source_gain_db": -10.32552
+  },
+  {
+    "frame": 706,
+    "time": 11.766666666666667,
+    "action": "Exposure passes -0.1",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.9,
+    "pan": 0.147,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0524375,
+    "start_sample": 562283,
+    "source_gain_db": -16.56144
+  },
+  {
+    "frame": 709,
+    "time": 11.819,
+    "action": "Exposure carriage",
+    "source": "scroll_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.74,
+    "pan": 0.119,
+    "reverse": false,
+    "band": [
+      260,
+      5200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.7434583333333333,
+    "start_sample": 531626,
+    "source_gain_db": -18.77278
+  },
+  {
+    "frame": 713,
+    "time": 11.883333333333333,
+    "action": "Exposure passes -0.2",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.869,
+    "pan": 0.11399999999999999,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.054625,
+    "start_sample": 567778,
+    "source_gain_db": -15.95408
+  },
+  {
+    "frame": 719,
+    "time": 11.983333333333333,
+    "action": "Exposure passes -0.3",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8380000000000001,
+    "pan": 0.08099999999999999,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.05664583333333333,
+    "start_sample": 572481,
+    "source_gain_db": -15.3526
+  },
+  {
+    "frame": 724,
+    "time": 12.066666666666666,
+    "action": "Exposure passes -0.4",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.807,
+    "pan": 0.04799999999999999,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.058479166666666665,
+    "start_sample": 576393,
+    "source_gain_db": -14.66548
+  },
+  {
+    "frame": 729,
+    "time": 12.15,
+    "action": "Exposure passes -0.5",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.776,
+    "pan": 0.014999999999999986,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.06116666666666667,
+    "start_sample": 580264,
+    "source_gain_db": -14.07502
+  },
+  {
+    "frame": 735,
+    "time": 12.25,
+    "action": "Exposure passes -0.6",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.7450000000000001,
+    "pan": -0.018000000000000016,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.06370833333333334,
+    "start_sample": 584942,
+    "source_gain_db": -15.1235
+  },
+  {
+    "frame": 741,
+    "time": 12.35,
+    "action": "Exposure passes -0.7",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.7140000000000001,
+    "pan": -0.05100000000000002,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.06647916666666667,
+    "start_sample": 589609,
+    "source_gain_db": -16.38237
+  },
+  {
+    "frame": 746,
+    "time": 12.433333333333334,
+    "action": "Exposure passes -0.8",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.683,
+    "pan": -0.08400000000000002,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0695,
+    "start_sample": 593464,
+    "source_gain_db": -17.54682
+  },
+  {
+    "frame": 751,
+    "time": 12.516666666666667,
+    "action": "Exposure passes -0.9",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.652,
+    "pan": -0.11700000000000005,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0728125,
+    "start_sample": 597305,
+    "source_gain_db": -18.58074
+  },
+  {
+    "frame": 760,
+    "time": 12.666666666666666,
+    "action": "Exposure passes -1.0",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.621,
+    "pan": -0.15000000000000002,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0764375,
+    "start_sample": 604331,
+    "source_gain_db": -19.65184
+  },
+  {
+    "frame": 776,
+    "time": 12.926,
+    "action": "Exposure release",
+    "source": "toggle_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.764,
+    "pan": 0.023,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.008604166666666666,
+    "start_sample": 620035,
+    "source_gain_db": -9.89048
+  },
+  {
+    "frame": 809,
+    "time": 13.49,
+    "action": "Carry the selected sky upward",
+    "source": "switch_007",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.716,
+    "pan": 0.155,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0010416666666666667,
+    "start_sample": 647470,
+    "source_gain_db": -13.81439
+  },
+  {
+    "frame": 853,
+    "time": 14.221,
+    "action": "Magnify the mask",
+    "source": "scratch_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.438,
+    "pan": 0.0,
+    "reverse": true,
+    "band": [
+      310,
+      8500
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.199375,
+    "start_sample": 673038,
+    "source_gain_db": -14.03831
+  },
+  {
+    "frame": 876,
+    "time": 14.604,
+    "action": "Engage the contact print",
+    "source": "switch_006",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.792,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.004145833333333333,
+    "start_sample": 700793,
+    "source_gain_db": -9.87502
+  },
+  {
+    "frame": 895,
+    "time": 14.911,
+    "action": "Lift sky layer 1",
+    "source": "scratch_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.19,
+    "pan": 0.55,
+    "reverse": false,
+    "band": [
+      508,
+      8850
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.1995625,
+    "start_sample": 706149,
+    "source_gain_db": -18.12721
+  },
+  {
+    "frame": 896,
+    "time": 14.926,
+    "action": "Air between the three masks",
+    "source": "park_ambience_wind.wav",
+    "trim": 27.252,
+    "length": 1.86,
+    "speed": 1.359,
+    "pan": -0.08,
+    "reverse": true,
+    "band": [
+      226,
+      11500
+    ],
+    "fade": [
+      0.43,
+      0.57
+    ],
+    "pin": 0.527,
+    "start_sample": 691152,
+    "source_gain_db": 14.03062
+  },
+  {
+    "frame": 900,
+    "time": 15.0,
+    "action": "First light in layer 1",
+    "source": "glass_006",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.819,
+    "pan": 0.53,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0010833333333333333,
+    "start_sample": 719948,
+    "source_gain_db": -20.43337
+  },
+  {
+    "frame": 900,
+    "time": 15.004,
+    "action": "Lift sky layer 2",
+    "source": "scratch_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.023,
+    "pan": 0.06400000000000006,
+    "reverse": false,
+    "band": [
+      508,
+      8850
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.232125,
+    "start_sample": 709050,
+    "source_gain_db": -16.08534
+  },
+  {
+    "frame": 906,
+    "time": 15.093,
+    "action": "First light in layer 2",
+    "source": "glass_006",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.969,
+    "pan": 0.052000000000000046,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0009166666666666666,
+    "start_sample": 724420,
+    "source_gain_db": -18.68184
+  },
+  {
+    "frame": 906,
+    "time": 15.097,
+    "action": "Lift sky layer 3",
+    "source": "scratch_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8559999999999999,
+    "pan": -0.42199999999999993,
+    "reverse": false,
+    "band": [
+      508,
+      8850
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.27739583333333334,
+    "start_sample": 711341,
+    "source_gain_db": -16.79294
+  },
+  {
+    "frame": 911,
+    "time": 15.186,
+    "action": "First light in layer 3",
+    "source": "glass_006",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.119,
+    "pan": -0.42599999999999993,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0007916666666666666,
+    "start_sample": 728890,
+    "source_gain_db": -19.85101
+  },
+  {
+    "frame": 929,
+    "time": 15.491,
+    "action": "Lift the negative",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.381,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.003875,
+    "start_sample": 743382,
+    "source_gain_db": -12.36218
+  },
+  {
+    "frame": 941,
+    "time": 15.682,
+    "action": "First leading edge of SKY",
+    "source": "switch_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.857,
+    "pan": -0.41,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0016666666666666668,
+    "start_sample": 752656,
+    "source_gain_db": -13.64533
+  },
+  {
+    "frame": 966,
+    "time": 16.094,
+    "action": "Release the sky mask",
+    "source": "switch_007",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.74,
+    "pan": 0.15,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.001,
+    "start_sample": 772464,
+    "source_gain_db": -8.48338
+  },
+  {
+    "frame": 967,
+    "time": 16.12,
+    "action": "Wind over the snowline",
+    "source": "park_ambience_wind.wav",
+    "trim": 12.4,
+    "length": 3.51,
+    "speed": 0.96,
+    "pan": 0.0,
+    "reverse": false,
+    "band": [
+      95,
+      8900
+    ],
+    "fade": [
+      0.44,
+      0.63
+    ],
+    "pin": 0.45,
+    "start_sample": 752160,
+    "source_gain_db": 17.88132
+  },
+  {
+    "frame": 984,
+    "time": 16.4,
+    "action": "Silver print separates",
+    "source": "scratch_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.43,
+    "pan": -0.3,
+    "reverse": false,
+    "band": [
+      450,
+      9600
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.04758333333333333,
+    "start_sample": 784916,
+    "source_gain_db": -11.5985
+  },
+  {
+    "frame": 994,
+    "time": 16.56,
+    "action": "First edge catches the sun",
+    "source": "glass_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.71,
+    "pan": -0.36,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0651875,
+    "start_sample": 791751,
+    "source_gain_db": -16.88962
+  },
+  {
+    "frame": 1004,
+    "time": 16.735,
+    "action": "Last upper corner opens",
+    "source": "toggle_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.78,
+    "pan": 0.39,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0001875,
+    "start_sample": 803271,
+    "source_gain_db": -10.92251
+  },
+  {
+    "frame": 1020,
+    "time": 17.004,
+    "action": "Plate seats behind the ridge",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.385,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.003833333333333333,
+    "start_sample": 816008,
+    "source_gain_db": -10.76276
+  },
+  {
+    "frame": 1107,
+    "time": 18.45,
+    "action": "Lift the exposure planes",
+    "source": "park_ambience_wind.wav",
+    "trim": 36.87,
+    "length": 2.14,
+    "speed": 1.28,
+    "pan": 0.13,
+    "reverse": true,
+    "band": null,
+    "fade": [
+      0.47,
+      0.38
+    ],
+    "pin": 0.67,
+    "start_sample": 853440,
+    "source_gain_db": 1.46133
+  },
+  {
+    "frame": 1109,
+    "time": 18.478,
+    "action": "Pivot the plates",
+    "source": "switch_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.71,
+    "pan": 0.3,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.006291666666666667,
+    "start_sample": 886642,
+    "source_gain_db": -9.70532
+  },
+  {
+    "frame": 1119,
+    "time": 18.65,
+    "action": "Sliding leaf 1",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.61,
+    "pan": -0.53,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 895189,
+    "source_gain_db": -11.32076
+  },
+  {
+    "frame": 1122,
+    "time": 18.693,
+    "action": "Sliding leaf 2",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.668,
+    "pan": -0.20700000000000002,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00075,
+    "start_sample": 897228,
+    "source_gain_db": -9.88426
+  },
+  {
+    "frame": 1124,
+    "time": 18.736,
+    "action": "Sliding leaf 3",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.726,
+    "pan": 0.11599999999999999,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0007083333333333334,
+    "start_sample": 899294,
+    "source_gain_db": -9.79959
+  },
+  {
+    "frame": 1127,
+    "time": 18.779,
+    "action": "Sliding leaf 4",
+    "source": "click_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.784,
+    "pan": 0.43900000000000006,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0016875,
+    "start_sample": 901311,
+    "source_gain_db": -14.19539
+  },
+  {
+    "frame": 1170,
+    "time": 19.508,
+    "action": "Register the photograph",
+    "source": "photo.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.0,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.13704166666666667,
+    "start_sample": 929806,
+    "source_gain_db": -8.1154
+  },
+  {
+    "frame": 1172,
+    "time": 19.533,
+    "action": "Shutter recoil",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.43,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.003479166666666667,
+    "start_sample": 937417,
+    "source_gain_db": -13.51393
+  },
+  {
+    "frame": 1192,
+    "time": 19.864,
+    "action": "Lever releases the light",
+    "source": "scratch_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.467,
+    "pan": 0.0,
+    "reverse": true,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.18752083333333333,
+    "start_sample": 944471,
+    "source_gain_db": -12.51213
+  },
+  {
+    "frame": 1202,
+    "time": 20.038,
+    "action": "Divide the channels",
+    "source": "switch_006",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.5,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.004666666666666667,
+    "start_sample": 961600,
+    "source_gain_db": -13.17884
+  },
+  {
+    "frame": 1207,
+    "time": 20.109,
+    "action": "Red peak",
+    "source": "select_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.78,
+    "pan": -0.69,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0028333333333333335,
+    "start_sample": 965096,
+    "source_gain_db": -12.62908
+  },
+  {
+    "frame": 1214,
+    "time": 20.232599999999998,
+    "action": "Green peak",
+    "source": "select_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.905,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0024375,
+    "start_sample": 971048,
+    "source_gain_db": -10.23411
+  },
+  {
+    "frame": 1221,
+    "time": 20.3562,
+    "action": "Blue peak",
+    "source": "select_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.03,
+    "pan": 0.69,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0021458333333333334,
+    "start_sample": 976995,
+    "source_gain_db": -12.42909
+  },
+  {
+    "frame": 1274,
+    "time": 21.239,
+    "action": "Break the photographic plane",
+    "source": "glass_003",
+    "trim": 0.003,
+    "length": null,
+    "speed": 1.146,
+    "pan": -0.12,
+    "reverse": true,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.06752083333333334,
+    "start_sample": 1016231,
+    "source_gain_db": -16.17294
+  },
+  {
+    "frame": 1282,
+    "time": 21.373,
+    "action": "Light reaches the display edge",
+    "source": "glass_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.865,
+    "pan": 0.41,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0535,
+    "start_sample": 1023336,
+    "source_gain_db": -19.38202
+  },
+  {
+    "frame": 1283,
+    "time": 21.38,
+    "action": "The three currents converge",
+    "source": "park_ambience_river.wav",
+    "trim": 62.81,
+    "length": 2.96,
+    "speed": 1.75,
+    "pan": 0.0,
+    "reverse": false,
+    "band": [
+      290,
+      13000
+    ],
+    "fade": [
+      0.44,
+      0.49
+    ],
+    "pin": 0.78,
+    "start_sample": 988800,
+    "source_gain_db": 7.70074
+  },
+  {
+    "frame": 1293,
+    "time": 21.557000000000002,
+    "action": "Rotate the exposure samples",
+    "source": "maximize_006",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.025,
+    "pan": 0.31,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.06254166666666666,
+    "start_sample": 1031734,
+    "source_gain_db": -14.67978
+  },
+  {
+    "frame": 1314,
+    "time": 21.902,
+    "action": "Draw the profile",
+    "source": "scratch_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.76,
+    "pan": -0.18,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.04529166666666667,
+    "start_sample": 1049122,
+    "source_gain_db": -15.33938
+  },
+  {
+    "frame": 1321,
+    "time": 22.024,
+    "action": "Histogram locks",
+    "source": "toggle_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.754,
+    "pan": 0.04,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.008729166666666666,
+    "start_sample": 1056733,
+    "source_gain_db": -10.24549
+  },
+  {
+    "frame": 1382,
+    "time": 23.035,
+    "action": "Mask control comes into focus",
+    "source": "switch_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.859,
+    "pan": -0.29,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0016666666666666668,
+    "start_sample": 1105600,
+    "source_gain_db": -11.47031
+  },
+  {
+    "frame": 1410,
+    "time": 23.497,
+    "action": "Sky selected",
+    "source": "click_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.663,
+    "pan": 0.18,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0013958333333333333,
+    "start_sample": 1127789,
+    "source_gain_db": -9.54238
+  }
+]

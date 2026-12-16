@@ -1,0 +1,254 @@
+[
+  {
+    "frame": 2,
+    "action": "The dry bristles pull the first streak to the right",
+    "delay_ms": 0.0,
+    "correlation": 0.627,
+    "evidence": "match"
+  },
+  {
+    "frame": 44,
+    "action": "The nib draws out the port side of the sail",
+    "delay_ms": 0.0,
+    "correlation": 0.9536,
+    "evidence": "match"
+  },
+  {
+    "frame": 73,
+    "action": "The brush turns across the leech",
+    "delay_ms": 0.0,
+    "correlation": 0.9232,
+    "evidence": "match"
+  },
+  {
+    "frame": 99,
+    "action": "The ink splits at the breather hole",
+    "delay_ms": 0.0,
+    "correlation": 0.4023,
+    "evidence": "match"
+  },
+  {
+    "frame": 132,
+    "action": "Graphite sharpens the mast and the sail outline",
+    "delay_ms": 0.0,
+    "correlation": 0.9034,
+    "evidence": "match"
+  },
+  {
+    "frame": 198,
+    "action": "The hull gains its dark painted strake",
+    "delay_ms": 0.0,
+    "correlation": 0.5193,
+    "evidence": "match"
+  },
+  {
+    "frame": 288,
+    "action": "The pennant pulls tight on the mast",
+    "delay_ms": 0.0,
+    "correlation": 0.421,
+    "evidence": "match"
+  },
+  {
+    "frame": 345,
+    "action": "A loaded brush starts to paint the sail",
+    "delay_ms": 0.0,
+    "correlation": 0.4746,
+    "evidence": "match"
+  },
+  {
+    "frame": 398,
+    "action": "The bristles fan out over the mainsail",
+    "delay_ms": 0.0,
+    "correlation": 0.4341,
+    "evidence": "match"
+  },
+  {
+    "frame": 445,
+    "action": "The jib takes the next wash of color",
+    "delay_ms": 0.0,
+    "correlation": 0.6916,
+    "evidence": "match"
+  },
+  {
+    "frame": 521,
+    "action": "Cream ink catches the stitched seam",
+    "delay_ms": 0.0,
+    "correlation": 0.8328,
+    "evidence": "match"
+  },
+  {
+    "frame": 648,
+    "action": "The lettering gives way to two feathered strokes",
+    "delay_ms": 0.0,
+    "correlation": 0.5488,
+    "evidence": "match"
+  },
+  {
+    "frame": 756,
+    "action": "Wind reaches the free edge of the painted sail",
+    "delay_ms": 0.0,
+    "correlation": 0.2662,
+    "evidence": "match"
+  },
+  {
+    "frame": 847,
+    "action": "A fold travels through the red pennant",
+    "delay_ms": 0.0,
+    "correlation": 0.5144,
+    "evidence": "match"
+  },
+  {
+    "frame": 943,
+    "action": "The fold changes into a scarf",
+    "delay_ms": 0.0,
+    "correlation": 0.4118,
+    "evidence": "match"
+  },
+  {
+    "frame": 1070,
+    "action": "The skipper blinks and shifts at the tiller",
+    "delay_ms": 0.0,
+    "correlation": 0.5377,
+    "evidence": "match"
+  },
+  {
+    "frame": 1145,
+    "action": "A loose feather lifts off the red bill",
+    "delay_ms": 0.0,
+    "correlation": 0.8153,
+    "evidence": "match"
+  },
+  {
+    "frame": 1234,
+    "action": "Light catches the reflection in the eye",
+    "delay_ms": 0.0,
+    "correlation": 0.5735,
+    "evidence": "match"
+  },
+  {
+    "frame": 1315,
+    "action": "The blue bead breaks on the canvas",
+    "delay_ms": 0.0,
+    "correlation": 0.7782,
+    "evidence": "match"
+  },
+  {
+    "frame": 1386,
+    "action": "The crest lifts the type",
+    "delay_ms": 0.0,
+    "correlation": 0.5144,
+    "evidence": "match"
+  },
+  {
+    "frame": 1514,
+    "action": "The letters sink into the wave",
+    "delay_ms": 0.0,
+    "correlation": 0.7002,
+    "evidence": "match"
+  },
+  {
+    "frame": 1590,
+    "action": "The motion guide crosses the swell",
+    "delay_ms": 0.0,
+    "correlation": 0.3208,
+    "evidence": "match"
+  },
+  {
+    "frame": 1675,
+    "action": "The keel joins its floating support",
+    "delay_ms": 0.0,
+    "correlation": 0.1782,
+    "evidence": "match"
+  },
+  {
+    "frame": 1740,
+    "action": "The bow sends the first jet over the rail",
+    "delay_ms": 0.0,
+    "correlation": 0.5062,
+    "evidence": "match"
+  },
+  {
+    "frame": 1825,
+    "action": "The breaker sweeps across the picture",
+    "delay_ms": 0.0,
+    "correlation": 0.5704,
+    "evidence": "match"
+  },
+  {
+    "frame": 1886,
+    "action": "The loop starts on a crest",
+    "delay_ms": 0.0,
+    "correlation": 0.2285,
+    "evidence": "match"
+  },
+  {
+    "frame": 1950,
+    "action": "Foam spins away from the hull",
+    "delay_ms": 0.0,
+    "correlation": 0.1488,
+    "evidence": "match"
+  },
+  {
+    "frame": 2036,
+    "action": "The stern rides above the trough",
+    "delay_ms": 0.0,
+    "correlation": 0.2216,
+    "evidence": "match"
+  },
+  {
+    "frame": 2126,
+    "action": "The cloth fills the picture once more",
+    "delay_ms": 0.0,
+    "correlation": 0.3546,
+    "evidence": "match"
+  },
+  {
+    "frame": 2173,
+    "action": "The painted feather edge separates",
+    "delay_ms": 0.0,
+    "correlation": 0.8044,
+    "evidence": "match"
+  },
+  {
+    "frame": 2207,
+    "action": "The tern drives its first downstroke",
+    "delay_ms": 0.0,
+    "correlation": 0.1388,
+    "evidence": "match"
+  },
+  {
+    "frame": 2289,
+    "action": "The bird banks out over the water",
+    "delay_ms": 0.0,
+    "correlation": 0.3147,
+    "evidence": "match"
+  },
+  {
+    "frame": 2371,
+    "action": "The near wing presses toward the viewer",
+    "delay_ms": 0.0,
+    "correlation": 0.2016,
+    "evidence": "match"
+  },
+  {
+    "frame": 2440,
+    "action": "A wide wingstroke clears the sky",
+    "delay_ms": 0.0,
+    "correlation": 0.3797,
+    "evidence": "match"
+  },
+  {
+    "frame": 2510,
+    "action": "The wake draws the painted shapes together",
+    "delay_ms": 0.0,
+    "correlation": 0.2638,
+    "evidence": "match"
+  },
+  {
+    "frame": 2609,
+    "action": "The ink bead lands over the first i",
+    "delay_ms": 0.0,
+    "correlation": 0.2344,
+    "evidence": "match"
+  }
+]

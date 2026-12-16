@@ -1,0 +1,258 @@
+[
+  {
+    "frame": 24,
+    "action": "The two shoulders part through the opening words",
+    "delay_ms": 0.0,
+    "correlation": 0.4444,
+    "next_peak": 0.0445,
+    "evidence": "match"
+  },
+  {
+    "frame": 74,
+    "action": "The color chip settles on the selected pink",
+    "delay_ms": 0.0,
+    "correlation": 0.233,
+    "next_peak": 0.0931,
+    "evidence": "match"
+  },
+  {
+    "frame": 161,
+    "action": "The chip touches the lower right of the gallery arch",
+    "delay_ms": 0.0,
+    "correlation": 0.3939,
+    "next_peak": 0.0831,
+    "evidence": "match"
+  },
+  {
+    "frame": 224,
+    "action": "A dark ink stroke travels through the pale date",
+    "delay_ms": 0.0,
+    "correlation": 0.3284,
+    "next_peak": 0.0427,
+    "evidence": "match"
+  },
+  {
+    "frame": 324,
+    "action": "The crossbar of the e opens through the whole line",
+    "delay_ms": 0.0,
+    "correlation": 0.2919,
+    "next_peak": 0.0529,
+    "evidence": "match"
+  },
+  {
+    "frame": 397,
+    "action": "A purple shoulder crosses the middle of the paired colors",
+    "delay_ms": 0.0,
+    "correlation": 0.395,
+    "next_peak": 0.1022,
+    "evidence": "match"
+  },
+  {
+    "frame": 588,
+    "action": "The two colored surfaces seat in the editor",
+    "delay_ms": 0.0,
+    "correlation": 0.5719,
+    "next_peak": 0.0549,
+    "evidence": "match"
+  },
+  {
+    "frame": 644,
+    "action": "The two roles connect through Pair",
+    "delay_ms": 0.0,
+    "correlation": 0.3654,
+    "next_peak": 0.0726,
+    "evidence": "match"
+  },
+  {
+    "frame": 704,
+    "action": "The two handles cross on the rising contrast scale",
+    "delay_ms": 0.0,
+    "correlation": 0.4348,
+    "next_peak": 0.0531,
+    "evidence": "match"
+  },
+  {
+    "frame": 813,
+    "action": "The minimum settles on 4.5 to one",
+    "delay_ms": 0.0,
+    "correlation": 0.2696,
+    "next_peak": 0.0573,
+    "evidence": "match"
+  },
+  {
+    "frame": 883,
+    "action": "The protected pink spreads over the measurement scale",
+    "delay_ms": 0.0,
+    "correlation": 0.6144,
+    "next_peak": 0.042,
+    "evidence": "match"
+  },
+  {
+    "frame": 941,
+    "action": "The background pin depresses",
+    "delay_ms": 0.0,
+    "correlation": 0.4878,
+    "next_peak": 0.0887,
+    "evidence": "match"
+  },
+  {
+    "frame": 1053,
+    "action": "The moving text handle draws the ink down in lightness",
+    "delay_ms": 0.0,
+    "correlation": 0.421,
+    "next_peak": 0.0346,
+    "evidence": "match"
+  },
+  {
+    "frame": 1095,
+    "action": "The measured color clears the target for the first time",
+    "delay_ms": 0.0,
+    "correlation": 0.3061,
+    "next_peak": 0.0995,
+    "evidence": "match"
+  },
+  {
+    "frame": 1177,
+    "action": "The repaired date lifts to the crest of the ink",
+    "delay_ms": 0.0,
+    "correlation": 0.7849,
+    "next_peak": 0.0858,
+    "evidence": "match"
+  },
+  {
+    "frame": 1218,
+    "action": "The lettering presses back into the arch",
+    "delay_ms": 0.0,
+    "correlation": 0.3403,
+    "next_peak": 0.0641,
+    "evidence": "match"
+  },
+  {
+    "frame": 1324,
+    "action": "The five incisions begin to fold into white",
+    "delay_ms": 0.0,
+    "correlation": 0.4354,
+    "next_peak": 0.2483,
+    "evidence": "match"
+  },
+  {
+    "frame": 1391,
+    "action": "The underline of white opens into the ink control",
+    "delay_ms": 0.0,
+    "correlation": 0.698,
+    "next_peak": 0.0539,
+    "evidence": "match"
+  },
+  {
+    "frame": 1516,
+    "action": "The same pin lands on the white text control",
+    "delay_ms": 0.0,
+    "correlation": 0.4318,
+    "next_peak": 0.091,
+    "evidence": "match"
+  },
+  {
+    "frame": 1586,
+    "action": "Pink runs under the lettering from the right-hand control",
+    "delay_ms": 0.0,
+    "correlation": 0.4791,
+    "next_peak": 0.0408,
+    "evidence": "match"
+  },
+  {
+    "frame": 1650,
+    "action": "The new background meets the contrast target",
+    "delay_ms": 0.0,
+    "correlation": 0.433,
+    "next_peak": 0.116,
+    "evidence": "match"
+  },
+  {
+    "frame": 1795,
+    "action": "The link reaches the Site check",
+    "delay_ms": 0.0,
+    "correlation": 0.2932,
+    "next_peak": 0.0623,
+    "evidence": "match"
+  },
+  {
+    "frame": 1816,
+    "action": "The link reaches the Ticket check",
+    "delay_ms": 0.0,
+    "correlation": 0.2057,
+    "next_peak": 0.1535,
+    "evidence": "match"
+  },
+  {
+    "frame": 1838,
+    "action": "The link reaches the Sign check",
+    "delay_ms": 0.0,
+    "correlation": 0.2378,
+    "next_peak": 0.1913,
+    "evidence": "match"
+  },
+  {
+    "frame": 1966,
+    "action": "The site prints contract into the stamp and first ticket punch",
+    "delay_ms": 0.0,
+    "correlation": 0.3298,
+    "next_peak": 0.0619,
+    "evidence": "match"
+  },
+  {
+    "frame": 2057,
+    "action": "The printed bars close into the entrance arrow",
+    "delay_ms": 0.0,
+    "correlation": 0.4076,
+    "next_peak": 0.0451,
+    "evidence": "match"
+  },
+  {
+    "frame": 2198,
+    "action": "The arrow travels through the linked hue scale",
+    "delay_ms": 0.0,
+    "correlation": 0.492,
+    "next_peak": 0.06,
+    "evidence": "match"
+  },
+  {
+    "frame": 2271,
+    "action": "The first linked violet returns to the site",
+    "delay_ms": 0.0,
+    "correlation": 0.4424,
+    "next_peak": 0.0626,
+    "evidence": "match"
+  },
+  {
+    "frame": 2320,
+    "action": "Ticket stock replaces the masthead under the same words",
+    "delay_ms": 0.0,
+    "correlation": 0.3364,
+    "next_peak": 0.0512,
+    "evidence": "match"
+  },
+  {
+    "frame": 2369,
+    "action": "The violet sign arrives under the fixed line",
+    "delay_ms": 0.0,
+    "correlation": 0.2836,
+    "next_peak": 0.0601,
+    "evidence": "match"
+  },
+  {
+    "frame": 2437,
+    "action": "May 16 completes the invitation",
+    "delay_ms": 0.0,
+    "correlation": 0.1868,
+    "next_peak": 0.0748,
+    "evidence": "match"
+  },
+  {
+    "frame": 2548,
+    "action": "The invitation gives way to the two shoulders of the mark",
+    "delay_ms": 0.0,
+    "correlation": 0.2156,
+    "next_peak": 0.0508,
+    "evidence": "match"
+  }
+]

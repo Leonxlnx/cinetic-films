@@ -1,0 +1,30 @@
+@font-face { font-family: Geist; src: url(../art/geist.ttf) format("truetype") }
+@font-face { font-family: Mono; src: url(../art/geistmono.ttf) format("truetype") }
+* { box-sizing: border-box }
+body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: #f7f5ef; color: #242320; font-family: Geist, system-ui, sans-serif }
+main { width: min(83.33333333vw, 148.14814815svh); container-type: inline-size }
+header { display: flex; align-items: center; justify-content: space-between; height: 7cqw }
+h1, p { margin: 0; letter-spacing: -.035em }
+h1 { font-size: 2.72cqw; font-weight: 490; line-height: 1.17 }
+p { color: #76726a; font-size: 1.84cqw; line-height: 1.44 }
+#clock { display: flex; align-items: center; color: #79756c; font: 410 2.04cqw Mono, monospace }
+#clock > span:first-of-type { margin: 0 1.223cqw 0 .84cqw }
+#time { font-size: 2.82cqw; color: #252421; letter-spacing: -.031em }
+#scope { position: relative; margin: 2.3cqw 0 2.4cqw; width: 100%; height: 31cqw }
+#hover { position: absolute; pointer-events: none; top: -4.54cqw; transform: translateX(-50%); border-radius: .6cqw; background: #242320; color: #fffaf1; width: 11.5cqw; text-align: center; font: 440 1.9875cqw/3.6cqw Mono, monospace; letter-spacing: -.031em; box-shadow: .1cqw .21cqw .45cqw #332c221c }
+canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: default }
+canvas.dragging { cursor: ew-resize }
+footer { display: flex; justify-content: center; align-items: center; gap: 2.2cqw; height: 7.2cqw }
+button { margin: 0; padding: 0; display: grid; place-items: center; color: inherit; background: transparent; border: 0; border-radius: 50%; width: 5.2cqw; height: 5.2cqw; cursor: pointer; transition: background-color .12s, transform .12s }
+button:active { transform: scale(.93) }
+button svg { width: 2.45cqw; height: 2.45cqw; fill: currentColor }
+button:hover { background: #e9e6de }
+#toggle { color: #fffdf6; background: #242320; width: 7.2cqw; height: 7.2cqw }
+#toggle svg { width: 3.5cqw; height: 3.5cqw }
+#toggle:hover { background: #393832 }
+#pause { display: none }
+.playing #pause { display: inline }
+.playing #play { display: none }
+#repeat[aria-pressed=true] { color:#b64e2a }
+:focus-visible { outline: 2px solid #d97757; outline-offset: 3px }
+

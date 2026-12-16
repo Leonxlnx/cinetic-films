@@ -1,0 +1,789 @@
+{
+  "name": "master",
+  "sha256": "a0c05782b2142c5875677d36b6f91743ed35bcb97a1d6fd77de8b97a06a49228",
+  "bytes": 15702777,
+  "boxes": [
+    {
+      "tag": "ftyp",
+      "start": 0,
+      "size": 32
+    },
+    {
+      "tag": "moov",
+      "start": 32,
+      "size": 70971
+    },
+    {
+      "tag": "free",
+      "start": 71003,
+      "size": 8
+    },
+    {
+      "tag": "mdat",
+      "start": 71011,
+      "size": 15631766
+    }
+  ],
+  "streams": {
+    "video": {
+      "codec_type": "video",
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1920,
+      "height": 1080,
+      "sample_aspect_ratio": "1:1",
+      "display_aspect_ratio": "16:9",
+      "pix_fmt": "yuv420p",
+      "field_order": "progressive",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_primaries": "bt709",
+      "color_transfer": "bt709",
+      "chroma_location": "left",
+      "start_pts": 0,
+      "time_base": "1/60000",
+      "duration_ts": 2700000,
+      "r_frame_rate": "60/1",
+      "avg_frame_rate": "60/1",
+      "nb_frames": "2700",
+      "nb_read_packets": "2700",
+      "bit_rate": "2513235",
+      "start_time": "0.000000",
+      "duration": "45.000000",
+      "extradata_hash": "SHA256:34951502efe356fcf129649d84dd9be0eeac32c69eb82ae4b59bcca36838fe74"
+    },
+    "audio": {
+      "codec_type": "audio",
+      "codec_name": "aac",
+      "profile": "LC",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "start_pts": 0,
+      "time_base": "1/48000",
+      "duration_ts": 2160000,
+      "bit_rate": "265617",
+      "start_time": "0.000000",
+      "duration": "45.000000",
+      "extradata_hash": "SHA256:b3108813350006ef07740046fab14af9c374938867d16db02fe1a8baa5e72f10"
+    },
+    "title": "Raycast · Mac shorthand",
+    "comment": "Independent concept film about Raycast for Mac. Simulated UI.\n“Master Key” by 1000 Handz · 1000Handz.com\nhttps://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-drum-bass-instrumentals/master-key/\nCC BY 4.0 https://creativecommons.org/licenses/by/4.0/\nExcerpted, rearranged, processed, mixed and synchronized. No endorsement implied.",
+    "seconds": 45.0
+  },
+  "colors": {
+    "order": [
+      "primaries",
+      "transfer",
+      "matrix",
+      "full_range"
+    ],
+    "nclx": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "sps": [
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  "packets": {
+    "video": 2700,
+    "audio": 2111,
+    "picture_stride": 1000,
+    "maximum_gop": 120,
+    "keys": [
+      0,
+      95,
+      215,
+      238,
+      358,
+      415,
+      501,
+      621,
+      741,
+      861,
+      869,
+      989,
+      1053,
+      1156,
+      1276,
+      1295,
+      1415,
+      1498,
+      1618,
+      1727,
+      1847,
+      1967,
+      2037,
+      2064,
+      2184,
+      2236,
+      2253,
+      2256,
+      2376,
+      2484,
+      2590
+    ],
+    "chapters": [
+      0,
+      238,
+      501,
+      869,
+      1053,
+      1295,
+      1498,
+      1618,
+      1727,
+      1847,
+      2037,
+      2236,
+      2484,
+      2590
+    ],
+    "first_dts": -2000,
+    "priming_samples": 1024,
+    "first_audio_pts": -1024,
+    "first_audible_pts": 0,
+    "audio_end_pts": 2160000,
+    "video_end_pts": 2700000
+  },
+  "cadence": {
+    "count": 2700,
+    "simulation_samples": {
+      "1": 1029,
+      "3": 473,
+      "5": 287,
+      "7": 121,
+      "9": 164,
+      "0": 606,
+      "18": 10,
+      "12": 1,
+      "10": 3,
+      "8": 6
+    },
+    "unique_inputs": 1919,
+    "unique_decoded": 2357,
+    "input_holds": [
+      [
+        128,
+        137
+      ],
+      [
+        164,
+        238
+      ],
+      [
+        299,
+        303
+      ],
+      [
+        325,
+        327
+      ],
+      [
+        355,
+        357
+      ],
+      [
+        357,
+        365
+      ],
+      [
+        365,
+        388
+      ],
+      [
+        427,
+        429
+      ],
+      [
+        528,
+        535
+      ],
+      [
+        535,
+        541
+      ],
+      [
+        541,
+        580
+      ],
+      [
+        648,
+        656
+      ],
+      [
+        972,
+        994
+      ],
+      [
+        1008,
+        1012
+      ],
+      [
+        1012,
+        1022
+      ],
+      [
+        1064,
+        1069
+      ],
+      [
+        1069,
+        1071
+      ],
+      [
+        1113,
+        1126
+      ],
+      [
+        1126,
+        1130
+      ],
+      [
+        1144,
+        1146
+      ],
+      [
+        1188,
+        1191
+      ],
+      [
+        1204,
+        1207
+      ],
+      [
+        1207,
+        1209
+      ],
+      [
+        1255,
+        1276
+      ],
+      [
+        1284,
+        1286
+      ],
+      [
+        1327,
+        1335
+      ],
+      [
+        1338,
+        1340
+      ],
+      [
+        1341,
+        1343
+      ],
+      [
+        1344,
+        1346
+      ],
+      [
+        1346,
+        1348
+      ],
+      [
+        1348,
+        1350
+      ],
+      [
+        1350,
+        1356
+      ],
+      [
+        1393,
+        1413
+      ],
+      [
+        1476,
+        1487
+      ],
+      [
+        1487,
+        1489
+      ],
+      [
+        1535,
+        1573
+      ],
+      [
+        1787,
+        1835
+      ],
+      [
+        1889,
+        1902
+      ],
+      [
+        1902,
+        1912
+      ],
+      [
+        1912,
+        1922
+      ],
+      [
+        1943,
+        1974
+      ],
+      [
+        1976,
+        2003
+      ],
+      [
+        2005,
+        2038
+      ],
+      [
+        2316,
+        2337
+      ],
+      [
+        2337,
+        2347
+      ],
+      [
+        2347,
+        2357
+      ],
+      [
+        2388,
+        2409
+      ],
+      [
+        2411,
+        2438
+      ],
+      [
+        2440,
+        2485
+      ],
+      [
+        2509,
+        2511
+      ],
+      [
+        2548,
+        2561
+      ],
+      [
+        2590,
+        2700
+      ]
+    ],
+    "decoded_holds": [
+      [
+        171,
+        215
+      ],
+      [
+        216,
+        223
+      ],
+      [
+        223,
+        238
+      ],
+      [
+        360,
+        362
+      ],
+      [
+        362,
+        365
+      ],
+      [
+        365,
+        371
+      ],
+      [
+        371,
+        375
+      ],
+      [
+        375,
+        386
+      ],
+      [
+        1014,
+        1016
+      ],
+      [
+        1018,
+        1020
+      ],
+      [
+        1064,
+        1067
+      ],
+      [
+        1207,
+        1209
+      ],
+      [
+        1271,
+        1274
+      ],
+      [
+        1274,
+        1276
+      ],
+      [
+        1408,
+        1411
+      ],
+      [
+        1482,
+        1485
+      ],
+      [
+        1542,
+        1545
+      ],
+      [
+        1546,
+        1549
+      ],
+      [
+        1566,
+        1569
+      ],
+      [
+        1897,
+        1899
+      ],
+      [
+        1908,
+        1910
+      ],
+      [
+        1967,
+        1971
+      ],
+      [
+        1979,
+        1981
+      ],
+      [
+        1982,
+        1985
+      ],
+      [
+        1986,
+        1989
+      ],
+      [
+        1990,
+        1993
+      ],
+      [
+        1994,
+        1997
+      ],
+      [
+        1998,
+        2000
+      ],
+      [
+        2007,
+        2009
+      ],
+      [
+        2010,
+        2013
+      ],
+      [
+        2014,
+        2017
+      ],
+      [
+        2018,
+        2021
+      ],
+      [
+        2022,
+        2025
+      ],
+      [
+        2026,
+        2029
+      ],
+      [
+        2030,
+        2033
+      ],
+      [
+        2470,
+        2472
+      ],
+      [
+        2473,
+        2476
+      ],
+      [
+        2477,
+        2480
+      ],
+      [
+        2555,
+        2558
+      ],
+      [
+        2590,
+        2700
+      ]
+    ],
+    "same_after_quantization": [],
+    "stationary_start": 2590,
+    "stationary_frames": 110,
+    "stationary_decoded_variants": 1
+  },
+  "seeks": [
+    {
+      "frame": 0,
+      "hash": "84455116",
+      "decoded": "84455116",
+      "equal": true
+    },
+    {
+      "frame": 238,
+      "hash": "3341a804",
+      "decoded": "3341a804",
+      "equal": true
+    },
+    {
+      "frame": 501,
+      "hash": "bf29e996",
+      "decoded": "bf29e996",
+      "equal": true
+    },
+    {
+      "frame": 869,
+      "hash": "b6780061",
+      "decoded": "b6780061",
+      "equal": true
+    },
+    {
+      "frame": 1053,
+      "hash": "5eddd16f",
+      "decoded": "5eddd16f",
+      "equal": true
+    },
+    {
+      "frame": 1295,
+      "hash": "c9b7d233",
+      "decoded": "c9b7d233",
+      "equal": true
+    },
+    {
+      "frame": 1498,
+      "hash": "20753f09",
+      "decoded": "20753f09",
+      "equal": true
+    },
+    {
+      "frame": 1618,
+      "hash": "b87705dc",
+      "decoded": "b87705dc",
+      "equal": true
+    },
+    {
+      "frame": 1727,
+      "hash": "b37363bc",
+      "decoded": "b37363bc",
+      "equal": true
+    },
+    {
+      "frame": 1847,
+      "hash": "a02c7a9c",
+      "decoded": "a02c7a9c",
+      "equal": true
+    },
+    {
+      "frame": 2037,
+      "hash": "9d6d8917",
+      "decoded": "9d6d8917",
+      "equal": true
+    },
+    {
+      "frame": 2236,
+      "hash": "1149ab41",
+      "decoded": "1149ab41",
+      "equal": true
+    },
+    {
+      "frame": 2484,
+      "hash": "d43563d3",
+      "decoded": "d43563d3",
+      "equal": true
+    },
+    {
+      "frame": 2590,
+      "hash": "7569caa8",
+      "decoded": "7569caa8",
+      "equal": true
+    },
+    {
+      "frame": 2699,
+      "hash": "7569caa8",
+      "decoded": "7569caa8",
+      "equal": true
+    },
+    {
+      "frame": 103,
+      "hash": "3b67ac2f",
+      "decoded": "3b67ac2f",
+      "equal": true
+    },
+    {
+      "frame": 362,
+      "hash": "6ca763e0",
+      "decoded": "6ca763e0",
+      "equal": true
+    },
+    {
+      "frame": 738,
+      "hash": "cf2ce072",
+      "decoded": "cf2ce072",
+      "equal": true
+    },
+    {
+      "frame": 970,
+      "hash": "56515057",
+      "decoded": "56515057",
+      "equal": true
+    },
+    {
+      "frame": 1162,
+      "hash": "3da3177e",
+      "decoded": "3da3177e",
+      "equal": true
+    },
+    {
+      "frame": 1637,
+      "hash": "d3da0ac7",
+      "decoded": "d3da0ac7",
+      "equal": true
+    },
+    {
+      "frame": 1663,
+      "hash": "4b54624c",
+      "decoded": "4b54624c",
+      "equal": true
+    },
+    {
+      "frame": 1670,
+      "hash": "9d03e267",
+      "decoded": "9d03e267",
+      "equal": true
+    },
+    {
+      "frame": 1922,
+      "hash": "971d7c80",
+      "decoded": "971d7c80",
+      "equal": true
+    },
+    {
+      "frame": 1934,
+      "hash": "55d1370a",
+      "decoded": "55d1370a",
+      "equal": true
+    },
+    {
+      "frame": 2054,
+      "hash": "d870170a",
+      "decoded": "d870170a",
+      "equal": true
+    },
+    {
+      "frame": 2357,
+      "hash": "f4c9c005",
+      "decoded": "f4c9c005",
+      "equal": true
+    },
+    {
+      "frame": 2371,
+      "hash": "66478fb4",
+      "decoded": "66478fb4",
+      "equal": true
+    },
+    {
+      "frame": 2588,
+      "hash": "efd84574",
+      "decoded": "efd84574",
+      "equal": true
+    }
+  ],
+  "lock": {
+    "first": 2590,
+    "last": 2699,
+    "count": 110,
+    "geometry": [
+      {
+        "box": [
+          657,
+          461,
+          1263,
+          619
+        ],
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "background_codes": [
+          34,
+          128,
+          128
+        ],
+        "ink_pixels": 21902
+      },
+      {
+        "box": [
+          657,
+          461,
+          1263,
+          619
+        ],
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "background_codes": [
+          34,
+          128,
+          128
+        ],
+        "ink_pixels": 21902
+      }
+    ],
+    "variants": 1
+  },
+  "mix": {
+    "bitrate": 265617,
+    "presented_samples": 2160000,
+    "counts": {
+      "match": 41
+    },
+    "mono_counts": {
+      "match": 41
+    },
+    "measured_max_ms": 15.0,
+    "anchor_max_ms": 0.0,
+    "sample_peak": -2.4725,
+    "loudness": {
+      "input_i": -14.62,
+      "input_tp": -2.03,
+      "input_lra": 2.5,
+      "input_thresh": -24.74
+    },
+    "k_meter": -14.5747,
+    "k_meter_dual_mono": -15.9717
+  }
+}

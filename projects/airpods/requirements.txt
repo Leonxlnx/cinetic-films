@@ -1,0 +1,12 @@
+# Reference workstation. Python 3.13, Windows x64, OpenGL 4.3.
+numpy==2.5.5
+scipy==1.18.1
+soundfile==0.14.0
+Pillow==13.0.0
+opencv-python-headless==5.1.0.95
+moderngl==5.13.0
+glcontext==3.2.0
+skia-python==144.1
+uharfbuzz==0.57.0
+usd-core==26.11
+psutil==7.2.2

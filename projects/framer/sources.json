@@ -1,0 +1,209 @@
+[
+  {
+    "file": "private/walls.jpg",
+    "title": "Sandstone Antelope Canyon",
+    "author": "Sebastien Gabriel",
+    "reference": "https://commons.wikimedia.org/wiki/File:Sandstone_Antelope_Canyon_(Unsplash).jpg",
+    "rights": "CC0 1.0, early publication recorded on Wikimedia Commons",
+    "sha256": "aa12f2b9e49c0c48be5c6c9a29e11f2430d0a9d50e6365a60afe9ebdd96fdf37",
+    "role": "Red grade, cover crop and a sample of natural stone detail"
+  },
+  {
+    "file": "private/light.jpg",
+    "title": "antelope canyon",
+    "author": "Martina Misar-Tummeltshammer",
+    "reference": "https://commons.wikimedia.org/wiki/File:Antelope_canyon_(Unsplash).jpg",
+    "rights": "CC0 1.0, early publication recorded on Wikimedia Commons",
+    "sha256": "206b134572fdd4a522a71d4fcd7fa7edc076331bb38ac32c39ebcea330d531f6",
+    "role": "Grade, crop and letter fills"
+  },
+  {
+    "file": "private/Roman.ttf",
+    "title": "Instrument Serif Regular",
+    "author": "The Instrument Serif Project Authors",
+    "reference": "https://github.com/google/fonts/tree/main/ofl/instrumentserif",
+    "rights": "SIL OFL 1.1",
+    "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88",
+    "role": "Story type"
+  },
+  {
+    "file": "private/Italic.ttf",
+    "title": "Instrument Serif Italic",
+    "author": "The Instrument Serif Project Authors",
+    "reference": "https://github.com/google/fonts/tree/main/ofl/instrumentserif",
+    "rights": "SIL OFL 1.1",
+    "sha256": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385",
+    "role": "Story type"
+  },
+  {
+    "file": "private/framer.zip",
+    "title": "Framer Essentials",
+    "author": "Framer",
+    "reference": "https://www.framer.com/brand",
+    "rights": "Framer marks. Subject to the brand and trademark guidance.",
+    "sha256": "32c6f42affd7047d2732876588d96f5f070571a03c6d90e21035e3da858b7db5",
+    "role": "Unmodified vector identification"
+  },
+  {
+    "file": "private/resonance.mp3",
+    "title": "Resonance",
+    "author": "Scott Buckley",
+    "reference": "https://www.scottbuckley.com.au/library/resonance/",
+    "rights": "CC BY 4.0",
+    "sha256": "264be9c44c32419b6de70f0ac24c92f81401419419c8fb111b8e19e62261331b",
+    "role": "Two excerpts with the original ending and level changes."
+  },
+  {
+    "file": "private/paper.mp3",
+    "title": "Freesound - Page Turning.wav by Squidocto",
+    "author": "Squidocto",
+    "reference": "https://freesound.org/people/Squidocto/sounds/493667/",
+    "rights": "CC0 1.0",
+    "sha256": "4e5f83f4331aef8d3f6ecddfce94f6e583ffdfb88a607e0601a619f50d43e432",
+    "role": "Excerpted foley and ambience"
+  },
+  {
+    "file": "private/sand.mp3",
+    "title": "Freesound - sand pour on sand FF662.aif by martinimeniscus",
+    "author": "martinimeniscus",
+    "reference": "https://freesound.org/people/martinimeniscus/sounds/199332/",
+    "rights": "CC0 1.0",
+    "sha256": "819a0c32f19ce02a3d6728f9521028d60e47b3b2984b8ab16096a7d63d3c1296",
+    "role": "Excerpted foley and ambience"
+  },
+  {
+    "file": "private/wind.mp3",
+    "title": "Freesound - S41-20 Gusty desert wind.wav by craigsmith",
+    "author": "craigsmith",
+    "reference": "https://freesound.org/people/craigsmith/sounds/675710/",
+    "rights": "CC0 1.0",
+    "sha256": "db91738756c5f3fdcf85e1028c5f7dfa9b7bb488499016bb1a2305ea1718b1ec",
+    "role": "Excerpted foley and ambience"
+  },
+  {
+    "file": "private/grind.mp3",
+    "title": "Freesound - Stone Slab Door Grinding - Heavy Rock Scrape (Mono) by NahuelMartinez",
+    "author": "NahuelMartinez",
+    "reference": "https://freesound.org/people/NahuelMartinez/sounds/844329/",
+    "rights": "CC0 1.0",
+    "sha256": "371780a604be0516de64e987dce2eefd58fb1bc6725e518cbea2084aba497237",
+    "role": "Excerpted foley and ambience"
+  },
+  {
+    "file": "private/metal.mp3",
+    "title": "Freesound - Metallic clang by tomwilkinson",
+    "author": "tomwilkinson",
+    "reference": "https://freesound.org/people/tomwilkinson/sounds/568786/",
+    "rights": "CC0 1.0",
+    "sha256": "afdc9dc61fb200d931d1ef2ea8b9b94b2fc5f8bb50cf7195a02e6617817fcf56",
+    "role": "Excerpted foley and ambience"
+  },
+  {
+    "file": "private/stamp.mp3",
+    "title": "Freesound - Stamp by kermite607",
+    "author": "kermite607",
+    "reference": "https://freesound.org/people/kermite607/sounds/362622/",
+    "rights": "CC0 1.0",
+    "sha256": "31583ce19caf4f595b54565343d6267a5a311d736653bc25a9fe32c750305e58",
+    "role": "Excerpted foley and ambience"
+  },
+  {
+    "file": "private/key.mp3",
+    "title": "Freesound - Keyboard_Tactile_3 by StavSounds",
+    "author": "StavSounds",
+    "reference": "https://freesound.org/people/StavSounds/sounds/766633/",
+    "rights": "CC0 1.0",
+    "sha256": "2c3509bd80ebec134a2276a8cb4411773ac0331894fea056efb182935413cb2d",
+    "role": "Excerpted foley and ambience"
+  },
+  {
+    "file": "private/space.mp3",
+    "title": "Freesound - Single_Key_Stroke_Large_Key by Capt.Jack",
+    "author": "Capt.Jack",
+    "reference": "https://freesound.org/people/Capt.Jack/sounds/813210/",
+    "rights": "CC0 1.0",
+    "sha256": "76bcd005fd70746ca0e8da2e2887caeb4ba15eab427f5e9fe515dd89927b6930",
+    "role": "Excerpted foley and ambience"
+  },
+  {
+    "file": "private/splash.mp3",
+    "title": "Freesound - Rock Splash by Fission9",
+    "author": "Fission9",
+    "reference": "https://freesound.org/people/Fission9/sounds/583348/",
+    "rights": "CC0 1.0",
+    "sha256": "b782b47618a73a019ebc6a2925053e7cf8df70ce92eff3953667bb5c14971cbc",
+    "role": "Excerpted foley and ambience"
+  },
+  {
+    "file": "private/stream.mp3",
+    "title": "Freesound - Water Flowing in Small Rocky Stream 1 by hinchinbrook",
+    "author": "hinchinbrook",
+    "reference": "https://freesound.org/people/hinchinbrook/sounds/509547/",
+    "rights": "CC0 1.0",
+    "sha256": "2ddbfe7b6804ca326458e21780cb6f492e37fb59148501072c079966558c07cf",
+    "role": "Excerpted foley and ambience"
+  },
+  {
+    "file": "../assets/Text.ttf",
+    "title": "Inter Text",
+    "author": "Rasmus Andersson",
+    "reference": "https://rsms.me/inter/",
+    "rights": "SIL OFL 1.1",
+    "sha256": "21989814093edd2bdc788644c4c157a276a534d650a7eca9a93ac5771cdc843a",
+    "role": "Interface and specimen type"
+  },
+  {
+    "file": "../assets/Semibold.ttf",
+    "title": "Inter Semibold",
+    "author": "Rasmus Andersson",
+    "reference": "https://rsms.me/inter/",
+    "rights": "SIL OFL 1.1",
+    "sha256": "ade2bb74b1ccc6cabcb542879052b39e6ee5a8f22121f0bc6ed1b51a39514e17",
+    "role": "Interface and specimen type"
+  },
+  {
+    "file": "../assets/Strong.ttf",
+    "title": "Inter Strong",
+    "author": "Rasmus Andersson",
+    "reference": "https://rsms.me/inter/",
+    "rights": "SIL OFL 1.1",
+    "sha256": "977e9b40552892d9c8ea34dd00b25df6edf80d74cc4a265c5b65f5557b5cf31d",
+    "role": "Interface and specimen type"
+  },
+  {
+    "file": "../assets/kenney-interface/click_001.ogg",
+    "title": "Interface Sounds 1.0 \u00b7 click_001.ogg",
+    "author": "Kenney",
+    "reference": "https://opengameart.org/content/interface-sounds",
+    "rights": "CC0 1.0",
+    "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+    "role": "Editor control or galley tooth"
+  },
+  {
+    "file": "../assets/kenney-interface/select_001.ogg",
+    "title": "Interface Sounds 1.0 \u00b7 select_001.ogg",
+    "author": "Kenney",
+    "reference": "https://opengameart.org/content/interface-sounds",
+    "rights": "CC0 1.0",
+    "sha256": "aec0c31ea934a35936ae0d2ab8fac8123c93aa5647f935853a58dbaf90278b7a",
+    "role": "Editor control or galley tooth"
+  },
+  {
+    "file": "../assets/kenney-interface/switch_002.ogg",
+    "title": "Interface Sounds 1.0 \u00b7 switch_002.ogg",
+    "author": "Kenney",
+    "reference": "https://opengameart.org/content/interface-sounds",
+    "rights": "CC0 1.0",
+    "sha256": "6fc395be2ad1f99ce318a5d28f98fb76dbeb676d83a0b28239d8c1fb90736180",
+    "role": "Editor control or galley tooth"
+  },
+  {
+    "file": "../assets/kenney-interface/tick_001.ogg",
+    "title": "Interface Sounds 1.0 \u00b7 tick_001.ogg",
+    "author": "Kenney",
+    "reference": "https://opengameart.org/content/interface-sounds",
+    "rights": "CC0 1.0",
+    "sha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230",
+    "role": "Editor control or galley tooth"
+  }
+]

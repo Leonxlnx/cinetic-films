@@ -1,0 +1,222 @@
+[
+  {
+    "frame": 0,
+    "action": "Open on the Spotify launch mark"
+  },
+  {
+    "frame": 20,
+    "action": "Cut to Search"
+  },
+  {
+    "frame": 28,
+    "action": "Open Search"
+  },
+  {
+    "frame": 42,
+    "action": "Enter K"
+  },
+  {
+    "frame": 56,
+    "action": "Enter V"
+  },
+  {
+    "frame": 84,
+    "action": "Filter for songs"
+  },
+  {
+    "frame": 91,
+    "action": "Return Pool, Jam and Breath by KV"
+  },
+  {
+    "frame": 146,
+    "action": "Move from the query to the song choices"
+  },
+  {
+    "frame": 225,
+    "action": "Play Pool"
+  },
+  {
+    "frame": 253,
+    "action": "Open the player"
+  },
+  {
+    "frame": 294,
+    "action": "Open the Pool sleeve into its moving illustration"
+  },
+  {
+    "frame": 318,
+    "action": "Fill Now Playing with the pool"
+  },
+  {
+    "frame": 422,
+    "action": "Keep Pool in Liked Songs"
+  },
+  {
+    "frame": 442,
+    "action": "Confirm Added to Liked Songs"
+  },
+  {
+    "frame": 506,
+    "action": "Open Add to playlist"
+  },
+  {
+    "frame": 591,
+    "action": "Check Night Swim"
+  },
+  {
+    "frame": 619,
+    "action": "Confirm the selection"
+  },
+  {
+    "frame": 675,
+    "action": "Open Your Library"
+  },
+  {
+    "frame": 686,
+    "action": "Show the listener’s recently used playlists"
+  },
+  {
+    "frame": 731,
+    "action": "Open Night Swim"
+  },
+  {
+    "frame": 747,
+    "action": "Light rolls across the Night Swim artwork"
+  },
+  {
+    "frame": 783,
+    "action": "Settle on the playlist cover and title"
+  },
+  {
+    "frame": 872,
+    "action": "Turn on Mix"
+  },
+  {
+    "frame": 900,
+    "action": "Bring tempo and key into focus"
+  },
+  {
+    "frame": 914,
+    "action": "Dock the Arena key, 9A"
+  },
+  {
+    "frame": 928,
+    "action": "The two keys settle beside the durations"
+  },
+  {
+    "frame": 956,
+    "action": "Return to Night Swim with the Auto transition available"
+  },
+  {
+    "frame": 984,
+    "action": "Edit the mixed playlist"
+  },
+  {
+    "frame": 1028,
+    "action": "Move in on the drag handle"
+  },
+  {
+    "frame": 1041,
+    "action": "Take the Pool drag handle"
+  },
+  {
+    "frame": 1069,
+    "action": "Follow Pool from the second slot into the first"
+  },
+  {
+    "frame": 1125,
+    "action": "Settle Pool before Arena"
+  },
+  {
+    "frame": 1153,
+    "action": "Save the new order"
+  },
+  {
+    "frame": 1209,
+    "action": "Open the transition row"
+  },
+  {
+    "frame": 1256,
+    "action": "Reveal the four-bar transition editor"
+  },
+  {
+    "frame": 1294,
+    "action": "Move the incoming waveform"
+  },
+  {
+    "frame": 1350,
+    "action": "Snap Arena into alignment"
+  },
+  {
+    "frame": 1434,
+    "action": "Choose the Rise preset"
+  },
+  {
+    "frame": 1462,
+    "action": "Show the applied Overlap, End bass swap and low-pass settings"
+  },
+  {
+    "frame": 1575,
+    "action": "Preview the transition"
+  },
+  {
+    "frame": 1631,
+    "action": "Follow the incoming filter curve"
+  },
+  {
+    "frame": 1786,
+    "action": "Bring each illustration into its recorded waveform"
+  },
+  {
+    "frame": 1884,
+    "action": "Open the two recordings into one waterline"
+  },
+  {
+    "frame": 1913,
+    "action": "A drop disturbs the stadium reflection"
+  },
+  {
+    "frame": 2025,
+    "action": "Arrive at Arena on the bass swap"
+  },
+  {
+    "frame": 2067,
+    "action": "Cut from the skyline to the completed preview"
+  },
+  {
+    "frame": 2081,
+    "action": "Follow the playhead up to Save"
+  },
+  {
+    "frame": 2110,
+    "action": "Save the transition"
+  },
+  {
+    "frame": 2143,
+    "action": "See Pool, Rise and Arena together in Night Swim"
+  },
+  {
+    "frame": 2194,
+    "action": "Play Arena in the finished mix"
+  },
+  {
+    "frame": 2250,
+    "action": "Open Now Playing"
+  },
+  {
+    "frame": 2304,
+    "action": "Read the active mixed player over the moving stadium"
+  },
+  {
+    "frame": 2475,
+    "action": "Release the final phrase into Arena’s own ending"
+  },
+  {
+    "frame": 2544,
+    "action": "Bring up the full Spotify mark"
+  },
+  {
+    "frame": 2557,
+    "action": "Resolve on Mix on Premium"
+  }
+]

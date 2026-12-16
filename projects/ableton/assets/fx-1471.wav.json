@@ -1,0 +1,13 @@
+{
+  "title": "Cinematic wind swoosh",
+  "role": "air",
+  "align_ms": 430,
+  "audio": {
+    "codec_name": "pcm_s24le",
+    "sample_rate": "44100",
+    "channels": 2
+  },
+  "seconds": 1.451995,
+  "sha256": "4b1372bb5caf024d854a657a23d6c55a0bf18b408785190acd937858cc3bd5bf",
+  "license": "Mixkit Sound Effects Free License"
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "frame": 0,
+    "start": 0.0,
+    "sound": 770,
+    "trim": 22.5801,
+    "length": 10.35644,
+    "level": -26.0,
+    "action": "Opening music under street ambience"
+  },
+  {
+    "frame": 0,
+    "start": 0.0,
+    "sound": 1554,
+    "trim": 1.6,
+    "length": 10.31798,
+    "level": -23.0,
+    "action": "Street bed and first traffic reflection"
+  },
+  {
+    "frame": 74,
+    "start": 1.23077,
+    "sound": 358,
+    "trim": 0.47,
+    "length": 9.07692,
+    "level": -32.0,
+    "action": "Pedestrians at the platform"
+  },
+  {
+    "frame": 117,
+    "start": 1.94872,
+    "sound": 2681,
+    "trim": 6.9,
+    "length": 8.37435,
+    "level": -19.0,
+    "action": "Subway approaching the boulevard"
+  },
+  {
+    "frame": 120,
+    "start": 1.56623,
+    "sound": 1471,
+    "trim": 0.0,
+    "length": 1.27377,
+    "level": -27.0,
+    "action": "Air from the microphone to the street"
+  },
+  {
+    "frame": 257,
+    "start": 4.11859,
+    "sound": 1461,
+    "trim": 0.0,
+    "length": 0.83346,
+    "level": -26.2,
+    "action": "AirPods rise above the avenue"
+  },
+  {
+    "frame": 426,
+    "start": 6.96708,
+    "sound": 2709,
+    "trim": 0.0,
+    "length": 1.74,
+    "level": -28.3,
+    "action": "Doors draw into the Control Center reveal"
+  },
+  {
+    "frame": 615,
+    "start": 10.22341,
+    "sound": 1117,
+    "trim": 0.10237,
+    "length": 0.173,
+    "level": -22.0,
+    "action": "Glass contact"
+  },
+  {
+    "frame": 622,
+    "start": 10.35944,
+    "sound": 3124,
+    "trim": 0.0,
+    "length": 0.5,
+    "level": -26.1,
+    "action": "Listening mode response, editorial chime"
+  },
+  {
+    "frame": 673,
+    "start": 10.59999,
+    "sound": 1486,
+    "trim": 0.0,
+    "length": 1.39052,
+    "level": -30.3,
+    "action": "Air leaving the frame"
+  },
+  {
+    "frame": 738,
+    "start": 12.30769,
+    "sound": 770,
+    "trim": 201.04164,
+    "length": 29.38798,
+    "level": -15.0,
+    "action": "Full-band score. Musical release at film beat 32"
+  },
+  {
+    "frame": 985,
+    "start": 16.24057,
+    "sound": 563,
+    "trim": 0.0,
+    "length": 1.39969,
+    "level": -24.8,
+    "action": "First full-band pressure wave"
+  },
+  {
+    "frame": 1085,
+    "start": 17.79151,
+    "sound": 166,
+    "trim": 0.0,
+    "length": 0.7814,
+    "level": -31.6,
+    "action": "Through the acoustic weave"
+  },
+  {
+    "frame": 1225,
+    "start": 20.25705,
+    "sound": 1461,
+    "trim": 0.0,
+    "length": 1.39,
+    "level": -30.7,
+    "action": "The road becomes the stereo field"
+  },
+  {
+    "frame": 1391,
+    "start": 23.11362,
+    "sound": 3179,
+    "trim": 0.0585,
+    "length": 1.381,
+    "level": -27.1,
+    "action": "The first clear ring in the reflecting surface"
+  },
+  {
+    "frame": 1473,
+    "start": 23.92516,
+    "sound": 1486,
+    "trim": 0.0,
+    "length": 1.87356,
+    "level": -29.4,
+    "action": "Crest the pressure front"
+  },
+  {
+    "frame": 1642,
+    "start": 27.06331,
+    "sound": 166,
+    "trim": 0.0,
+    "length": 0.7814,
+    "level": -32.2,
+    "action": "The other half of the pair enters from the left"
+  },
+  {
+    "frame": 1927,
+    "start": 31.95445,
+    "sound": 1461,
+    "trim": 0.0,
+    "length": 1.39,
+    "level": -31.9,
+    "action": "The pair releases into the text"
+  },
+  {
+    "frame": 2223,
+    "start": 36.38128,
+    "sound": 1482,
+    "trim": 0.18933,
+    "length": 1.48,
+    "level": -29.3,
+    "action": "Settle the sound field into the case"
+  },
+  {
+    "frame": 2326,
+    "start": 38.71136,
+    "sound": 1130,
+    "trim": 0.15054,
+    "length": 0.21246,
+    "level": -26.3,
+    "action": "Left magnetic seat"
+  },
+  {
+    "frame": 2342,
+    "start": 38.96264,
+    "sound": 1130,
+    "trim": 0.15054,
+    "length": 0.21246,
+    "level": -26.3,
+    "action": "Right magnetic seat"
+  },
+  {
+    "frame": 2404,
+    "start": 40.00754,
+    "sound": 2857,
+    "trim": 0.04304,
+    "length": 0.264,
+    "level": -22.3,
+    "action": "Hinge detent"
+  },
+  {
+    "frame": 2405,
+    "start": 40.03492,
+    "sound": 1118,
+    "trim": 0.16875,
+    "length": 0.222,
+    "level": -29.3,
+    "action": "Case closure body"
+  },
+  {
+    "frame": 2462,
+    "start": 40.67103,
+    "sound": 1482,
+    "trim": 0.48933,
+    "length": 1.89715,
+    "level": -35.2,
+    "action": "End mark air"
+  }
+]

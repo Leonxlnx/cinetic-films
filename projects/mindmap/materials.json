@@ -1,0 +1,101 @@
+{
+  "local_inputs": {
+    "assets/ModernJazzSamba.mp3": {
+      "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Modern%20Jazz%20Samba.mp3",
+      "sha256": "d993cbee80bba09af9c0b7eb92df80729ac68940059c6844f60e7f33f25c5bb1"
+    },
+    "assets/googlesans.ttf": {
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/googlesans/GoogleSans%5BGRAD%2Copsz%2Cwght%5D.ttf",
+      "sha256": "d0a87d835a944b8b40d0e82a5651bb59ab97b936a2aeed5946eb57e7b2a3a90a"
+    },
+    "assets/googlesansflex.ttf": {
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/googlesansflex/GoogleSansFlex%5BROND%2Copsz%2Cslnt%2Cwdth%2Cwght%5D.ttf",
+      "sha256": "a9ac770798857d5e8ac593ced42b22e40a7c08cec98319f92b0eccc2783a77ba"
+    },
+    "assets/googlesans-OFL.txt": {
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/googlesans/OFL.txt",
+      "sha256": "2b75ef20f13d83a7514aee452c4782c20cdc9ff2dee17600f44d37a06d4fb958"
+    },
+    "assets/googlesansflex-OFL.txt": {
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/googlesansflex/OFL.txt",
+      "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137"
+    },
+    "refs/first-hero.png": {
+      "source": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NotebookLM_StudentBlogHeader_Opt1_16x9_4gWXA1.width-1300.png",
+      "sha256": "8a38f68cb543e22429f29f5fca830089e5f2a4e7fe7b939fb3a336f7d3268824"
+    },
+    "../assets/kenney-interface/tick_002.ogg": {
+      "source": "https://opengameart.org/content/interface-sounds",
+      "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b"
+    },
+    "../assets/kenney-interface/click_001.ogg": {
+      "source": "https://opengameart.org/content/interface-sounds",
+      "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9"
+    },
+    "../assets/kenney-interface/License.txt": {
+      "source": "https://opengameart.org/content/interface-sounds",
+      "sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9"
+    }
+  },
+  "interface_sounds": {
+    "collection": "Interface Sounds 1.0",
+    "artist": "Kenney",
+    "source": "https://opengameart.org/content/interface-sounds",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "archive_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+    "uses": {
+      "press": "tick_002.ogg",
+      "release": "click_001.ogg"
+    },
+    "changes": "Resampled, panned and layered under the four synthesized interactions. Release follows press by 42 ms."
+  },
+  "recording": {
+    "title": "Modern Jazz Samba",
+    "artist": "Kevin MacLeod",
+    "isrc": "USUAN1100153",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Excerpts, timing edits, level automation and a stereo mix with new sound design."
+  },
+  "typefaces": {
+    "families": [
+      "Google Sans",
+      "Google Sans Flex"
+    ],
+    "license": "SIL Open Font License 1.1"
+  },
+  "identification": {
+    "owner": "Google",
+    "source": "refs/first-hero.png",
+    "crop": [
+      387,
+      331,
+      914,
+      400
+    ],
+    "rect": "x0 y0 x1 y1, right and bottom exclusive",
+    "detail": "The launch wordmark and symbol remain together in the final title. The small header uses the symbol alone."
+  },
+  "guide": "NOTES.md",
+  "consulted": {
+    "refs/first.html": {
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-studying-help/",
+      "sha256": "6e9a8134151eec6d24734fab21128e71d9184b89cf77ed90adc9370ca5763849"
+    },
+    "refs/brain.m4v": {
+      "source": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/KR_NLM_MindMap.m4v",
+      "sha256": "a230e8da3275a9d67e9daec954f03d992988acf28a404a38dce85300365ed8cd"
+    },
+    "refs/help.html": {
+      "source": "https://support.google.com/notebooklm/answer/16212283?hl=en",
+      "sha256": "cb94c3feae984af07733c0c0ee86fe27744d820d9c76abe1698f796b8f08a421"
+    },
+    "refs/lic.html": {
+      "source": "https://incompetech.com/music/royalty-free/licenses/",
+      "sha256": "479019ed42fd8384c63c04bd95dc6d0e0e0da505ddd6f567a13018c724f8416d"
+    },
+    "refs/pieces.json": {
+      "source": "https://incompetech.com/music/royalty-free/pieces.json",
+      "sha256": "54802ad340562624b9d1c9c97aa9f005e2b9bf79001f8a1a07ed857e68b2164a"
+    }
+  }
+}

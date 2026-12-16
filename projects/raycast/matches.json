@@ -1,0 +1,261 @@
+[
+  {
+    "frame": 30,
+    "action": "Miso tips the large ball up with one nudge",
+    "delay_ms": 0.0,
+    "correlation": 0.5004,
+    "evidence": "match"
+  },
+  {
+    "frame": 60,
+    "action": "The period lands beside fetch",
+    "delay_ms": 0.0,
+    "correlation": 0.6399,
+    "evidence": "match"
+  },
+  {
+    "frame": 118,
+    "action": "The two words part around the illustration",
+    "delay_ms": null,
+    "correlation": null,
+    "evidence": "weak"
+  },
+  {
+    "frame": 158,
+    "action": "The collar swings as the trot stops",
+    "delay_ms": null,
+    "correlation": null,
+    "evidence": "weak"
+  },
+  {
+    "frame": 226,
+    "action": "The period becomes a width handle",
+    "delay_ms": 0.0,
+    "correlation": 0.5511,
+    "evidence": "match"
+  },
+  {
+    "frame": 299,
+    "action": "The left end pins to the cuff",
+    "delay_ms": 0.0,
+    "correlation": 0.3942,
+    "evidence": "match"
+  },
+  {
+    "frame": 325,
+    "action": "The right end pins to the cuff",
+    "delay_ms": 0.0,
+    "correlation": 0.7278,
+    "evidence": "match"
+  },
+  {
+    "frame": 365,
+    "action": "Repeat begins the fourth stripe",
+    "delay_ms": 0.0,
+    "correlation": 0.6582,
+    "evidence": "match"
+  },
+  {
+    "frame": 448,
+    "action": "The pale courses draw together at spacing 48",
+    "delay_ms": 0.0,
+    "correlation": 0.9189,
+    "evidence": "match"
+  },
+  {
+    "frame": 710,
+    "action": "The event title catches its red period",
+    "delay_ms": 0.0,
+    "correlation": 0.1923,
+    "evidence": "match"
+  },
+  {
+    "frame": 862,
+    "action": "Miso touches down in the square",
+    "delay_ms": 0.0,
+    "correlation": 0.1936,
+    "evidence": "match"
+  },
+  {
+    "frame": 947,
+    "action": "The Story pose rises through the title",
+    "delay_ms": null,
+    "correlation": null,
+    "evidence": "ambiguous"
+  },
+  {
+    "frame": 1139,
+    "action": "The profile tosses the ball into the phrase",
+    "delay_ms": 0.0,
+    "correlation": 0.1393,
+    "evidence": "match"
+  },
+  {
+    "frame": 1194,
+    "action": "The period hits the illustration baseline",
+    "delay_ms": 0.0,
+    "correlation": 0.2476,
+    "evidence": "match"
+  },
+  {
+    "frame": 1271,
+    "action": "The back paws leave the floor",
+    "delay_ms": 0.0,
+    "correlation": 0.2868,
+    "evidence": "match"
+  },
+  {
+    "frame": 1284,
+    "action": "The period takes off again",
+    "delay_ms": 0.0,
+    "correlation": 0.3388,
+    "evidence": "match"
+  },
+  {
+    "frame": 1318,
+    "action": "The vault passes over the lettering",
+    "delay_ms": null,
+    "correlation": null,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1380,
+    "action": "The profile sends the ball back",
+    "delay_ms": -0.021,
+    "correlation": 0.1741,
+    "evidence": "match"
+  },
+  {
+    "frame": 1437,
+    "action": "The square sends the ball back",
+    "delay_ms": 0.0,
+    "correlation": 0.242,
+    "evidence": "match"
+  },
+  {
+    "frame": 1493,
+    "action": "The Story sends the ball back",
+    "delay_ms": 0.0,
+    "correlation": 0.2442,
+    "evidence": "match"
+  },
+  {
+    "frame": 1554,
+    "action": "The ball docks as Poppy paint",
+    "delay_ms": 0.0,
+    "correlation": 0.2183,
+    "evidence": "match"
+  },
+  {
+    "frame": 1624,
+    "action": "Cobalt opens across the profile",
+    "delay_ms": 0.0,
+    "correlation": 0.3615,
+    "evidence": "match"
+  },
+  {
+    "frame": 1807,
+    "action": "Poppy runs back across the linked pictures",
+    "delay_ms": 0.0,
+    "correlation": 0.5485,
+    "evidence": "match"
+  },
+  {
+    "frame": 1975,
+    "action": "Export engages for all four sizes",
+    "delay_ms": 0.0,
+    "correlation": 0.2604,
+    "evidence": "match"
+  },
+  {
+    "frame": 1983,
+    "action": "The confirmation tick draws in",
+    "delay_ms": null,
+    "correlation": null,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2041,
+    "action": "Four artboards become one course",
+    "delay_ms": null,
+    "correlation": null,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2094,
+    "action": "The first bounce touches the path in the square",
+    "delay_ms": 0.0,
+    "correlation": 0.2351,
+    "evidence": "match"
+  },
+  {
+    "frame": 2100,
+    "action": "A front paw reaches the square",
+    "delay_ms": null,
+    "correlation": null,
+    "evidence": "ambiguous"
+  },
+  {
+    "frame": 2133,
+    "action": "A second stride starts on the square",
+    "delay_ms": 0.0,
+    "correlation": 0.3009,
+    "evidence": "match"
+  },
+  {
+    "frame": 2155,
+    "action": "The second bounce sets up the long jump",
+    "delay_ms": 0.0,
+    "correlation": 0.1889,
+    "evidence": "match"
+  },
+  {
+    "frame": 2194,
+    "action": "The long jump opens the park",
+    "delay_ms": 0.0,
+    "correlation": 0.1444,
+    "evidence": "match"
+  },
+  {
+    "frame": 2266,
+    "action": "A front paw meets the meadow",
+    "delay_ms": 0.0,
+    "correlation": 0.2975,
+    "evidence": "match"
+  },
+  {
+    "frame": 2280,
+    "action": "The raised nose catches the ball",
+    "delay_ms": 0.0,
+    "correlation": 0.1418,
+    "evidence": "match"
+  },
+  {
+    "frame": 2400,
+    "action": "Miso starts the final nose tap",
+    "delay_ms": 0.0,
+    "correlation": 0.2482,
+    "evidence": "match"
+  },
+  {
+    "frame": 2441,
+    "action": "The knit closes down to three strokes",
+    "delay_ms": 0.0,
+    "correlation": 0.819,
+    "evidence": "match"
+  },
+  {
+    "frame": 2491,
+    "action": "The short stroke rebounds the ball",
+    "delay_ms": 0.0,
+    "correlation": 0.4144,
+    "evidence": "match"
+  },
+  {
+    "frame": 2528,
+    "action": "The cap lands on the Wefto symbol",
+    "delay_ms": 0.0,
+    "correlation": 0.2467,
+    "evidence": "match"
+  }
+]

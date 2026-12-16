@@ -1,0 +1,8 @@
+{
+  "path": "assets/icons/bbtLocation-off.png",
+  "url": "https://raw.githubusercontent.com/Stellarium/stellarium/v26.3/data/gui/bbtLocation-off.png",
+  "source": "https://github.com/Stellarium/stellarium/blob/v26.3/data/gui/bbtLocation-off.png",
+  "kind": "interface reference",
+  "bytes": 9105,
+  "sha256": "b960cd15d6dcafa764868f2a79d2cd474d0b064025783b1c153fbd499b7a994a"
+}

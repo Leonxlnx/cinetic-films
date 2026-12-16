@@ -1,0 +1,154 @@
+[
+  {
+    "frame": 17,
+    "action": "The cursor wakes the flat mark"
+  },
+  {
+    "frame": 73,
+    "action": "The six surfaces open around the first line"
+  },
+  {
+    "frame": 211,
+    "action": "The word Codex settles into the project sidebar"
+  },
+  {
+    "frame": 326,
+    "action": "Press Annotate"
+  },
+  {
+    "frame": 345,
+    "action": "Blue corners trace the browser selection"
+  },
+  {
+    "frame": 394,
+    "action": "Click the mark to comment"
+  },
+  {
+    "frame": 405,
+    "action": "A single numbered comment opens"
+  },
+  {
+    "frame": 431,
+    "action": "Type Make it bloom on hover."
+  },
+  {
+    "frame": 529,
+    "action": "Save the comment"
+  },
+  {
+    "frame": 545,
+    "action": "The blue one reaches the composer"
+  },
+  {
+    "frame": 549,
+    "action": "Type Apply this."
+  },
+  {
+    "frame": 635,
+    "action": "Press Send"
+  },
+  {
+    "frame": 649,
+    "action": "The up arrow becomes the added line count"
+  },
+  {
+    "frame": 722,
+    "action": "Open the two changed files"
+  },
+  {
+    "frame": 957,
+    "action": "The added source lines fold into the live mark"
+  },
+  {
+    "frame": 1056,
+    "action": "Leave the symbol and return to the desktop"
+  },
+  {
+    "frame": 1184,
+    "action": "Hover over the mark in the browser"
+  },
+  {
+    "frame": 1260,
+    "action": "The light follows the pointer across the open mark"
+  },
+  {
+    "frame": 1352,
+    "action": "The pointer leaves and the mark closes"
+  },
+  {
+    "frame": 1420,
+    "action": "Focus the follow-up field"
+  },
+  {
+    "frame": 1457,
+    "action": "Type On tap, too."
+  },
+  {
+    "frame": 1543,
+    "action": "Send the follow-up"
+  },
+  {
+    "frame": 1636,
+    "action": "Open the updated source"
+  },
+  {
+    "frame": 1694,
+    "action": "Grab the browser divider"
+  },
+  {
+    "frame": 1738,
+    "action": "The divider crosses the new click handler"
+  },
+  {
+    "frame": 1786,
+    "action": "Release the divider"
+  },
+  {
+    "frame": 1877,
+    "action": "The narrow page comes into focus"
+  },
+  {
+    "frame": 1928,
+    "action": "Touch the closed symbol"
+  },
+  {
+    "frame": 1937,
+    "action": "Release to open the touch version"
+  },
+  {
+    "frame": 2044,
+    "action": "The click handler comes into focus in the glass"
+  },
+  {
+    "frame": 2118,
+    "action": "Pull back from the reflected line"
+  },
+  {
+    "frame": 2201,
+    "action": "Touch the open symbol again"
+  },
+  {
+    "frame": 2211,
+    "action": "Release to close the touch version"
+  },
+  {
+    "frame": 2349,
+    "action": "The composer rises from the finished page"
+  },
+  {
+    "frame": 2439,
+    "action": "Focus the composer again"
+  },
+  {
+    "frame": 2486,
+    "action": "The insertion point turns toward the underscore"
+  },
+  {
+    "frame": 2503,
+    "action": "The caret settles into the app icon"
+  },
+  {
+    "frame": 2556,
+    "action": "The Codex name joins the app icon"
+  }
+]

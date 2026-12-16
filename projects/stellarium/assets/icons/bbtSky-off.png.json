@@ -1,0 +1,8 @@
+{
+  "path": "assets/icons/bbtSky-off.png",
+  "url": "https://raw.githubusercontent.com/Stellarium/stellarium/v26.3/data/gui/bbtSky-off.png",
+  "source": "https://github.com/Stellarium/stellarium/blob/v26.3/data/gui/bbtSky-off.png",
+  "kind": "interface reference",
+  "bytes": 14057,
+  "sha256": "181f6ac553f56aa9974614eb5c9837b42e5e7d228d0d907ad171bbffc6e9ad5d"
+}

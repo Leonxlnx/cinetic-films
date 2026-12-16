@@ -1,0 +1,868 @@
+{
+  "final": "final.mp4",
+  "sha256": "81cf7f5ff9dbab264e3fe6c31dfe62d8f462e4782e15b6d388c75a11d9a9ed6a",
+  "bytes": 49427510,
+  "source_edition": "scratch/theorem-master",
+  "source_receipt_sha256": "997b77cd57ab11a6dda4c6de243044b5017a9a600b218759ce4897073f89fb25",
+  "source_plan_sha256": "c9dd54bc8471e6c2e58a8ba1a08bf4bd84f01112e2d8350e7b0eb1d3b836a9a0",
+  "picture_inputs": "69c3281bb190801be9997e314c5cea1c9fb2b7fbf54eb509759c329f07a023a3",
+  "audio_pcm_sha256": "d6b1c01ccd21cbee05337c9903f9fd59974af1728eb9cf81cc6fdf930cafe810",
+  "approved_study_mix": "99d305cfa01a640b568f7681e9877020fe94057b3c27d1ededc6a421f794d681",
+  "poster_sha256": "70688459d98f88e2d4425c359854f3932d95634b9d7df579ec3afd52755e887c",
+  "gallery_still": 86,
+  "video": {
+    "seconds": 44.8,
+    "count": 2688,
+    "step_s": "1/60",
+    "keyframes": [
+      0,
+      66,
+      180,
+      182,
+      216,
+      251,
+      354,
+      445,
+      530,
+      554,
+      704,
+      781,
+      849,
+      961,
+      1046,
+      1147,
+      1203,
+      1305,
+      1422,
+      1512,
+      1638,
+      1739,
+      1829,
+      1931,
+      2015,
+      2111,
+      2217,
+      2311,
+      2392,
+      2421,
+      2535
+    ],
+    "each_section_random_access": true
+  },
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "frames": 2688,
+  "packets": {
+    "container_boxes": {
+      "ftyp": [
+        0,
+        32
+      ],
+      "moov": [
+        32,
+        67933
+      ],
+      "free": [
+        67965,
+        8
+      ],
+      "mdat": [
+        67973,
+        49359537
+      ]
+    },
+    "faststart": true,
+    "video_bit_rate": 8480628,
+    "video_time_base": "1/60000",
+    "pts_step_ticks": 1000,
+    "dts_step_ticks": 1000,
+    "decode_lead_ticks": 2000,
+    "exact_payloads_compared_to_picture_mp4": 2688,
+    "timeline_and_payload_hash": "a07cbc91f122c3c63e8660c49f986fc1153b700cd8dbf3a8e94d86fd956c8b77"
+  },
+  "sampling": {
+    "temporal_samples": 36467,
+    "range": [
+      1,
+      124
+    ],
+    "registration": "Absolute-time at 60 fps, centered 46.7 percent shutter",
+    "surface": "8 samples per pixel"
+  },
+  "repeated_rgb": [
+    651,
+    652,
+    655,
+    656,
+    657,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    668,
+    669,
+    670,
+    671,
+    672,
+    673,
+    674,
+    675,
+    676,
+    677,
+    678,
+    679,
+    680,
+    681,
+    684,
+    686,
+    687,
+    688,
+    691,
+    692,
+    761,
+    762,
+    763,
+    764,
+    818,
+    1361,
+    1362,
+    1363,
+    1364,
+    1365,
+    1366,
+    1367,
+    1369,
+    1370,
+    1377,
+    1378,
+    1381,
+    1382,
+    1385,
+    1386,
+    1389,
+    1390,
+    2305,
+    2306,
+    2307,
+    2308,
+    2309,
+    2310,
+    2317,
+    2318,
+    2321,
+    2322,
+    2324,
+    2325,
+    2326,
+    2327,
+    2328,
+    2329,
+    2330,
+    2331,
+    2332,
+    2333,
+    2334,
+    2335,
+    2337,
+    2338,
+    2339,
+    2340,
+    2341,
+    2342,
+    2343,
+    2344,
+    2345,
+    2346,
+    2347,
+    2348,
+    2349,
+    2350,
+    2351,
+    2353,
+    2354,
+    2357,
+    2358,
+    2359,
+    2360,
+    2361,
+    2362,
+    2363,
+    2365,
+    2366,
+    2369,
+    2370,
+    2371,
+    2372,
+    2373,
+    2374,
+    2375,
+    2538,
+    2541,
+    2542,
+    2545,
+    2546,
+    2549,
+    2550,
+    2553,
+    2554,
+    2557,
+    2558,
+    2561,
+    2562,
+    2565,
+    2566,
+    2569,
+    2570,
+    2573,
+    2574,
+    2577,
+    2578,
+    2581,
+    2582,
+    2585,
+    2586,
+    2589,
+    2590,
+    2593,
+    2594,
+    2597,
+    2598,
+    2601,
+    2602,
+    2605,
+    2606,
+    2609,
+    2610,
+    2613,
+    2614,
+    2617,
+    2618,
+    2621,
+    2622,
+    2625,
+    2626,
+    2629,
+    2630,
+    2633,
+    2634,
+    2637,
+    2638,
+    2641,
+    2642,
+    2645,
+    2646,
+    2649,
+    2650,
+    2653,
+    2654,
+    2657,
+    2658,
+    2661,
+    2662,
+    2665,
+    2666,
+    2669,
+    2670,
+    2673,
+    2674,
+    2677,
+    2678,
+    2680,
+    2681,
+    2682,
+    2683,
+    2684,
+    2685,
+    2686,
+    2687
+  ],
+  "identical_runs_inclusive": [
+    [
+      650,
+      652,
+      "Read the first question"
+    ],
+    [
+      654,
+      681,
+      "Read the first question"
+    ],
+    [
+      683,
+      684,
+      "Read the first question"
+    ],
+    [
+      685,
+      688,
+      "Read the first question"
+    ],
+    [
+      690,
+      692,
+      "Read the first question"
+    ],
+    [
+      760,
+      764,
+      "Hold 7 by 7 before ruling"
+    ],
+    [
+      817,
+      818,
+      "Ruling complete, before the table tilts"
+    ],
+    [
+      1360,
+      1367,
+      "Read the second question"
+    ],
+    [
+      1368,
+      1370,
+      "Read the second question"
+    ],
+    [
+      1376,
+      1378,
+      "Read the second question"
+    ],
+    [
+      1380,
+      1382,
+      "Read the second question"
+    ],
+    [
+      1384,
+      1386,
+      "Read the second question"
+    ],
+    [
+      1388,
+      1390,
+      "Read the second question"
+    ],
+    [
+      2304,
+      2310,
+      "Length lands in the answer"
+    ],
+    [
+      2316,
+      2318,
+      "Read answer with caret"
+    ],
+    [
+      2320,
+      2322,
+      "Read answer with caret"
+    ],
+    [
+      2323,
+      2335,
+      "Read answer with caret"
+    ],
+    [
+      2336,
+      2351,
+      "Read answer after blink"
+    ],
+    [
+      2352,
+      2354,
+      "Read answer after blink"
+    ],
+    [
+      2356,
+      2363,
+      "Read answer after blink"
+    ],
+    [
+      2364,
+      2366,
+      "Read answer after blink"
+    ],
+    [
+      2368,
+      2375,
+      "Read answer after blink"
+    ],
+    [
+      2537,
+      2538,
+      "Title and music tail"
+    ],
+    [
+      2540,
+      2542,
+      "Title and music tail"
+    ],
+    [
+      2544,
+      2546,
+      "Title and music tail"
+    ],
+    [
+      2548,
+      2550,
+      "Title and music tail"
+    ],
+    [
+      2552,
+      2554,
+      "Title and music tail"
+    ],
+    [
+      2556,
+      2558,
+      "Title and music tail"
+    ],
+    [
+      2560,
+      2562,
+      "Title and music tail"
+    ],
+    [
+      2564,
+      2566,
+      "Title and music tail"
+    ],
+    [
+      2568,
+      2570,
+      "Title and music tail"
+    ],
+    [
+      2572,
+      2574,
+      "Title and music tail"
+    ],
+    [
+      2576,
+      2578,
+      "Title and music tail"
+    ],
+    [
+      2580,
+      2582,
+      "Title and music tail"
+    ],
+    [
+      2584,
+      2586,
+      "Title and music tail"
+    ],
+    [
+      2588,
+      2590,
+      "Title and music tail"
+    ],
+    [
+      2592,
+      2594,
+      "Title and music tail"
+    ],
+    [
+      2596,
+      2598,
+      "Title and music tail"
+    ],
+    [
+      2600,
+      2602,
+      "Title and music tail"
+    ],
+    [
+      2604,
+      2606,
+      "Title and music tail"
+    ],
+    [
+      2608,
+      2610,
+      "Title and music tail"
+    ],
+    [
+      2612,
+      2614,
+      "Title and music tail"
+    ],
+    [
+      2616,
+      2618,
+      "Title and music tail"
+    ],
+    [
+      2620,
+      2622,
+      "Title and music tail"
+    ],
+    [
+      2624,
+      2626,
+      "Title and music tail"
+    ],
+    [
+      2628,
+      2630,
+      "Title and music tail"
+    ],
+    [
+      2632,
+      2634,
+      "Title and music tail"
+    ],
+    [
+      2636,
+      2638,
+      "Title and music tail"
+    ],
+    [
+      2640,
+      2642,
+      "Title and music tail"
+    ],
+    [
+      2644,
+      2646,
+      "Title and music tail"
+    ],
+    [
+      2648,
+      2650,
+      "Title and music tail"
+    ],
+    [
+      2652,
+      2654,
+      "Title and music tail"
+    ],
+    [
+      2656,
+      2658,
+      "Title and music tail"
+    ],
+    [
+      2660,
+      2662,
+      "Title and music tail"
+    ],
+    [
+      2664,
+      2666,
+      "Title and music tail"
+    ],
+    [
+      2668,
+      2670,
+      "Title and music tail"
+    ],
+    [
+      2672,
+      2674,
+      "Title and music tail"
+    ],
+    [
+      2676,
+      2678,
+      "Title and music tail"
+    ],
+    [
+      2679,
+      2687,
+      "Title and music tail"
+    ]
+  ],
+  "rgb_tests": {
+    "witness_count": 298,
+    "mean_mae": 1.76333,
+    "worst_mae": 2.059477,
+    "worst_block": 4
+  },
+  "joins": {
+    "edition": "theorem-master",
+    "master_sha256": "81cf7f5ff9dbab264e3fe6c31dfe62d8f462e4782e15b6d388c75a11d9a9ed6a",
+    "independent_frames": 112,
+    "elapsed": 31.345,
+    "bit_identical": 78,
+    "maximum_mae": 0.006755,
+    "maximum_32px_block": 2,
+    "inherited_sections": []
+  },
+  "cues_sha256": "c42fb944cee4594c53f6bf6dbcff2af7f056d8ad5e71afc9311c670f3e6cd570",
+  "matches_sha256": "597ccd010dce739d5165c778cf9ca12b5508c777d722df21fe5a16b4e11763a6",
+  "contacts_sha256": "f88513b00d7bb6d1a85fa9d09e57f0e596d9beeef97f7a4bd6c1ea1c8527bdcc",
+  "audio": {
+    "stereo": {
+      "LUFS": -14.7,
+      "dBTP": -1.6,
+      "LRA": 4.2
+    },
+    "mono": {
+      "LUFS": -19.2,
+      "dBTP": -2.4,
+      "LRA": 3.9
+    },
+    "sample_rate": 48000,
+    "decoded_samples": 2150400,
+    "program_samples": 2150400,
+    "left_right_correlation": 0.318668,
+    "audio_bit_rate": 333414,
+    "packet_count": 2101,
+    "time_base": "1/48000",
+    "first_pts": -1024,
+    "program_last_sample_exclusive": 2150400,
+    "exact_payloads_compared_to_approved_F": 2101,
+    "timeline_and_payload_hash": "cf78f92fdbfb8236092ae73c1d9ecb58284c5e3bacca537393c9e62a19eab93b"
+  },
+  "cue_validation": {
+    "direct": {
+      "overall": {
+        "observed": 176,
+        "evidence": {
+          "match": 103,
+          "weak": 71,
+          "ambiguous": 2
+        },
+        "zero_delay_count": 149,
+        "maximum_absolute_delay_samples": 2398,
+        "minimum_correlation": 0.041699
+      },
+      "above_threshold": {
+        "observed": 103,
+        "evidence": {
+          "match": 103
+        },
+        "zero_delay_count": 100,
+        "maximum_absolute_delay_samples": 2352,
+        "minimum_correlation": 0.160976
+      },
+      "above_threshold_beyond_one_ms": [
+        {
+          "frame": 793,
+          "action": "Ruling 2",
+          "delay_ms": 48.97917,
+          "correlation": 0.22397
+        },
+        {
+          "frame": 808,
+          "action": "Ruling 7",
+          "delay_ms": -49.0,
+          "correlation": 0.256981
+        },
+        {
+          "frame": 1094,
+          "action": "Half-turn 3 row 2",
+          "delay_ms": 48.5,
+          "correlation": 0.163046
+        }
+      ],
+      "repeat_series": {
+        "observed": 11,
+        "evidence": {
+          "match": 2,
+          "weak": 9
+        },
+        "zero_delay_count": 11,
+        "maximum_absolute_delay_samples": 0,
+        "minimum_correlation": 0.057995
+      },
+      "program_clock": {
+        "observed": 45,
+        "evidence": {
+          "weak": 42,
+          "match": 3
+        },
+        "zero_delay_count": 45,
+        "maximum_absolute_delay_samples": 0,
+        "minimum_correlation": 0.992788
+      },
+      "music": {
+        "observed": 18,
+        "evidence": {
+          "weak": 18
+        },
+        "zero_delay_count": 4,
+        "maximum_absolute_delay_samples": 5,
+        "minimum_correlation": 0.54114
+      }
+    },
+    "model_assisted": {
+      "full_bandwidth": {
+        "observed": 176,
+        "evidence": {
+          "match": 147,
+          "weak": 29
+        },
+        "zero_delay_count": 175,
+        "maximum_absolute_delay_samples": 275,
+        "minimum_correlation": 0.665959
+      },
+      "source_eq": {
+        "observed": 176,
+        "evidence": {
+          "match": 147,
+          "weak": 29
+        },
+        "zero_delay_count": 176,
+        "maximum_absolute_delay_samples": 0,
+        "minimum_correlation": 0.907437
+      },
+      "assumption": "The exact gain envelope, simultaneous effects and music are known. These are supporting observations using the mixer. Keep them separate from direct waveform matches."
+    },
+    "matched_picture_contacts": 88,
+    "range_from_independent_picture_to_dry_peak_ms": [
+      -10.60417,
+      7.16667
+    ],
+    "page": {
+      "Book": {
+        "event": "The white ink in the interpolated word mode clears the lifted edge.",
+        "visual_time_s": 40.587226171344646,
+        "visual_frame": 2435.2335702806786,
+        "audio_peak_s": 40.60039583333333,
+        "peak_offset_ms": 13.169661988683856,
+        "first_whole_frame": 2436,
+        "shutter_samples": 30,
+        "peak_from_whole_frame_ms": 0.39583333332871007
+      },
+      "Page": {
+        "event": "The first white corner of paper is visible at upper left.",
+        "visual_time_s": 40.80290590423598,
+        "visual_frame": 2448.1743542541585,
+        "audio_peak_s": 40.807291666666664,
+        "peak_offset_ms": 4.385762430686668,
+        "first_whole_frame": 2449,
+        "shutter_samples": 26,
+        "peak_from_whole_frame_ms": -9.375000000005684
+      },
+      "ChatGPT": {
+        "event": "The entire moving title in ChatGPT clears the trailing blue edge.",
+        "visual_time_s": 41.26613338962212,
+        "visual_frame": 2475.968003377327,
+        "audio_peak_s": 41.28366666666667,
+        "peak_offset_ms": 17.533277044549322,
+        "first_whole_frame": 2477,
+        "shutter_samples": 24,
+        "peak_from_whole_frame_ms": 0.3333333333372934
+      }
+    },
+    "recorded_interface_sounds": 64,
+    "dry_peak_from_ui_marker_ms": [
+      -0.875,
+      0.1875
+    ],
+    "dry_onset_minus_18dB_from_ui_marker_ms": [
+      -2.7292,
+      -0.1667
+    ],
+    "events_by_family": {
+      "gesture": 31,
+      "chalk_tap": 22,
+      "pitched": 29,
+      "wood": 18,
+      "ui": 64,
+      "chalk_accent": 12
+    },
+    "pitch_comparison": {
+      "3": {
+        "design_Hz": 247.22067,
+        "measured_Hz": 247.27518,
+        "cents": 0.38167
+      },
+      "6": {
+        "design_Hz": 494.44134,
+        "measured_Hz": 494.53208,
+        "cents": 0.31769
+      },
+      "4": {
+        "design_Hz": 329.62756,
+        "measured_Hz": 329.69607,
+        "cents": 0.35977
+      },
+      "8": {
+        "design_Hz": 659.25512,
+        "measured_Hz": 659.37694,
+        "cents": 0.31988
+      },
+      "5": {
+        "design_Hz": 412.03445,
+        "measured_Hz": 412.11372,
+        "cents": 0.33305
+      },
+      "10": {
+        "design_Hz": 824.0689,
+        "measured_Hz": 824.24071,
+        "cents": 0.3609
+      },
+      "soft": {
+        "design_Hz": 412.03445,
+        "measured_Hz": 412.12648,
+        "cents": 0.38664
+      }
+    }
+  },
+  "mix_parts": {
+    "count": 6,
+    "sha256": "0ae6d9da8bd9346be0e0de93511e0ded5c23f571d5010a400843d9c0ac7f248d",
+    "maximum_sum_error": 1.4901161193847656e-07
+  },
+  "geometry": {
+    "samples": 6001,
+    "interior_tests": 43093,
+    "overlaps": 0,
+    "outer_area": 49.0,
+    "piece_area": 6.0,
+    "copies": 4,
+    "uncovered_area": 25.0,
+    "first_white_areas": [
+      9.0,
+      16.0
+    ],
+    "last_white_polygon": [
+      [
+        3.0,
+        0.0
+      ],
+      [
+        7.0,
+        3.0
+      ],
+      [
+        4.0,
+        7.0
+      ],
+      [
+        0.0,
+        4.0
+      ]
+    ],
+    "last_squared_distances": [
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      50.0,
+      50.0
+    ]
+  },
+  "proof_folder": "scratch/theorem-master-proof",
+  "proofs": {
+    "audio/audio-measurements.json": "b036548aafbc9abacff4d4c83f545a11969edf6d83b02b93cac5d04b85197045",
+    "audio/matches.json": "597ccd010dce739d5165c778cf9ca12b5508c777d722df21fe5a16b4e11763a6",
+    "audio/contacts.json": "f88513b00d7bb6d1a85fa9d09e57f0e596d9beeef97f7a4bd6c1ea1c8527bdcc",
+    "controls/absolute.json": "9c3500eab572c63668582c674101d2f2ab5134dc0ad45b1a16a4cd58dd4a6be1",
+    "picture/decoded.json": "2e9403cb55465a95b46654858af42476e9712b3e81bc31bb3e72c9ac9bca091c",
+    "picture/frames.json": "357e7ea643b2727936c74c33844c16fb32f23d044f829b0ee99c3dcd84700464",
+    "geometry.json": "929488a4cecd6ed0f82b678fef003d19e14613ae42ab3026cca46f9e7c61b95c",
+    "registration.json": "a62b7724d119f6c1a8c31297404fef22c64bc02b1e375bf369ccf9dec9fc8a6e"
+  }
+}

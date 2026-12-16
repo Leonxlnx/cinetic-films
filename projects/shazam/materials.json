@@ -1,0 +1,146 @@
+{
+  "local_inputs": {
+    "assets/Cold Funk.mp3": {
+      "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cold%20Funk.mp3",
+      "sha256": "a7d0b772f05b99c4ac3df28cb2feaa5190781c2b87bceef5052cc45408b6fc75"
+    },
+    "assets/coast.mp4": {
+      "source": "https://npgallery.nps.gov/GetAsset/6fc09aec-7fc2-47ed-b8cc-e1b10861dd3e/original",
+      "sha256": "3b9c2f22db35d66c279017e672c1b70413219ebff8064313fd651ea9416a9ac6"
+    },
+    "assets/Shrikhand.ttf": {
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/shrikhand/Shrikhand-Regular.ttf",
+      "sha256": "8ba32f6d6a96fb8dbc92fc1acfbc4d2123d5348063d89b2c3dd784e7afcb81af"
+    },
+    "assets/Shrikhand-OFL.txt": {
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/shrikhand/OFL.txt",
+      "sha256": "325e890b8b26fe0a683c3ba24c506d902bdd7034d9c47bd7fa2bb72b5433b9c9"
+    },
+    "assets/Anton.ttf": {
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf",
+      "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab"
+    },
+    "assets/Anton-OFL.txt": {
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/anton/OFL.txt",
+      "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4"
+    },
+    "assets/kloppenheim_06_puresky.hdr": {
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloppenheim_06_puresky_2k.hdr",
+      "sha256": "99451201586489ef3288c97bfac2a2ac232a5491c51a1faf0ec8ea39f3ccd533"
+    },
+    "../assets/Book.ttf": {
+      "source": "https://rsms.me/inter/",
+      "sha256": "5f62aa28795ffedd936e1f96595724952575421f74536cace14e0341326970d3"
+    },
+    "../assets/Text.ttf": {
+      "source": "https://rsms.me/inter/",
+      "sha256": "21989814093edd2bdc788644c4c157a276a534d650a7eca9a93ac5771cdc843a"
+    },
+    "../assets/Strong.ttf": {
+      "source": "https://rsms.me/inter/",
+      "sha256": "977e9b40552892d9c8ea34dd00b25df6edf80d74cc4a265c5b65f5557b5cf31d"
+    },
+    "../assets/Display.ttf": {
+      "source": "https://rsms.me/inter/",
+      "sha256": "ba94fb4b71490841448e8f032d7cfa5879fde28fe7ffb81ae99317f4cb4b4364"
+    },
+    "../assets/Heavy.ttf": {
+      "source": "https://rsms.me/inter/",
+      "sha256": "734db00537954958af381d69a83e495481fc45383411717c8c5d8e05e1330f07"
+    },
+    "../assets/Semibold.ttf": {
+      "source": "https://rsms.me/inter/",
+      "sha256": "ade2bb74b1ccc6cabcb542879052b39e6ee5a8f22121f0bc6ed1b51a39514e17"
+    }
+  },
+  "shared_audio": {
+    "source": "https://opengameart.org/content/interface-sounds",
+    "license": "CC0 1.0",
+    "pack": "Interface Sounds 1.0",
+    "artist": "Kenney",
+    "archive": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+    "files": {
+      "bong_001.ogg": "d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710",
+      "click_001.ogg": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "click_002.ogg": "adcd1f4adc35f1b41bc1b5bbefeff7aa44f2f3f0d96d3199b544140c7c1e761c",
+      "click_003.ogg": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292",
+      "close_002.ogg": "bc4279d2bb2bf86592473eab6a8eab55e51b54a8619315000dbd780a83b102d8",
+      "drop_001.ogg": "692ee3a6f1821402ca649ff735bee9591dc4846c8098fc7d6a90fd15fa57c1af",
+      "drop_002.ogg": "4ac4d1cef7e936965cbf795852ca2020300b9e2ba7daa59f2bf4f1f7bf416218",
+      "drop_003.ogg": "43d086d50f90493a98cd2e09aa6dbf150d164f1578e1ec768d21cb185571ad87",
+      "drop_004.ogg": "10738707f9300f9b963ceba46d5da2ed4a221faf7d39484a643c2d3bc151c5f2",
+      "glass_001.ogg": "183eebee20eb0a532b0b85104d139cbf2673eb66d95c3cc733ac9ea98362e7e8",
+      "glass_002.ogg": "08e972c73e53c91d6d310e107e80db60edce78ae47225889a028e628a6f3da49",
+      "glass_003.ogg": "9a6f16e3c2eff6fe5d017a4755a28306b14555728831cd00d70308e8f9689566",
+      "glass_004.ogg": "2379b58f953e3d86982aa8cddcae763022c6258e9820171bf905ce58b4e97766",
+      "glass_005.ogg": "1f6c88008d0d9fe449197512811785e1d4638daf408a96a4a02756530e019172",
+      "glass_006.ogg": "840500be48078f1210f1fd7a9ac4e5665ed9b6f4a2b8dce91a237152a65e94cc",
+      "pluck_001.ogg": "be97ec4893a02d6eccfb678daa76c83e34cb2583b834ec2593d2641def739fa4",
+      "pluck_002.ogg": "c977fe249ff42d1c93a552b33abc13a8399df3879fa510475426e5c4bbac1da9",
+      "scratch_002.ogg": "2b07edafc1f3f49c4813f2b0ae9481c566c1f9962a22d5f5b79da7111e058e56",
+      "scratch_003.ogg": "2d80371b55ebe2e8b916b84093a8ae7717d09a80c6b617079ade5bd0dacba7b7",
+      "scratch_004.ogg": "26009c67ef90ee7a5a2bc458ef9e7f5a9da83da9397a830cff9e4a1813914687",
+      "scratch_005.ogg": "65742c15dca9853611e1c9e83bd04ac0d693f79896715cafa90bad39745d7a62",
+      "scroll_001.ogg": "320c6aafb2c7a503eae508dc443b72d7f7c0a317bfd16813157ed400cd04cf16",
+      "scroll_002.ogg": "6fbcda22bc45349c66f1ba4b56d6c211b12264e83667de4b9af1e4ffcef74be5",
+      "scroll_003.ogg": "c2fecaa6e37c73d7141d0bd303d1c2231428d97c19ce83d50236a56804818643",
+      "switch_001.ogg": "3b74efad87f1e69dbd1d05c5ad952ab90859b5a3d11da6ec5bd79b4f03b42afa",
+      "switch_002.ogg": "6fc395be2ad1f99ce318a5d28f98fb76dbeb676d83a0b28239d8c1fb90736180",
+      "switch_003.ogg": "ca12dd32103f401481d5aff56d5e9831174e99bb577139c09b07d046eb8b837e",
+      "switch_004.ogg": "541c19cc1ab712a9efc5765df602e7d0da09d9cafdd297ce1e19b092289fd62f",
+      "switch_006.ogg": "2676ddc4e341ee557b4d1dc8767ef8655540d66fb3ded6a1614080dbc4dc6f18",
+      "tick_001.ogg": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230",
+      "tick_002.ogg": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b",
+      "toggle_001.ogg": "ca1d2dde5f0b286abac4f070e23edab8f30927c8a533665cdf2ac6492a415e49",
+      "toggle_002.ogg": "1f564f5520cfa0764028ce245ad97599d3ece8f0ab504554c403af92ac72b900",
+      "toggle_003.ogg": "7e69aba356d590826cce291bbd9dc6a85d7c53858b0e3712fcad30e1ad080b23"
+    }
+  },
+  "reference_only": {
+    "refs/ios1.webp": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/48/da/ca/48daca6c-6956-8de4-fea2-082b88df3e40/1_iOS_Hero_Static_6.5_English_U0028US_U0029.jpg/600x1300bb.webp",
+      "sha": "6868d3e0fac52ed63ae68c6b0f246b04ccbb1b2e1e33f10ee51cf480dcbacafc"
+    },
+    "refs/ios2.webp": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/ed/0d/2fed0d85-35c7-8e76-8915-d931bc2b1b6f/2_iOS_Identify_6.5_English_U0028US_U0029.jpg/600x1300bb.webp",
+      "sha": "bd343e7e07239e088a61046ebce415da979627a2949533b2206e8c113334e3de"
+    },
+    "refs/ios3.webp": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/95/2b/ff952b66-b0ad-e754-4e4f-77c259e1522b/3_iOS_Library_6.5_English_U0028US_U0029.jpg/600x1300bb.webp",
+      "sha": "846ec25052c3209c08e301bdb3cb0fcf3fbf4b3245fe519a7b3c09aa34bd9b3e"
+    },
+    "refs/appicon.png": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/ec/0e/34ec0e1f-5393-e2da-b488-b5ad48d46204/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+      "sha": "a1b07a7a85d35841f1cbe57d6ce26383113c3fe35c66127791bfb80c09bc033e"
+    },
+    "refs/guide.html": {
+      "url": "https://support.apple.com/en-mide/guide/shazam/dev9748744b6/1.0/web/1.0",
+      "sha": "b8db735e795f8050d5b9d57407282c6dcf7057e314cd6283bfb4a3fe4fdfd0f6"
+    },
+    "refs/standby.png": {
+      "url": "https://help.apple.com/assets/698CED4424361E446C04A057/698CED483BFF4EAB9907CCC1/en_US/1c860a7759ef3edaafd5b8c78131e267.png",
+      "sha": "f693310503b45b977183400fdd0692ac3f8d78668f076f305941c1eb2f8fe17d"
+    },
+    "refs/recognized.png": {
+      "url": "https://help.apple.com/assets/698CED4424361E446C04A057/698CED483BFF4EAB9907CCC1/en_US/e8f803c76a0099421fb14037f78fef8f.png",
+      "sha": "35d724722078aa4d4165a987b417605126a1ca0b90a9e0b4eebab5e5e6f9c428"
+    },
+    "refs/button.png": {
+      "url": "https://help.apple.com/assets/698CED4424361E446C04A057/698CED483BFF4EAB9907CCC1/en_US/e98c0f8ea4ee9cea890f287c4f8f6ac7.png",
+      "sha": "10c1c54b8c950ab84607298ea040f5a4d77bc6c84e3c092dbc1525026a629556"
+    }
+  },
+  "evidence": "credits.md",
+  "python": "3.13.17",
+  "ffmpeg": "ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+  "dependencies": {
+    "glcontext": "3.2.0",
+    "moderngl": "5.13.0",
+    "numpy": "2.5.5",
+    "opencv-python-headless": "5.1.0.95",
+    "pillow": "13.0.0",
+    "psutil": "7.2.2",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0"
+  }
+}

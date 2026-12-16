@@ -1,0 +1,530 @@
+[
+  {
+    "frame": 0,
+    "action": "Blender 5.2 LTS opens on the selected factory cube"
+  },
+  {
+    "frame": 29,
+    "action": "Pull back into the Layout workspace"
+  },
+  {
+    "frame": 43,
+    "action": "Confirm the selected cube"
+  },
+  {
+    "frame": 49,
+    "action": "Enter Edit Mode on the housing"
+  },
+  {
+    "frame": 52,
+    "action": "Scale along the X axis"
+  },
+  {
+    "frame": 66,
+    "action": "Reduce the Y depth"
+  },
+  {
+    "frame": 81,
+    "action": "Raise the Z height"
+  },
+  {
+    "frame": 87,
+    "action": "Accept the housing scale"
+  },
+  {
+    "frame": 92,
+    "action": "Open the Bevel modifier"
+  },
+  {
+    "frame": 102,
+    "action": "Grab Bevel Amount"
+  },
+  {
+    "frame": 122,
+    "action": "Reach a 0.2 m bevel radius"
+  },
+  {
+    "frame": 125,
+    "action": "Move to the Segments control"
+  },
+  {
+    "frame": 129,
+    "action": "Grab Bevel Segments"
+  },
+  {
+    "frame": 156,
+    "action": "Finish the twelfth bevel segment"
+  },
+  {
+    "frame": 166,
+    "action": "Return to the complete beveled housing"
+  },
+  {
+    "frame": 171,
+    "action": "Fit the grip and seal"
+  },
+  {
+    "frame": 187,
+    "action": "Select the first rib"
+  },
+  {
+    "frame": 207,
+    "action": "Open the Array modifier in Line mode"
+  },
+  {
+    "frame": 215,
+    "action": "Grab the Array count"
+  },
+  {
+    "frame": 218,
+    "action": "Land rib 2"
+  },
+  {
+    "frame": 223,
+    "action": "Land rib 3"
+  },
+  {
+    "frame": 227,
+    "action": "Land rib 4"
+  },
+  {
+    "frame": 230,
+    "action": "Land rib 5"
+  },
+  {
+    "frame": 233,
+    "action": "Land rib 6"
+  },
+  {
+    "frame": 236,
+    "action": "Land rib 7"
+  },
+  {
+    "frame": 239,
+    "action": "Land rib 8"
+  },
+  {
+    "frame": 242,
+    "action": "Land rib 9"
+  },
+  {
+    "frame": 246,
+    "action": "Land rib 10"
+  },
+  {
+    "frame": 251,
+    "action": "Land rib 11"
+  },
+  {
+    "frame": 256,
+    "action": "Seat the twelfth rib"
+  },
+  {
+    "frame": 268,
+    "action": "Continue the profile around the grip"
+  },
+  {
+    "frame": 289,
+    "action": "Move into the Add menu"
+  },
+  {
+    "frame": 297,
+    "action": "Open Add"
+  },
+  {
+    "frame": 313,
+    "action": "Open the Mesh submenu"
+  },
+  {
+    "frame": 349,
+    "action": "Choose Cylinder"
+  },
+  {
+    "frame": 350,
+    "action": "Add a 32-vertex cylinder at the cursor"
+  },
+  {
+    "frame": 371,
+    "action": "Select the front face in Edit Mode"
+  },
+  {
+    "frame": 381,
+    "action": "Begin the inset"
+  },
+  {
+    "frame": 406,
+    "action": "Confirm the inset"
+  },
+  {
+    "frame": 412,
+    "action": "Extrude along the face normal"
+  },
+  {
+    "frame": 428,
+    "action": "End the extrusion"
+  },
+  {
+    "frame": 432,
+    "action": "Follow the selected edge into the mount"
+  },
+  {
+    "frame": 452,
+    "action": "Turn to the side of the mount"
+  },
+  {
+    "frame": 455,
+    "action": "Catch the fluted focus ring"
+  },
+  {
+    "frame": 462,
+    "action": "Fit the outer sleeve"
+  },
+  {
+    "frame": 469,
+    "action": "Fit the front cell"
+  },
+  {
+    "frame": 479,
+    "action": "Follow the baffle as the sleeves retract"
+  },
+  {
+    "frame": 488,
+    "action": "Seat the inner baffle"
+  },
+  {
+    "frame": 493,
+    "action": "Fit iris leaf 1"
+  },
+  {
+    "frame": 496,
+    "action": "Fit iris leaf 2"
+  },
+  {
+    "frame": 499,
+    "action": "Fit iris leaf 3"
+  },
+  {
+    "frame": 502,
+    "action": "Fit iris leaf 4"
+  },
+  {
+    "frame": 505,
+    "action": "Fit iris leaf 5"
+  },
+  {
+    "frame": 508,
+    "action": "Fit iris leaf 6"
+  },
+  {
+    "frame": 511,
+    "action": "Fit iris leaf 7"
+  },
+  {
+    "frame": 514,
+    "action": "Fit iris leaf 8"
+  },
+  {
+    "frame": 518,
+    "action": "Fit iris leaf 9"
+  },
+  {
+    "frame": 534,
+    "action": "Match the round aperture to the aperture selector"
+  },
+  {
+    "frame": 539,
+    "action": "Seat the mode dial"
+  },
+  {
+    "frame": 555,
+    "action": "Seat the hot shoe"
+  },
+  {
+    "frame": 564,
+    "action": "Place microphone holes"
+  },
+  {
+    "frame": 575,
+    "action": "Inspect the camera in Solid mode"
+  },
+  {
+    "frame": 616,
+    "action": "Open the viewport Shading pie"
+  },
+  {
+    "frame": 657,
+    "action": "Apply Material Preview"
+  },
+  {
+    "frame": 698,
+    "action": "Select the grip"
+  },
+  {
+    "frame": 739,
+    "action": "Find the Principled BSDF node in the Shader Editor"
+  },
+  {
+    "frame": 780,
+    "action": "Open the Base Color control"
+  },
+  {
+    "frame": 806,
+    "action": "Take the perceptual HSV selector"
+  },
+  {
+    "frame": 882,
+    "action": "Release Base Color on tangerine"
+  },
+  {
+    "frame": 902,
+    "action": "Move to the Roughness input"
+  },
+  {
+    "frame": 923,
+    "action": "Grab Roughness"
+  },
+  {
+    "frame": 948,
+    "action": "Inspect a glossier surface"
+  },
+  {
+    "frame": 963,
+    "action": "Set Roughness to 0.430"
+  },
+  {
+    "frame": 984,
+    "action": "Inspect the satin finish on the grip"
+  },
+  {
+    "frame": 1025,
+    "action": "Locate the Bump node"
+  },
+  {
+    "frame": 1036,
+    "action": "Take the Normal output"
+  },
+  {
+    "frame": 1065,
+    "action": "Connect Normal to the Principled shader"
+  },
+  {
+    "frame": 1066,
+    "action": "Inspect the new texture on the grip"
+  },
+  {
+    "frame": 1107,
+    "action": "Match the ribs to the milled selector"
+  },
+  {
+    "frame": 1148,
+    "action": "Frame the Area light and its target"
+  },
+  {
+    "frame": 1153,
+    "action": "Pick the Area light"
+  },
+  {
+    "frame": 1180,
+    "action": "Confirm its position"
+  },
+  {
+    "frame": 1189,
+    "action": "Move to viewport shading"
+  },
+  {
+    "frame": 1209,
+    "action": "Select Rendered shading"
+  },
+  {
+    "frame": 1230,
+    "action": "Open the lamp settings"
+  },
+  {
+    "frame": 1250,
+    "action": "Adjust Area power"
+  },
+  {
+    "frame": 1293,
+    "action": "Set Area power to 790 W"
+  },
+  {
+    "frame": 1312,
+    "action": "Rotate the dial on its Z axis"
+  },
+  {
+    "frame": 1332,
+    "action": "Seat the aperture setting"
+  },
+  {
+    "frame": 1352,
+    "action": "Rotate the focus ring"
+  },
+  {
+    "frame": 1393,
+    "action": "Find the front cell in the Timeline"
+  },
+  {
+    "frame": 1394,
+    "action": "Scrub front-cell travel"
+  },
+  {
+    "frame": 1433,
+    "action": "Stop the scrub on frame 37"
+  },
+  {
+    "frame": 1455,
+    "action": "Look through the curved element at the iris"
+  },
+  {
+    "frame": 1496,
+    "action": "Take the playhead at scene frame 47"
+  },
+  {
+    "frame": 1513,
+    "action": "Reach scene frame 56 with the iris open"
+  },
+  {
+    "frame": 1531,
+    "action": "Take the Y Rotation field of Iris.01"
+  },
+  {
+    "frame": 1562,
+    "action": "Set a local angle of −31.5°"
+  },
+  {
+    "frame": 1577,
+    "action": "Insert the key for all nine leaves"
+  },
+  {
+    "frame": 1618,
+    "action": "Open the Y Euler Rotation curve in the Graph Editor"
+  },
+  {
+    "frame": 1620,
+    "action": "Scrub inside the Graph Editor"
+  },
+  {
+    "frame": 1663,
+    "action": "Select the return key at scene frame 80"
+  },
+  {
+    "frame": 1693,
+    "action": "Place the return key at scene frame 72"
+  },
+  {
+    "frame": 1701,
+    "action": "Follow the edited curve"
+  },
+  {
+    "frame": 1721,
+    "action": "Return to the Timeline and the scene camera"
+  },
+  {
+    "frame": 1731,
+    "action": "Jump to First Frame"
+  },
+  {
+    "frame": 1762,
+    "action": "Play all 96 scene frames at 60 fps"
+  },
+  {
+    "frame": 1817,
+    "action": "Preview the shutter at scene frame 56"
+  },
+  {
+    "frame": 1833,
+    "action": "Check the open pose at scene frame 72"
+  },
+  {
+    "frame": 1858,
+    "action": "Pause on frame 1 of the next loop"
+  },
+  {
+    "frame": 1885,
+    "action": "Frame the glass in the rendered viewport"
+  },
+  {
+    "frame": 1905,
+    "action": "Open the Render menu"
+  },
+  {
+    "frame": 1963,
+    "action": "Choose Render Animation"
+  },
+  {
+    "frame": 1966,
+    "action": "Match the viewport and studio views along the lens axis"
+  },
+  {
+    "frame": 1978,
+    "action": "Roll the reflected light over glass and metal"
+  },
+  {
+    "frame": 2048,
+    "action": "Pull focus from the index to the aperture setting"
+  },
+  {
+    "frame": 2080,
+    "action": "Latch the aperture setting"
+  },
+  {
+    "frame": 2089,
+    "action": "Cut to the pilot light"
+  },
+  {
+    "frame": 2110,
+    "action": "Follow the motor from the side"
+  },
+  {
+    "frame": 2151,
+    "action": "Seat the outer sleeve"
+  },
+  {
+    "frame": 2161,
+    "action": "Rack focus to the front of the second sleeve"
+  },
+  {
+    "frame": 2185,
+    "action": "Stop the front cell"
+  },
+  {
+    "frame": 2212,
+    "action": "Follow the reflection into the aperture"
+  },
+  {
+    "frame": 2293,
+    "action": "Reveal the complete P28 on the graphite table"
+  },
+  {
+    "frame": 2457,
+    "action": "Face the camera squarely"
+  },
+  {
+    "frame": 2539,
+    "action": "Approach the ceramic shutter release"
+  },
+  {
+    "frame": 2588,
+    "action": "Half-press the release"
+  },
+  {
+    "frame": 2597,
+    "action": "Reach the end of the button throw"
+  },
+  {
+    "frame": 2598,
+    "action": "Look into the diaphragm"
+  },
+  {
+    "frame": 2613,
+    "action": "Close the nine leaves on the first shutter contact"
+  },
+  {
+    "frame": 2621,
+    "action": "Release the shutter on the second contact"
+  },
+  {
+    "frame": 2636,
+    "action": "Hold the Made with Blender 5.2 LTS credit"
+  }
+]

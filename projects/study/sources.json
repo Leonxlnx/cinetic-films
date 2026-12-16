@@ -1,0 +1,155 @@
+[
+  {
+    "file": "../assets/Text.ttf",
+    "title": "Inter 420",
+    "author": "Rasmus Andersson",
+    "reference": "https://rsms.me/inter/",
+    "rights": "SIL Open Font License 1.1",
+    "role": "Vector typesetting",
+    "sha256": "21989814093edd2bdc788644c4c157a276a534d650a7eca9a93ac5771cdc843a"
+  },
+  {
+    "file": "../assets/Display.ttf",
+    "title": "Inter 530",
+    "author": "Rasmus Andersson",
+    "reference": "https://rsms.me/inter/",
+    "rights": "SIL Open Font License 1.1",
+    "role": "Vector typesetting",
+    "sha256": "ba94fb4b71490841448e8f032d7cfa5879fde28fe7ffb81ae99317f4cb4b4364"
+  },
+  {
+    "file": "../assets/Book.ttf",
+    "title": "Inter 550",
+    "author": "Rasmus Andersson",
+    "reference": "https://rsms.me/inter/",
+    "rights": "SIL Open Font License 1.1",
+    "role": "Vector typesetting",
+    "sha256": "5f62aa28795ffedd936e1f96595724952575421f74536cace14e0341326970d3"
+  },
+  {
+    "file": "../assets/Semibold.ttf",
+    "title": "Inter 620",
+    "author": "Rasmus Andersson",
+    "reference": "https://rsms.me/inter/",
+    "rights": "SIL Open Font License 1.1",
+    "role": "Vector typesetting",
+    "sha256": "ade2bb74b1ccc6cabcb542879052b39e6ee5a8f22121f0bc6ed1b51a39514e17"
+  },
+  {
+    "file": "../assets/Strong.ttf",
+    "title": "Inter 720",
+    "author": "Rasmus Andersson",
+    "reference": "https://rsms.me/inter/",
+    "rights": "SIL Open Font License 1.1",
+    "role": "Vector typesetting",
+    "sha256": "977e9b40552892d9c8ea34dd00b25df6edf80d74cc4a265c5b65f5557b5cf31d"
+  },
+  {
+    "file": "../assets/Heavy.ttf",
+    "title": "Inter 860",
+    "author": "Rasmus Andersson",
+    "reference": "https://rsms.me/inter/",
+    "rights": "SIL Open Font License 1.1",
+    "role": "Vector typesetting",
+    "sha256": "734db00537954958af381d69a83e495481fc45383411717c8c5d8e05e1330f07"
+  },
+  {
+    "file": "private/logos.zip",
+    "title": "OpenAI logo package",
+    "author": "OpenAI",
+    "reference": "https://openai.com/brand/",
+    "rights": "OpenAI brand guidance and marks usage terms",
+    "role": "Blossom used unchanged beside two illustrated ChatGPT responses",
+    "sha256": "c54e85ab5884228f89f0230dd8effa8d588cad78166fe954135f4afa553222db"
+  },
+  {
+    "file": "private/cipher.mp3",
+    "title": "Cipher",
+    "author": "Kevin MacLeod",
+    "reference": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100844",
+    "rights": "Creative Commons Attribution 4.0",
+    "role": "Edited music bed, ISRC USUAN1100844",
+    "sha256": "d3d0614535a61d748e2fd8d5117fc4d781022a7624794802a2462d8af3fdd522"
+  },
+  {
+    "file": "private/bar.mp3",
+    "title": "WOODEN XYLOPHONE",
+    "author": "curesforbrokenhearts",
+    "reference": "https://freesound.org/people/curesforbrokenhearts/sounds/761433/",
+    "rights": "CC0 1.0",
+    "role": "Processed field recording",
+    "sha256": "f747410ab7fddd455a0eb6b1ef9fa991d6a8d80d11271fd3b2cb20fca23fe97d"
+  },
+  {
+    "file": "private/chalk.mp3",
+    "title": "Chalk.wav",
+    "author": "LukeUPF",
+    "reference": "https://freesound.org/people/LukeUPF/sounds/233049/",
+    "rights": "CC0 1.0",
+    "role": "Processed field recording",
+    "sha256": "6a4b5cfed9a3c834b2307aafba7059369a833621720672b56d8c65fc141db0e7"
+  },
+  {
+    "file": "private/block.mp3",
+    "title": "Wooden bang and slide.wav",
+    "author": "sophiehall3535",
+    "reference": "https://freesound.org/people/sophiehall3535/sounds/245921/",
+    "rights": "CC0 1.0",
+    "role": "Processed field recording",
+    "sha256": "601210a8cdbf0583e80a1c153a567676862c09e1de3789d8df6a8fa2ce46d891"
+  },
+  {
+    "file": "private/glide-full.mp3",
+    "title": "Wood_Sliding_Various-Objects.wav",
+    "author": "LamaMakesMusic",
+    "reference": "https://freesound.org/people/LamaMakesMusic/sounds/403653/",
+    "rights": "CC0 1.0",
+    "role": "Processed field recording",
+    "sha256": "c7565c960fffee9e873234af7ea233038b051401327366394f26a19e8d7065af"
+  },
+  {
+    "file": "private/tilt.mp3",
+    "title": "Slide",
+    "author": "Mokozuz",
+    "reference": "https://freesound.org/people/Mokozuz/sounds/370737/",
+    "rights": "CC0 1.0",
+    "role": "Processed field recording",
+    "sha256": "55f326ee1877cee17719fc91ae5d034462a2fb8b1097c0f4020c9dc39f828212"
+  },
+  {
+    "file": "../assets/kenney-interface/click_001.ogg",
+    "title": "click_001.ogg",
+    "author": "Kenney",
+    "reference": "https://opengameart.org/content/interface-sounds",
+    "rights": "CC0 1.0",
+    "role": "Interface Sounds 1.0",
+    "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9"
+  },
+  {
+    "file": "../assets/kenney-interface/click_004.ogg",
+    "title": "click_004.ogg",
+    "author": "Kenney",
+    "reference": "https://opengameart.org/content/interface-sounds",
+    "rights": "CC0 1.0",
+    "role": "Interface Sounds 1.0",
+    "sha256": "09e2c1b643b71b9aff9932b4e02d78db116446b9a14b00a5b2a9b28d2668fd8e"
+  },
+  {
+    "file": "../assets/kenney-interface/select_002.ogg",
+    "title": "select_002.ogg",
+    "author": "Kenney",
+    "reference": "https://opengameart.org/content/interface-sounds",
+    "rights": "CC0 1.0",
+    "role": "Interface Sounds 1.0",
+    "sha256": "4cc6ac5341b9b2c86fef80c347de028e9ab9f2e037586ac7d9fa59a403a1c012"
+  },
+  {
+    "file": "../assets/kenney-interface/tick_002.ogg",
+    "title": "tick_002.ogg",
+    "author": "Kenney",
+    "reference": "https://opengameart.org/content/interface-sounds",
+    "rights": "CC0 1.0",
+    "role": "Interface Sounds 1.0",
+    "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b"
+  }
+]

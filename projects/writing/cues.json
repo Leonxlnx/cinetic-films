@@ -1,0 +1,1851 @@
+[
+  {
+    "frame": 0,
+    "action": "Waiting TTTT · the first six seconds",
+    "role": "music",
+    "source": "lfm5.mp3",
+    "source_s": 0.0,
+    "duration_s": 6.011,
+    "source_sync_s": 0.0,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 0,
+    "peak_db": -5.7,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0007,
+      0.008
+    ],
+    "pan": 0.0,
+    "automation": [
+      [
+        0.0,
+        -1.0
+      ],
+      [
+        0.804,
+        -0.6
+      ],
+      [
+        0.89,
+        -2.5
+      ],
+      [
+        1.44,
+        -2.0
+      ],
+      [
+        2.35,
+        0.0
+      ],
+      [
+        3.8,
+        0.0
+      ],
+      [
+        4.36,
+        -0.87
+      ],
+      [
+        5.4,
+        0.0
+      ]
+    ]
+  },
+  {
+    "frame": 3,
+    "action": "A line winds up",
+    "role": "effect",
+    "source": "click.mp3",
+    "source_s": 0.117,
+    "duration_s": 0.337,
+    "source_sync_s": 0.0535,
+    "rate": 0.927,
+    "reverse": false,
+    "timeline_sample": -370,
+    "peak_db": -11.03,
+    "hp": 161,
+    "lp": 8112,
+    "fades": [
+      0.011,
+      0.039
+    ],
+    "pan": -0.08,
+    "automation": null
+  },
+  {
+    "frame": 33,
+    "action": "First optical pass",
+    "role": "effect",
+    "source": "ink.wav",
+    "source_s": 0.083,
+    "duration_s": 0.834,
+    "source_sync_s": 0.333,
+    "rate": 0.63,
+    "reverse": false,
+    "timeline_sample": 1029,
+    "peak_db": -15.7,
+    "hp": 97,
+    "lp": 6141,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.37,
+      -0.31
+    ],
+    "automation": null
+  },
+  {
+    "frame": 43,
+    "action": "Spill from the O",
+    "role": "effect",
+    "source": "turn.mp3",
+    "source_s": 0.017,
+    "duration_s": 0.584,
+    "source_sync_s": 0.2166,
+    "rate": 0.652,
+    "reverse": false,
+    "timeline_sample": 18454,
+    "peak_db": -14.5,
+    "hp": 203,
+    "lp": 4541,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.1,
+      -0.28
+    ],
+    "automation": null
+  },
+  {
+    "frame": 56,
+    "action": "A moment of hesitation",
+    "role": "effect",
+    "source": "dot0.wav",
+    "source_s": 0.0,
+    "duration_s": 0.713,
+    "source_sync_s": 0.002,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 44704,
+    "peak_db": -9.41,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0004,
+      0.043
+    ],
+    "pan": 0.155,
+    "automation": null
+  },
+  {
+    "frame": 68,
+    "action": "A moment of hesitation",
+    "role": "effect",
+    "source": "dot1.wav",
+    "source_s": 0.0,
+    "duration_s": 0.713,
+    "source_sync_s": 0.002,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 54304,
+    "peak_db": -9.41,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0004,
+      0.043
+    ],
+    "pan": 0.243,
+    "automation": null
+  },
+  {
+    "frame": 79,
+    "action": "A moment of hesitation",
+    "role": "effect",
+    "source": "dot2.wav",
+    "source_s": 0.0,
+    "duration_s": 0.713,
+    "source_sync_s": 0.002,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 63104,
+    "peak_db": -9.41,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0004,
+      0.043
+    ],
+    "pan": 0.33099999999999996,
+    "automation": null
+  },
+  {
+    "frame": 107,
+    "action": "Back to the line",
+    "role": "effect",
+    "source": "write.mp3",
+    "source_s": 0.235,
+    "duration_s": 1.05,
+    "source_sync_s": 0.093,
+    "rate": 1.56,
+    "reverse": false,
+    "timeline_sample": 82738,
+    "peak_db": -19.2,
+    "hp": 450,
+    "lp": 9523,
+    "fades": [
+      0.056,
+      0.129
+    ],
+    "pan": [
+      -0.372,
+      0.38
+    ],
+    "automation": null
+  },
+  {
+    "frame": 132,
+    "action": "The dots drop a line",
+    "role": "effect",
+    "source": "cap.mp3",
+    "source_s": 2.24,
+    "duration_s": 0.273,
+    "source_sync_s": 0.0511,
+    "rate": 0.66,
+    "reverse": false,
+    "timeline_sample": 101884,
+    "peak_db": -13.1,
+    "hp": 182,
+    "lp": 6780,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.35,
+    "automation": null
+  },
+  {
+    "frame": 165,
+    "action": "Backward ink rush",
+    "role": "effect",
+    "source": "turn.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.61,
+    "source_sync_s": 0.375,
+    "rate": 0.63,
+    "reverse": true,
+    "timeline_sample": 103429,
+    "peak_db": -12.47,
+    "hp": 68,
+    "lp": 6425,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.625,
+      -0.519
+    ],
+    "automation": null
+  },
+  {
+    "frame": 172,
+    "action": "Negative relief",
+    "role": "effect",
+    "source": "ink.wav",
+    "source_s": 0.087,
+    "duration_s": 0.828,
+    "source_sync_s": 0.384,
+    "rate": 0.707,
+    "reverse": false,
+    "timeline_sample": 111529,
+    "peak_db": -18.34,
+    "hp": 77,
+    "lp": 4805,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.48,
+      -0.41
+    ],
+    "automation": null
+  },
+  {
+    "frame": 180,
+    "action": "Face of back",
+    "role": "effect",
+    "source": "press.wav",
+    "source_s": 0.0,
+    "duration_s": 0.73,
+    "source_sync_s": 0.024,
+    "rate": 0.944,
+    "reverse": false,
+    "timeline_sample": 142780,
+    "peak_db": -14.61,
+    "hp": 32,
+    "lp": 0,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.168,
+    "automation": null
+  },
+  {
+    "frame": 221,
+    "action": "Reversing the marker",
+    "role": "effect",
+    "source": "click.mp3",
+    "source_s": 1.081,
+    "duration_s": 0.336,
+    "source_sync_s": 0.1879,
+    "rate": 1.01,
+    "reverse": false,
+    "timeline_sample": 167870,
+    "peak_db": -15.9,
+    "hp": 305,
+    "lp": 5744,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.086,
+    "automation": null
+  },
+  {
+    "frame": 262,
+    "action": "Forward paper rush",
+    "role": "effect",
+    "source": "turn.mp3",
+    "source_s": 0.017,
+    "duration_s": 0.574,
+    "source_sync_s": 0.2166,
+    "rate": 0.734,
+    "reverse": false,
+    "timeline_sample": 195435,
+    "peak_db": -13.47,
+    "hp": 103,
+    "lp": 6956,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.661,
+      0.574
+    ],
+    "automation": null
+  },
+  {
+    "frame": 266,
+    "action": "Positive relief",
+    "role": "effect",
+    "source": "ink.wav",
+    "source_s": 0.082,
+    "duration_s": 0.783,
+    "source_sync_s": 0.411,
+    "rate": 0.78,
+    "reverse": true,
+    "timeline_sample": 187508,
+    "peak_db": -17.28,
+    "hp": 52,
+    "lp": 4840,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.41,
+      0.4
+    ],
+    "automation": null
+  },
+  {
+    "frame": 279,
+    "action": "Face of forth",
+    "role": "effect",
+    "source": "press.wav",
+    "source_s": 0.0,
+    "duration_s": 0.73,
+    "source_sync_s": 0.024,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 222048,
+    "peak_db": -15.74,
+    "hp": 44,
+    "lp": 0,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.168,
+    "automation": null
+  },
+  {
+    "frame": 341,
+    "action": "A phrase in the page",
+    "role": "effect",
+    "source": "lead.mp3",
+    "source_s": 2.045,
+    "duration_s": 0.825,
+    "source_sync_s": 0.2546,
+    "rate": 1.38,
+    "reverse": false,
+    "timeline_sample": 263944,
+    "peak_db": -17.2,
+    "hp": 156,
+    "lp": 6422,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.32,
+      -0.24
+    ],
+    "automation": null
+  },
+  {
+    "frame": 360,
+    "action": "The hats continue under Notes",
+    "role": "music",
+    "source": "lfm5.mp3",
+    "source_s": 12.0044,
+    "duration_s": 17.989,
+    "source_sync_s": 0.0,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 288000,
+    "peak_db": -4.3,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0023,
+      0.051
+    ],
+    "pan": 0.0,
+    "automation": [
+      [
+        0.0,
+        -0.8
+      ],
+      [
+        1.22,
+        -0.3
+      ],
+      [
+        2.6,
+        0.0
+      ],
+      [
+        4.33,
+        0.0
+      ],
+      [
+        4.46,
+        -2.3
+      ],
+      [
+        4.69,
+        -0.38
+      ],
+      [
+        7.5,
+        -0.9
+      ],
+      [
+        8.64,
+        -1.7
+      ],
+      [
+        9.0,
+        -3.1
+      ],
+      [
+        9.46,
+        -1.41
+      ],
+      [
+        10.12,
+        0.0
+      ],
+      [
+        11.3,
+        -1.1
+      ],
+      [
+        11.8,
+        0.0
+      ],
+      [
+        17.9,
+        0.0
+      ]
+    ]
+  },
+  {
+    "frame": 368,
+    "action": "First screening · slate",
+    "role": "effect",
+    "source": "clap.mp3",
+    "source_s": 0.314,
+    "duration_s": 0.579,
+    "source_sync_s": 0.0691,
+    "rate": 0.645,
+    "reverse": false,
+    "timeline_sample": 289258,
+    "peak_db": -12.76,
+    "hp": 138,
+    "lp": 5510,
+    "fades": [
+      0.017,
+      0.172
+    ],
+    "pan": 0.0,
+    "automation": null
+  },
+  {
+    "frame": 450,
+    "action": "Selection begins",
+    "role": "effect",
+    "source": "mouse.mp3",
+    "source_s": 0.057,
+    "duration_s": 0.115,
+    "source_sync_s": 0.0443,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 357874,
+    "peak_db": -11.83,
+    "hp": 141,
+    "lp": 11121,
+    "fades": [
+      0.003,
+      0.022
+    ],
+    "pan": -0.09,
+    "automation": null
+  },
+  {
+    "frame": 489,
+    "action": "The text selection travels up",
+    "role": "effect",
+    "source": "write.mp3",
+    "source_s": 1.036,
+    "duration_s": 1.764,
+    "source_sync_s": 0.691,
+    "rate": 1.318,
+    "reverse": true,
+    "timeline_sample": 366035,
+    "peak_db": -22.94,
+    "hp": 241,
+    "lp": 4902,
+    "fades": [
+      0.26,
+      0.221
+    ],
+    "pan": [
+      0.12,
+      -0.406
+    ],
+    "automation": null
+  },
+  {
+    "frame": 535,
+    "action": "Selection ends",
+    "role": "effect",
+    "source": "mouse.mp3",
+    "source_s": 0.196,
+    "duration_s": 0.197,
+    "source_sync_s": 0.0499,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 425605,
+    "peak_db": -10.71,
+    "hp": 155,
+    "lp": 12721,
+    "fades": [
+      0.003,
+      0.036
+    ],
+    "pan": -0.308,
+    "automation": null
+  },
+  {
+    "frame": 542,
+    "action": "Writing Tools indicator",
+    "role": "effect",
+    "source": "dot1.wav",
+    "source_s": 0.0,
+    "duration_s": 0.713,
+    "source_sync_s": 0.002,
+    "rate": 1.987,
+    "reverse": false,
+    "timeline_sample": 433552,
+    "peak_db": -15.86,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0004,
+      0.043
+    ],
+    "pan": -0.314,
+    "automation": null
+  },
+  {
+    "frame": 630,
+    "action": "Writing Tools · release",
+    "role": "effect",
+    "source": "mouse.mp3",
+    "source_s": 0.038,
+    "duration_s": 0.338,
+    "source_sync_s": 0.2079,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 494021,
+    "peak_db": -8.47,
+    "hp": 176,
+    "lp": 13410,
+    "fades": [
+      0.011,
+      0.032
+    ],
+    "pan": -0.137,
+    "automation": null
+  },
+  {
+    "frame": 638,
+    "action": "Menu pressure",
+    "role": "effect",
+    "source": "press.wav",
+    "source_s": 0.0,
+    "duration_s": 0.481,
+    "source_sync_s": 0.025,
+    "rate": 1.55,
+    "reverse": false,
+    "timeline_sample": 509626,
+    "peak_db": -18.92,
+    "hp": 124,
+    "lp": 2864,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.072,
+    "automation": null
+  },
+  {
+    "frame": 717,
+    "action": "Reading down the choices",
+    "role": "effect",
+    "source": "lead.mp3",
+    "source_s": 0.297,
+    "duration_s": 0.697,
+    "source_sync_s": 0.104,
+    "rate": 0.752,
+    "reverse": false,
+    "timeline_sample": 566962,
+    "peak_db": -22.49,
+    "hp": 363,
+    "lp": 5890,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.16,
+      0.128
+    ],
+    "automation": null
+  },
+  {
+    "frame": 741,
+    "action": "Key Points takes focus",
+    "role": "effect",
+    "source": "cap.mp3",
+    "source_s": 2.248,
+    "duration_s": 0.327,
+    "source_sync_s": 0.0431,
+    "rate": 1.206,
+    "reverse": false,
+    "timeline_sample": 591085,
+    "peak_db": -17.98,
+    "hp": 422,
+    "lp": 7698,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.08,
+    "automation": null
+  },
+  {
+    "frame": 900,
+    "action": "Key Points · release",
+    "role": "effect",
+    "source": "mouse.mp3",
+    "source_s": 0.038,
+    "duration_s": 0.338,
+    "source_sync_s": 0.2079,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 710021,
+    "peak_db": -8.13,
+    "hp": 176,
+    "lp": 13410,
+    "fades": [
+      0.011,
+      0.032
+    ],
+    "pan": 0.083,
+    "automation": null
+  },
+  {
+    "frame": 917,
+    "action": "Key Points · middle of three contacts",
+    "role": "effect",
+    "source": "triplet.wav",
+    "source_s": 0.0,
+    "duration_s": 0.96,
+    "source_sync_s": 0.53175,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 708076,
+    "peak_db": -15.82,
+    "hp": 175,
+    "lp": 8050,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.094,
+      -0.177
+    ],
+    "automation": null
+  },
+  {
+    "frame": 932,
+    "action": "Into the three dots",
+    "role": "effect",
+    "source": "press.wav",
+    "source_s": 0.003,
+    "duration_s": 0.696,
+    "source_sync_s": 0.023,
+    "rate": 0.8,
+    "reverse": false,
+    "timeline_sample": 744220,
+    "peak_db": -16.81,
+    "hp": 40,
+    "lp": 0,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.0,
+    "automation": null
+  },
+  {
+    "frame": 956,
+    "action": "Bars open to the actual lines",
+    "role": "effect",
+    "source": "turn.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.593,
+    "source_sync_s": 0.2336,
+    "rate": 0.93,
+    "reverse": false,
+    "timeline_sample": 752743,
+    "peak_db": -15.12,
+    "hp": 150,
+    "lp": 8232,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.12,
+    "automation": null
+  },
+  {
+    "frame": 992,
+    "action": "The note sweeps in",
+    "role": "effect",
+    "source": "write.mp3",
+    "source_s": 0.849,
+    "duration_s": 1.431,
+    "source_sync_s": 0.485,
+    "rate": 1.49,
+    "reverse": false,
+    "timeline_sample": 777976,
+    "peak_db": -16.77,
+    "hp": 480,
+    "lp": 8470,
+    "fades": [
+      0.047,
+      0.139
+    ],
+    "pan": [
+      -0.35,
+      0.398
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1072,
+    "action": "Friday lifts off the baseline",
+    "role": "effect",
+    "source": "ink.wav",
+    "source_s": 0.12,
+    "duration_s": 0.86,
+    "source_sync_s": 0.356,
+    "rate": 1.09,
+    "reverse": false,
+    "timeline_sample": 841923,
+    "peak_db": -19.5,
+    "hp": 42,
+    "lp": 0,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.26,
+      0.46
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1072,
+    "action": "Edge of the paper",
+    "role": "effect",
+    "source": "turn.mp3",
+    "source_s": 0.01,
+    "duration_s": 0.57,
+    "source_sync_s": 0.215,
+    "rate": 0.78,
+    "reverse": false,
+    "timeline_sample": 844369,
+    "peak_db": -13.7,
+    "hp": 220,
+    "lp": 8170,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.39,
+      0.42
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1080,
+    "action": "Friday takes focus",
+    "role": "effect",
+    "source": "press.wav",
+    "source_s": 0.0,
+    "duration_s": 0.92,
+    "source_sync_s": 0.024,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 862848,
+    "peak_db": -19.1,
+    "hp": 36,
+    "lp": 0,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.08,
+    "automation": null
+  },
+  {
+    "frame": 1080,
+    "action": "Friday punctuation",
+    "role": "effect",
+    "source": "dot0.wav",
+    "source_s": 0.0,
+    "duration_s": 0.713,
+    "source_sync_s": 0.002,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 863904,
+    "peak_db": -7.55,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0004,
+      0.043
+    ],
+    "pan": 0.35,
+    "automation": null
+  },
+  {
+    "frame": 1223,
+    "action": "Pressure returns to the note",
+    "role": "effect",
+    "source": "fold.mp3",
+    "source_s": 0.434,
+    "duration_s": 0.56,
+    "source_sync_s": 0.145,
+    "rate": 0.84,
+    "reverse": false,
+    "timeline_sample": 970114,
+    "peak_db": -16.2,
+    "hp": 102,
+    "lp": 5100,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.12,
+      0.28
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1252,
+    "action": "5 PM lifts off the baseline",
+    "role": "effect",
+    "source": "ink.wav",
+    "source_s": 0.12,
+    "duration_s": 0.86,
+    "source_sync_s": 0.356,
+    "rate": 0.77,
+    "reverse": false,
+    "timeline_sample": 979408,
+    "peak_db": -19.5,
+    "hp": 42,
+    "lp": 0,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.182,
+      -0.322
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1252,
+    "action": "Edge of the paper",
+    "role": "effect",
+    "source": "turn.mp3",
+    "source_s": 0.01,
+    "duration_s": 0.57,
+    "source_sync_s": 0.215,
+    "rate": 0.93,
+    "reverse": false,
+    "timeline_sample": 990503,
+    "peak_db": -13.7,
+    "hp": 220,
+    "lp": 8170,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.27299999999999996,
+      -0.294
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1260,
+    "action": "5 PM takes focus",
+    "role": "effect",
+    "source": "press.wav",
+    "source_s": 0.0,
+    "duration_s": 0.92,
+    "source_sync_s": 0.024,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 1006848,
+    "peak_db": -19.1,
+    "hp": 36,
+    "lp": 0,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.08,
+    "automation": null
+  },
+  {
+    "frame": 1260,
+    "action": "5 PM punctuation",
+    "role": "effect",
+    "source": "dot1.wav",
+    "source_s": 0.0,
+    "duration_s": 0.713,
+    "source_sync_s": 0.002,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 1007904,
+    "peak_db": -7.55,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0004,
+      0.043
+    ],
+    "pan": 0.28,
+    "automation": null
+  },
+  {
+    "frame": 1350,
+    "action": "On to the last line",
+    "role": "effect",
+    "source": "fold.mp3",
+    "source_s": 2.91,
+    "duration_s": 0.713,
+    "source_sync_s": 0.415,
+    "rate": 1.35,
+    "reverse": false,
+    "timeline_sample": 1065244,
+    "peak_db": -16.2,
+    "hp": 98,
+    "lp": 5300,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.37,
+      -0.28
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1387,
+    "action": "Studio B lifts off the baseline",
+    "role": "effect",
+    "source": "ink.wav",
+    "source_s": 0.12,
+    "duration_s": 0.86,
+    "source_sync_s": 0.356,
+    "rate": 0.93,
+    "reverse": false,
+    "timeline_sample": 1091226,
+    "peak_db": -19.5,
+    "hp": 42,
+    "lp": 0,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.26,
+      0.46
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1387,
+    "action": "Edge of the paper",
+    "role": "effect",
+    "source": "turn.mp3",
+    "source_s": 0.01,
+    "duration_s": 0.57,
+    "source_sync_s": 0.215,
+    "rate": 1.03,
+    "reverse": false,
+    "timeline_sample": 1099581,
+    "peak_db": -13.7,
+    "hp": 220,
+    "lp": 8170,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.39,
+      0.42
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1395,
+    "action": "Studio B takes focus",
+    "role": "effect",
+    "source": "press.wav",
+    "source_s": 0.0,
+    "duration_s": 0.92,
+    "source_sync_s": 0.024,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 1114848,
+    "peak_db": -19.1,
+    "hp": 36,
+    "lp": 0,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.08,
+    "automation": null
+  },
+  {
+    "frame": 1395,
+    "action": "Studio B punctuation",
+    "role": "effect",
+    "source": "dot2.wav",
+    "source_s": 0.0,
+    "duration_s": 0.713,
+    "source_sync_s": 0.002,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 1115904,
+    "peak_db": -7.55,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0004,
+      0.043
+    ],
+    "pan": 0.38,
+    "automation": null
+  },
+  {
+    "frame": 1440,
+    "action": "A longer synth phrase for three short answers",
+    "role": "music",
+    "source": "lfm5.mp3",
+    "source_s": 102.0044,
+    "duration_s": 11.994,
+    "source_sync_s": 0.0,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 1152000,
+    "peak_db": -4.25,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0032,
+      0.046
+    ],
+    "pan": 0.0,
+    "automation": [
+      [
+        0.0,
+        -0.36
+      ],
+      [
+        1.8,
+        -0.81
+      ],
+      [
+        3.3,
+        -1.53
+      ],
+      [
+        4.48,
+        -1.2
+      ],
+      [
+        5.02,
+        -1.83
+      ],
+      [
+        5.93,
+        -1.81
+      ],
+      [
+        6.28,
+        -0.35
+      ],
+      [
+        7.85,
+        0.0
+      ],
+      [
+        8.8,
+        0.0
+      ],
+      [
+        10.96,
+        -1.2
+      ],
+      [
+        11.94,
+        -4.7
+      ]
+    ]
+  },
+  {
+    "frame": 1524,
+    "action": "Flattening back into type",
+    "role": "effect",
+    "source": "ink.wav",
+    "source_s": 0.098,
+    "duration_s": 0.81,
+    "source_sync_s": 0.345,
+    "rate": 0.57,
+    "reverse": true,
+    "timeline_sample": 1190147,
+    "peak_db": -23.1,
+    "hp": 75,
+    "lp": 0,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.31,
+      -0.27
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1619,
+    "action": "Paper gathering 1",
+    "role": "effect",
+    "source": "turn.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.597,
+    "source_sync_s": 0.367,
+    "rate": 0.877,
+    "reverse": true,
+    "timeline_sample": 1275113,
+    "peak_db": -16.41,
+    "hp": 250,
+    "lp": 6021,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.31,
+      -0.27
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1634,
+    "action": "Paper gathering 2",
+    "role": "effect",
+    "source": "turn.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.597,
+    "source_sync_s": 0.367,
+    "rate": 0.992,
+    "reverse": true,
+    "timeline_sample": 1289442,
+    "peak_db": -16.67,
+    "hp": 250,
+    "lp": 6021,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.31,
+      -0.27
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1649,
+    "action": "Paper gathering 3",
+    "role": "effect",
+    "source": "turn.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.597,
+    "source_sync_s": 0.367,
+    "rate": 1.107,
+    "reverse": true,
+    "timeline_sample": 1303287,
+    "peak_db": -16.93,
+    "hp": 250,
+    "lp": 6021,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.31,
+      -0.27
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1672,
+    "action": "Triplet expansion",
+    "role": "effect",
+    "source": "ink.wav",
+    "source_s": 0.109,
+    "duration_s": 0.794,
+    "source_sync_s": 0.354,
+    "rate": 0.676,
+    "reverse": false,
+    "timeline_sample": 1312464,
+    "peak_db": -18.38,
+    "hp": 108,
+    "lp": 2707,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.26,
+      0.234
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1726,
+    "action": "A dot enters d",
+    "role": "effect",
+    "source": "cap.mp3",
+    "source_s": 2.235,
+    "duration_s": 0.328,
+    "source_sync_s": 0.0561,
+    "rate": 1.03,
+    "reverse": false,
+    "timeline_sample": 1378186,
+    "peak_db": -17.9,
+    "hp": 440,
+    "lp": 7800,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.26,
+    "automation": null
+  },
+  {
+    "frame": 1748,
+    "action": "A dot enters P",
+    "role": "effect",
+    "source": "cap.mp3",
+    "source_s": 2.235,
+    "duration_s": 0.328,
+    "source_sync_s": 0.0561,
+    "rate": 1.19,
+    "reverse": false,
+    "timeline_sample": 1396137,
+    "peak_db": -17.9,
+    "hp": 440,
+    "lp": 7800,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.03,
+    "automation": null
+  },
+  {
+    "frame": 1755,
+    "action": "Bullet 1 settles",
+    "role": "effect",
+    "source": "dot0.wav",
+    "source_s": 0.0,
+    "duration_s": 0.713,
+    "source_sync_s": 0.002,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 1403904,
+    "peak_db": -9.48,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0004,
+      0.043
+    ],
+    "pan": -0.25,
+    "automation": null
+  },
+  {
+    "frame": 1755,
+    "action": "Paper under the bullet",
+    "role": "effect",
+    "source": "press.wav",
+    "source_s": 0.006,
+    "duration_s": 0.41,
+    "source_sync_s": 0.018,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 1403136,
+    "peak_db": -21.5,
+    "hp": 77,
+    "lp": 2820,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.119,
+    "automation": null
+  },
+  {
+    "frame": 1771,
+    "action": "A dot enters B",
+    "role": "effect",
+    "source": "cap.mp3",
+    "source_s": 2.235,
+    "duration_s": 0.328,
+    "source_sync_s": 0.0561,
+    "rate": 1.35,
+    "reverse": false,
+    "timeline_sample": 1414805,
+    "peak_db": -17.9,
+    "hp": 440,
+    "lp": 7800,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.2,
+    "automation": null
+  },
+  {
+    "frame": 1778,
+    "action": "Bullet 2 settles",
+    "role": "effect",
+    "source": "dot1.wav",
+    "source_s": 0.0,
+    "duration_s": 0.713,
+    "source_sync_s": 0.002,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 1422304,
+    "peak_db": -9.48,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0004,
+      0.043
+    ],
+    "pan": -0.25,
+    "automation": null
+  },
+  {
+    "frame": 1778,
+    "action": "Paper under the bullet",
+    "role": "effect",
+    "source": "press.wav",
+    "source_s": 0.006,
+    "duration_s": 0.41,
+    "source_sync_s": 0.018,
+    "rate": 1.11,
+    "reverse": false,
+    "timeline_sample": 1421622,
+    "peak_db": -21.5,
+    "hp": 77,
+    "lp": 2820,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.119,
+    "automation": null
+  },
+  {
+    "frame": 1800,
+    "action": "Bullet 3 settles",
+    "role": "effect",
+    "source": "dot3.wav",
+    "source_s": 0.0,
+    "duration_s": 0.713,
+    "source_sync_s": 0.002,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 1439904,
+    "peak_db": -9.48,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0004,
+      0.043
+    ],
+    "pan": -0.25,
+    "automation": null
+  },
+  {
+    "frame": 1800,
+    "action": "Paper under the bullet",
+    "role": "effect",
+    "source": "press.wav",
+    "source_s": 0.006,
+    "duration_s": 0.41,
+    "source_sync_s": 0.018,
+    "rate": 1.22,
+    "reverse": false,
+    "timeline_sample": 1439292,
+    "peak_db": -21.5,
+    "hp": 77,
+    "lp": 2820,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": -0.119,
+    "automation": null
+  },
+  {
+    "frame": 1874,
+    "action": "Returning to Notes",
+    "role": "effect",
+    "source": "turn.mp3",
+    "source_s": 0.01,
+    "duration_s": 0.578,
+    "source_sync_s": 0.2236,
+    "rate": 0.59,
+    "reverse": false,
+    "timeline_sample": 1481009,
+    "peak_db": -16.517,
+    "hp": 57,
+    "lp": 4391,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.305,
+      0.23
+    ],
+    "automation": null
+  },
+  {
+    "frame": 1901,
+    "action": "First screening · slate returns",
+    "role": "effect",
+    "source": "clap.mp3",
+    "source_s": 2.602,
+    "duration_s": 0.528,
+    "source_sync_s": 0.0793,
+    "rate": 0.615,
+    "reverse": false,
+    "timeline_sample": 1514611,
+    "peak_db": -14.7,
+    "hp": 94,
+    "lp": 4860,
+    "fades": [
+      0.012,
+      0.094
+    ],
+    "pan": 0.08,
+    "automation": null
+  },
+  {
+    "frame": 2020,
+    "action": "Read all three",
+    "role": "effect",
+    "source": "lead.mp3",
+    "source_s": 1.031,
+    "duration_s": 0.682,
+    "source_sync_s": 0.318,
+    "rate": 1.19,
+    "reverse": false,
+    "timeline_sample": 1603173,
+    "peak_db": -22.0,
+    "hp": 212,
+    "lp": 5918,
+    "fades": [
+      0.066,
+      0.093
+    ],
+    "pan": [
+      0.46,
+      -0.21
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2050,
+    "action": "Only the points remain",
+    "role": "effect",
+    "source": "turn.mp3",
+    "source_s": 0.0,
+    "duration_s": 0.614,
+    "source_sync_s": 0.381,
+    "rate": 0.87,
+    "reverse": true,
+    "timeline_sample": 1618979,
+    "peak_db": -16.14,
+    "hp": 280,
+    "lp": 4873,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.34,
+      -0.24
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2086,
+    "action": "Three into one line",
+    "role": "effect",
+    "source": "ink.wav",
+    "source_s": 0.06,
+    "duration_s": 1.164,
+    "source_sync_s": 0.403,
+    "rate": 0.723,
+    "reverse": false,
+    "timeline_sample": 1642045,
+    "peak_db": -20.71,
+    "hp": 69,
+    "lp": 4881,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.35,
+      0.154
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2149,
+    "action": "The dot in Right.",
+    "role": "effect",
+    "source": "dot0.wav",
+    "source_s": 0.0,
+    "duration_s": 0.713,
+    "source_sync_s": 0.002,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 1719104,
+    "peak_db": -11.06,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0004,
+      0.043
+    ],
+    "pan": -0.263,
+    "automation": null
+  },
+  {
+    "frame": 2160,
+    "action": "The ending of Waiting TTTT",
+    "role": "music",
+    "source": "lfm5.mp3",
+    "source_s": 168.0044,
+    "duration_s": 6.995,
+    "source_sync_s": 0.0,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 1728000,
+    "peak_db": -6.47,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0011,
+      0.081
+    ],
+    "pan": 0.0,
+    "automation": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.6,
+        -0.81
+      ],
+      [
+        2.83,
+        -1.4
+      ],
+      [
+        4.1,
+        0.0
+      ],
+      [
+        5.5,
+        0.0
+      ],
+      [
+        6.3,
+        -0.61
+      ]
+    ]
+  },
+  {
+    "frame": 2171,
+    "action": "The dot in point",
+    "role": "effect",
+    "source": "dot1.wav",
+    "source_s": 0.0,
+    "duration_s": 0.713,
+    "source_sync_s": 0.002,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 1736704,
+    "peak_db": -11.06,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0004,
+      0.043
+    ],
+    "pan": 0.08,
+    "automation": null
+  },
+  {
+    "frame": 2183,
+    "action": "Pencil catches the last word",
+    "role": "effect",
+    "source": "write.mp3",
+    "source_s": 2.139,
+    "duration_s": 0.619,
+    "source_sync_s": 0.247,
+    "rate": 1.53,
+    "reverse": false,
+    "timeline_sample": 1738651,
+    "peak_db": -21.44,
+    "hp": 473,
+    "lp": 5521,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      -0.18,
+      0.27
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2194,
+    "action": "The dot in the final stop",
+    "role": "effect",
+    "source": "dot3.wav",
+    "source_s": 0.0,
+    "duration_s": 0.713,
+    "source_sync_s": 0.002,
+    "rate": 1.0,
+    "reverse": false,
+    "timeline_sample": 1755104,
+    "peak_db": -11.06,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0004,
+      0.043
+    ],
+    "pan": 0.28,
+    "automation": null
+  },
+  {
+    "frame": 2307,
+    "action": "Set the type",
+    "role": "effect",
+    "source": "cap.mp3",
+    "source_s": 2.252,
+    "duration_s": 0.34,
+    "source_sync_s": 0.0391,
+    "rate": 0.844,
+    "reverse": false,
+    "timeline_sample": 1843376,
+    "peak_db": -15.2,
+    "hp": 131,
+    "lp": 6773,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.15,
+    "automation": null
+  },
+  {
+    "frame": 2329,
+    "action": "A last optical pass",
+    "role": "effect",
+    "source": "ink.wav",
+    "source_s": 0.083,
+    "duration_s": 0.848,
+    "source_sync_s": 0.44,
+    "rate": 0.84,
+    "reverse": true,
+    "timeline_sample": 1838057,
+    "peak_db": -19.72,
+    "hp": 81,
+    "lp": 4570,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": [
+      0.29,
+      -0.398
+    ],
+    "automation": null
+  },
+  {
+    "frame": 2359,
+    "action": "Writing Tools in place",
+    "role": "effect",
+    "source": "click.mp3",
+    "source_s": 1.947,
+    "duration_s": 0.355,
+    "source_sync_s": 0.2325,
+    "rate": 0.936,
+    "reverse": false,
+    "timeline_sample": 1875277,
+    "peak_db": -16.31,
+    "hp": 192,
+    "lp": 6920,
+    "fades": [
+      0.011,
+      0.046
+    ],
+    "pan": -0.023,
+    "automation": null
+  },
+  {
+    "frame": 2377,
+    "action": "The i in Intelligence",
+    "role": "effect",
+    "source": "dot3.wav",
+    "source_s": 0.0,
+    "duration_s": 0.713,
+    "source_sync_s": 0.002,
+    "rate": 0.5,
+    "reverse": false,
+    "timeline_sample": 1901408,
+    "peak_db": -15.17,
+    "hp": 0,
+    "lp": 0,
+    "fades": [
+      0.0004,
+      0.043
+    ],
+    "pan": 0.123,
+    "automation": null
+  },
+  {
+    "frame": 2519,
+    "action": "The pen closes",
+    "role": "effect",
+    "source": "cap.mp3",
+    "source_s": 2.214,
+    "duration_s": 0.47,
+    "source_sync_s": 0.0771,
+    "rate": 0.668,
+    "reverse": false,
+    "timeline_sample": 2009660,
+    "peak_db": -17.18,
+    "hp": 260,
+    "lp": 7674,
+    "fades": [
+      0.012,
+      0.045
+    ],
+    "pan": 0.08,
+    "automation": null
+  }
+]

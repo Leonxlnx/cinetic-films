@@ -1,0 +1,30 @@
+{
+  "clouds.jpg": {
+    "sha256": "c792eca228989d36ebb45d3ea6ff1198be5e21a25d70d2fbcb2124ffd14ba7f5",
+    "url": "https://www.solarsystemscope.com/textures/download/8k_earth_clouds.jpg"
+  },
+  "codex.png": {
+    "sha256": "ea0e54684318f0a2b6a25ff8feaaeb55b791ec00eee4a851352f175667a7d2bd",
+    "url": null
+  },
+  "earth.jpg": {
+    "sha256": "b60fc9d1d87337a3ee1ef48bad5c85b076ed4f7ed0045a7f33505784d3af6fd9",
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography/august/world.topo.200408.3x21600x10800.jpg"
+  },
+  "Medium.ttf": {
+    "sha256": "95d917a11d6d321b944ec8683906579e1e73c26c1b4b664bbdb6621a1e193a8a",
+    "url": null
+  },
+  "night.jpg": {
+    "sha256": "230aac448ae68c358be433dd518888cccb3a85ccf66f7b44326441c324ad6725",
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144898/BlackMarble_2016_3km.jpg"
+  },
+  "Regular.ttf": {
+    "sha256": "2ec84fa8f8a26fb4e9aec9f17fd3c09570d592bd970f209284fab3b998eebd73",
+    "url": null
+  },
+  "Semibold.ttf": {
+    "sha256": "17118988e9eab3f3943229600d37f3383f60ec2c2f302dae30a1c0128dc4a9a9",
+    "url": null
+  }
+}

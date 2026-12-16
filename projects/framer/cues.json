@@ -1,0 +1,2402 @@
+[
+  {
+    "frame": 9,
+    "action": "I on the bed",
+    "attack_sample": 7560,
+    "start_sample": 4854,
+    "recording": "stamp",
+    "trim": [
+      0.014,
+      0.266
+    ],
+    "attack": 0.0565,
+    "speed": 0.754,
+    "rms_db": -23.7,
+    "pan": -0.11,
+    "passband": [
+      29,
+      11400
+    ],
+    "taper": [
+      0.005,
+      0.047
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 10,
+    "action": "I paper weight",
+    "attack_sample": 7752,
+    "start_sample": -1253,
+    "recording": "paper",
+    "trim": [
+      0.937,
+      1.21
+    ],
+    "attack": 1.031,
+    "speed": 0.501,
+    "rms_db": -26.369999999999997,
+    "pan": -0.07150000000000001,
+    "passband": [
+      33,
+      631
+    ],
+    "taper": [
+      0.031,
+      0.15
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 10,
+    "action": "I metal resonance",
+    "attack_sample": 7656,
+    "start_sample": 5534,
+    "recording": "metal",
+    "trim": [
+      0.655,
+      1.253
+    ],
+    "attack": 0.684,
+    "speed": 0.65598,
+    "rms_db": -36.3,
+    "pan": -0.0803,
+    "passband": [
+      128,
+      9300
+    ],
+    "taper": [
+      0.011,
+      0.324
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 55,
+    "action": "came on the bed",
+    "attack_sample": 43968,
+    "start_sample": 42006,
+    "recording": "stamp",
+    "trim": [
+      0.014,
+      0.266
+    ],
+    "attack": 0.0565,
+    "speed": 1.04,
+    "rms_db": -26.4,
+    "pan": 0.25,
+    "passband": [
+      29,
+      11400
+    ],
+    "taper": [
+      0.005,
+      0.047
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 55,
+    "action": "came paper weight",
+    "attack_sample": 44160,
+    "start_sample": 36538,
+    "recording": "paper",
+    "trim": [
+      0.937,
+      1.21
+    ],
+    "attack": 1.031,
+    "speed": 0.592,
+    "rms_db": -29.07,
+    "pan": 0.1625,
+    "passband": [
+      33,
+      631
+    ],
+    "taper": [
+      0.031,
+      0.15
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 55,
+    "action": "came metal resonance",
+    "attack_sample": 44064,
+    "start_sample": 42525,
+    "recording": "metal",
+    "trim": [
+      0.655,
+      1.253
+    ],
+    "attack": 0.684,
+    "speed": 0.9048,
+    "rms_db": -39.0,
+    "pan": 0.1825,
+    "passband": [
+      128,
+      9300
+    ],
+    "taper": [
+      0.011,
+      0.324
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 76,
+    "action": "here on the bed",
+    "attack_sample": 60912,
+    "start_sample": 58617,
+    "recording": "stamp",
+    "trim": [
+      0.014,
+      0.266
+    ],
+    "attack": 0.0565,
+    "speed": 0.889,
+    "rms_db": -24.4,
+    "pan": 0.1,
+    "passband": [
+      29,
+      11400
+    ],
+    "taper": [
+      0.005,
+      0.047
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 76,
+    "action": "here paper weight",
+    "attack_sample": 61104,
+    "start_sample": 51422,
+    "recording": "paper",
+    "trim": [
+      0.937,
+      1.21
+    ],
+    "attack": 1.031,
+    "speed": 0.466,
+    "rms_db": -27.07,
+    "pan": 0.065,
+    "passband": [
+      33,
+      631
+    ],
+    "taper": [
+      0.031,
+      0.15
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 76,
+    "action": "here metal resonance",
+    "attack_sample": 61008,
+    "start_sample": 59208,
+    "recording": "metal",
+    "trim": [
+      0.655,
+      1.253
+    ],
+    "attack": 0.684,
+    "speed": 0.7734300000000001,
+    "rms_db": -37.0,
+    "pan": 0.073,
+    "passband": [
+      128,
+      9300
+    ],
+    "taper": [
+      0.011,
+      0.324
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 9,
+    "action": "Leading edge",
+    "attack_sample": 7008,
+    "start_sample": 420,
+    "recording": "paper",
+    "trim": [
+      26.644,
+      27.031
+    ],
+    "attack": 26.915,
+    "speed": 0.845,
+    "rms_db": -33,
+    "pan": -0.21,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 29,
+    "action": "First slug lifts",
+    "attack_sample": 23040,
+    "start_sample": 14325,
+    "recording": "stamp",
+    "trim": [
+      0.365,
+      0.627
+    ],
+    "attack": 0.493,
+    "speed": 0.705,
+    "rms_db": -33,
+    "pan": -0.48,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 51,
+    "action": "Second form descends",
+    "attack_sample": 40944,
+    "start_sample": 25819,
+    "recording": "paper",
+    "trim": [
+      24.26,
+      24.669
+    ],
+    "attack": 24.548,
+    "speed": 0.914,
+    "rms_db": -34,
+    "pan": 0.38,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 89,
+    "action": "Plate releases",
+    "attack_sample": 71040,
+    "start_sample": 63902,
+    "recording": "paper",
+    "trim": [
+      39.822,
+      40.324
+    ],
+    "attack": 39.967,
+    "speed": 0.975,
+    "rms_db": -32,
+    "pan": 0.36,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 151,
+    "action": "Bed becomes canvas",
+    "attack_sample": 120528,
+    "start_sample": 104832,
+    "recording": "paper",
+    "trim": [
+      23.229,
+      23.812
+    ],
+    "attack": 23.449,
+    "speed": 1.11,
+    "rms_db": -34,
+    "pan": -0.16,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 167,
+    "action": "Type t",
+    "attack_sample": 133248,
+    "start_sample": 132715,
+    "recording": "key",
+    "trim": [
+      0.002,
+      0.2
+    ],
+    "attack": 0.0132,
+    "speed": 1.01,
+    "rms_db": -30,
+    "pan": -0.292,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.0028,
+      0.034
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 174,
+    "action": "Type o",
+    "attack_sample": 138960,
+    "start_sample": 138496,
+    "recording": "key",
+    "trim": [
+      0.002,
+      0.2
+    ],
+    "attack": 0.0132,
+    "speed": 1.16,
+    "rms_db": -32,
+    "pan": -0.21899999999999997,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.0028,
+      0.034
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 180,
+    "action": "Type space",
+    "attack_sample": 143616,
+    "start_sample": 141599,
+    "recording": "space",
+    "trim": [
+      0.046,
+      0.294
+    ],
+    "attack": 0.0834,
+    "speed": 0.89,
+    "rms_db": -32,
+    "pan": -0.146,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.0028,
+      0.034
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 185,
+    "action": "Type w",
+    "attack_sample": 147888,
+    "start_sample": 147371,
+    "recording": "key",
+    "trim": [
+      0.002,
+      0.2
+    ],
+    "attack": 0.0132,
+    "speed": 1.04,
+    "rms_db": -31.3,
+    "pan": -0.073,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.0028,
+      0.034
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 192,
+    "action": "Type r",
+    "attack_sample": 153744,
+    "start_sample": 153268,
+    "recording": "key",
+    "trim": [
+      0.002,
+      0.2
+    ],
+    "attack": 0.0132,
+    "speed": 1.13,
+    "rms_db": -32,
+    "pan": 0.0,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.0028,
+      0.034
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 197,
+    "action": "Type i",
+    "attack_sample": 157248,
+    "start_sample": 156807,
+    "recording": "key",
+    "trim": [
+      0.002,
+      0.2
+    ],
+    "attack": 0.0132,
+    "speed": 1.22,
+    "rms_db": -33,
+    "pan": 0.073,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.0028,
+      0.034
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 205,
+    "action": "Type t",
+    "attack_sample": 164208,
+    "start_sample": 163710,
+    "recording": "key",
+    "trim": [
+      0.002,
+      0.2
+    ],
+    "attack": 0.0132,
+    "speed": 1.08,
+    "rms_db": -32,
+    "pan": 0.146,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.0028,
+      0.034
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 211,
+    "action": "Type e",
+    "attack_sample": 168432,
+    "start_sample": 167968,
+    "recording": "key",
+    "trim": [
+      0.002,
+      0.2
+    ],
+    "attack": 0.0132,
+    "speed": 1.16,
+    "rms_db": -32.7,
+    "pan": 0.21899999999999997,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.0028,
+      0.034
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 220,
+    "action": "Type .",
+    "attack_sample": 176304,
+    "start_sample": 174310,
+    "recording": "space",
+    "trim": [
+      0.046,
+      0.294
+    ],
+    "attack": 0.0834,
+    "speed": 0.9,
+    "rms_db": -30.6,
+    "pan": 0.292,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.0028,
+      0.034
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 246,
+    "action": "Select the text",
+    "attack_sample": 196800,
+    "start_sample": 196742,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.093
+    ],
+    "attack": 0.0011,
+    "speed": 0.915,
+    "rms_db": -27,
+    "pan": 0.28,
+    "passband": [
+      98,
+      14300
+    ],
+    "taper": [
+      0.00023,
+      0.022
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 276,
+    "action": "Zoom back",
+    "attack_sample": 220848,
+    "start_sample": 213962,
+    "recording": "paper",
+    "trim": [
+      44.411,
+      44.972
+    ],
+    "attack": 44.652,
+    "speed": 1.68,
+    "rms_db": -34,
+    "pan": -0.12,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 327,
+    "action": "Cross to inspector",
+    "attack_sample": 261648,
+    "start_sample": 227653,
+    "recording": "paper",
+    "trim": [
+      20.91,
+      21.69
+    ],
+    "attack": 21.037,
+    "speed": 0.922,
+    "rms_db": -36.5,
+    "pan": 0.47,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 364,
+    "action": "Font menu",
+    "attack_sample": 291216,
+    "start_sample": 291165,
+    "recording": "ui/switch_002",
+    "trim": [
+      0.0,
+      0.263
+    ],
+    "attack": 0.00137,
+    "speed": 1.3,
+    "rms_db": -31,
+    "pan": 0.46,
+    "passband": [
+      98,
+      14300
+    ],
+    "taper": [
+      0.00023,
+      0.022
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 434,
+    "action": "Choose Instrument Serif",
+    "attack_sample": 347088,
+    "start_sample": 346982,
+    "recording": "ui/select_001",
+    "trim": [
+      0.0,
+      0.04
+    ],
+    "attack": 0.0018,
+    "speed": 0.81,
+    "rms_db": -23.5,
+    "pan": 0.04,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.00024,
+      0.008
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 441,
+    "action": "Lift the blue row",
+    "attack_sample": 353040,
+    "start_sample": 349671,
+    "recording": "paper",
+    "trim": [
+      25.732,
+      26.042
+    ],
+    "attack": 25.788,
+    "speed": 0.798,
+    "rms_db": -32.8,
+    "pan": -0.04,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 464,
+    "action": "Galley turns",
+    "attack_sample": 371568,
+    "start_sample": 350240,
+    "recording": "paper",
+    "trim": [
+      18.1,
+      19.886
+    ],
+    "attack": 18.835,
+    "speed": 1.654,
+    "rms_db": -32,
+    "pan": 0.13,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.14,
+      0.58
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 483,
+    "action": "Moving weight",
+    "attack_sample": 386352,
+    "start_sample": 369517,
+    "recording": "grind",
+    "trim": [
+      5.51,
+      6.795
+    ],
+    "attack": 6.115,
+    "speed": 1.725,
+    "rms_db": -34,
+    "pan": -0.08,
+    "passband": [
+      49,
+      970
+    ],
+    "taper": [
+      0.118,
+      0.21
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 455,
+    "action": "Galley tooth 1",
+    "attack_sample": 363936,
+    "start_sample": 363901,
+    "recording": "ui/tick_001",
+    "trim": [
+      0.0,
+      0.043
+    ],
+    "attack": 0.0008,
+    "speed": 1.08,
+    "rms_db": -30.5,
+    "pan": 0.3,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.00014,
+      0.014
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 469,
+    "action": "Galley tooth 2",
+    "attack_sample": 375120,
+    "start_sample": 375082,
+    "recording": "ui/tick_001",
+    "trim": [
+      0.0,
+      0.043
+    ],
+    "attack": 0.0008,
+    "speed": 1.008,
+    "rms_db": -31.3,
+    "pan": 0.15,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.00014,
+      0.014
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 477,
+    "action": "Galley tooth 3",
+    "attack_sample": 381888,
+    "start_sample": 381847,
+    "recording": "ui/tick_001",
+    "trim": [
+      0.0,
+      0.043
+    ],
+    "attack": 0.0008,
+    "speed": 0.936,
+    "rms_db": -32.1,
+    "pan": 0.0,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.00014,
+      0.014
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 485,
+    "action": "Galley tooth 4",
+    "attack_sample": 388032,
+    "start_sample": 387988,
+    "recording": "ui/tick_001",
+    "trim": [
+      0.0,
+      0.043
+    ],
+    "attack": 0.0008,
+    "speed": 0.8640000000000001,
+    "rms_db": -32.9,
+    "pan": -0.14999999999999997,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.00014,
+      0.014
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 495,
+    "action": "Galley tooth 5",
+    "attack_sample": 395808,
+    "start_sample": 395760,
+    "recording": "ui/tick_001",
+    "trim": [
+      0.0,
+      0.043
+    ],
+    "attack": 0.0008,
+    "speed": 0.792,
+    "rms_db": -33.7,
+    "pan": -0.3,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.00014,
+      0.014
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 509,
+    "action": "Set the proof",
+    "attack_sample": 407472,
+    "start_sample": 405183,
+    "recording": "stamp",
+    "trim": [
+      0.013,
+      0.29
+    ],
+    "attack": 0.0564,
+    "speed": 0.91,
+    "rms_db": -26.5,
+    "pan": -0.045,
+    "passband": [
+      52,
+      8100
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 532,
+    "action": "Snap to selection",
+    "attack_sample": 425760,
+    "start_sample": 425715,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.093
+    ],
+    "attack": 0.0011,
+    "speed": 1.17,
+    "rms_db": -33,
+    "pan": 0.23,
+    "passband": [
+      98,
+      14300
+    ],
+    "taper": [
+      0.00023,
+      0.022
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 572,
+    "action": "Lift out of article",
+    "attack_sample": 457776,
+    "start_sample": 451510,
+    "recording": "paper",
+    "trim": [
+      11.573,
+      12.188
+    ],
+    "attack": 11.744,
+    "speed": 1.31,
+    "rms_db": -35.7,
+    "pan": 0.1,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 662,
+    "action": "Up to toolbar",
+    "attack_sample": 529392,
+    "start_sample": 505705,
+    "recording": "paper",
+    "trim": [
+      38.68,
+      39.346
+    ],
+    "attack": 39.134,
+    "speed": 0.92,
+    "rms_db": -35,
+    "pan": 0.35,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.1,
+      0.15
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 724,
+    "action": "Publish",
+    "attack_sample": 579216,
+    "start_sample": 579158,
+    "recording": "ui/switch_002",
+    "trim": [
+      0.0,
+      0.274
+    ],
+    "attack": 0.00139,
+    "speed": 1.15,
+    "rms_db": -29.0,
+    "pan": 0.42,
+    "passband": [
+      98,
+      14300
+    ],
+    "taper": [
+      0.00023,
+      0.022
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 727,
+    "action": "Panel opens",
+    "attack_sample": 581568,
+    "start_sample": 579522,
+    "recording": "key",
+    "trim": [
+      0.123,
+      0.206
+    ],
+    "attack": 0.156,
+    "speed": 0.774,
+    "rms_db": -33,
+    "pan": 0.27,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 823,
+    "action": "Find Update",
+    "attack_sample": 658080,
+    "start_sample": 645150,
+    "recording": "paper",
+    "trim": [
+      3.573,
+      4.223
+    ],
+    "attack": 3.959,
+    "speed": 0.98,
+    "rms_db": -36,
+    "pan": 0.17,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 868,
+    "action": "Update",
+    "attack_sample": 694320,
+    "start_sample": 691917,
+    "recording": "stamp",
+    "trim": [
+      0.011,
+      0.245
+    ],
+    "attack": 0.056,
+    "speed": 0.899,
+    "rms_db": -26.4,
+    "pan": 0.15,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 868,
+    "action": "Update contact",
+    "attack_sample": 694464,
+    "start_sample": 694387,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.093
+    ],
+    "attack": 0.0011,
+    "speed": 0.691,
+    "rms_db": -27.0,
+    "pan": 0.24,
+    "passband": [
+      98,
+      14300
+    ],
+    "taper": [
+      0.00023,
+      0.022
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 884,
+    "action": "Crease climbs",
+    "attack_sample": 707232,
+    "start_sample": 694632,
+    "recording": "paper",
+    "trim": [
+      26.641,
+      27.331
+    ],
+    "attack": 26.914,
+    "speed": 1.04,
+    "rms_db": -32,
+    "pan": 0.23,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.089,
+      0.154
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 908,
+    "action": "Fold catches the address",
+    "attack_sample": 726576,
+    "start_sample": 718649,
+    "recording": "paper",
+    "trim": [
+      20.326,
+      20.795
+    ],
+    "attack": 20.544,
+    "speed": 1.32,
+    "rms_db": -35,
+    "pan": -0.27,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 897,
+    "action": "Changes applied",
+    "attack_sample": 717792,
+    "start_sample": 717762,
+    "recording": "ui/tick_001",
+    "trim": [
+      0.0,
+      0.042
+    ],
+    "attack": 0.0007,
+    "speed": 1.14,
+    "rms_db": -30,
+    "pan": -0.098,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.00024,
+      0.011
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 940,
+    "action": "Open site",
+    "attack_sample": 752400,
+    "start_sample": 752271,
+    "recording": "ui/select_001",
+    "trim": [
+      0.0,
+      0.04
+    ],
+    "attack": 0.0018,
+    "speed": 0.668,
+    "rms_db": -25.5,
+    "pan": 0.25,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.00023,
+      0.01
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 943,
+    "action": "Lace opens",
+    "attack_sample": 754416,
+    "start_sample": 745588,
+    "recording": "paper",
+    "trim": [
+      24.86,
+      25.512
+    ],
+    "attack": 25.05,
+    "speed": 1.033,
+    "rms_db": -31.7,
+    "pan": 0.14,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 970,
+    "action": "Pleats unfold",
+    "attack_sample": 775920,
+    "start_sample": 742530,
+    "recording": "paper",
+    "trim": [
+      18.733,
+      20.445
+    ],
+    "attack": 19.99,
+    "speed": 1.807,
+    "rms_db": -29.0,
+    "pan": -0.21,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.053,
+      0.118
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 980,
+    "action": "Leaves hit tension",
+    "attack_sample": 784224,
+    "start_sample": 773224,
+    "recording": "paper",
+    "trim": [
+      6.049,
+      6.626
+    ],
+    "attack": 6.236,
+    "speed": 0.816,
+    "rms_db": -29.0,
+    "pan": -0.073,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1030,
+    "action": "Paper settles",
+    "attack_sample": 823680,
+    "start_sample": 817000,
+    "recording": "paper",
+    "trim": [
+      26.78,
+      27.28
+    ],
+    "attack": 26.915,
+    "speed": 0.97,
+    "rms_db": -33,
+    "pan": -0.15,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1049,
+    "action": "Edge pull",
+    "attack_sample": 839520,
+    "start_sample": 807130,
+    "recording": "sand",
+    "trim": [
+      0.26,
+      1.435
+    ],
+    "attack": 1.09,
+    "speed": 1.23,
+    "rms_db": -36,
+    "pan": 0.42,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.26,
+      0.096
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1083,
+    "action": "Spine catches",
+    "attack_sample": 866688,
+    "start_sample": 835803,
+    "recording": "paper",
+    "trim": [
+      42.74,
+      43.81
+    ],
+    "attack": 43.525,
+    "speed": 1.22,
+    "rms_db": -33,
+    "pan": -0.18,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1152,
+    "action": "Pages release",
+    "attack_sample": 921600,
+    "start_sample": 893493,
+    "recording": "paper",
+    "trim": [
+      14.064,
+      16.33
+    ],
+    "attack": 15.2,
+    "speed": 1.94,
+    "rms_db": -26,
+    "pan": 0.04,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.056,
+      0.115
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1153,
+    "action": "Hardback contact",
+    "attack_sample": 922272,
+    "start_sample": 911412,
+    "recording": "paper",
+    "trim": [
+      0.88,
+      1.55
+    ],
+    "attack": 1.03,
+    "speed": 0.663,
+    "rms_db": -26,
+    "pan": 0.04,
+    "passband": [
+      39,
+      6400
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1167,
+    "action": "Falling grit",
+    "attack_sample": 933840,
+    "start_sample": 887007,
+    "recording": "sand",
+    "trim": [
+      0.065,
+      3.54
+    ],
+    "attack": 1.47,
+    "speed": 1.44,
+    "rms_db": -33,
+    "pan": -0.58,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.17,
+      0.77
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1171,
+    "action": "Rock splits",
+    "attack_sample": 936480,
+    "start_sample": 922772,
+    "recording": "grind",
+    "trim": [
+      0.018,
+      2.38
+    ],
+    "attack": 0.355,
+    "speed": 1.18,
+    "rms_db": -29,
+    "pan": 0.27,
+    "passband": [
+      41,
+      8100
+    ],
+    "taper": [
+      0.17,
+      0.92
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1214,
+    "action": "Canyon air",
+    "attack_sample": 971040,
+    "start_sample": 931490,
+    "recording": "wind",
+    "trim": [
+      0.053,
+      6.17
+    ],
+    "attack": 1.05,
+    "speed": 1.21,
+    "rms_db": -32,
+    "pan": 0.07,
+    "passband": [
+      86,
+      11000
+    ],
+    "taper": [
+      0.94,
+      0.69
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1295,
+    "action": "Abrasion on the turn",
+    "attack_sample": 1036320,
+    "start_sample": 999383,
+    "recording": "sand",
+    "trim": [
+      1.737,
+      3.79
+    ],
+    "attack": 2.545,
+    "speed": 1.05,
+    "rms_db": -36,
+    "pan": -0.56,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.48,
+      0.65
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1341,
+    "action": "Under the arch",
+    "attack_sample": 1072560,
+    "start_sample": 1031543,
+    "recording": "grind",
+    "trim": [
+      1.998,
+      3.58
+    ],
+    "attack": 2.64,
+    "speed": 1.1,
+    "rms_db": -30,
+    "pan": -0.04,
+    "passband": [
+      32,
+      1180
+    ],
+    "taper": [
+      0.21,
+      0.31
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 1356,
+    "action": "Type meets the page",
+    "attack_sample": 1084800,
+    "start_sample": 1067148,
+    "recording": "paper",
+    "trim": [
+      28.43,
+      29.24
+    ],
+    "attack": 29.0,
+    "speed": 1.55,
+    "rms_db": -32,
+    "pan": -0.36,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1375,
+    "action": "Dot locks",
+    "attack_sample": 1099680,
+    "start_sample": 1086724,
+    "recording": "paper",
+    "trim": [
+      41.83,
+      42.355
+    ],
+    "attack": 42.135,
+    "speed": 1.13,
+    "rms_db": -34,
+    "pan": 0.37,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1409,
+    "action": "Image turns to ink",
+    "attack_sample": 1127280,
+    "start_sample": 1113965,
+    "recording": "paper",
+    "trim": [
+      3.055,
+      3.721
+    ],
+    "attack": 3.46,
+    "speed": 1.46,
+    "rms_db": -34,
+    "pan": -0.32,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1447,
+    "action": "Page turn",
+    "attack_sample": 1157520,
+    "start_sample": 1134940,
+    "recording": "paper",
+    "trim": [
+      44.07,
+      45.149
+    ],
+    "attack": 44.865,
+    "speed": 1.69,
+    "rms_db": -31,
+    "pan": 0.13,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1513,
+    "action": "Lower rule rolls away",
+    "attack_sample": 1210128,
+    "start_sample": 1200279,
+    "recording": "paper",
+    "trim": [
+      19.324,
+      20.334
+    ],
+    "attack": 19.64,
+    "speed": 1.54,
+    "rms_db": -31.0,
+    "pan": 0.18,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.134,
+      0.275
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1544,
+    "action": "Fore-edge rises",
+    "attack_sample": 1235472,
+    "start_sample": 1204270,
+    "recording": "paper",
+    "trim": [
+      13.964,
+      15.683
+    ],
+    "attack": 14.928,
+    "speed": 1.483,
+    "rms_db": -28.0,
+    "pan": -0.25,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.18,
+      0.19
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1565,
+    "action": "Signatures spring",
+    "attack_sample": 1252368,
+    "start_sample": 1238794,
+    "recording": "grind",
+    "trim": [
+      5.51,
+      7.656
+    ],
+    "attack": 6.118,
+    "speed": 2.15,
+    "rms_db": -32.0,
+    "pan": 0.28,
+    "passband": [
+      74,
+      2410
+    ],
+    "taper": [
+      0.128,
+      0.391
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1589,
+    "action": "Gilt catches",
+    "attack_sample": 1271376,
+    "start_sample": 1261453,
+    "recording": "paper",
+    "trim": [
+      24.84,
+      25.523
+    ],
+    "attack": 25.049,
+    "speed": 1.011,
+    "rms_db": -29.0,
+    "pan": 0.23,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1619,
+    "action": "Paint spreads",
+    "attack_sample": 1295424,
+    "start_sample": 1285445,
+    "recording": "paper",
+    "trim": [
+      26.733,
+      27.357
+    ],
+    "attack": 26.912,
+    "speed": 0.861,
+    "rms_db": -33.5,
+    "pan": -0.29,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1659,
+    "action": "Stack settles",
+    "attack_sample": 1327440,
+    "start_sample": 1310121,
+    "recording": "paper",
+    "trim": [
+      38.862,
+      39.513
+    ],
+    "attack": 39.129,
+    "speed": 0.74,
+    "rms_db": -31.0,
+    "pan": -0.08,
+    "passband": [
+      32,
+      2846
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1711,
+    "action": "Edges flare again",
+    "attack_sample": 1368672,
+    "start_sample": 1362444,
+    "recording": "paper",
+    "trim": [
+      23.19,
+      24.793
+    ],
+    "attack": 23.446,
+    "speed": 1.973,
+    "rms_db": -27.0,
+    "pan": 0.26,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1727,
+    "action": "Lifting the cover",
+    "attack_sample": 1381632,
+    "start_sample": 1354500,
+    "recording": "grind",
+    "trim": [
+      5.625,
+      7.835
+    ],
+    "attack": 6.318,
+    "speed": 1.226,
+    "rms_db": -31.6,
+    "pan": -0.185,
+    "passband": [
+      29,
+      3157
+    ],
+    "taper": [
+      0.25,
+      0.693
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1741,
+    "action": "Terraces crest",
+    "attack_sample": 1392912,
+    "start_sample": 1354929,
+    "recording": "sand",
+    "trim": [
+      0.381,
+      2.875
+    ],
+    "attack": 1.473,
+    "speed": 1.38,
+    "rms_db": -33.7,
+    "pan": -0.27,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.316,
+      0.438
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1780,
+    "action": "Top edges land",
+    "attack_sample": 1423824,
+    "start_sample": 1418652,
+    "recording": "paper",
+    "trim": [
+      26.788,
+      27.381
+    ],
+    "attack": 26.913,
+    "speed": 1.16,
+    "rms_db": -31.0,
+    "pan": 0.11,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1802,
+    "action": "Tributary",
+    "attack_sample": 1441344,
+    "start_sample": 1420569,
+    "recording": "stream",
+    "trim": [
+      0.247,
+      3.8
+    ],
+    "attack": 0.743,
+    "speed": 1.146,
+    "rms_db": -32.6,
+    "pan": -0.56,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.492,
+      0.85
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1883,
+    "action": "First wave over the type",
+    "attack_sample": 1506576,
+    "start_sample": 1462361,
+    "recording": "stream",
+    "trim": [
+      4.643,
+      7.486
+    ],
+    "attack": 5.776,
+    "speed": 1.23,
+    "rms_db": -29.3,
+    "pan": 0.326,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.87,
+      0.67
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1905,
+    "action": "Foam under the lens",
+    "attack_sample": 1524240,
+    "start_sample": 1502168,
+    "recording": "splash",
+    "trim": [
+      0.128,
+      1.736
+    ],
+    "attack": 0.58,
+    "speed": 0.983,
+    "rms_db": -31,
+    "pan": -0.164,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.289,
+      0.48
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1918,
+    "action": "Stroke catches the sun",
+    "attack_sample": 1534800,
+    "start_sample": 1500727,
+    "recording": "metal",
+    "trim": [
+      0.661,
+      1.336
+    ],
+    "attack": 0.695,
+    "speed": 0.903,
+    "rms_db": -35.4,
+    "pan": 0.08,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.031,
+      0.15
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 1947,
+    "action": "First water contact",
+    "attack_sample": 1557984,
+    "start_sample": 1557945,
+    "recording": "splash",
+    "trim": [
+      0.0,
+      0.782
+    ],
+    "attack": 0.001,
+    "speed": 1.24,
+    "rms_db": -26.8,
+    "pan": -0.31,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.0003,
+      0.25
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1949,
+    "action": "I returns",
+    "attack_sample": 1559136,
+    "start_sample": 1556950,
+    "recording": "stamp",
+    "trim": [
+      0.023,
+      0.319
+    ],
+    "attack": 0.0561,
+    "speed": 0.727,
+    "rms_db": -24.8,
+    "pan": -0.12,
+    "passband": [
+      30,
+      4710
+    ],
+    "taper": [
+      0.009,
+      0.12
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1949,
+    "action": "Ring above water",
+    "attack_sample": 1559184,
+    "start_sample": 1557454,
+    "recording": "metal",
+    "trim": [
+      0.658,
+      1.28
+    ],
+    "attack": 0.685,
+    "speed": 0.749,
+    "rms_db": -34.9,
+    "pan": -0.27,
+    "passband": [
+      174,
+      6810
+    ],
+    "taper": [
+      0.018,
+      0.238
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1986,
+    "action": "Water breaks around did",
+    "attack_sample": 1588464,
+    "start_sample": 1584209,
+    "recording": "splash",
+    "trim": [
+      0.672,
+      1.875
+    ],
+    "attack": 0.789,
+    "speed": 1.32,
+    "rms_db": -27.1,
+    "pan": 0.137,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.046,
+      0.347
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1987,
+    "action": "Second impression",
+    "attack_sample": 1589328,
+    "start_sample": 1587428,
+    "recording": "stamp",
+    "trim": [
+      0.022,
+      0.302
+    ],
+    "attack": 0.056,
+    "speed": 0.859,
+    "rms_db": -25.1,
+    "pan": 0.1,
+    "passband": [
+      42,
+      5310
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2017,
+    "action": "Final full stop",
+    "attack_sample": 1613424,
+    "start_sample": 1611390,
+    "recording": "splash",
+    "trim": [
+      1.117,
+      1.74
+    ],
+    "attack": 1.192,
+    "speed": 1.77,
+    "rms_db": -29.4,
+    "pan": 0.429,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.014,
+      0.141
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2017,
+    "action": "Full stop rings",
+    "attack_sample": 1613520,
+    "start_sample": 1613130,
+    "recording": "stamp",
+    "trim": [
+      0.046,
+      0.174
+    ],
+    "attack": 0.056,
+    "speed": 1.232,
+    "rms_db": -25.2,
+    "pan": 0.38,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.003,
+      0.044
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2033,
+    "action": "Paper absorbs water",
+    "attack_sample": 1626288,
+    "start_sample": 1609758,
+    "recording": "stream",
+    "trim": [
+      6.429,
+      7.757
+    ],
+    "attack": 6.886,
+    "speed": 1.327,
+    "rms_db": -33.5,
+    "pan": 0.054,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.23,
+      0.427
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2055,
+    "action": "Ink dries",
+    "attack_sample": 1644192,
+    "start_sample": 1638761,
+    "recording": "paper",
+    "trim": [
+      26.644,
+      27.031
+    ],
+    "attack": 26.915,
+    "speed": 1.025,
+    "rms_db": -34.4,
+    "pan": -0.143,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 2094,
+    "action": "Out from the period",
+    "attack_sample": 1674912,
+    "start_sample": 1654228,
+    "recording": "paper",
+    "trim": [
+      26.644,
+      27.28
+    ],
+    "attack": 26.915,
+    "speed": 0.847,
+    "rms_db": -33,
+    "pan": 0.29,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 2131,
+    "action": "Complete sentence",
+    "attack_sample": 1704768,
+    "start_sample": 1695719,
+    "recording": "paper",
+    "trim": [
+      24.34,
+      24.793
+    ],
+    "attack": 24.55,
+    "speed": 1.114,
+    "rms_db": -32,
+    "pan": -0.143,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2209,
+    "action": "Browser bar",
+    "attack_sample": 1767168,
+    "start_sample": 1742370,
+    "recording": "paper",
+    "trim": [
+      44.088,
+      45.149
+    ],
+    "attack": 44.865,
+    "speed": 1.504,
+    "rms_db": -35,
+    "pan": -0.286,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2238,
+    "action": "Narrow the window",
+    "attack_sample": 1790688,
+    "start_sample": 1790644,
+    "recording": "ui/tick_001",
+    "trim": [
+      0.0,
+      0.04
+    ],
+    "attack": 0.0007,
+    "speed": 0.777,
+    "rms_db": -30.4,
+    "pan": 0.418,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.00023,
+      0.009
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2262,
+    "action": "Reading column moves",
+    "attack_sample": 1809264,
+    "start_sample": 1799588,
+    "recording": "paper",
+    "trim": [
+      3.755,
+      4.313
+    ],
+    "attack": 3.959,
+    "speed": 1.012,
+    "rms_db": -32,
+    "pan": 0.415,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2282,
+    "action": "Picture drops in",
+    "attack_sample": 1825728,
+    "start_sample": 1808420,
+    "recording": "paper",
+    "trim": [
+      19.403,
+      20.143
+    ],
+    "attack": 19.99,
+    "speed": 1.628,
+    "rms_db": -34.0,
+    "pan": -0.37,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2305,
+    "action": "Portrait settles",
+    "attack_sample": 1843728,
+    "start_sample": 1842563,
+    "recording": "stamp",
+    "trim": [
+      0.037,
+      0.238
+    ],
+    "attack": 0.056,
+    "speed": 0.783,
+    "rms_db": -29,
+    "pan": 0.0,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.007,
+      0.064
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2371,
+    "action": "Film lifts",
+    "attack_sample": 1897008,
+    "start_sample": 1880922,
+    "recording": "paper",
+    "trim": [
+      26.667,
+      27.534
+    ],
+    "attack": 26.915,
+    "speed": 0.74,
+    "rms_db": -32.7,
+    "pan": -0.45,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2383,
+    "action": "Copper backing turns",
+    "attack_sample": 1906080,
+    "start_sample": 1903603,
+    "recording": "metal",
+    "trim": [
+      0.661,
+      1.632
+    ],
+    "attack": 0.693,
+    "speed": 0.62,
+    "rms_db": -39.0,
+    "pan": -0.146,
+    "passband": [
+      142,
+      5721
+    ],
+    "taper": [
+      0.021,
+      0.56
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2403,
+    "action": "Rolling the proof",
+    "attack_sample": 1922736,
+    "start_sample": 1911335,
+    "recording": "paper",
+    "trim": [
+      38.941,
+      40.272
+    ],
+    "attack": 39.967,
+    "speed": 1.284,
+    "rms_db": -30.7,
+    "pan": 0.247,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.124,
+      0.13
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 2436,
+    "action": "Last corner lets go",
+    "attack_sample": 1948512,
+    "start_sample": 1938837,
+    "recording": "paper",
+    "trim": [
+      0.853,
+      1.583
+    ],
+    "attack": 1.033,
+    "speed": 0.893,
+    "rms_db": -30.0,
+    "pan": 0.381,
+    "passband": [
+      52,
+      8400
+    ],
+    "taper": [
+      0.026,
+      0.146
+    ],
+    "reverse": false
+  }
+]

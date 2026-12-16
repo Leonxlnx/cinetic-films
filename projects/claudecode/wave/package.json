@@ -1,0 +1,6 @@
+{
+  "name": "playback-study",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test --test-reporter=spec waveform.test.js" }
+}

@@ -1,0 +1,618 @@
+[
+  {
+    "frame": 43,
+    "action": "Select the startup cube",
+    "delay_ms": 0.0,
+    "correlation": 0.3543,
+    "next_peak": 0.0593,
+    "evidence": "match"
+  },
+  {
+    "frame": 49,
+    "action": "Enter Edit Mode",
+    "delay_ms": 0.0,
+    "correlation": 0.3066,
+    "next_peak": 0.0734,
+    "evidence": "match"
+  },
+  {
+    "frame": 87,
+    "action": "Accept the housing scale",
+    "delay_ms": 0.0,
+    "correlation": 0.5593,
+    "next_peak": 0.0333,
+    "evidence": "match"
+  },
+  {
+    "frame": 102,
+    "action": "Grab Bevel Amount",
+    "delay_ms": 0.0,
+    "correlation": 0.5251,
+    "next_peak": 0.0377,
+    "evidence": "match"
+  },
+  {
+    "frame": 129,
+    "action": "Grab Bevel Segments",
+    "delay_ms": 0.0,
+    "correlation": 0.4579,
+    "next_peak": 0.0513,
+    "evidence": "match"
+  },
+  {
+    "frame": 156,
+    "action": "Finish the radius",
+    "delay_ms": 0.0,
+    "correlation": 0.5242,
+    "next_peak": 0.0446,
+    "evidence": "match"
+  },
+  {
+    "frame": 171,
+    "action": "Seat the grip on the seal",
+    "delay_ms": 0.0,
+    "correlation": 0.2872,
+    "next_peak": 0.0535,
+    "evidence": "match"
+  },
+  {
+    "frame": 187,
+    "action": "Select the original rib",
+    "delay_ms": 0.0,
+    "correlation": 0.6189,
+    "next_peak": 0.0338,
+    "evidence": "match"
+  },
+  {
+    "frame": 215,
+    "action": "Grab the Array count",
+    "delay_ms": 0.0,
+    "correlation": 0.5431,
+    "next_peak": 0.0924,
+    "evidence": "match"
+  },
+  {
+    "frame": 218,
+    "action": "Land rib 2",
+    "delay_ms": 0.0,
+    "correlation": 0.4629,
+    "next_peak": 0.1339,
+    "evidence": "match"
+  },
+  {
+    "frame": 223,
+    "action": "Land rib 3",
+    "delay_ms": 0.0,
+    "correlation": 0.25,
+    "next_peak": 0.2028,
+    "evidence": "match"
+  },
+  {
+    "frame": 227,
+    "action": "Land rib 4",
+    "delay_ms": 0.0,
+    "correlation": 0.1748,
+    "next_peak": 0.1081,
+    "evidence": "match"
+  },
+  {
+    "frame": 230,
+    "action": "Land rib 5",
+    "delay_ms": 0.0,
+    "correlation": 0.2453,
+    "next_peak": 0.0928,
+    "evidence": "match"
+  },
+  {
+    "frame": 233,
+    "action": "Land rib 6",
+    "delay_ms": 0.0,
+    "correlation": 0.1431,
+    "next_peak": 0.1127,
+    "evidence": "match"
+  },
+  {
+    "frame": 236,
+    "action": "Land rib 7",
+    "delay_ms": 0.0,
+    "correlation": 0.1248,
+    "next_peak": 0.055,
+    "evidence": "match"
+  },
+  {
+    "frame": 239,
+    "action": "Land rib 8",
+    "delay_ms": 0.0,
+    "correlation": 0.1147,
+    "next_peak": 0.061,
+    "evidence": "match"
+  },
+  {
+    "frame": 242,
+    "action": "Land rib 9",
+    "delay_ms": 0.0,
+    "correlation": 0.1358,
+    "next_peak": 0.0803,
+    "evidence": "match"
+  },
+  {
+    "frame": 246,
+    "action": "Land rib 10",
+    "delay_ms": 0.0,
+    "correlation": 0.2036,
+    "next_peak": 0.113,
+    "evidence": "match"
+  },
+  {
+    "frame": 251,
+    "action": "Land rib 11",
+    "delay_ms": 0.0,
+    "correlation": 0.2432,
+    "next_peak": 0.0799,
+    "evidence": "match"
+  },
+  {
+    "frame": 256,
+    "action": "Land rib 12",
+    "delay_ms": 0.0,
+    "correlation": 0.2638,
+    "next_peak": 0.0442,
+    "evidence": "match"
+  },
+  {
+    "frame": 297,
+    "action": "Open Add",
+    "delay_ms": 0.0,
+    "correlation": 0.3893,
+    "next_peak": 0.051,
+    "evidence": "match"
+  },
+  {
+    "frame": 349,
+    "action": "Choose Cylinder",
+    "delay_ms": 0.0,
+    "correlation": 0.7256,
+    "next_peak": 0.0524,
+    "evidence": "match"
+  },
+  {
+    "frame": 406,
+    "action": "Confirm the inset",
+    "delay_ms": 0.0,
+    "correlation": 0.4501,
+    "next_peak": 0.0197,
+    "evidence": "match"
+  },
+  {
+    "frame": 428,
+    "action": "End the extrusion",
+    "delay_ms": 0.0,
+    "correlation": 0.4703,
+    "next_peak": 0.0361,
+    "evidence": "match"
+  },
+  {
+    "frame": 455,
+    "action": "Catch the knurled ring",
+    "delay_ms": 0.0,
+    "correlation": 0.1819,
+    "next_peak": 0.1081,
+    "evidence": "match"
+  },
+  {
+    "frame": 488,
+    "action": "Tighten the baffle",
+    "delay_ms": 0.0,
+    "correlation": 0.3731,
+    "next_peak": 0.0859,
+    "evidence": "match"
+  },
+  {
+    "frame": 493,
+    "action": "Fit iris leaf 1",
+    "delay_ms": 0.0,
+    "correlation": 0.3113,
+    "next_peak": 0.1312,
+    "evidence": "match"
+  },
+  {
+    "frame": 496,
+    "action": "Fit iris leaf 2",
+    "delay_ms": 0.0,
+    "correlation": 0.2383,
+    "next_peak": 0.127,
+    "evidence": "match"
+  },
+  {
+    "frame": 499,
+    "action": "Fit iris leaf 3",
+    "delay_ms": 0.0,
+    "correlation": 0.2319,
+    "next_peak": 0.1355,
+    "evidence": "match"
+  },
+  {
+    "frame": 502,
+    "action": "Fit iris leaf 4",
+    "delay_ms": 0.0,
+    "correlation": 0.29,
+    "next_peak": 0.1148,
+    "evidence": "match"
+  },
+  {
+    "frame": 505,
+    "action": "Fit iris leaf 5",
+    "delay_ms": 0.0,
+    "correlation": 0.2734,
+    "next_peak": 0.1186,
+    "evidence": "match"
+  },
+  {
+    "frame": 508,
+    "action": "Fit iris leaf 6",
+    "delay_ms": 0.0,
+    "correlation": 0.2326,
+    "next_peak": 0.1353,
+    "evidence": "match"
+  },
+  {
+    "frame": 511,
+    "action": "Fit iris leaf 7",
+    "delay_ms": 0.0,
+    "correlation": 0.3486,
+    "next_peak": 0.1186,
+    "evidence": "match"
+  },
+  {
+    "frame": 514,
+    "action": "Fit iris leaf 8",
+    "delay_ms": 0.0,
+    "correlation": 0.3614,
+    "next_peak": 0.124,
+    "evidence": "match"
+  },
+  {
+    "frame": 518,
+    "action": "Seat the last iris leaf",
+    "delay_ms": 0.0,
+    "correlation": 0.4898,
+    "next_peak": 0.0621,
+    "evidence": "match"
+  },
+  {
+    "frame": 539,
+    "action": "Seat the mode dial",
+    "delay_ms": 0.0,
+    "correlation": 0.5024,
+    "next_peak": 0.0821,
+    "evidence": "match"
+  },
+  {
+    "frame": 555,
+    "action": "Add the sync rail",
+    "delay_ms": 0.0,
+    "correlation": 0.2537,
+    "next_peak": 0.0185,
+    "evidence": "match"
+  },
+  {
+    "frame": 564,
+    "action": "Place microphone holes",
+    "delay_ms": 0.0,
+    "correlation": 0.2255,
+    "next_peak": 0.0203,
+    "evidence": "match"
+  },
+  {
+    "frame": 616,
+    "action": "Open the Shading pie",
+    "delay_ms": 0.0,
+    "correlation": 0.265,
+    "next_peak": 0.0691,
+    "evidence": "match"
+  },
+  {
+    "frame": 657,
+    "action": "Apply Material Preview",
+    "delay_ms": 0.0,
+    "correlation": 0.5609,
+    "next_peak": 0.0337,
+    "evidence": "match"
+  },
+  {
+    "frame": 698,
+    "action": "Select the grip",
+    "delay_ms": 0.0,
+    "correlation": 0.3508,
+    "next_peak": 0.0473,
+    "evidence": "match"
+  },
+  {
+    "frame": 780,
+    "action": "Open Base Color",
+    "delay_ms": 0.0,
+    "correlation": 0.5188,
+    "next_peak": 0.0407,
+    "evidence": "match"
+  },
+  {
+    "frame": 806,
+    "action": "Take the HSV selector",
+    "delay_ms": 0.0,
+    "correlation": 0.6139,
+    "next_peak": 0.073,
+    "evidence": "match"
+  },
+  {
+    "frame": 882,
+    "action": "Release the orange swatch",
+    "delay_ms": 0.0,
+    "correlation": 0.3014,
+    "next_peak": 0.0582,
+    "evidence": "match"
+  },
+  {
+    "frame": 923,
+    "action": "Grab Roughness",
+    "delay_ms": 0.0,
+    "correlation": 0.3379,
+    "next_peak": 0.0707,
+    "evidence": "match"
+  },
+  {
+    "frame": 963,
+    "action": "Set Roughness to 0.430",
+    "delay_ms": 0.0,
+    "correlation": 0.3804,
+    "next_peak": 0.0374,
+    "evidence": "match"
+  },
+  {
+    "frame": 1036,
+    "action": "Take the Normal output",
+    "delay_ms": 0.0,
+    "correlation": 0.6015,
+    "next_peak": 0.0341,
+    "evidence": "match"
+  },
+  {
+    "frame": 1065,
+    "action": "Feed Normal to the shader",
+    "delay_ms": 0.0,
+    "correlation": 0.5825,
+    "next_peak": 0.0691,
+    "evidence": "match"
+  },
+  {
+    "frame": 1153,
+    "action": "Pick the Area light",
+    "delay_ms": 0.0,
+    "correlation": 0.3063,
+    "next_peak": 0.0587,
+    "evidence": "match"
+  },
+  {
+    "frame": 1180,
+    "action": "Confirm its position",
+    "delay_ms": 0.0,
+    "correlation": 0.3205,
+    "next_peak": 0.0292,
+    "evidence": "match"
+  },
+  {
+    "frame": 1209,
+    "action": "Select Rendered shading",
+    "delay_ms": 0.0,
+    "correlation": 0.2593,
+    "next_peak": 0.0666,
+    "evidence": "match"
+  },
+  {
+    "frame": 1250,
+    "action": "Adjust Area power",
+    "delay_ms": 0.0,
+    "correlation": 0.3116,
+    "next_peak": 0.0752,
+    "evidence": "match"
+  },
+  {
+    "frame": 1293,
+    "action": "Set 790 watts",
+    "delay_ms": 0.0,
+    "correlation": 0.6944,
+    "next_peak": 0.0413,
+    "evidence": "match"
+  },
+  {
+    "frame": 1312,
+    "action": "Start the selector",
+    "delay_ms": 0.0,
+    "correlation": 0.4862,
+    "next_peak": 0.0535,
+    "evidence": "match"
+  },
+  {
+    "frame": 1332,
+    "action": "Seat the aperture setting",
+    "delay_ms": 0.0,
+    "correlation": 0.2035,
+    "next_peak": 0.0752,
+    "evidence": "match"
+  },
+  {
+    "frame": 1394,
+    "action": "Scrub front-cell travel",
+    "delay_ms": 0.0,
+    "correlation": 0.4825,
+    "next_peak": 0.1159,
+    "evidence": "match"
+  },
+  {
+    "frame": 1433,
+    "action": "Stop the scrub on frame 37",
+    "delay_ms": 0.0,
+    "correlation": 0.4484,
+    "next_peak": 0.1409,
+    "evidence": "match"
+  },
+  {
+    "frame": 1496,
+    "action": "Take the Timeline playhead",
+    "delay_ms": 0.0,
+    "correlation": 0.3506,
+    "next_peak": 0.0928,
+    "evidence": "match"
+  },
+  {
+    "frame": 1531,
+    "action": "Take the Y rotation field",
+    "delay_ms": 0.0,
+    "correlation": 0.4068,
+    "next_peak": 0.0915,
+    "evidence": "match"
+  },
+  {
+    "frame": 1562,
+    "action": "Set the closed position",
+    "delay_ms": 0.0,
+    "correlation": 0.3601,
+    "next_peak": 0.1299,
+    "evidence": "match"
+  },
+  {
+    "frame": 1577,
+    "action": "Key the closed diaphragm",
+    "delay_ms": 0.0,
+    "correlation": 0.4546,
+    "next_peak": 0.0732,
+    "evidence": "match"
+  },
+  {
+    "frame": 1620,
+    "action": "Scrub inside the Graph Editor",
+    "delay_ms": 0.0,
+    "correlation": 0.4069,
+    "next_peak": 0.1126,
+    "evidence": "match"
+  },
+  {
+    "frame": 1663,
+    "action": "Select the last rotation key",
+    "delay_ms": 0.0,
+    "correlation": 0.5127,
+    "next_peak": 0.0709,
+    "evidence": "match"
+  },
+  {
+    "frame": 1693,
+    "action": "Place the key on frame 72",
+    "delay_ms": 0.0,
+    "correlation": 0.4182,
+    "next_peak": 0.1137,
+    "evidence": "match"
+  },
+  {
+    "frame": 1701,
+    "action": "Follow the edited curve",
+    "delay_ms": 0.0,
+    "correlation": 0.3013,
+    "next_peak": 0.1081,
+    "evidence": "match"
+  },
+  {
+    "frame": 1731,
+    "action": "Jump to First Frame",
+    "delay_ms": 0.0,
+    "correlation": 0.5655,
+    "next_peak": 0.1359,
+    "evidence": "match"
+  },
+  {
+    "frame": 1762,
+    "action": "Play animation",
+    "delay_ms": 0.0,
+    "correlation": 0.4845,
+    "next_peak": 0.1305,
+    "evidence": "match"
+  },
+  {
+    "frame": 1817,
+    "action": "Preview the iris shut",
+    "delay_ms": 0.0,
+    "correlation": 0.1413,
+    "next_peak": 0.0896,
+    "evidence": "match"
+  },
+  {
+    "frame": 1858,
+    "action": "Stop playback",
+    "delay_ms": 0.0,
+    "correlation": 0.3944,
+    "next_peak": 0.0894,
+    "evidence": "match"
+  },
+  {
+    "frame": 1905,
+    "action": "Open the Render menu",
+    "delay_ms": 0.0,
+    "correlation": 0.4038,
+    "next_peak": 0.0807,
+    "evidence": "match"
+  },
+  {
+    "frame": 1963,
+    "action": "Start Render Animation",
+    "delay_ms": 0.0,
+    "correlation": 0.5752,
+    "next_peak": 0.0842,
+    "evidence": "match"
+  },
+  {
+    "frame": 2080,
+    "action": "Latch the aperture setting",
+    "delay_ms": 0.0,
+    "correlation": 0.4353,
+    "next_peak": 0.0933,
+    "evidence": "match"
+  },
+  {
+    "frame": 2151,
+    "action": "Stop the outer sleeve",
+    "delay_ms": 0.0,
+    "correlation": 0.141,
+    "next_peak": 0.0773,
+    "evidence": "match"
+  },
+  {
+    "frame": 2185,
+    "action": "Stop the front cell",
+    "delay_ms": 0.0,
+    "correlation": 0.1202,
+    "next_peak": 0.0653,
+    "evidence": "match"
+  },
+  {
+    "frame": 2588,
+    "action": "Half-press the release",
+    "delay_ms": 0.0,
+    "correlation": 0.2084,
+    "next_peak": 0.0554,
+    "evidence": "match"
+  },
+  {
+    "frame": 2613,
+    "action": "Shut the diaphragm",
+    "delay_ms": 0.0,
+    "correlation": 0.7646,
+    "next_peak": 0.0725,
+    "evidence": "match"
+  },
+  {
+    "frame": 2621,
+    "action": "Release the shutter",
+    "delay_ms": 0.0,
+    "correlation": 0.6249,
+    "next_peak": 0.0642,
+    "evidence": "match"
+  }
+]

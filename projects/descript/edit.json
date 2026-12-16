@@ -1,0 +1,368 @@
+[
+  {
+    "frame": 0,
+    "kind": "copy",
+    "label": "The moving shot identifies the job",
+    "line": "Edit video",
+    "role": "purpose",
+    "readable": 5,
+    "read_until": 59,
+    "motion": "aperture",
+    "carry": "the first lighting cue"
+  },
+  {
+    "frame": 59,
+    "kind": "effect",
+    "label": "The shot opens right along its word",
+    "line": "word by word.",
+    "role": "promise",
+    "readable": 132,
+    "read_until": 190,
+    "motion": "reflow",
+    "carry": "the video slot"
+  },
+  {
+    "frame": 179,
+    "kind": "copy",
+    "label": "A selection gives the product name its field",
+    "line": "In Descript,",
+    "role": "name",
+    "readable": 193,
+    "read_until": 250,
+    "motion": "select",
+    "carry": "the last word"
+  },
+  {
+    "frame": 244,
+    "kind": "effect",
+    "label": "A recording turns into shaped type",
+    "line": "your voice becomes text.",
+    "role": "mechanism",
+    "readable": 326,
+    "read_until": 383,
+    "motion": "scan",
+    "carry": "spoken waveform"
+  },
+  {
+    "frame": 379,
+    "kind": "copy",
+    "label": "Start the rehearsal",
+    "line": "Take this count-in.",
+    "role": "example",
+    "readable": 399,
+    "read_until": 603,
+    "motion": "open",
+    "carry": "the text field"
+  },
+  {
+    "frame": 438,
+    "kind": "result",
+    "label": "Play the source video and its live script",
+    "motion": "track",
+    "carry": "the count-in",
+    "feature": "Transcript playback"
+  },
+  {
+    "frame": 485,
+    "kind": "effect",
+    "label": "The canvas takes its place alongside the script",
+    "motion": "settle",
+    "carry": "the second shot"
+  },
+  {
+    "frame": 520,
+    "kind": "action",
+    "label": "The active word and playhead step together",
+    "motion": "follow",
+    "carry": "speaker text",
+    "feature": "Synced transcript"
+  },
+  {
+    "frame": 598,
+    "kind": "copy",
+    "label": "The last word becomes the edit",
+    "line": "Delete a word",
+    "role": "proof",
+    "readable": 622,
+    "read_until": 712,
+    "motion": "select",
+    "carry": "the last word"
+  },
+  {
+    "frame": 673,
+    "kind": "action",
+    "label": "Select four in the script and locate it below",
+    "motion": "select",
+    "carry": "four",
+    "feature": "Script selection"
+  },
+  {
+    "frame": 716,
+    "kind": "action",
+    "label": "Delete the four-light shot and its audio",
+    "line": "and you cut the video.",
+    "role": "consequence",
+    "readable": 774,
+    "read_until": 843,
+    "motion": "close",
+    "carry": "the right trim",
+    "feature": "Delete text"
+  },
+  {
+    "frame": 810,
+    "kind": "effect",
+    "label": "The reduced strip becomes part of the sentence",
+    "motion": "interlock",
+    "carry": "the short strip"
+  },
+  {
+    "frame": 848,
+    "kind": "copy",
+    "label": "Set a different use for the same recording",
+    "line": "Now turn that count-in",
+    "role": "proposal",
+    "readable": 892,
+    "read_until": 947,
+    "motion": "gather",
+    "carry": "count-in"
+  },
+  {
+    "frame": 918,
+    "kind": "effect",
+    "label": "Select in at the end of count-in, then ow inside Now",
+    "motion": "select",
+    "carry": "in and ow"
+  },
+  {
+    "frame": 946,
+    "kind": "effect",
+    "label": "Exchange the selections around count and land down as a whole",
+    "line": "into a countdown.",
+    "role": "proposal",
+    "readable": 981,
+    "read_until": 1057,
+    "motion": "exchange",
+    "carry": "count"
+  },
+  {
+    "frame": 991,
+    "kind": "effect",
+    "label": "Release the highlights to reveal the completed line",
+    "motion": "release",
+    "carry": "down"
+  },
+  {
+    "frame": 1038,
+    "kind": "effect",
+    "label": "The five remaining shots emerge from the pools of light, starting at the end",
+    "motion": "open",
+    "carry": "the shortened take"
+  },
+  {
+    "frame": 1065,
+    "kind": "action",
+    "label": "Discard the pickup and retain the last group",
+    "line": "Keep just three words.",
+    "role": "method",
+    "readable": 1089,
+    "read_until": 1170,
+    "motion": "crop",
+    "carry": "the original transcript",
+    "feature": "Delete a passage"
+  },
+  {
+    "frame": 1181,
+    "kind": "copy",
+    "label": "Choose the word at the end",
+    "line": "Cut and paste a word.",
+    "role": "method",
+    "readable": 1232,
+    "read_until": 1333,
+    "motion": "lift",
+    "carry": "the word three"
+  },
+  {
+    "frame": 1246,
+    "kind": "action",
+    "label": "Cut three and position it before one",
+    "motion": "cut",
+    "carry": "three",
+    "feature": "Cut script"
+  },
+  {
+    "frame": 1278,
+    "kind": "effect",
+    "label": "Return three at the very beginning",
+    "motion": "insert",
+    "carry": "three and its media",
+    "feature": "Paste script"
+  },
+  {
+    "frame": 1339,
+    "kind": "effect",
+    "label": "The image changes place along with the transcript",
+    "line": "The shot goes with it.",
+    "role": "consequence",
+    "readable": 1375,
+    "read_until": 1458,
+    "motion": "exchange",
+    "carry": "the blue shot"
+  },
+  {
+    "frame": 1386,
+    "kind": "action",
+    "label": "Move two between three and one",
+    "motion": "insert",
+    "carry": "two",
+    "feature": "Reorder media by moving its word"
+  },
+  {
+    "frame": 1447,
+    "kind": "effect",
+    "label": "Read the actual waveforms in the new order",
+    "line": "Sound and all.",
+    "role": "detail",
+    "readable": 1495,
+    "read_until": 1570,
+    "motion": "trace",
+    "carry": "the joined waveform"
+  },
+  {
+    "frame": 1565,
+    "kind": "action",
+    "label": "Choose Captions beside the canvas",
+    "line": "Add captions",
+    "role": "proof",
+    "readable": 1589,
+    "read_until": 1712,
+    "motion": "prepare",
+    "carry": "the resulting clip",
+    "feature": "Captions"
+  },
+  {
+    "frame": 1674,
+    "kind": "action",
+    "label": "Choose a caption style and see the new line",
+    "motion": "apply",
+    "carry": "the transcript",
+    "feature": "Caption style"
+  },
+  {
+    "frame": 1723,
+    "kind": "copy",
+    "label": "The single line of timed captions",
+    "line": "that match the new cut.",
+    "role": "consequence",
+    "readable": 1778,
+    "read_until": 1848,
+    "motion": "lock",
+    "carry": "the matching words"
+  },
+  {
+    "frame": 1798,
+    "kind": "result",
+    "label": "Begin a muted preview and cut on the two-light cue",
+    "motion": "play",
+    "carry": "the green active word"
+  },
+  {
+    "frame": 1846,
+    "kind": "effect",
+    "label": "Open the first audition with room for its edit label",
+    "motion": "pan",
+    "carry": "the two beams"
+  },
+  {
+    "frame": 1878,
+    "kind": "result",
+    "label": "Hear and see the retained source in its first order",
+    "line": "Count-in",
+    "role": "comparison",
+    "readable": 1898,
+    "read_until": 2005,
+    "motion": "play",
+    "carry": "the retained words"
+  },
+  {
+    "frame": 1974,
+    "kind": "effect",
+    "label": "Turn the outer frames on the instrumental pickup",
+    "motion": "turn",
+    "carry": "the three shots"
+  },
+  {
+    "frame": 2002,
+    "kind": "result",
+    "label": "Hear the identical moments in their new order",
+    "line": "Countdown",
+    "role": "comparison",
+    "readable": 2027,
+    "read_until": 2112,
+    "motion": "play",
+    "carry": "the same three shots"
+  },
+  {
+    "frame": 2124,
+    "kind": "result",
+    "label": "The final clip releases into a concert opener",
+    "motion": "reveal",
+    "carry": "one spotlight",
+    "output": "Live tonight",
+    "readable": 2160,
+    "read_until": 2225
+  },
+  {
+    "frame": 2211,
+    "kind": "effect",
+    "label": "Five projected stage lights meet in a single sheet",
+    "motion": "expose",
+    "carry": "the light pools"
+  },
+  {
+    "frame": 2244,
+    "kind": "copy",
+    "label": "The screen opens into the conclusion",
+    "line": "You made a countdown",
+    "role": "outcome",
+    "readable": 2308,
+    "read_until": 2376,
+    "motion": "spread",
+    "carry": "the lit stage"
+  },
+  {
+    "frame": 2371,
+    "kind": "copy",
+    "label": "The last syllable leads the rolling line from the right",
+    "line": "without recording one.",
+    "role": "benefit",
+    "readable": 2405,
+    "read_until": 2480,
+    "motion": "turn",
+    "carry": "a spoken phrase"
+  },
+  {
+    "frame": 2477,
+    "kind": "effect",
+    "label": "The last recorded word moves into the center",
+    "motion": "isolate",
+    "carry": "one"
+  },
+  {
+    "frame": 2521,
+    "kind": "effect",
+    "label": "Recover the waveform of that exact syllable",
+    "motion": "sample",
+    "carry": "the last word"
+  },
+  {
+    "frame": 2556,
+    "kind": "brand",
+    "label": "The complete independent title comes to rest",
+    "line": "Descript",
+    "role": "signature",
+    "readable": 2584,
+    "read_until": 2700,
+    "motion": "resolve",
+    "carry": "the waveform"
+  }
+]

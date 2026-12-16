@@ -1,0 +1,13 @@
+{
+  "title": "Mouse hard clicking",
+  "role": "click.hard",
+  "align_ms": 24.1,
+  "audio": {
+    "codec_name": "pcm_s16le",
+    "sample_rate": "44100",
+    "channels": 2
+  },
+  "seconds": 1.227959,
+  "sha256": "115ad8d1eee7e8c0ca5976f6ef79ff755b5e381eb0024b5bd58c17b7b3f0ac60",
+  "license": "Mixkit Sound Effects Free License"
+}

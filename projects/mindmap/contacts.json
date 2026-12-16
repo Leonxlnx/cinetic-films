@@ -1,0 +1,260 @@
+[
+  {
+    "frame": 0,
+    "seconds": 0.0,
+    "beat": -0.05808,
+    "action": "Yellow splits into red and green"
+  },
+  {
+    "frame": 55,
+    "seconds": 0.916667,
+    "beat": 1.25,
+    "action": "First red stroke"
+  },
+  {
+    "frame": 77,
+    "seconds": 1.283333,
+    "beat": 1.75,
+    "action": "Second green stroke"
+  },
+  {
+    "frame": 105,
+    "seconds": 1.75,
+    "beat": 2.43,
+    "action": "Into the o"
+  },
+  {
+    "frame": 157,
+    "seconds": 2.616667,
+    "beat": 3.64,
+    "action": "Three subpixels resolve"
+  },
+  {
+    "frame": 235,
+    "seconds": 3.916667,
+    "beat": 5.5,
+    "action": "Red is lit"
+  },
+  {
+    "frame": 278,
+    "seconds": 4.633333,
+    "beat": 6.5,
+    "action": "Green is lit"
+  },
+  {
+    "frame": 339,
+    "seconds": 5.65,
+    "beat": 7.94,
+    "action": "Where’s the yellow?"
+  },
+  {
+    "frame": 447,
+    "seconds": 7.45,
+    "beat": 10.49,
+    "action": "The apertures turn into three sources"
+  },
+  {
+    "frame": 491,
+    "seconds": 8.183333,
+    "beat": 11.54,
+    "action": "Subpixels, Mixing light, Viewing distance"
+  },
+  {
+    "frame": 604,
+    "seconds": 10.066667,
+    "beat": 14.2,
+    "action": "RGB screens in NotebookLM"
+  },
+  {
+    "frame": 676,
+    "seconds": 11.266667,
+    "beat": 15.905,
+    "action": "Mind Map"
+  },
+  {
+    "frame": 711,
+    "seconds": 11.85,
+    "beat": 16.74,
+    "action": "Select Mind Map"
+  },
+  {
+    "frame": 761,
+    "seconds": 12.683333,
+    "beat": 17.911,
+    "action": "Inside the folds"
+  },
+  {
+    "frame": 824,
+    "seconds": 13.733333,
+    "beat": 19.39,
+    "action": "Color on RGB screens in Studio"
+  },
+  {
+    "frame": 871,
+    "seconds": 14.516667,
+    "beat": 20.497,
+    "action": "Open the saved map"
+  },
+  {
+    "frame": 934,
+    "seconds": 15.566667,
+    "beat": 21.99,
+    "action": "RGB screens becomes the root"
+  },
+  {
+    "frame": 1040,
+    "seconds": 17.333333,
+    "beat": 24.507,
+    "action": "Three linked topics"
+  },
+  {
+    "frame": 1166,
+    "seconds": 19.433333,
+    "beat": 27.476,
+    "action": "Expand Mixing light"
+  },
+  {
+    "frame": 1215,
+    "seconds": 20.25,
+    "beat": 28.631,
+    "action": "Split into pairs of light"
+  },
+  {
+    "frame": 1265,
+    "seconds": 21.083333,
+    "beat": 29.813,
+    "action": "Red and green make yellow"
+  },
+  {
+    "frame": 1271,
+    "seconds": 21.183333,
+    "beat": 29.952,
+    "action": "Green and blue make cyan"
+  },
+  {
+    "frame": 1277,
+    "seconds": 21.283333,
+    "beat": 30.091,
+    "action": "Blue and red make magenta"
+  },
+  {
+    "frame": 1310,
+    "seconds": 21.833333,
+    "beat": 30.87,
+    "action": "Yellow, Cyan and Magenta"
+  },
+  {
+    "frame": 1386,
+    "seconds": 23.1,
+    "beat": 32.672,
+    "action": "Select Yellow"
+  },
+  {
+    "frame": 1433,
+    "seconds": 23.883333,
+    "beat": 33.78,
+    "action": "The selected node becomes the chat prompt"
+  },
+  {
+    "frame": 1483,
+    "seconds": 24.716667,
+    "beat": 34.965,
+    "action": "A question in the context of Mixing light"
+  },
+  {
+    "frame": 1611,
+    "seconds": 26.85,
+    "beat": 37.987,
+    "action": "Red and green subpixels blend into yellow from afar."
+  },
+  {
+    "frame": 1769,
+    "seconds": 29.483333,
+    "beat": 41.719,
+    "action": "Red lifts off the page"
+  },
+  {
+    "frame": 1793,
+    "seconds": 29.883333,
+    "beat": 42.272,
+    "action": "Green lifts off the page"
+  },
+  {
+    "frame": 1882,
+    "seconds": 31.366667,
+    "beat": 44.3745,
+    "action": "The middle red shutter turns"
+  },
+  {
+    "frame": 1889,
+    "seconds": 31.483333,
+    "beat": 44.5435,
+    "action": "The middle green shutter turns"
+  },
+  {
+    "frame": 1922,
+    "seconds": 32.033333,
+    "beat": 45.322,
+    "action": "The two channels weave together"
+  },
+  {
+    "frame": 1975,
+    "seconds": 32.916667,
+    "beat": 46.585,
+    "action": "A yellow aperture"
+  },
+  {
+    "frame": 2037,
+    "seconds": 33.95,
+    "beat": 48.031,
+    "action": "Pull back through the same o"
+  },
+  {
+    "frame": 2067,
+    "seconds": 34.45,
+    "beat": 48.751,
+    "action": "Both channels read as yellow"
+  },
+  {
+    "frame": 2289,
+    "seconds": 38.15,
+    "beat": 53.991,
+    "action": "The word settles"
+  },
+  {
+    "frame": 2327,
+    "seconds": 38.783333,
+    "beat": 54.895,
+    "action": "The first l lights red"
+  },
+  {
+    "frame": 2347,
+    "seconds": 39.116667,
+    "beat": 55.367,
+    "action": "The second l lights green"
+  },
+  {
+    "frame": 2395,
+    "seconds": 39.916667,
+    "beat": 56.48,
+    "action": "The three leaves become a map"
+  },
+  {
+    "frame": 2493,
+    "seconds": 41.55,
+    "beat": 58.806,
+    "action": "The purple feature icon"
+  },
+  {
+    "frame": 2542,
+    "seconds": 42.366667,
+    "beat": 59.971,
+    "action": "NotebookLM Mind Maps"
+  },
+  {
+    "frame": 2729,
+    "seconds": 45.483333,
+    "beat": 64.37664,
+    "action": "Last frame"
+  }
+]

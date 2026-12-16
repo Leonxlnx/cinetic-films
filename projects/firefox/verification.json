@@ -1,0 +1,146 @@
+{
+  "verified_utc": "2026-12-13T00:46:29+00:00",
+  "file": "final.mp4",
+  "sha256": "57b6eb6e877870118baaaf2ac2da5052c1d83f02ce72ea344303bbd17d6ed286",
+  "bytes": 60405592,
+  "poster": 2050,
+  "poster_sha256": "8137e42cbf9355f36ed415b0bd4c89cf1e3757c6f979205a3a6900ae3a355b3a",
+  "poster_bytes": 671940,
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "level": 42,
+    "width": 1920,
+    "height": 1080,
+    "sample_aspect_ratio": "1:1",
+    "pix_fmt": "yuv420p",
+    "field_order": "progressive",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "color_primaries": "bt709",
+    "color_transfer": "bt709",
+    "color_space": "bt709",
+    "color_range": "tv",
+    "chroma_location": "left",
+    "time_base": "1/60000",
+    "duration_ts": 2700000,
+    "duration": "45.000000",
+    "bit_rate": "10456034",
+    "moov_before_mdat": true
+  },
+  "cadence": {
+    "native_frames": 2700,
+    "neighboring_exact_repeats": []
+  },
+  "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": "48000",
+    "duration": "45.000000",
+    "offset_ms": 0.0,
+    "integrated_lufs": -14.6,
+    "true_peak_dbtp": -1.5
+  },
+  "source_matching": {
+    "raw_contacts": 28,
+    "matches": 28,
+    "uncertain": [],
+    "max_abs_delay_ms_verified": 1.688
+  },
+  "features": [
+    "New Tab shortcuts",
+    "Picture-in-Picture",
+    "Vertical tabs",
+    "Tab groups",
+    "Translations",
+    "Split View",
+    "Firefox Screenshots"
+  ],
+  "editor_label_frames": {
+    "product": 228,
+    "action": 1514,
+    "result": 626,
+    "context": 236,
+    "effect": 12,
+    "copy": 0,
+    "brand": 84
+  },
+  "details": [
+    [
+      90,
+      1063,
+      586
+    ],
+    [
+      380,
+      1313,
+      452
+    ],
+    [
+      415,
+      1198,
+      639
+    ],
+    [
+      567,
+      1018,
+      517
+    ],
+    [
+      615,
+      652,
+      455
+    ],
+    [
+      802,
+      798,
+      626
+    ],
+    [
+      1128,
+      969,
+      368
+    ],
+    [
+      1290,
+      1402,
+      265
+    ],
+    [
+      1426,
+      776,
+      292
+    ],
+    [
+      1620,
+      693,
+      525
+    ],
+    [
+      1789,
+      824,
+      565
+    ],
+    [
+      1830,
+      972,
+      484
+    ],
+    [
+      2018,
+      1638,
+      916
+    ],
+    [
+      2361,
+      983,
+      668
+    ],
+    [
+      2485,
+      1376,
+      363
+    ]
+  ],
+  "issues": []
+}

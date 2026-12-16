@@ -1,0 +1,1494 @@
+[
+  {
+    "frame": 0,
+    "action": "The felt tip drops"
+  },
+  {
+    "frame": 15,
+    "action": "The head flexes under the first hit"
+  },
+  {
+    "frame": 15,
+    "action": "First drum hit"
+  },
+  {
+    "frame": 63,
+    "action": "One hit. and the Ableton Live 13 identity"
+  },
+  {
+    "frame": 117,
+    "action": "The mallet becomes the Create Clip chooser"
+  },
+  {
+    "frame": 164,
+    "action": "Create a Step Sequencer clip"
+  },
+  {
+    "frame": 164,
+    "action": "Click Step Sequencer"
+  },
+  {
+    "frame": 226,
+    "action": "Draw Kick on step 1"
+  },
+  {
+    "frame": 226,
+    "action": "Click Kick, step 1"
+  },
+  {
+    "frame": 234,
+    "action": "Start the four-bar drum pattern"
+  },
+  {
+    "frame": 234,
+    "action": "Kick, step 1"
+  },
+  {
+    "frame": 253,
+    "action": "Draw Kick on step 5"
+  },
+  {
+    "frame": 253,
+    "action": "Click Kick, step 5"
+  },
+  {
+    "frame": 263,
+    "action": "Kick, step 5"
+  },
+  {
+    "frame": 282,
+    "action": "Draw Kick on step 9"
+  },
+  {
+    "frame": 282,
+    "action": "Click Kick, step 9"
+  },
+  {
+    "frame": 293,
+    "action": "Kick, step 9"
+  },
+  {
+    "frame": 307,
+    "action": "Draw Kick on step 12"
+  },
+  {
+    "frame": 307,
+    "action": "Click Kick, step 12"
+  },
+  {
+    "frame": 315,
+    "action": "Kick, step 12"
+  },
+  {
+    "frame": 338,
+    "action": "Draw Side Stick on step 1"
+  },
+  {
+    "frame": 338,
+    "action": "Click Side Stick, step 1"
+  },
+  {
+    "frame": 351,
+    "action": "Kick, step 1"
+  },
+  {
+    "frame": 351,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 356,
+    "action": "Draw Side Stick on step 4"
+  },
+  {
+    "frame": 356,
+    "action": "Click Side Stick, step 4"
+  },
+  {
+    "frame": 373,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 378,
+    "action": "Draw Closed Hat on step 3"
+  },
+  {
+    "frame": 378,
+    "action": "Click Closed Hat, step 3"
+  },
+  {
+    "frame": 380,
+    "action": "Kick, step 5"
+  },
+  {
+    "frame": 391,
+    "action": "Draw Closed Hat on step 7"
+  },
+  {
+    "frame": 391,
+    "action": "Click Closed Hat, step 7"
+  },
+  {
+    "frame": 395,
+    "action": "Closed Hat, step 7"
+  },
+  {
+    "frame": 410,
+    "action": "Kick, step 9"
+  },
+  {
+    "frame": 417,
+    "action": "Draw Closed Hat on step 11"
+  },
+  {
+    "frame": 417,
+    "action": "Click Closed Hat, step 11"
+  },
+  {
+    "frame": 424,
+    "action": "Closed Hat, step 11"
+  },
+  {
+    "frame": 432,
+    "action": "Kick, step 12"
+  },
+  {
+    "frame": 443,
+    "action": "Draw Closed Hat on step 15"
+  },
+  {
+    "frame": 443,
+    "action": "Click Closed Hat, step 15"
+  },
+  {
+    "frame": 454,
+    "action": "Closed Hat, step 15"
+  },
+  {
+    "frame": 468,
+    "action": "Kick, step 1"
+  },
+  {
+    "frame": 468,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 483,
+    "action": "Closed Hat, step 3"
+  },
+  {
+    "frame": 484,
+    "action": "Shorten the Side Stick row"
+  },
+  {
+    "frame": 484,
+    "action": "Click Steps"
+  },
+  {
+    "frame": 490,
+    "action": "Steps drops to 15"
+  },
+  {
+    "frame": 496,
+    "action": "Steps drops to 14"
+  },
+  {
+    "frame": 498,
+    "action": "Kick, step 5"
+  },
+  {
+    "frame": 500,
+    "action": "Steps drops to 13"
+  },
+  {
+    "frame": 503,
+    "action": "Steps drops to 12"
+  },
+  {
+    "frame": 507,
+    "action": "Steps drops to 11"
+  },
+  {
+    "frame": 510,
+    "action": "Steps drops to 10"
+  },
+  {
+    "frame": 512,
+    "action": "Closed Hat, step 7"
+  },
+  {
+    "frame": 514,
+    "action": "Steps drops to 9"
+  },
+  {
+    "frame": 518,
+    "action": "Steps drops to 8"
+  },
+  {
+    "frame": 524,
+    "action": "Steps drops to 7"
+  },
+  {
+    "frame": 527,
+    "action": "Kick, step 9"
+  },
+  {
+    "frame": 530,
+    "action": "Seven steps against sixteen"
+  },
+  {
+    "frame": 541,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 541,
+    "action": "Closed Hat, step 11"
+  },
+  {
+    "frame": 549,
+    "action": "Kick, step 12"
+  },
+  {
+    "frame": 563,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 571,
+    "action": "Closed Hat, step 15"
+  },
+  {
+    "frame": 585,
+    "action": "The backing track enters"
+  },
+  {
+    "frame": 585,
+    "action": "Kick, step 1"
+  },
+  {
+    "frame": 593,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 600,
+    "action": "Closed Hat, step 3"
+  },
+  {
+    "frame": 615,
+    "action": "Kick, step 5"
+  },
+  {
+    "frame": 615,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 629,
+    "action": "Closed Hat, step 7"
+  },
+  {
+    "frame": 644,
+    "action": "Kick, step 9"
+  },
+  {
+    "frame": 644,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 659,
+    "action": "Closed Hat, step 11"
+  },
+  {
+    "frame": 666,
+    "action": "Kick, step 12"
+  },
+  {
+    "frame": 666,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 688,
+    "action": "Closed Hat, step 15"
+  },
+  {
+    "frame": 695,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 702,
+    "action": "The grid lifts from the editor"
+  },
+  {
+    "frame": 702,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 702,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 717,
+    "action": "Closed Hat, step 3"
+  },
+  {
+    "frame": 724,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 732,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 746,
+    "action": "Closed Hat, step 7"
+  },
+  {
+    "frame": 754,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 761,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 776,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 776,
+    "action": "Closed Hat, step 11"
+  },
+  {
+    "frame": 783,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 805,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 805,
+    "action": "Closed Hat, step 15"
+  },
+  {
+    "frame": 820,
+    "action": "The backing track returns on the first key"
+  },
+  {
+    "frame": 820,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 827,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 834,
+    "action": "Closed Hat, step 3"
+  },
+  {
+    "frame": 849,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 856,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 863,
+    "action": "Closed Hat, step 7"
+  },
+  {
+    "frame": 878,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 878,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 893,
+    "action": "Closed Hat, step 11"
+  },
+  {
+    "frame": 900,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 907,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 922,
+    "action": "Closed Hat, step 15"
+  },
+  {
+    "frame": 929,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 937,
+    "action": "Two rows cycle independently"
+  },
+  {
+    "frame": 937,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 951,
+    "action": "Closed Hat, step 3"
+  },
+  {
+    "frame": 959,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 966,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 980,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 980,
+    "action": "Closed Hat, step 7"
+  },
+  {
+    "frame": 995,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1010,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1010,
+    "action": "Closed Hat, step 11"
+  },
+  {
+    "frame": 1017,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1032,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1039,
+    "action": "Closed Hat, step 15"
+  },
+  {
+    "frame": 1054,
+    "action": "The keys settle into the editor"
+  },
+  {
+    "frame": 1061,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1076,
+    "action": "Draw Snare on step 5"
+  },
+  {
+    "frame": 1076,
+    "action": "Click Snare, step 5"
+  },
+  {
+    "frame": 1083,
+    "action": "Snare, step 5"
+  },
+  {
+    "frame": 1083,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1112,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1133,
+    "action": "Draw Snare on step 13"
+  },
+  {
+    "frame": 1133,
+    "action": "Click Snare, step 13"
+  },
+  {
+    "frame": 1134,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1141,
+    "action": "Snare, step 13"
+  },
+  {
+    "frame": 1163,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1171,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1175,
+    "action": "Lower the first snare velocity"
+  },
+  {
+    "frame": 1175,
+    "action": "Click Velocity"
+  },
+  {
+    "frame": 1193,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1200,
+    "action": "Play the softer snare"
+  },
+  {
+    "frame": 1200,
+    "action": "Snare, step 5"
+  },
+  {
+    "frame": 1222,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1244,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1259,
+    "action": "Snare, step 13"
+  },
+  {
+    "frame": 1273,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1276,
+    "action": "Select Repeat"
+  },
+  {
+    "frame": 1276,
+    "action": "Click Repeat"
+  },
+  {
+    "frame": 1295,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1317,
+    "action": "Snare, step 5"
+  },
+  {
+    "frame": 1320,
+    "action": "Subdivide the second snare"
+  },
+  {
+    "frame": 1320,
+    "action": "Click the second snare"
+  },
+  {
+    "frame": 1324,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1332,
+    "action": "Repeat reaches 2"
+  },
+  {
+    "frame": 1342,
+    "action": "Repeat reaches 3"
+  },
+  {
+    "frame": 1346,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1353,
+    "action": "Repeat reaches 4"
+  },
+  {
+    "frame": 1364,
+    "action": "Hold on four subdivisions"
+  },
+  {
+    "frame": 1376,
+    "action": "Snare repeat 1 of 4"
+  },
+  {
+    "frame": 1376,
+    "action": "Snare, step 13, repeat 1"
+  },
+  {
+    "frame": 1376,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1377,
+    "action": "Snare repeat 2 of 4"
+  },
+  {
+    "frame": 1377,
+    "action": "Snare, step 13, repeat 2"
+  },
+  {
+    "frame": 1379,
+    "action": "Snare repeat 3 of 4"
+  },
+  {
+    "frame": 1379,
+    "action": "Snare, step 13, repeat 3"
+  },
+  {
+    "frame": 1381,
+    "action": "Snare repeat 4 of 4"
+  },
+  {
+    "frame": 1381,
+    "action": "Snare, step 13, repeat 4"
+  },
+  {
+    "frame": 1398,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1427,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1434,
+    "action": "Snare, step 5"
+  },
+  {
+    "frame": 1449,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1478,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1493,
+    "action": "Snare repeat 1 of 4"
+  },
+  {
+    "frame": 1493,
+    "action": "Snare, step 13, repeat 1"
+  },
+  {
+    "frame": 1495,
+    "action": "Snare repeat 2 of 4"
+  },
+  {
+    "frame": 1495,
+    "action": "Snare, step 13, repeat 2"
+  },
+  {
+    "frame": 1496,
+    "action": "Snare repeat 3 of 4"
+  },
+  {
+    "frame": 1496,
+    "action": "Snare, step 13, repeat 3"
+  },
+  {
+    "frame": 1498,
+    "action": "Snare repeat 4 of 4"
+  },
+  {
+    "frame": 1498,
+    "action": "Snare, step 13, repeat 4"
+  },
+  {
+    "frame": 1500,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1522,
+    "action": "The four subdivisions take physical form"
+  },
+  {
+    "frame": 1529,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1551,
+    "action": "First black key presses down"
+  },
+  {
+    "frame": 1551,
+    "action": "Snare, step 5"
+  },
+  {
+    "frame": 1551,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1580,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1602,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1610,
+    "action": "Snare repeat 1 of 4"
+  },
+  {
+    "frame": 1610,
+    "action": "Black key 1 presses down"
+  },
+  {
+    "frame": 1610,
+    "action": "Snare, step 13, repeat 1"
+  },
+  {
+    "frame": 1612,
+    "action": "Snare repeat 2 of 4"
+  },
+  {
+    "frame": 1612,
+    "action": "Black key 2 presses down"
+  },
+  {
+    "frame": 1612,
+    "action": "Snare, step 13, repeat 2"
+  },
+  {
+    "frame": 1613,
+    "action": "Snare repeat 3 of 4"
+  },
+  {
+    "frame": 1613,
+    "action": "Black key 3 presses down"
+  },
+  {
+    "frame": 1613,
+    "action": "Snare, step 13, repeat 3"
+  },
+  {
+    "frame": 1615,
+    "action": "Snare repeat 4 of 4"
+  },
+  {
+    "frame": 1615,
+    "action": "Black key 4 presses down"
+  },
+  {
+    "frame": 1615,
+    "action": "Snare, step 13, repeat 4"
+  },
+  {
+    "frame": 1632,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1639,
+    "action": "All four voices play as the keys encircle the skin"
+  },
+  {
+    "frame": 1639,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 1639,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1639,
+    "action": "Kick, step 1"
+  },
+  {
+    "frame": 1639,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1654,
+    "action": "Closed Hat, step 3"
+  },
+  {
+    "frame": 1661,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 1661,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1668,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1668,
+    "action": "Snare, step 5"
+  },
+  {
+    "frame": 1668,
+    "action": "Kick, step 5"
+  },
+  {
+    "frame": 1683,
+    "action": "Closed Hat, step 7"
+  },
+  {
+    "frame": 1690,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1698,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1698,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 1698,
+    "action": "Kick, step 9"
+  },
+  {
+    "frame": 1712,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1712,
+    "action": "Closed Hat, step 11"
+  },
+  {
+    "frame": 1720,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 1720,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1720,
+    "action": "Kick, step 12"
+  },
+  {
+    "frame": 1727,
+    "action": "Snare repeat 1 of 4"
+  },
+  {
+    "frame": 1727,
+    "action": "Snare, step 13, repeat 1"
+  },
+  {
+    "frame": 1729,
+    "action": "Snare repeat 2 of 4"
+  },
+  {
+    "frame": 1729,
+    "action": "Snare, step 13, repeat 2"
+  },
+  {
+    "frame": 1730,
+    "action": "Snare repeat 3 of 4"
+  },
+  {
+    "frame": 1730,
+    "action": "Snare, step 13, repeat 3"
+  },
+  {
+    "frame": 1732,
+    "action": "Snare repeat 4 of 4"
+  },
+  {
+    "frame": 1732,
+    "action": "Snare, step 13, repeat 4"
+  },
+  {
+    "frame": 1741,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1741,
+    "action": "Closed Hat, step 15"
+  },
+  {
+    "frame": 1756,
+    "action": "Reveal both rings"
+  },
+  {
+    "frame": 1756,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 1756,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1756,
+    "action": "Kick, step 1"
+  },
+  {
+    "frame": 1763,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1771,
+    "action": "Closed Hat, step 3"
+  },
+  {
+    "frame": 1785,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1785,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 1785,
+    "action": "Snare, step 5"
+  },
+  {
+    "frame": 1785,
+    "action": "Kick, step 5"
+  },
+  {
+    "frame": 1793,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1800,
+    "action": "Closed Hat, step 7"
+  },
+  {
+    "frame": 1815,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 1815,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1815,
+    "action": "Kick, step 9"
+  },
+  {
+    "frame": 1815,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1829,
+    "action": "Closed Hat, step 11"
+  },
+  {
+    "frame": 1837,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1837,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 1837,
+    "action": "Kick, step 12"
+  },
+  {
+    "frame": 1844,
+    "action": "Snare repeat 1 of 4"
+  },
+  {
+    "frame": 1844,
+    "action": "Snare, step 13, repeat 1"
+  },
+  {
+    "frame": 1844,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1846,
+    "action": "Snare repeat 2 of 4"
+  },
+  {
+    "frame": 1846,
+    "action": "Snare, step 13, repeat 2"
+  },
+  {
+    "frame": 1848,
+    "action": "Snare repeat 3 of 4"
+  },
+  {
+    "frame": 1848,
+    "action": "Snare, step 13, repeat 3"
+  },
+  {
+    "frame": 1849,
+    "action": "Snare repeat 4 of 4"
+  },
+  {
+    "frame": 1849,
+    "action": "Snare, step 13, repeat 4"
+  },
+  {
+    "frame": 1859,
+    "action": "Closed Hat, step 15"
+  },
+  {
+    "frame": 1866,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1873,
+    "action": "Follow a moving mechanical switch"
+  },
+  {
+    "frame": 1873,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 1873,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1873,
+    "action": "Kick, step 1"
+  },
+  {
+    "frame": 1888,
+    "action": "Closed Hat, step 3"
+  },
+  {
+    "frame": 1895,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 1895,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1902,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1902,
+    "action": "Snare, step 5"
+  },
+  {
+    "frame": 1902,
+    "action": "Kick, step 5"
+  },
+  {
+    "frame": 1917,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1917,
+    "action": "Closed Hat, step 7"
+  },
+  {
+    "frame": 1932,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1932,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 1932,
+    "action": "Kick, step 9"
+  },
+  {
+    "frame": 1946,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 1946,
+    "action": "Closed Hat, step 11"
+  },
+  {
+    "frame": 1954,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1954,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 1954,
+    "action": "Kick, step 12"
+  },
+  {
+    "frame": 1961,
+    "action": "Snare repeat 1 of 4"
+  },
+  {
+    "frame": 1961,
+    "action": "Snare, step 13, repeat 1"
+  },
+  {
+    "frame": 1963,
+    "action": "Snare repeat 2 of 4"
+  },
+  {
+    "frame": 1963,
+    "action": "Snare, step 13, repeat 2"
+  },
+  {
+    "frame": 1965,
+    "action": "Snare repeat 3 of 4"
+  },
+  {
+    "frame": 1965,
+    "action": "Snare, step 13, repeat 3"
+  },
+  {
+    "frame": 1966,
+    "action": "Snare repeat 4 of 4"
+  },
+  {
+    "frame": 1966,
+    "action": "Snare, step 13, repeat 4"
+  },
+  {
+    "frame": 1968,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 1976,
+    "action": "Closed Hat, step 15"
+  },
+  {
+    "frame": 1990,
+    "action": "Read the two cycles from seven and sixteen blocks"
+  },
+  {
+    "frame": 1990,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 1990,
+    "action": "Kick, step 1"
+  },
+  {
+    "frame": 1998,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 2005,
+    "action": "Closed Hat, step 3"
+  },
+  {
+    "frame": 2020,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 2020,
+    "action": "Snare, step 5"
+  },
+  {
+    "frame": 2020,
+    "action": "Kick, step 5"
+  },
+  {
+    "frame": 2020,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 2034,
+    "action": "Closed Hat, step 7"
+  },
+  {
+    "frame": 2049,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 2049,
+    "action": "Kick, step 9"
+  },
+  {
+    "frame": 2049,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 2063,
+    "action": "Closed Hat, step 11"
+  },
+  {
+    "frame": 2071,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 2071,
+    "action": "Kick, step 12"
+  },
+  {
+    "frame": 2071,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 2078,
+    "action": "Snare repeat 1 of 4"
+  },
+  {
+    "frame": 2078,
+    "action": "Snare, step 13, repeat 1"
+  },
+  {
+    "frame": 2080,
+    "action": "Snare repeat 2 of 4"
+  },
+  {
+    "frame": 2080,
+    "action": "Snare, step 13, repeat 2"
+  },
+  {
+    "frame": 2082,
+    "action": "Snare repeat 3 of 4"
+  },
+  {
+    "frame": 2082,
+    "action": "Snare, step 13, repeat 3"
+  },
+  {
+    "frame": 2084,
+    "action": "Snare repeat 4 of 4"
+  },
+  {
+    "frame": 2084,
+    "action": "Snare, step 13, repeat 4"
+  },
+  {
+    "frame": 2093,
+    "action": "Closed Hat, step 15"
+  },
+  {
+    "frame": 2100,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 2107,
+    "action": "The two cycles meet on the downbeat"
+  },
+  {
+    "frame": 2107,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 2107,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 2107,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 2129,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 2129,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 2137,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 2159,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 2166,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 2166,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 2180,
+    "action": "Side Stick, step 4"
+  },
+  {
+    "frame": 2188,
+    "action": "Kick key contact"
+  },
+  {
+    "frame": 2188,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 2210,
+    "action": "Side Stick, step 1"
+  },
+  {
+    "frame": 2224,
+    "action": "Cut into the impulse"
+  },
+  {
+    "frame": 2224,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 2254,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 2283,
+    "action": "A view inside the grains"
+  },
+  {
+    "frame": 2283,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 2305,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 2341,
+    "action": "Last compression before release"
+  },
+  {
+    "frame": 2341,
+    "action": "Beater on the skin"
+  },
+  {
+    "frame": 2429,
+    "action": "The grains form seven lobes"
+  },
+  {
+    "frame": 2510,
+    "action": "The seven give way to sixteen"
+  },
+  {
+    "frame": 2576,
+    "action": "The drum is seen from above"
+  },
+  {
+    "frame": 2605,
+    "action": "The camera follows a group of airborne grains"
+  },
+  {
+    "frame": 2605,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2607,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2608,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2611,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2611,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2612,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2613,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2614,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2614,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2615,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2616,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2618,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2620,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2621,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2622,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2626,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2628,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2629,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2631,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2631,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2634,
+    "action": "The cloud sorts into eight bars"
+  },
+  {
+    "frame": 2634,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2638,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2643,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2645,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2652,
+    "action": "Metal contact in the moving grains"
+  },
+  {
+    "frame": 2680,
+    "action": "The full powder mark comes into view"
+  },
+  {
+    "frame": 2693,
+    "action": "Match the particles to the vector mark"
+  },
+  {
+    "frame": 2693,
+    "action": "Bell at the logo"
+  },
+  {
+    "frame": 2727,
+    "action": "The mark reaches the title"
+  },
+  {
+    "frame": 2757,
+    "action": "Live 13 and Step Sequencer"
+  },
+  {
+    "frame": 2926,
+    "action": "Last frame"
+  }
+]

@@ -1,0 +1,650 @@
+[
+  {
+    "frame": 0,
+    "action": "Escape Velocity, continuous excerpt"
+  },
+  {
+    "frame": 1,
+    "action": "Air inside the open curtain"
+  },
+  {
+    "frame": 7,
+    "action": "Shutter lever"
+  },
+  {
+    "frame": 22,
+    "action": "Brush against the rail"
+  },
+  {
+    "frame": 28,
+    "action": "Close leaf 1"
+  },
+  {
+    "frame": 32,
+    "action": "Close leaf 2"
+  },
+  {
+    "frame": 35,
+    "action": "Close leaf 3"
+  },
+  {
+    "frame": 39,
+    "action": "Close leaf 4"
+  },
+  {
+    "frame": 42,
+    "action": "Close leaf 5"
+  },
+  {
+    "frame": 49,
+    "action": "The fraction comes to rest"
+  },
+  {
+    "frame": 50,
+    "action": "Focal plane seats"
+  },
+  {
+    "frame": 67,
+    "action": "Light along the fraction"
+  },
+  {
+    "frame": 146,
+    "action": "Opening leaf"
+  },
+  {
+    "frame": 147,
+    "action": "Release the shutter"
+  },
+  {
+    "frame": 147,
+    "action": "Metallic stop on the moving shutter"
+  },
+  {
+    "frame": 147,
+    "action": "Body resonance"
+  },
+  {
+    "frame": 148,
+    "action": "Release the second curtain"
+  },
+  {
+    "frame": 149,
+    "action": "Drag on the second curtain"
+  },
+  {
+    "frame": 150,
+    "action": "Pass the film gate"
+  },
+  {
+    "frame": 155,
+    "action": "Rebound in the housing"
+  },
+  {
+    "frame": 191,
+    "action": "Unfold “What”"
+  },
+  {
+    "frame": 196,
+    "action": "Unfold “would”"
+  },
+  {
+    "frame": 199,
+    "action": "Spindrift"
+  },
+  {
+    "frame": 201,
+    "action": "Unfold “you”"
+  },
+  {
+    "frame": 203,
+    "action": "Turn the c"
+  },
+  {
+    "frame": 206,
+    "action": "Turn the h"
+  },
+  {
+    "frame": 208,
+    "action": "Turn the a"
+  },
+  {
+    "frame": 211,
+    "action": "Turn the n"
+  },
+  {
+    "frame": 213,
+    "action": "Turn the g"
+  },
+  {
+    "frame": 215,
+    "action": "Turn the e"
+  },
+  {
+    "frame": 218,
+    "action": "Turn the ?"
+  },
+  {
+    "frame": 224,
+    "action": "Question dot locks"
+  },
+  {
+    "frame": 235,
+    "action": "Paper recoil"
+  },
+  {
+    "frame": 349,
+    "action": "Enter the punctuation"
+  },
+  {
+    "frame": 359,
+    "action": "A solid dot of ink"
+  },
+  {
+    "frame": 360,
+    "action": "Open mask row 1"
+  },
+  {
+    "frame": 363,
+    "action": "Open mask row 2"
+  },
+  {
+    "frame": 365,
+    "action": "Open mask row 3"
+  },
+  {
+    "frame": 367,
+    "action": "Open mask row 4"
+  },
+  {
+    "frame": 374,
+    "action": "Mask tool comes into view"
+  },
+  {
+    "frame": 387,
+    "action": "Masking tool press"
+  },
+  {
+    "frame": 392,
+    "action": "Masking tool release"
+  },
+  {
+    "frame": 415,
+    "action": "Open the panel"
+  },
+  {
+    "frame": 450,
+    "action": "Hover over Sky"
+  },
+  {
+    "frame": 478,
+    "action": "Select Sky press"
+  },
+  {
+    "frame": 483,
+    "action": "Select Sky release"
+  },
+  {
+    "frame": 490,
+    "action": "Add a sky mask"
+  },
+  {
+    "frame": 500,
+    "action": "Sky boundary"
+  },
+  {
+    "frame": 511,
+    "action": "Place the pin"
+  },
+  {
+    "frame": 610,
+    "action": "Move to Light"
+  },
+  {
+    "frame": 656,
+    "action": "Exposure track comes forward"
+  },
+  {
+    "frame": 693,
+    "action": "Exposure press"
+  },
+  {
+    "frame": 696,
+    "action": "Clear the overlay"
+  },
+  {
+    "frame": 706,
+    "action": "Exposure passes -0.1"
+  },
+  {
+    "frame": 709,
+    "action": "Exposure carriage"
+  },
+  {
+    "frame": 713,
+    "action": "Exposure passes -0.2"
+  },
+  {
+    "frame": 719,
+    "action": "Exposure passes -0.3"
+  },
+  {
+    "frame": 724,
+    "action": "Exposure passes -0.4"
+  },
+  {
+    "frame": 729,
+    "action": "Exposure passes -0.5"
+  },
+  {
+    "frame": 735,
+    "action": "Exposure passes -0.6"
+  },
+  {
+    "frame": 741,
+    "action": "Exposure passes -0.7"
+  },
+  {
+    "frame": 746,
+    "action": "Exposure passes -0.8"
+  },
+  {
+    "frame": 751,
+    "action": "Exposure passes -0.9"
+  },
+  {
+    "frame": 760,
+    "action": "Exposure passes -1.0"
+  },
+  {
+    "frame": 776,
+    "action": "Exposure release"
+  },
+  {
+    "frame": 809,
+    "action": "Carry the selected sky upward"
+  },
+  {
+    "frame": 853,
+    "action": "Magnify the mask"
+  },
+  {
+    "frame": 876,
+    "action": "Engage the contact print"
+  },
+  {
+    "frame": 895,
+    "action": "Lift sky layer 1"
+  },
+  {
+    "frame": 896,
+    "action": "Air between the three masks"
+  },
+  {
+    "frame": 900,
+    "action": "First light in layer 1"
+  },
+  {
+    "frame": 900,
+    "action": "Lift sky layer 2"
+  },
+  {
+    "frame": 906,
+    "action": "First light in layer 2"
+  },
+  {
+    "frame": 906,
+    "action": "Lift sky layer 3"
+  },
+  {
+    "frame": 911,
+    "action": "First light in layer 3"
+  },
+  {
+    "frame": 929,
+    "action": "Lift the negative"
+  },
+  {
+    "frame": 941,
+    "action": "First leading edge of SKY"
+  },
+  {
+    "frame": 966,
+    "action": "Release the sky mask"
+  },
+  {
+    "frame": 967,
+    "action": "Wind over the snowline"
+  },
+  {
+    "frame": 984,
+    "action": "Silver print separates"
+  },
+  {
+    "frame": 994,
+    "action": "First edge catches the sun"
+  },
+  {
+    "frame": 1004,
+    "action": "Last upper corner opens"
+  },
+  {
+    "frame": 1020,
+    "action": "Plate seats behind the ridge"
+  },
+  {
+    "frame": 1107,
+    "action": "Lift the exposure planes"
+  },
+  {
+    "frame": 1109,
+    "action": "Pivot the plates"
+  },
+  {
+    "frame": 1119,
+    "action": "Sliding leaf 1"
+  },
+  {
+    "frame": 1122,
+    "action": "Sliding leaf 2"
+  },
+  {
+    "frame": 1124,
+    "action": "Sliding leaf 3"
+  },
+  {
+    "frame": 1127,
+    "action": "Sliding leaf 4"
+  },
+  {
+    "frame": 1170,
+    "action": "Register the photograph"
+  },
+  {
+    "frame": 1172,
+    "action": "Shutter recoil"
+  },
+  {
+    "frame": 1192,
+    "action": "Lever releases the light"
+  },
+  {
+    "frame": 1202,
+    "action": "Divide the channels"
+  },
+  {
+    "frame": 1207,
+    "action": "Red peak"
+  },
+  {
+    "frame": 1214,
+    "action": "Green peak"
+  },
+  {
+    "frame": 1221,
+    "action": "Blue peak"
+  },
+  {
+    "frame": 1274,
+    "action": "Break the photographic plane"
+  },
+  {
+    "frame": 1282,
+    "action": "Light reaches the display edge"
+  },
+  {
+    "frame": 1283,
+    "action": "The three currents converge"
+  },
+  {
+    "frame": 1293,
+    "action": "Rotate the exposure samples"
+  },
+  {
+    "frame": 1314,
+    "action": "Draw the profile"
+  },
+  {
+    "frame": 1321,
+    "action": "Histogram locks"
+  },
+  {
+    "frame": 1382,
+    "action": "Mask control comes into focus"
+  },
+  {
+    "frame": 1410,
+    "action": "Sky selected"
+  },
+  {
+    "frame": 1496,
+    "action": "Run to the filmstrip"
+  },
+  {
+    "frame": 1514,
+    "action": "Second frame on the rail"
+  },
+  {
+    "frame": 1531,
+    "action": "Hover over the lake"
+  },
+  {
+    "frame": 1547,
+    "action": "Second photograph press"
+  },
+  {
+    "frame": 1552,
+    "action": "Second photograph release"
+  },
+  {
+    "frame": 1558,
+    "action": "Engage the longer exposure"
+  },
+  {
+    "frame": 1572,
+    "action": "Rack the lens to the lake"
+  },
+  {
+    "frame": 1594,
+    "action": "Raise the new palette"
+  },
+  {
+    "frame": 1610,
+    "action": "Select Landscape press"
+  },
+  {
+    "frame": 1615,
+    "action": "Select Landscape release"
+  },
+  {
+    "frame": 1621,
+    "action": "Reveal landscape choices"
+  },
+  {
+    "frame": 1637,
+    "action": "Hover over Water"
+  },
+  {
+    "frame": 1648,
+    "action": "Water checkbox press"
+  },
+  {
+    "frame": 1653,
+    "action": "Water checkbox release"
+  },
+  {
+    "frame": 1661,
+    "action": "Set the lake overlay"
+  },
+  {
+    "frame": 1694,
+    "action": "Create the water mask press"
+  },
+  {
+    "frame": 1698,
+    "action": "Create the water mask release"
+  },
+  {
+    "frame": 1704,
+    "action": "Water mask seated"
+  },
+  {
+    "frame": 1711,
+    "action": "Water mask pin"
+  },
+  {
+    "frame": 1713,
+    "action": "First water behind the mask"
+  },
+  {
+    "frame": 1772,
+    "action": "Slip through the water overlay"
+  },
+  {
+    "frame": 1790,
+    "action": "Cross the picture plane"
+  },
+  {
+    "frame": 1812,
+    "action": "The water opens out in stereo"
+  },
+  {
+    "frame": 1817,
+    "action": "Incoming ripple"
+  },
+  {
+    "frame": 1836,
+    "action": "Raise the one"
+  },
+  {
+    "frame": 1851,
+    "action": "Catch the zero"
+  },
+  {
+    "frame": 1861,
+    "action": "The word seconds rises"
+  },
+  {
+    "frame": 1878,
+    "action": "The final s"
+  },
+  {
+    "frame": 1886,
+    "action": "Period under the ten"
+  },
+  {
+    "frame": 1964,
+    "action": "Lift the surface off the numerals"
+  },
+  {
+    "frame": 1976,
+    "action": "Break up the one"
+  },
+  {
+    "frame": 1985,
+    "action": "Break up the zero"
+  },
+  {
+    "frame": 2003,
+    "action": "The letters catch the light"
+  },
+  {
+    "frame": 2029,
+    "action": "Arc across the water"
+  },
+  {
+    "frame": 2044,
+    "action": "The reflected summit"
+  },
+  {
+    "frame": 2086,
+    "action": "Reflected light 1"
+  },
+  {
+    "frame": 2088,
+    "action": "The sky takes the reflection"
+  },
+  {
+    "frame": 2094,
+    "action": "Reflected light 2"
+  },
+  {
+    "frame": 2102,
+    "action": "Reflected light 3"
+  },
+  {
+    "frame": 2106,
+    "action": "Join the photographed ridge"
+  },
+  {
+    "frame": 2149,
+    "action": "Print Same peak in the sky"
+  },
+  {
+    "frame": 2169,
+    "action": "Hold the upper line"
+  },
+  {
+    "frame": 2185,
+    "action": "Print New light on the lake"
+  },
+  {
+    "frame": 2207,
+    "action": "Hold the lower line"
+  },
+  {
+    "frame": 2294,
+    "action": "The fine type dissolves into cloud"
+  },
+  {
+    "frame": 2316,
+    "action": "The heavier type descends into the reflection"
+  },
+  {
+    "frame": 2318,
+    "action": "Last letter leaves the water"
+  },
+  {
+    "frame": 2404,
+    "action": "Wind the shutter"
+  },
+  {
+    "frame": 2407,
+    "action": "Stack leaf 5"
+  },
+  {
+    "frame": 2410,
+    "action": "Stack leaf 4"
+  },
+  {
+    "frame": 2412,
+    "action": "Stack leaf 3"
+  },
+  {
+    "frame": 2415,
+    "action": "Stack leaf 2"
+  },
+  {
+    "frame": 2417,
+    "action": "Stack leaf 1"
+  },
+  {
+    "frame": 2420,
+    "action": "Close on the horizon"
+  },
+  {
+    "frame": 2421,
+    "action": "Second curtain reaches its stop"
+  },
+  {
+    "frame": 2421,
+    "action": "The two rails seat"
+  },
+  {
+    "frame": 2445,
+    "action": "Light enters the application mark"
+  },
+  {
+    "frame": 2461,
+    "action": "App mark settles"
+  }
+]

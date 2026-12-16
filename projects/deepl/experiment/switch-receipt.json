@@ -1,0 +1,63 @@
+{
+  "approved_files": 12,
+  "listed_inputs": 67,
+  "unique_count": 76,
+  "discrepancies": [],
+  "approved_master": {
+    "bytes": 17192374,
+    "sha256": "f71e9cd7c715c6ac1df22496605cbb147e25017794bce3743f29c8724c0fd3fb"
+  },
+  "proof": "2df023cad1e1601d42527cd7b9d9953f6478a8bbeed2029ee90c649d88d7519b",
+  "comparison": [
+    {
+      "frame": 704,
+      "samples_late": 0,
+      "ms_late": 0.0,
+      "coefficient": 0.999044,
+      "coefficient_at_zero": 0.999044,
+      "best_outside_4ms": 0.408325
+    },
+    {
+      "frame": 800,
+      "samples_late": 0,
+      "ms_late": 0.0,
+      "coefficient": 0.999646,
+      "coefficient_at_zero": 0.999646,
+      "best_outside_4ms": 0.353329
+    },
+    {
+      "frame": 880,
+      "samples_late": 0,
+      "ms_late": 0.0,
+      "coefficient": 0.999598,
+      "coefficient_at_zero": 0.999598,
+      "best_outside_4ms": 0.312672
+    },
+    {
+      "frame": 974,
+      "samples_late": 0,
+      "ms_late": 0.0,
+      "coefficient": 0.99975,
+      "coefficient_at_zero": 0.99975,
+      "best_outside_4ms": 0.616616
+    },
+    {
+      "frame": 1045,
+      "samples_late": 0,
+      "ms_late": 0.0,
+      "coefficient": 0.999709,
+      "coefficient_at_zero": 0.999709,
+      "best_outside_4ms": 0.607778
+    },
+    {
+      "frame": 1094,
+      "samples_late": 0,
+      "ms_late": 0.0,
+      "coefficient": 0.999831,
+      "coefficient_at_zero": 0.999831,
+      "best_outside_4ms": 0.584979
+    }
+  ],
+  "proof_first_frame": 648,
+  "proof_last_frame": 1157
+}

@@ -1,0 +1,818 @@
+[
+  {
+    "frame": 0,
+    "action": "The leading edge of the Bot mark catches the light"
+  },
+  {
+    "frame": 6,
+    "action": "The camera clears the first plane"
+  },
+  {
+    "frame": 11,
+    "action": "The near edge passes the lens"
+  },
+  {
+    "frame": 21,
+    "action": "Light sweeps across the cutouts"
+  },
+  {
+    "frame": 26,
+    "action": "Glint on the rim"
+  },
+  {
+    "frame": 31,
+    "action": "The mark settles"
+  },
+  {
+    "frame": 54,
+    "action": "The mark slides left"
+  },
+  {
+    "frame": 60,
+    "action": "Grok comes into focus"
+  },
+  {
+    "frame": 67,
+    "action": "Bot settles beside it"
+  },
+  {
+    "frame": 100,
+    "action": "The name folds back"
+  },
+  {
+    "frame": 109,
+    "action": "The mark changes ink"
+  },
+  {
+    "frame": 115,
+    "action": "Profile pass 1"
+  },
+  {
+    "frame": 116,
+    "action": "The top row arcs into view"
+  },
+  {
+    "frame": 117,
+    "action": "Profile pass 2"
+  },
+  {
+    "frame": 119,
+    "action": "Profile pass 3"
+  },
+  {
+    "frame": 122,
+    "action": "Profile pass 4"
+  },
+  {
+    "frame": 125,
+    "action": "Profile pass 5"
+  },
+  {
+    "frame": 126,
+    "action": "The lower row follows"
+  },
+  {
+    "frame": 127,
+    "action": "Profile pass 6"
+  },
+  {
+    "frame": 129,
+    "action": "Profile pass 7"
+  },
+  {
+    "frame": 130,
+    "action": "Profile highlight 1"
+  },
+  {
+    "frame": 132,
+    "action": "Profile pass 8"
+  },
+  {
+    "frame": 135,
+    "action": "Profile highlight 2"
+  },
+  {
+    "frame": 138,
+    "action": "Profile highlight 3"
+  },
+  {
+    "frame": 143,
+    "action": "Profile highlight 4"
+  },
+  {
+    "frame": 144,
+    "action": "The second half of the title arrives"
+  },
+  {
+    "frame": 151,
+    "action": "The phrase resolves"
+  },
+  {
+    "frame": 189,
+    "action": "The profiles peel away"
+  },
+  {
+    "frame": 195,
+    "action": "Three stay in the shot"
+  },
+  {
+    "frame": 203,
+    "action": "The three marks line up vertically"
+  },
+  {
+    "frame": 213,
+    "action": "Media Bot slides into position"
+  },
+  {
+    "frame": 226,
+    "action": "The selected Bot comes forward"
+  },
+  {
+    "frame": 231,
+    "action": "The grouped list comes into focus"
+  },
+  {
+    "frame": 241,
+    "action": "The selection takes its full width"
+  },
+  {
+    "frame": 269,
+    "action": "Space opens on the right"
+  },
+  {
+    "frame": 282,
+    "action": "Demo Day art clears the edge"
+  },
+  {
+    "frame": 288,
+    "action": "The invitation question becomes sharp"
+  },
+  {
+    "frame": 322,
+    "action": "Move into the active field"
+  },
+  {
+    "frame": 340,
+    "action": "The insertion point"
+  },
+  {
+    "frame": 341,
+    "action": "The brief starts"
+  },
+  {
+    "frame": 360,
+    "action": "Type across the line"
+  },
+  {
+    "frame": 378,
+    "action": "Last keystroke"
+  },
+  {
+    "frame": 406,
+    "action": "Focus on the up arrow"
+  },
+  {
+    "frame": 413,
+    "action": "Send presses in"
+  },
+  {
+    "frame": 418,
+    "action": "The field clears"
+  },
+  {
+    "frame": 428,
+    "action": "Reply moves into the transcript"
+  },
+  {
+    "frame": 437,
+    "action": "The sent bubble fills the frame"
+  },
+  {
+    "frame": 449,
+    "action": "One task at the center"
+  },
+  {
+    "frame": 454,
+    "action": "The task breaks into tiny squares"
+  },
+  {
+    "frame": 463,
+    "action": "The squares shear left for Data Bot"
+  },
+  {
+    "frame": 470,
+    "action": "The banks fan open in stereo"
+  },
+  {
+    "frame": 474,
+    "action": "The right half turns towards Media Bot"
+  },
+  {
+    "frame": 493,
+    "action": "Data Bot comes into focus"
+  },
+  {
+    "frame": 496,
+    "action": "Media Bot takes shape"
+  },
+  {
+    "frame": 505,
+    "action": "The two marks press into place"
+  },
+  {
+    "frame": 511,
+    "action": "The soft shadows settle"
+  },
+  {
+    "frame": 529,
+    "action": "Data Bot label arrives"
+  },
+  {
+    "frame": 532,
+    "action": "Media Bot label arrives"
+  },
+  {
+    "frame": 542,
+    "action": "The middle line extends"
+  },
+  {
+    "frame": 557,
+    "action": "The two roles hold"
+  },
+  {
+    "frame": 572,
+    "action": "Bot names lift"
+  },
+  {
+    "frame": 582,
+    "action": "Waitlist row 1 rises"
+  },
+  {
+    "frame": 587,
+    "action": "Waitlist row 2 rises"
+  },
+  {
+    "frame": 591,
+    "action": "Waitlist row 3 rises"
+  },
+  {
+    "frame": 595,
+    "action": "Waitlist row 4 rises"
+  },
+  {
+    "frame": 598,
+    "action": "Waitlist row 5 rises"
+  },
+  {
+    "frame": 599,
+    "action": "The list settles"
+  },
+  {
+    "frame": 601,
+    "action": "Waitlist row 6 rises"
+  },
+  {
+    "frame": 608,
+    "action": "Artwork strips tighten"
+  },
+  {
+    "frame": 609,
+    "action": "An edge passes over the type"
+  },
+  {
+    "frame": 619,
+    "action": "The artwork locks together"
+  },
+  {
+    "frame": 638,
+    "action": "Data Bot finds a match"
+  },
+  {
+    "frame": 643,
+    "action": "The second address lights up"
+  },
+  {
+    "frame": 660,
+    "action": "Focus crosses to the two matching rows"
+  },
+  {
+    "frame": 674,
+    "action": "The pair floats clear of the list"
+  },
+  {
+    "frame": 690,
+    "action": "Duplicate rows come together"
+  },
+  {
+    "frame": 699,
+    "action": "Single contact"
+  },
+  {
+    "frame": 703,
+    "action": "A highlight travels to the initials"
+  },
+  {
+    "frame": 714,
+    "action": "Contact leaves the row"
+  },
+  {
+    "frame": 727,
+    "action": "The field fills with registrations"
+  },
+  {
+    "frame": 731,
+    "action": "Drop to the surface of the list"
+  },
+  {
+    "frame": 744,
+    "action": "Focus travels across the badges"
+  },
+  {
+    "frame": 751,
+    "action": "The matches join"
+  },
+  {
+    "frame": 759,
+    "action": "The duplicate count becomes clear"
+  },
+  {
+    "frame": 782,
+    "action": "The last column lights up"
+  },
+  {
+    "frame": 799,
+    "action": "Tilt to the dark side of the list"
+  },
+  {
+    "frame": 814,
+    "action": "The final count comes into focus"
+  },
+  {
+    "frame": 822,
+    "action": "Guests in the light"
+  },
+  {
+    "frame": 835,
+    "action": "Rows roll across the horizon"
+  },
+  {
+    "frame": 851,
+    "action": "First edge catches the light"
+  },
+  {
+    "frame": 877,
+    "action": "The count clears the upper edge"
+  },
+  {
+    "frame": 893,
+    "action": "Initials turn to rays"
+  },
+  {
+    "frame": 901,
+    "action": "The illuminated edge appears"
+  },
+  {
+    "frame": 916,
+    "action": "Media Bot enters in pink"
+  },
+  {
+    "frame": 936,
+    "action": "The verb slides into the gap"
+  },
+  {
+    "frame": 951,
+    "action": "The invitation line settles"
+  },
+  {
+    "frame": 997,
+    "action": "The headline slips below the horizon"
+  },
+  {
+    "frame": 1017,
+    "action": "Type emerges from the light"
+  },
+  {
+    "frame": 1033,
+    "action": "Pass through the bowl of the letter"
+  },
+  {
+    "frame": 1044,
+    "action": "Camera clears the o"
+  },
+  {
+    "frame": 1057,
+    "action": "Demo Day comes into register"
+  },
+  {
+    "frame": 1075,
+    "action": "The date prints below the title"
+  },
+  {
+    "frame": 1127,
+    "action": "The paper edge crosses the picture"
+  },
+  {
+    "frame": 1141,
+    "action": "Pull back to the full invitation"
+  },
+  {
+    "frame": 1151,
+    "action": "The greeting rises from the paper"
+  },
+  {
+    "frame": 1166,
+    "action": "The button arrives underneath"
+  },
+  {
+    "frame": 1181,
+    "action": "Step into the address line"
+  },
+  {
+    "frame": 1194,
+    "action": "Slide the address for Mia"
+  },
+  {
+    "frame": 1200,
+    "action": "The greeting changes to Mia"
+  },
+  {
+    "frame": 1229,
+    "action": "Slide the address for Theo"
+  },
+  {
+    "frame": 1235,
+    "action": "The greeting changes to Theo"
+  },
+  {
+    "frame": 1256,
+    "action": "Slide the address for Nora"
+  },
+  {
+    "frame": 1262,
+    "action": "The greeting changes to Nora"
+  },
+  {
+    "frame": 1281,
+    "action": "The greeting changes to Izzy"
+  },
+  {
+    "frame": 1290,
+    "action": "Slide the address for Jack"
+  },
+  {
+    "frame": 1296,
+    "action": "The greeting changes to Jack"
+  },
+  {
+    "frame": 1309,
+    "action": "The greeting changes to Jules"
+  },
+  {
+    "frame": 1322,
+    "action": "The greeting changes to Ana"
+  },
+  {
+    "frame": 1338,
+    "action": "The recipient rail drops away"
+  },
+  {
+    "frame": 1351,
+    "action": "The first new copies unfold"
+  },
+  {
+    "frame": 1379,
+    "action": "Sheets sweep across the frame"
+  },
+  {
+    "frame": 1392,
+    "action": "The surface rolls under the lens"
+  },
+  {
+    "frame": 1407,
+    "action": "The last row opens the space above"
+  },
+  {
+    "frame": 1419,
+    "action": "One for every guest"
+  },
+  {
+    "frame": 1446,
+    "action": "The blue light crosses the copies"
+  },
+  {
+    "frame": 1487,
+    "action": "One invitation breaks from the group"
+  },
+  {
+    "frame": 1504,
+    "action": "The invitation moves into the chat"
+  },
+  {
+    "frame": 1518,
+    "action": "The thumbnail takes its place"
+  },
+  {
+    "frame": 1530,
+    "action": "The approval options open"
+  },
+  {
+    "frame": 1549,
+    "action": "Move closer to the decision"
+  },
+  {
+    "frame": 1571,
+    "action": "Edit first highlights"
+  },
+  {
+    "frame": 1582,
+    "action": "Press Edit first"
+  },
+  {
+    "frame": 1587,
+    "action": "Release Edit first"
+  },
+  {
+    "frame": 1595,
+    "action": "Slide to the message field"
+  },
+  {
+    "frame": 1603,
+    "action": "Launch Bot asks for the change"
+  },
+  {
+    "frame": 1608,
+    "action": "Type the change to the button"
+  },
+  {
+    "frame": 1636,
+    "action": "The last period is typed"
+  },
+  {
+    "frame": 1668,
+    "action": "Press the second send arrow"
+  },
+  {
+    "frame": 1673,
+    "action": "The second send arrow releases"
+  },
+  {
+    "frame": 1681,
+    "action": "The brief moves into the chat"
+  },
+  {
+    "frame": 1691,
+    "action": "The message lifts out"
+  },
+  {
+    "frame": 1706,
+    "action": "The message comes into focus"
+  },
+  {
+    "frame": 1716,
+    "action": "Blue becomes the ink"
+  },
+  {
+    "frame": 1724,
+    "action": "The first blade turns"
+  },
+  {
+    "frame": 1733,
+    "action": "Sixty-one blades turn right to left"
+  },
+  {
+    "frame": 1739,
+    "action": "Sapphire crosses the button"
+  },
+  {
+    "frame": 1751,
+    "action": "The lettering comes through"
+  },
+  {
+    "frame": 1761,
+    "action": "The last blade falls into place"
+  },
+  {
+    "frame": 1779,
+    "action": "Reveal the whole message"
+  },
+  {
+    "frame": 1790,
+    "action": "The name returns"
+  },
+  {
+    "frame": 1805,
+    "action": "The button lets go"
+  },
+  {
+    "frame": 1815,
+    "action": "You stays on the baseline"
+  },
+  {
+    "frame": 1829,
+    "action": "Make the call comes into focus"
+  },
+  {
+    "frame": 1863,
+    "action": "The blue selection opens"
+  },
+  {
+    "frame": 1871,
+    "action": "Selection passes over You"
+  },
+  {
+    "frame": 1877,
+    "action": "The third letter is selected"
+  },
+  {
+    "frame": 1895,
+    "action": "The word changes into the button"
+  },
+  {
+    "frame": 1908,
+    "action": "The updated approval returns"
+  },
+  {
+    "frame": 1923,
+    "action": "The changed invite is ready"
+  },
+  {
+    "frame": 1951,
+    "action": "The cursor enters the shot"
+  },
+  {
+    "frame": 1971,
+    "action": "Cut to the decision"
+  },
+  {
+    "frame": 2003,
+    "action": "The pointer enters Schedule it"
+  },
+  {
+    "frame": 2016,
+    "action": "The button settles under the pointer"
+  },
+  {
+    "frame": 2024,
+    "action": "Press Schedule it"
+  },
+  {
+    "frame": 2029,
+    "action": "The schedule button springs back"
+  },
+  {
+    "frame": 2036,
+    "action": "The approval card slides away"
+  },
+  {
+    "frame": 2046,
+    "action": "Launch Bot confirms Thursday"
+  },
+  {
+    "frame": 2099,
+    "action": "The sentence falls out of focus"
+  },
+  {
+    "frame": 2115,
+    "action": "The name of the day stays sharp"
+  },
+  {
+    "frame": 2128,
+    "action": "The first time appears"
+  },
+  {
+    "frame": 2144,
+    "action": "8:58 on the morning clock"
+  },
+  {
+    "frame": 2159,
+    "action": "8:59 on the morning clock"
+  },
+  {
+    "frame": 2174,
+    "action": "Ones on the morning clock"
+  },
+  {
+    "frame": 2177,
+    "action": "Tens on the morning clock"
+  },
+  {
+    "frame": 2180,
+    "action": "Nine on the morning clock"
+  },
+  {
+    "frame": 2184,
+    "action": "The final zero settles"
+  },
+  {
+    "frame": 2194,
+    "action": "The light breaks over the edge"
+  },
+  {
+    "frame": 2212,
+    "action": "The time clears the horizon"
+  },
+  {
+    "frame": 2227,
+    "action": "The edge becomes a fold"
+  },
+  {
+    "frame": 2241,
+    "action": "One envelope seals"
+  },
+  {
+    "frame": 2250,
+    "action": "The leading edge releases"
+  },
+  {
+    "frame": 2263,
+    "action": "The fan of letters sweeps to the right"
+  },
+  {
+    "frame": 2275,
+    "action": "Twelve hundred letters in flight"
+  },
+  {
+    "frame": 2285,
+    "action": "The nearest row passes the lens"
+  },
+  {
+    "frame": 2307,
+    "action": "The last columns close up"
+  },
+  {
+    "frame": 2316,
+    "action": "The ink closes on digit 1"
+  },
+  {
+    "frame": 2322,
+    "action": "The ink closes on digit 2"
+  },
+  {
+    "frame": 2327,
+    "action": "The ink closes on digit 3"
+  },
+  {
+    "frame": 2333,
+    "action": "The ink closes on digit 4"
+  },
+  {
+    "frame": 2349,
+    "action": "The number moves to the start of the line"
+  },
+  {
+    "frame": 2363,
+    "action": "The invitations line resolves"
+  },
+  {
+    "frame": 2371,
+    "action": "Sent becomes sharp"
+  },
+  {
+    "frame": 2407,
+    "action": "The last light recedes"
+  },
+  {
+    "frame": 2419,
+    "action": "Cut back to the three teammates"
+  },
+  {
+    "frame": 2429,
+    "action": "Pull back from the profiles"
+  },
+  {
+    "frame": 2440,
+    "action": "The first words arrive"
+  },
+  {
+    "frame": 2449,
+    "action": "The team fits in the line"
+  },
+  {
+    "frame": 2463,
+    "action": "The words one chat settle"
+  },
+  {
+    "frame": 2515,
+    "action": "The two profiles recede"
+  },
+  {
+    "frame": 2527,
+    "action": "The center profile turns to silver"
+  },
+  {
+    "frame": 2535,
+    "action": "The last reflection leaves the mark"
+  },
+  {
+    "frame": 2549,
+    "action": "Grok in black ink"
+  },
+  {
+    "frame": 2560,
+    "action": "Bot in black ink"
+  },
+  {
+    "frame": 2588,
+    "action": "The Grok Bot lockup holds"
+  }
+]

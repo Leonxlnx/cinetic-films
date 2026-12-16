@@ -1,0 +1,1234 @@
+[
+  {
+    "frame": 10,
+    "action": "Read the engraving",
+    "delay_ms": 0.0,
+    "correlation": 0.293238,
+    "evidence": "match"
+  },
+  {
+    "frame": 27,
+    "action": "First word",
+    "delay_ms": 0.0,
+    "correlation": 0.360072,
+    "evidence": "match"
+  },
+  {
+    "frame": 42,
+    "action": "Three units across",
+    "delay_ms": -0.02083,
+    "correlation": 0.806933,
+    "evidence": "weak"
+  },
+  {
+    "frame": 42,
+    "action": "Three across, octave",
+    "delay_ms": 0.0,
+    "correlation": 0.295911,
+    "evidence": "weak"
+  },
+  {
+    "frame": 48,
+    "action": "Second word",
+    "delay_ms": 0.0,
+    "correlation": 0.299507,
+    "evidence": "match"
+  },
+  {
+    "frame": 58,
+    "action": "Four units up",
+    "delay_ms": -0.04167,
+    "correlation": 0.759978,
+    "evidence": "weak"
+  },
+  {
+    "frame": 58,
+    "action": "Four up, octave",
+    "delay_ms": 0.04167,
+    "correlation": 0.3055,
+    "evidence": "weak"
+  },
+  {
+    "frame": 169,
+    "action": "Along the empty side",
+    "delay_ms": 0.0,
+    "correlation": 0.547333,
+    "evidence": "match"
+  },
+  {
+    "frame": 180,
+    "action": "The dot inverts",
+    "delay_ms": 0.0,
+    "correlation": 0.452347,
+    "evidence": "match"
+  },
+  {
+    "frame": 181,
+    "action": "Through the counter",
+    "delay_ms": 0.0,
+    "correlation": 0.31022,
+    "evidence": "match"
+  },
+  {
+    "frame": 203,
+    "action": "Vertical stroke",
+    "delay_ms": 0.0,
+    "correlation": 0.395302,
+    "evidence": "match"
+  },
+  {
+    "frame": 216,
+    "action": "Enter '@'",
+    "delay_ms": 0.0,
+    "correlation": 0.335302,
+    "evidence": "match"
+  },
+  {
+    "frame": 220,
+    "action": "Enter 's'",
+    "delay_ms": 0.0,
+    "correlation": 0.389984,
+    "evidence": "match"
+  },
+  {
+    "frame": 225,
+    "action": "Enter 't'",
+    "delay_ms": 0.0,
+    "correlation": 0.491854,
+    "evidence": "match"
+  },
+  {
+    "frame": 230,
+    "action": "Enter 'u'",
+    "delay_ms": 0.0,
+    "correlation": 0.254082,
+    "evidence": "match"
+  },
+  {
+    "frame": 235,
+    "action": "Enter 'd'",
+    "delay_ms": 0.0,
+    "correlation": 0.470477,
+    "evidence": "match"
+  },
+  {
+    "frame": 240,
+    "action": "Enter 'y'",
+    "delay_ms": 0.0,
+    "correlation": 0.342662,
+    "evidence": "match"
+  },
+  {
+    "frame": 245,
+    "action": "Suggestion",
+    "delay_ms": 0.0,
+    "correlation": 0.367385,
+    "evidence": "match"
+  },
+  {
+    "frame": 312,
+    "action": "Choose Study",
+    "delay_ms": 0.0,
+    "correlation": 0.393866,
+    "evidence": "match"
+  },
+  {
+    "frame": 312,
+    "action": "Press",
+    "delay_ms": 0.0,
+    "correlation": 0.211821,
+    "evidence": "match"
+  },
+  {
+    "frame": 321,
+    "action": "Into the composer",
+    "delay_ms": 0.0,
+    "correlation": 0.204284,
+    "evidence": "match"
+  },
+  {
+    "frame": 331,
+    "action": "Study is active",
+    "delay_ms": 0.02083,
+    "correlation": 0.377369,
+    "evidence": "weak"
+  },
+  {
+    "frame": 359,
+    "action": "Prompt 'L'",
+    "delay_ms": 0.0,
+    "correlation": 0.168368,
+    "evidence": "weak"
+  },
+  {
+    "frame": 363,
+    "action": "Prompt 's'",
+    "delay_ms": 0.0,
+    "correlation": 0.39489,
+    "evidence": "match"
+  },
+  {
+    "frame": 366,
+    "action": "Prompt '3'",
+    "delay_ms": 0.0,
+    "correlation": 0.316972,
+    "evidence": "match"
+  },
+  {
+    "frame": 370,
+    "action": "Prompt 'an'",
+    "delay_ms": 0.0,
+    "correlation": 0.354789,
+    "evidence": "match"
+  },
+  {
+    "frame": 375,
+    "action": "Prompt '4'",
+    "delay_ms": 0.0,
+    "correlation": 0.366804,
+    "evidence": "match"
+  },
+  {
+    "frame": 382,
+    "action": "Prompt 'W'",
+    "delay_ms": 0.0,
+    "correlation": 0.197696,
+    "evidence": "match"
+  },
+  {
+    "frame": 384,
+    "action": "Prompt 'h'",
+    "delay_ms": -33.22917,
+    "correlation": 0.261263,
+    "evidence": "weak"
+  },
+  {
+    "frame": 389,
+    "action": "Prompt 'i'",
+    "delay_ms": 0.0,
+    "correlation": 0.159404,
+    "evidence": "weak"
+  },
+  {
+    "frame": 392,
+    "action": "Prompt 'th'",
+    "delay_ms": 0.0,
+    "correlation": 0.29173,
+    "evidence": "match"
+  },
+  {
+    "frame": 394,
+    "action": "Prompt 'e'",
+    "delay_ms": 0.0,
+    "correlation": 0.160976,
+    "evidence": "match"
+  },
+  {
+    "frame": 399,
+    "action": "Prompt 'p'",
+    "delay_ms": 0.0,
+    "correlation": 0.158568,
+    "evidence": "weak"
+  },
+  {
+    "frame": 403,
+    "action": "Prompt 't'",
+    "delay_ms": 0.0,
+    "correlation": 0.290505,
+    "evidence": "weak"
+  },
+  {
+    "frame": 405,
+    "action": "Prompt 'en'",
+    "delay_ms": 0.0,
+    "correlation": 0.244502,
+    "evidence": "match"
+  },
+  {
+    "frame": 409,
+    "action": "Prompt 's'",
+    "delay_ms": 0.0,
+    "correlation": 0.21354,
+    "evidence": "match"
+  },
+  {
+    "frame": 416,
+    "action": "Prompt '5'",
+    "delay_ms": 0.0,
+    "correlation": 0.149827,
+    "evidence": "weak"
+  },
+  {
+    "frame": 420,
+    "action": "Prompt '?'",
+    "delay_ms": 0.0,
+    "correlation": 0.410614,
+    "evidence": "match"
+  },
+  {
+    "frame": 490,
+    "action": "Pull back",
+    "delay_ms": 0.0,
+    "correlation": 0.21294,
+    "evidence": "match"
+  },
+  {
+    "frame": 528,
+    "action": "Send question",
+    "delay_ms": 0.0,
+    "correlation": 0.298489,
+    "evidence": "match"
+  },
+  {
+    "frame": 528,
+    "action": "Send arrow",
+    "delay_ms": 0.0,
+    "correlation": 0.189518,
+    "evidence": "match"
+  },
+  {
+    "frame": 541,
+    "action": "First turn",
+    "delay_ms": 0.0,
+    "correlation": 0.198053,
+    "evidence": "match"
+  },
+  {
+    "frame": 553,
+    "action": "Fit",
+    "delay_ms": 0.0,
+    "correlation": 0.350897,
+    "evidence": "match"
+  },
+  {
+    "frame": 595,
+    "action": "How much",
+    "delay_ms": 0.0,
+    "correlation": 0.268706,
+    "evidence": "match"
+  },
+  {
+    "frame": 617,
+    "action": "Left",
+    "delay_ms": 0.0,
+    "correlation": 0.310618,
+    "evidence": "match"
+  },
+  {
+    "frame": 736,
+    "action": "Move into the dimensions",
+    "delay_ms": 0.0,
+    "correlation": 0.368778,
+    "evidence": "match"
+  },
+  {
+    "frame": 750,
+    "action": "Set the frame",
+    "delay_ms": 0.0,
+    "correlation": 0.689933,
+    "evidence": "match"
+  },
+  {
+    "frame": 768,
+    "action": "Tip the sevens",
+    "delay_ms": 0.0,
+    "correlation": 0.171649,
+    "evidence": "match"
+  },
+  {
+    "frame": 784,
+    "action": "Cross turns",
+    "delay_ms": 0.0,
+    "correlation": 0.228591,
+    "evidence": "match"
+  },
+  {
+    "frame": 790,
+    "action": "Ruling 1",
+    "delay_ms": 0.0,
+    "correlation": 0.714373,
+    "evidence": "match"
+  },
+  {
+    "frame": 793,
+    "action": "Ruling 2",
+    "delay_ms": 48.97917,
+    "correlation": 0.22397,
+    "evidence": "match"
+  },
+  {
+    "frame": 796,
+    "action": "Ruling 3",
+    "delay_ms": 0.0,
+    "correlation": 0.874399,
+    "evidence": "match"
+  },
+  {
+    "frame": 799,
+    "action": "Ruling 4",
+    "delay_ms": 0.0,
+    "correlation": 0.836933,
+    "evidence": "match"
+  },
+  {
+    "frame": 802,
+    "action": "Ruling 5",
+    "delay_ms": 0.0,
+    "correlation": 0.886898,
+    "evidence": "match"
+  },
+  {
+    "frame": 804,
+    "action": "Draw the grid",
+    "delay_ms": 0.0,
+    "correlation": 0.089236,
+    "evidence": "weak"
+  },
+  {
+    "frame": 805,
+    "action": "Ruling 6",
+    "delay_ms": 0.0,
+    "correlation": 0.84844,
+    "evidence": "match"
+  },
+  {
+    "frame": 808,
+    "action": "Ruling 7",
+    "delay_ms": -49.0,
+    "correlation": 0.256981,
+    "evidence": "match"
+  },
+  {
+    "frame": 820,
+    "action": "Seventh mark",
+    "delay_ms": 0.0,
+    "correlation": 0.53074,
+    "evidence": "match"
+  },
+  {
+    "frame": 841,
+    "action": "Open the face",
+    "delay_ms": 0.0,
+    "correlation": 0.280714,
+    "evidence": "match"
+  },
+  {
+    "frame": 851,
+    "action": "Foot",
+    "delay_ms": 0.02083,
+    "correlation": 0.599486,
+    "evidence": "weak"
+  },
+  {
+    "frame": 860,
+    "action": "Upright",
+    "delay_ms": 0.0,
+    "correlation": 0.466395,
+    "evidence": "weak"
+  },
+  {
+    "frame": 870,
+    "action": "Question returns",
+    "delay_ms": 0.0,
+    "correlation": 0.771635,
+    "evidence": "match"
+  },
+  {
+    "frame": 927,
+    "action": "Lift one copy",
+    "delay_ms": 0.0,
+    "correlation": 0.098077,
+    "evidence": "weak"
+  },
+  {
+    "frame": 937,
+    "action": "Half turn",
+    "delay_ms": 0.0,
+    "correlation": 0.165571,
+    "evidence": "match"
+  },
+  {
+    "frame": 960,
+    "action": "First pair lands",
+    "delay_ms": 0.0,
+    "correlation": 0.164482,
+    "evidence": "match"
+  },
+  {
+    "frame": 960,
+    "action": "Third harmonic at rest",
+    "delay_ms": -0.02083,
+    "correlation": 0.516245,
+    "evidence": "weak"
+  },
+  {
+    "frame": 999,
+    "action": "Lift a pair",
+    "delay_ms": 0.0,
+    "correlation": 0.176799,
+    "evidence": "match"
+  },
+  {
+    "frame": 1015,
+    "action": "Quarter turn",
+    "delay_ms": 0.0,
+    "correlation": 0.157702,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1032,
+    "action": "Second pair lands",
+    "delay_ms": 0.0,
+    "correlation": 0.230964,
+    "evidence": "match"
+  },
+  {
+    "frame": 1032,
+    "action": "Fourth harmonic at rest",
+    "delay_ms": 0.02083,
+    "correlation": 0.768101,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1049,
+    "action": "Three by three",
+    "delay_ms": 0.0,
+    "correlation": 0.336308,
+    "evidence": "match"
+  },
+  {
+    "frame": 1056,
+    "action": "Four by four",
+    "delay_ms": 0.0,
+    "correlation": 0.11109,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1091,
+    "action": "Half-turn 3 row 1",
+    "delay_ms": 0.0,
+    "correlation": 0.072433,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1094,
+    "action": "Half-turn 3 row 2",
+    "delay_ms": 48.5,
+    "correlation": 0.163046,
+    "evidence": "match"
+  },
+  {
+    "frame": 1097,
+    "action": "Half-turn 3 row 3",
+    "delay_ms": 0.0,
+    "correlation": 0.248475,
+    "evidence": "match"
+  },
+  {
+    "frame": 1100,
+    "action": "Half-turn 3 row 4",
+    "delay_ms": -48.5,
+    "correlation": 0.140841,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1102,
+    "action": "Half-turn 3 row 5",
+    "delay_ms": 0.0,
+    "correlation": 0.082744,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1109,
+    "action": "Half-turn 4 row 1",
+    "delay_ms": 0.0,
+    "correlation": 0.359107,
+    "evidence": "match"
+  },
+  {
+    "frame": 1112,
+    "action": "Half-turn 4 row 2",
+    "delay_ms": 0.0,
+    "correlation": 0.323457,
+    "evidence": "match"
+  },
+  {
+    "frame": 1114,
+    "action": "Nine",
+    "delay_ms": 0.0,
+    "correlation": 0.630879,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1116,
+    "action": "Half-turn 4 row 3",
+    "delay_ms": -49.22917,
+    "correlation": 0.080791,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1119,
+    "action": "Half-turn 4 row 4",
+    "delay_ms": 0.0,
+    "correlation": 0.059138,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1122,
+    "action": "Half-turn 4 row 5",
+    "delay_ms": 0.0,
+    "correlation": 0.09028,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1125,
+    "action": "Half-turn 4 row 6",
+    "delay_ms": 0.0,
+    "correlation": 0.058001,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1128,
+    "action": "Half-turn 4 row 7",
+    "delay_ms": 0.0,
+    "correlation": 0.077308,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1141,
+    "action": "Sixteen",
+    "delay_ms": 0.0,
+    "correlation": 0.331285,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1165,
+    "action": "Unthread the corners",
+    "delay_ms": 0.0,
+    "correlation": 0.09907,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1168,
+    "action": "Change type weight",
+    "delay_ms": 0.0,
+    "correlation": 0.113987,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1189,
+    "action": "Addition",
+    "delay_ms": 0.0,
+    "correlation": 0.141691,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1209,
+    "action": "Reply '='",
+    "delay_ms": 0.0,
+    "correlation": 0.177477,
+    "evidence": "match"
+  },
+  {
+    "frame": 1216,
+    "action": "Reply '2'",
+    "delay_ms": 0.0,
+    "correlation": 0.210676,
+    "evidence": "match"
+  },
+  {
+    "frame": 1222,
+    "action": "Reply '5'",
+    "delay_ms": 0.0,
+    "correlation": 0.966227,
+    "evidence": "match"
+  },
+  {
+    "frame": 1226,
+    "action": "Reply '.'",
+    "delay_ms": 0.0,
+    "correlation": 0.422729,
+    "evidence": "match"
+  },
+  {
+    "frame": 1274,
+    "action": "Return",
+    "delay_ms": 0.0,
+    "correlation": 0.462557,
+    "evidence": "match"
+  },
+  {
+    "frame": 1284,
+    "action": "Answer leaves",
+    "delay_ms": 0.0,
+    "correlation": 0.10896,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1296,
+    "action": "Can you",
+    "delay_ms": 0.0,
+    "correlation": 0.117279,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1312,
+    "action": "One square",
+    "delay_ms": 0.0,
+    "correlation": 0.222053,
+    "evidence": "match"
+  },
+  {
+    "frame": 1324,
+    "action": "Instead",
+    "delay_ms": 0.0,
+    "correlation": 0.949959,
+    "evidence": "match"
+  },
+  {
+    "frame": 1404,
+    "action": "Keep the thought",
+    "delay_ms": 0.0,
+    "correlation": 0.1215,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1420,
+    "action": "One last square",
+    "delay_ms": 0.0,
+    "correlation": 0.552288,
+    "evidence": "match"
+  },
+  {
+    "frame": 1429,
+    "action": "Register",
+    "delay_ms": 0.0,
+    "correlation": 0.154304,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1447,
+    "action": "Nine cells",
+    "delay_ms": 0.02083,
+    "correlation": 0.690155,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1471,
+    "action": "Sixteen cells",
+    "delay_ms": 0.0,
+    "correlation": 0.481098,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1514,
+    "action": "Equation retracts",
+    "delay_ms": 0.0,
+    "correlation": 0.327581,
+    "evidence": "match"
+  },
+  {
+    "frame": 1530,
+    "action": "Same",
+    "delay_ms": 0.0,
+    "correlation": 0.243552,
+    "evidence": "match"
+  },
+  {
+    "frame": 1542,
+    "action": "Pieces",
+    "delay_ms": 0.0,
+    "correlation": 0.930614,
+    "evidence": "match"
+  },
+  {
+    "frame": 1606,
+    "action": "Three strides away",
+    "delay_ms": 0.0,
+    "correlation": 0.232092,
+    "evidence": "match"
+  },
+  {
+    "frame": 1623,
+    "action": "Four strides out",
+    "delay_ms": 0.0,
+    "correlation": 0.16579,
+    "evidence": "match"
+  },
+  {
+    "frame": 1627,
+    "action": "Corner locks 3",
+    "delay_ms": 0.0,
+    "correlation": 0.200901,
+    "evidence": "match"
+  },
+  {
+    "frame": 1627,
+    "action": "Length 3",
+    "delay_ms": -0.02083,
+    "correlation": 0.628011,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1649,
+    "action": "Corner locks 4",
+    "delay_ms": 0.0,
+    "correlation": 0.321943,
+    "evidence": "match"
+  },
+  {
+    "frame": 1649,
+    "action": "Length 4",
+    "delay_ms": -0.02083,
+    "correlation": 0.699274,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1676,
+    "action": "Passing row 1",
+    "delay_ms": 0.0,
+    "correlation": 0.167083,
+    "evidence": "match"
+  },
+  {
+    "frame": 1686,
+    "action": "Passing row 2",
+    "delay_ms": 0.0,
+    "correlation": 0.559973,
+    "evidence": "match"
+  },
+  {
+    "frame": 1693,
+    "action": "Parallel slide",
+    "delay_ms": 0.0,
+    "correlation": 0.09289,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1694,
+    "action": "Passing row 3",
+    "delay_ms": 0.0,
+    "correlation": 0.079316,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1702,
+    "action": "Passing row 4",
+    "delay_ms": 0.0,
+    "correlation": 0.082548,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1713,
+    "action": "Passing row 5",
+    "delay_ms": 0.0,
+    "correlation": 0.81439,
+    "evidence": "match"
+  },
+  {
+    "frame": 1728,
+    "action": "Diagonal fits",
+    "delay_ms": 0.0,
+    "correlation": 0.333604,
+    "evidence": "match"
+  },
+  {
+    "frame": 1728,
+    "action": "Long side rings",
+    "delay_ms": 0.0,
+    "correlation": 0.471431,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1729,
+    "action": "Octave reflection",
+    "delay_ms": 8.45833,
+    "correlation": 0.141775,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1797,
+    "action": "Straighten",
+    "delay_ms": 0.0,
+    "correlation": 0.172657,
+    "evidence": "match"
+  },
+  {
+    "frame": 1825,
+    "action": "Rows reset",
+    "delay_ms": 0.0,
+    "correlation": 0.174444,
+    "evidence": "match"
+  },
+  {
+    "frame": 1853,
+    "action": "Column 1",
+    "delay_ms": 0.0,
+    "correlation": 0.504362,
+    "evidence": "match"
+  },
+  {
+    "frame": 1861,
+    "action": "Column 2",
+    "delay_ms": 0.0,
+    "correlation": 0.047098,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1869,
+    "action": "Column 3",
+    "delay_ms": -32.52083,
+    "correlation": 0.058504,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1872,
+    "action": "Axle 1",
+    "delay_ms": -38.91667,
+    "correlation": 0.140009,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1874,
+    "action": "Axle 2",
+    "delay_ms": 0.0,
+    "correlation": 0.249655,
+    "evidence": "match"
+  },
+  {
+    "frame": 1876,
+    "action": "Axle 3",
+    "delay_ms": 0.0,
+    "correlation": 0.525854,
+    "evidence": "match"
+  },
+  {
+    "frame": 1876,
+    "action": "Two turns",
+    "delay_ms": 0.0,
+    "correlation": 0.095187,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1878,
+    "action": "Axle 4",
+    "delay_ms": 0.0,
+    "correlation": 0.652797,
+    "evidence": "match"
+  },
+  {
+    "frame": 1878,
+    "action": "Column 4",
+    "delay_ms": 0.0,
+    "correlation": 0.389499,
+    "evidence": "match"
+  },
+  {
+    "frame": 1879,
+    "action": "Axle 5",
+    "delay_ms": 0.0,
+    "correlation": 0.85669,
+    "evidence": "match"
+  },
+  {
+    "frame": 1886,
+    "action": "Column 5",
+    "delay_ms": 0.0,
+    "correlation": 0.041699,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1893,
+    "action": "Row 1",
+    "delay_ms": 0.0,
+    "correlation": 0.078095,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1898,
+    "action": "Factor",
+    "delay_ms": -0.02083,
+    "correlation": 0.783019,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1899,
+    "action": "Multiplication sign",
+    "delay_ms": 0.0,
+    "correlation": 0.187614,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1901,
+    "action": "Row 2",
+    "delay_ms": 0.0,
+    "correlation": 0.55201,
+    "evidence": "match"
+  },
+  {
+    "frame": 1910,
+    "action": "Row 3",
+    "delay_ms": 0.0,
+    "correlation": 0.081266,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1918,
+    "action": "Row 4",
+    "delay_ms": 0.0,
+    "correlation": 0.089342,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1926,
+    "action": "Row 5",
+    "delay_ms": 0.0,
+    "correlation": 0.858592,
+    "evidence": "match"
+  },
+  {
+    "frame": 1995,
+    "action": "Split the product",
+    "delay_ms": -2.16667,
+    "correlation": 0.250271,
+    "evidence": "ambiguous"
+  },
+  {
+    "frame": 2017,
+    "action": "Upper edge",
+    "delay_ms": 0.0,
+    "correlation": 0.383294,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2019,
+    "action": "Right edge",
+    "delay_ms": 0.0,
+    "correlation": 0.779278,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2053,
+    "action": "Read along the ruled edge",
+    "delay_ms": 0.0,
+    "correlation": 0.140076,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2070,
+    "action": "Change of ink",
+    "delay_ms": 0.0,
+    "correlation": 0.633801,
+    "evidence": "match"
+  },
+  {
+    "frame": 2070,
+    "action": "The diagonal",
+    "delay_ms": -0.02083,
+    "correlation": 0.532436,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2112,
+    "action": "Return to four",
+    "delay_ms": 0.0,
+    "correlation": 0.180356,
+    "evidence": "match"
+  },
+  {
+    "frame": 2132,
+    "action": "I see it",
+    "delay_ms": 0.0,
+    "correlation": 0.201805,
+    "evidence": "match"
+  },
+  {
+    "frame": 2199,
+    "action": "Separate the edge",
+    "delay_ms": 0.0,
+    "correlation": 0.116491,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2200,
+    "action": "Base leaves",
+    "delay_ms": 0.0,
+    "correlation": 0.783302,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2207,
+    "action": "Upright leaves",
+    "delay_ms": -0.04167,
+    "correlation": 0.679779,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2215,
+    "action": "The weight of a sentence",
+    "delay_ms": 0.0,
+    "correlation": 0.120804,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2239,
+    "action": "Back at the keyboard",
+    "delay_ms": 0.0,
+    "correlation": 0.58564,
+    "evidence": "match"
+  },
+  {
+    "frame": 2244,
+    "action": "Answer 'T'",
+    "delay_ms": 0.0,
+    "correlation": 0.122795,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2246,
+    "action": "Answer 'he'",
+    "delay_ms": 0.0,
+    "correlation": 0.954706,
+    "evidence": "match"
+  },
+  {
+    "frame": 2250,
+    "action": "Answer 'hy'",
+    "delay_ms": 0.0,
+    "correlation": 0.594526,
+    "evidence": "match"
+  },
+  {
+    "frame": 2253,
+    "action": "Answer 'po'",
+    "delay_ms": 0.0,
+    "correlation": 0.893657,
+    "evidence": "match"
+  },
+  {
+    "frame": 2257,
+    "action": "Answer 'te'",
+    "delay_ms": 49.95833,
+    "correlation": 0.178428,
+    "evidence": "ambiguous"
+  },
+  {
+    "frame": 2260,
+    "action": "Answer 'nu'",
+    "delay_ms": 0.0,
+    "correlation": 0.553972,
+    "evidence": "match"
+  },
+  {
+    "frame": 2263,
+    "action": "Answer 'se'",
+    "delay_ms": 0.0,
+    "correlation": 0.888534,
+    "evidence": "match"
+  },
+  {
+    "frame": 2268,
+    "action": "Answer 'i'",
+    "delay_ms": 0.0,
+    "correlation": 0.891752,
+    "evidence": "match"
+  },
+  {
+    "frame": 2272,
+    "action": "Answer 's'",
+    "delay_ms": 0.0,
+    "correlation": 0.105929,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2293,
+    "action": "Ink rolls off",
+    "delay_ms": 0.0,
+    "correlation": 0.191521,
+    "evidence": "match"
+  },
+  {
+    "frame": 2304,
+    "action": "Length becomes text",
+    "delay_ms": 0.0,
+    "correlation": 0.340947,
+    "evidence": "match"
+  },
+  {
+    "frame": 2304,
+    "action": "Found",
+    "delay_ms": -0.02083,
+    "correlation": 0.806672,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2305,
+    "action": "Overtone",
+    "delay_ms": 0.0,
+    "correlation": 0.237265,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2314,
+    "action": "Period",
+    "delay_ms": 0.0,
+    "correlation": 0.928224,
+    "evidence": "match"
+  },
+  {
+    "frame": 2377,
+    "action": "Last return",
+    "delay_ms": 0.0,
+    "correlation": 0.581343,
+    "evidence": "match"
+  },
+  {
+    "frame": 2378,
+    "action": "Sent",
+    "delay_ms": 0.0,
+    "correlation": 0.777912,
+    "evidence": "match"
+  },
+  {
+    "frame": 2415,
+    "action": "The leaf opens",
+    "delay_ms": 0.0,
+    "correlation": 0.882727,
+    "evidence": "match"
+  },
+  {
+    "frame": 2436,
+    "action": "Book",
+    "delay_ms": 0.0,
+    "correlation": 0.69787,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2448,
+    "action": "Page",
+    "delay_ms": -0.02083,
+    "correlation": 0.631625,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2464,
+    "action": "Turn a page",
+    "delay_ms": 0.0,
+    "correlation": 0.397531,
+    "evidence": "match"
+  },
+  {
+    "frame": 2477,
+    "action": "ChatGPT",
+    "delay_ms": 0.0,
+    "correlation": 0.43237,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2477,
+    "action": "Low fifth",
+    "delay_ms": -0.04167,
+    "correlation": 0.665413,
+    "evidence": "weak"
+  }
+]

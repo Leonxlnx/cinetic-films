@@ -1,0 +1,22 @@
+vec3 profileHere=texelFetch(profile,q,0).rgb;
+    vec3 rel=vec3(clock)-contact;
+    vec3 down=smoothstep(vec3(-.029),vec3(.019),rel)*(1.-smoothstep(vec3(.096),vec3(.256),rel));
+    vec3 mask=smoothstep(vec3(-.0022),vec3(.0022),profileHere);
+    float hit=dot(mask,down);
+    float lift=.123*hit;
+    vec2 dx=vec2(1./float(size.x),0.);
+    vec2 dy=vec2(0.,1./float(size.y));
+    vec3 dX=(textureLod(profile,st-dx,0.).rgb-textureLod(profile,st+dx,0.).rgb);
+    vec3 dY=(textureLod(profile,st-dy,0.).rgb-textureLod(profile,st+dy,0.).rgb);
+    vec3 near=exp(-abs(profileHere)*53.);
+    vec3 impact=near*exp(-pow(abs(rel+.003)*39.,vec3(2.)));
+    vec2 direction=vec2(dot(dX,impact),dot(dY,impact))*float(size.x)/6.33;
+    v+=direction*(delta*34.);
+    v*=1.-delta*.248;
+    float bleed=smoothstep(1.42,2.24,clock-.213*(st.x-.5)+.055*sin(17.1*st.y+3.1*st.x));
+    cell.x*=1.-delta*7.7*bleed;
+    if(cell.x<.00012)cell.x=.0;
+    v*=min(1.,1.912/(length(v)+.0001));
+    cell.yz=v*cell.x;
+    imageStore(updated,q,vec4(cell,lift));
+}

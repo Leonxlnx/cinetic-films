@@ -1,0 +1,44 @@
+{
+  "renderer": "resvg",
+  "layer_order": [
+    "FrameMask",
+    "Daylight",
+    "CastInk",
+    "CoreInk",
+    "Artwork",
+    "Court",
+    "Surface",
+    "Light",
+    "Lower",
+    "Upper",
+    "Vertical",
+    "Headline",
+    "SERVE",
+    "ACE",
+    "Club",
+    "Edition01",
+    "Edition02",
+    "Cast",
+    "Core",
+    "Grain",
+    "Ball"
+  ],
+  "frames": [
+    {
+      "poster": "Serve",
+      "sha256": "d4fcaa147a1ee91296dad11868da9a681ab13e6f9417ba53d3c411309f3d86e2",
+      "shape": "1920x1080",
+      "leaked_pixels": 0,
+      "outline_IoU": 0.997433,
+      "mean_RGB_error_0_to_255": 3.0477
+    },
+    {
+      "poster": "Ace",
+      "sha256": "1d0294123927f2b01f8cd8d1667c783609199e2de52647576daab4a90093e67e",
+      "shape": "1920x1080",
+      "leaked_pixels": 0,
+      "outline_IoU": 0.998009,
+      "mean_RGB_error_0_to_255": 2.165
+    }
+  ]
+}

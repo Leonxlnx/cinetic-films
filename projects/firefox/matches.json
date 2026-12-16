@@ -1,0 +1,226 @@
+[
+  {
+    "frame": 83,
+    "action": "Open Dive films",
+    "delay_ms": -1.271,
+    "correlation": 0.5101,
+    "next_peak": 0.039,
+    "evidence": "match"
+  },
+  {
+    "frame": 380,
+    "action": "Pop out this video",
+    "delay_ms": -1.688,
+    "correlation": 0.3364,
+    "next_peak": 0.0736,
+    "evidence": "match"
+  },
+  {
+    "frame": 487,
+    "action": "Open the toolbar menu",
+    "delay_ms": 0.812,
+    "correlation": 0.2395,
+    "next_peak": 0.0463,
+    "evidence": "match"
+  },
+  {
+    "frame": 567,
+    "action": "Turn on Vertical Tabs",
+    "delay_ms": -1.271,
+    "correlation": 0.3427,
+    "next_peak": 0.0469,
+    "evidence": "match"
+  },
+  {
+    "frame": 675,
+    "action": "Open Field guides",
+    "delay_ms": 1.229,
+    "correlation": 0.2738,
+    "next_peak": 0.0473,
+    "evidence": "match"
+  },
+  {
+    "frame": 742,
+    "action": "Choose Ocean zones",
+    "delay_ms": -0.583,
+    "correlation": 0.2861,
+    "next_peak": 0.0596,
+    "evidence": "match"
+  },
+  {
+    "frame": 863,
+    "action": "Check the plankton library",
+    "delay_ms": -0.375,
+    "correlation": 0.4684,
+    "next_peak": 0.0839,
+    "evidence": "match"
+  },
+  {
+    "frame": 917,
+    "action": "Visit the jellyfish gallery",
+    "delay_ms": 0.479,
+    "correlation": 0.348,
+    "next_peak": 0.0626,
+    "evidence": "match"
+  },
+  {
+    "frame": 970,
+    "action": "Open the French field guide",
+    "delay_ms": -1.688,
+    "correlation": 0.4221,
+    "next_peak": 0.0497,
+    "evidence": "match"
+  },
+  {
+    "frame": 1128,
+    "action": "Open page translation",
+    "delay_ms": 0.417,
+    "correlation": 0.3533,
+    "next_peak": 0.0665,
+    "evidence": "match"
+  },
+  {
+    "frame": 1254,
+    "action": "Translate to English",
+    "delay_ms": -0.646,
+    "correlation": 0.3535,
+    "next_peak": 0.06,
+    "evidence": "match"
+  },
+  {
+    "frame": 1426,
+    "action": "Back to tab",
+    "delay_ms": -0.521,
+    "correlation": 0.4852,
+    "next_peak": 0.0236,
+    "evidence": "match"
+  },
+  {
+    "frame": 1495,
+    "action": "Collapse the sidebar",
+    "delay_ms": 0.812,
+    "correlation": 0.336,
+    "next_peak": 0.0114,
+    "evidence": "match"
+  },
+  {
+    "frame": 1545,
+    "action": "Open the tab menu",
+    "delay_ms": 0.417,
+    "correlation": 0.4585,
+    "next_peak": 0.0219,
+    "evidence": "match"
+  },
+  {
+    "frame": 1620,
+    "action": "Add Split View",
+    "delay_ms": -0.771,
+    "correlation": 0.4929,
+    "next_peak": 0.0144,
+    "evidence": "match"
+  },
+  {
+    "frame": 1708,
+    "action": "Put the guide beside the recording",
+    "delay_ms": 1.417,
+    "correlation": 0.7728,
+    "next_peak": 0.0385,
+    "evidence": "match"
+  },
+  {
+    "frame": 1764,
+    "action": "Take hold of the divider",
+    "delay_ms": 0.438,
+    "correlation": 0.2472,
+    "next_peak": 0.1228,
+    "evidence": "match"
+  },
+  {
+    "frame": 1814,
+    "action": "Release the divider",
+    "delay_ms": -0.667,
+    "correlation": 0.2234,
+    "next_peak": 0.1374,
+    "evidence": "match"
+  },
+  {
+    "frame": 1937,
+    "action": "Pause the recording",
+    "delay_ms": 0.771,
+    "correlation": 0.36,
+    "next_peak": 0.0488,
+    "evidence": "match"
+  },
+  {
+    "frame": 2018,
+    "action": "Reveal the genus",
+    "delay_ms": -0.438,
+    "correlation": 0.2557,
+    "next_peak": 0.1058,
+    "evidence": "match"
+  },
+  {
+    "frame": 2152,
+    "action": "Take a screenshot",
+    "delay_ms": -0.354,
+    "correlation": 0.518,
+    "next_peak": 0.0395,
+    "evidence": "match"
+  },
+  {
+    "frame": 2202,
+    "action": "Start the custom region",
+    "delay_ms": 0.354,
+    "correlation": 0.264,
+    "next_peak": 0.1202,
+    "evidence": "match"
+  },
+  {
+    "frame": 2265,
+    "action": "Finish the selection",
+    "delay_ms": 0.229,
+    "correlation": 0.6142,
+    "next_peak": 0.098,
+    "evidence": "match"
+  },
+  {
+    "frame": 2361,
+    "action": "Copy the plate",
+    "delay_ms": 0.188,
+    "correlation": 0.422,
+    "next_peak": 0.0467,
+    "evidence": "match"
+  },
+  {
+    "frame": 2398,
+    "action": "Switch to Dive log",
+    "delay_ms": -0.354,
+    "correlation": 0.2155,
+    "next_peak": 0.067,
+    "evidence": "match"
+  },
+  {
+    "frame": 2450,
+    "action": "Place the insertion point",
+    "delay_ms": -1.188,
+    "correlation": 0.1864,
+    "next_peak": 0.0667,
+    "evidence": "match"
+  },
+  {
+    "frame": 2469,
+    "action": "Hold Control",
+    "delay_ms": 0.875,
+    "correlation": 0.176,
+    "next_peak": 0.0566,
+    "evidence": "match"
+  },
+  {
+    "frame": 2475,
+    "action": "Paste into the entry",
+    "delay_ms": 0.417,
+    "correlation": 0.4328,
+    "next_peak": 0.0736,
+    "evidence": "match"
+  }
+]

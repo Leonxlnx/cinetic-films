@@ -1,0 +1,78 @@
+[
+  {
+    "frame": 5,
+    "action": "The play surface compresses before opening"
+  },
+  {
+    "frame": 69,
+    "action": "The play sign finds the counter in play"
+  },
+  {
+    "frame": 151,
+    "action": "The camera enters the triangular counter"
+  },
+  {
+    "frame": 227,
+    "action": "The folded edge crosses the Rive title"
+  },
+  {
+    "frame": 326,
+    "action": "The cursor presses the split in interactive"
+  },
+  {
+    "frame": 457,
+    "action": "The cursor picks up the right control point"
+  },
+  {
+    "frame": 584,
+    "action": "The scrubber reaches the first keyed shoulder"
+  },
+  {
+    "frame": 697,
+    "action": "The pointer bottoms out on the play button"
+  },
+  {
+    "frame": 809,
+    "action": "The Hover output catches the connector"
+  },
+  {
+    "frame": 864,
+    "action": "The blue transition seats in Press"
+  },
+  {
+    "frame": 1003,
+    "action": "Press fires in the staged control"
+  },
+  {
+    "frame": 1155,
+    "action": "The two pause stems lock into the double t"
+  },
+  {
+    "frame": 1329,
+    "action": "The app bass property is selected"
+  },
+  {
+    "frame": 1911,
+    "action": "The pause command cuts the song"
+  },
+  {
+    "frame": 1998,
+    "action": "The play command releases the next downbeat"
+  },
+  {
+    "frame": 2091,
+    "action": "The left face opens to fill the screen"
+  },
+  {
+    "frame": 2244,
+    "action": "The transition lands in the playing state"
+  },
+  {
+    "frame": 2322,
+    "action": "The full surface resolves into the file extension"
+  },
+  {
+    "frame": 2519,
+    "action": "The final chord opens the .riv extension"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "name": "various-paper-sound-effects",
+  "url": "https://opengameart.org/content/various-paper-sound-effects",
+  "assets": [
+    "https://opengameart.org/sites/default/files/sounds_6.zip",
+    "https://opengameart.org/sites/default/files/paper_crushed_-_1.mp3",
+    "https://opengameart.org/sites/default/files/paper_crushed_-_2.mp3",
+    "https://opengameart.org/sites/default/files/paper_ripped_-_1.mp3",
+    "https://opengameart.org/sites/default/files/paper_sound_-_1.mp3",
+    "https://opengameart.org/sites/default/files/paper_sound_-_2.mp3",
+    "https://opengameart.org/sites/default/files/paper_sound_-_3.mp3",
+    "https://opengameart.org/sites/default/files/paper_sound_-_4.mp3"
+  ],
+  "description": "ures) ❤ Donate Search Various Paper Sound Effects Author: Luckius Friday, July 2, 2021 - 04:58 Art Type: Sound Effect License(s): CC0 Collections: sfx-normal Sound Effect sound fx Favorites: 7 Preview: I made these paper sound effect for a map opening/closing in one of my games, and I made other interesting sounds in the process so I'm sharing with everyone. This pack contains : - 2 crushing sounds - 1 ripping sound - 4 other sounds It would be great if you credit me but this is not mandatory. Have fun :p File(s): sounds.zip 974.2 Kb [ 422 download(s)] paper_crushed_-_1.mp3 28.2 Kb [ 196 download(s)] paper_crushed_-_2.mp3 20.3 Kb [ 109 download(s)] paper_ripped_-_1.mp3 12 Kb [ 161 download(s)] paper_sound_-_1.mp3 12.3 Kb [ 178 download(s)] paper_sound_-_2.mp3 12.8 Kb [ 129 download(s)] paper_sound_-_3.mp3 15.2 Kb [ 124 download(s)] paper_sound_-_4.mp3 53.5 Kb [ 127 download(s)] Log in or register to post comments ",
+  "inventory": {
+    "various-paper-sound-effects-4.mp3": {
+      "source": "https://opengameart.org/sites/default/files/paper_sound_-_1.mp3",
+      "sha256": "f62e6cab41a9c0a8c67b5752c95e80e6adc681110d579ada982627909be1773d",
+      "size": 12292
+    },
+    "various-paper-sound-effects-5.mp3": {
+      "source": "https://opengameart.org/sites/default/files/paper_sound_-_2.mp3",
+      "sha256": "6e81a68cfe8283f7e0ebfae637f15c1a2de4b9e4a306d0da2338663c6d5d7196",
+      "size": 12811
+    },
+    "various-paper-sound-effects-6.mp3": {
+      "source": "https://opengameart.org/sites/default/files/paper_sound_-_3.mp3",
+      "sha256": "20dae9f0684f732015e74a01bda408fe516a9b7a1214d187ef8c956eb5c64a3d",
+      "size": 15212
+    },
+    "various-paper-sound-effects-7.mp3": {
+      "source": "https://opengameart.org/sites/default/files/paper_sound_-_4.mp3",
+      "sha256": "69f65b053e6b96b1ffe065637f20e5dce990de3ce600fe6fb837d73243f76d41",
+      "size": 53511
+    }
+  }
+}

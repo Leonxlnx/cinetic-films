@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-13T06:23:46+00:00",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "pyloudnorm": "0.2.0",
+    "Pillow": "13.0.0",
+    "moderngl": "5.13.0",
+    "skia-python": "144.1",
+    "uharfbuzz": "0.57.0",
+    "fonttools": "4.69.1",
+    "psutil": "7.2.2",
+    "requests": "2.34.2",
+    "beautifulsoup4": "4.15.0",
+    "OpenCV": "5.1.0"
+  },
+  "python": "3.13.17",
+  "ffmpeg": "ffmpeg version 8.0.1-full_build-www.gyan.dev",
+  "sources": [
+    {
+      "file": "sounds/stellar.mp3",
+      "sha256": "55cf8fed5aaed07c351a0e9bc52b49337be5bed47da11e70d49391ddb3274c17",
+      "bytes": 5601547,
+      "source": "https://freemusicarchive.org/music/aurosonmusic/single/future-bass-stellar-echo/"
+    },
+    {
+      "file": "assets/hankengrotesk.ttf",
+      "sha256": "813b3f8fa0965405669a89b38e51bbefd95eef6b8e20d1cb2d8c10cce062662f",
+      "bytes": 132892
+    },
+    {
+      "file": "assets/hankengrotesk-OFL.txt",
+      "sha256": "e02ccb89a86839b22feff7872ff5cc355cc0f58318d29eee20e2cf83a612f16d",
+      "bytes": 4402
+    },
+    {
+      "file": "assets/perplexity-wordmark-offwhite.svg",
+      "sha256": "03f3a3e2036c66532288dbbc0a9106863cd3c64a923de35af20b5d213de0cde3",
+      "bytes": 3173
+    },
+    {
+      "file": "assets/perplexity-symbol-offwhite.svg",
+      "sha256": "6b24dcc3a85e5b2cca440518edc35b700d6e43b865f5317ed95fcadab6b5de05",
+      "bytes": 1718
+    },
+    {
+      "file": "ref/cache/drop.wav",
+      "sha256": "49b862c96f19c239a626a5db62049c9d34f19bc62c7a1f3b9154f22a5f1f7b9c",
+      "bytes": 76610,
+      "source": "https://mixkit.co/free-sound-effects/download/1317/?context=item+grid"
+    },
+    {
+      "file": "ref/cache/sink.wav",
+      "sha256": "966320d1321abd4085f96f3cf984e64c8351eb5e845b5fcba72db2251c751fcc",
+      "bytes": 2125082,
+      "source": "https://mixkit.co/free-sound-effects/download/1879/?context=item+grid"
+    },
+    {
+      "file": "ref/cache/cave.wav",
+      "sha256": "9700f68503ec467e515715f7b8584020ad33c71fcf537d13e50c189b81017a2b",
+      "bytes": 353530,
+      "source": "https://mixkit.co/free-sound-effects/download/3179/?context=item+grid"
+    },
+    {
+      "file": "ref/cache/liq.wav",
+      "sha256": "18f6c5fbd0d1d099b97636dd40b152776302c5d47b2ac1e3de7e42adbf2426c9",
+      "bytes": 184780,
+      "source": "https://mixkit.co/free-sound-effects/download/3000/?context=item+grid"
+    },
+    {
+      "file": "ref/cache/deep.wav",
+      "sha256": "ebdc0f202e7e7049f7d7c0a96e3af5070aa6861fb29518f026459610f192abf5",
+      "bytes": 1032756,
+      "source": "https://mixkit.co/free-sound-effects/download/1321/?context=item+grid"
+    }
+  ]
+}

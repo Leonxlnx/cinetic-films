@@ -1,0 +1,177 @@
+[
+  {
+    "frame": 11,
+    "action": "The dark opening admits the first word",
+    "delay_ms": 0.0,
+    "correlation": 0.9999,
+    "evidence": "weak"
+  },
+  {
+    "frame": 43,
+    "action": "The bubble takes its place in the question",
+    "delay_ms": 0.0,
+    "correlation": 0.6041,
+    "evidence": "match"
+  },
+  {
+    "frame": 170,
+    "action": "The bubble settles into the attached photograph",
+    "delay_ms": 0.0,
+    "correlation": 0.2274,
+    "evidence": "match"
+  },
+  {
+    "frame": 254,
+    "action": "The photo question is sent",
+    "delay_ms": 0.0,
+    "correlation": 0.5992,
+    "evidence": "match"
+  },
+  {
+    "frame": 488,
+    "action": "Check sources opens the supporting passage",
+    "delay_ms": 0.0,
+    "correlation": 0.5151,
+    "evidence": "match"
+  },
+  {
+    "frame": 677,
+    "action": "The source highlight opens into a moving soap film",
+    "delay_ms": 0.0,
+    "correlation": 0.3871,
+    "evidence": "match"
+  },
+  {
+    "frame": 711,
+    "action": "The letters of darkest spread into the film",
+    "delay_ms": 0.0,
+    "correlation": 0.2115,
+    "evidence": "match"
+  },
+  {
+    "frame": 806,
+    "action": "The last thread becomes the follow-up field",
+    "delay_ms": 0.0,
+    "correlation": 0.2207,
+    "evidence": "match"
+  },
+  {
+    "frame": 880,
+    "action": "Computer is pressed for the follow-up",
+    "delay_ms": 0.0,
+    "correlation": 0.9927,
+    "evidence": "match"
+  },
+  {
+    "frame": 1017,
+    "action": "The request for a 3D view is sent",
+    "delay_ms": 0.0,
+    "correlation": 0.9901,
+    "evidence": "match"
+  },
+  {
+    "frame": 1105,
+    "action": "The front half of the 3D bubble comes away",
+    "delay_ms": 0.0,
+    "correlation": 0.1767,
+    "evidence": "match"
+  },
+  {
+    "frame": 1186,
+    "action": "The crest fills the screen on the downbeat",
+    "delay_ms": 0.0,
+    "correlation": 0.9868,
+    "evidence": "match"
+  },
+  {
+    "frame": 1355,
+    "action": "Light touches the outer surface",
+    "delay_ms": 0.0,
+    "correlation": 0.56,
+    "evidence": "match"
+  },
+  {
+    "frame": 1387,
+    "action": "Light reaches the inner surface",
+    "delay_ms": 0.0,
+    "correlation": 0.2676,
+    "evidence": "match"
+  },
+  {
+    "frame": 1418,
+    "action": "The second reflection emerges",
+    "delay_ms": 0.0,
+    "correlation": 0.5346,
+    "evidence": "match"
+  },
+  {
+    "frame": 1482,
+    "action": "The two reflected paths appear together",
+    "delay_ms": 0.0,
+    "correlation": 0.986,
+    "evidence": "match"
+  },
+  {
+    "frame": 1588,
+    "action": "The film thickness begins to change",
+    "delay_ms": 0.0,
+    "correlation": 0.9853,
+    "evidence": "match"
+  },
+  {
+    "frame": 1798,
+    "action": "The returning beams merge into darkness",
+    "delay_ms": 0.0,
+    "correlation": 0.393,
+    "evidence": "match"
+  },
+  {
+    "frame": 1862,
+    "action": "The explanation returns to the answer",
+    "delay_ms": 0.0,
+    "correlation": 0.9857,
+    "evidence": "match"
+  },
+  {
+    "frame": 2069,
+    "action": "The words cross into the dark spot",
+    "delay_ms": 0.0,
+    "correlation": 0.2385,
+    "evidence": "match"
+  },
+  {
+    "frame": 2199,
+    "action": "The words leave the surface",
+    "delay_ms": 0.0,
+    "correlation": 0.9975,
+    "evidence": "match"
+  },
+  {
+    "frame": 2326,
+    "action": "The entire bubble returns",
+    "delay_ms": 0.0,
+    "correlation": 0.986,
+    "evidence": "match"
+  },
+  {
+    "frame": 2420,
+    "action": "The soap film first tears",
+    "delay_ms": 0.0,
+    "correlation": 0.4631,
+    "evidence": "match"
+  },
+  {
+    "frame": 2474,
+    "action": "Droplets leave the retracting rim",
+    "delay_ms": 0.0,
+    "correlation": 0.2271,
+    "evidence": "match"
+  },
+  {
+    "frame": 2540,
+    "action": "The last patch contracts beneath the symbol",
+    "delay_ms": 0.0,
+    "correlation": 0.994,
+    "evidence": "match"
+  }
+]

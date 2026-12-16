@@ -1,0 +1,289 @@
+[
+  {
+    "frame": 102,
+    "action": "The first strip clears the first g",
+    "delay_ms": 0.0,
+    "correlation": 0.1616,
+    "evidence": "match"
+  },
+  {
+    "frame": 112,
+    "action": "The second strip clears the second g",
+    "delay_ms": 0.0,
+    "correlation": 0.201,
+    "evidence": "match"
+  },
+  {
+    "frame": 122,
+    "action": "The third strip lets go and a caret follows the three letters",
+    "delay_ms": 0.0,
+    "correlation": 0.4494,
+    "evidence": "match"
+  },
+  {
+    "frame": 163,
+    "action": "The Raycast signature and Mac launcher line settle",
+    "delay_ms": 4.0,
+    "correlation": 0.974,
+    "evidence": "match"
+  },
+  {
+    "frame": 284,
+    "action": "The light reaches the second half of shorthand",
+    "delay_ms": 0.0,
+    "correlation": 0.2622,
+    "evidence": "match"
+  },
+  {
+    "frame": 325,
+    "action": "Open Mail lands before the letters become a result",
+    "delay_ms": -5.0,
+    "correlation": 0.9574,
+    "evidence": "match"
+  },
+  {
+    "frame": 405,
+    "action": "The Mail envelope opens into a draft",
+    "delay_ms": 0.0,
+    "correlation": 0.1851,
+    "evidence": "match"
+  },
+  {
+    "frame": 588,
+    "action": "The highlighted Left Half command is accepted",
+    "delay_ms": 0.0,
+    "correlation": 0.2319,
+    "evidence": "match"
+  },
+  {
+    "frame": 648,
+    "action": "The Mail window reaches the center seam",
+    "delay_ms": 0.0,
+    "correlation": 0.1234,
+    "evidence": "match"
+  },
+  {
+    "frame": 729,
+    "action": "Friday at 6 is copied from the schedule",
+    "delay_ms": -0.021,
+    "correlation": 0.3003,
+    "evidence": "match"
+  },
+  {
+    "frame": 850,
+    "action": "East Hall is copied from the schedule",
+    "delay_ms": 0.0,
+    "correlation": 0.2092,
+    "evidence": "match"
+  },
+  {
+    "frame": 972,
+    "action": "Clipboard History now holds the venue above the time",
+    "delay_ms": 0.0,
+    "correlation": 0.176,
+    "evidence": "match"
+  },
+  {
+    "frame": 1012,
+    "action": "Fri completes the filter on the previous entry",
+    "delay_ms": 3.0,
+    "correlation": 0.9952,
+    "evidence": "match"
+  },
+  {
+    "frame": 1053,
+    "action": "The empty paper takes its first ink",
+    "delay_ms": 0.0,
+    "correlation": 0.1625,
+    "evidence": "match"
+  },
+  {
+    "frame": 1164,
+    "action": "The i and t from invite land beside Save",
+    "delay_ms": 0.0,
+    "correlation": 0.276,
+    "evidence": "match"
+  },
+  {
+    "frame": 1214,
+    "action": "The top of Root Search passes behind the Snippet line",
+    "delay_ms": 6.0,
+    "correlation": 0.9884,
+    "evidence": "match"
+  },
+  {
+    "frame": 1295,
+    "action": "Create Snippet opens on the musical break",
+    "delay_ms": 15.0,
+    "correlation": 0.9733,
+    "evidence": "match"
+  },
+  {
+    "frame": 1417,
+    "action": "First g enters the Keyword field",
+    "delay_ms": 0.0,
+    "correlation": 0.3613,
+    "evidence": "match"
+  },
+  {
+    "frame": 1427,
+    "action": "Second g enters the Keyword field",
+    "delay_ms": 0.0,
+    "correlation": 0.3405,
+    "evidence": "match"
+  },
+  {
+    "frame": 1437,
+    "action": "Third g completes the keyword",
+    "delay_ms": 0.0,
+    "correlation": 0.4687,
+    "evidence": "match"
+  },
+  {
+    "frame": 1498,
+    "action": "Save Snippet commits both clipboard placeholders",
+    "delay_ms": 0.0,
+    "correlation": 0.2932,
+    "evidence": "match"
+  },
+  {
+    "frame": 1619,
+    "action": "The paper starts crossing the word blanks",
+    "delay_ms": 0.0,
+    "correlation": 0.9847,
+    "evidence": "match"
+  },
+  {
+    "frame": 1670,
+    "action": "The fi from fill lands in first",
+    "delay_ms": -1.0,
+    "correlation": 0.9808,
+    "evidence": "match"
+  },
+  {
+    "frame": 1679,
+    "action": "The venue takes its place on the paper",
+    "delay_ms": 0.0,
+    "correlation": 0.1412,
+    "evidence": "match"
+  },
+  {
+    "frame": 1720,
+    "action": "The earlier time settles beneath the venue",
+    "delay_ms": 0.0,
+    "correlation": 0.1386,
+    "evidence": "match"
+  },
+  {
+    "frame": 1750,
+    "action": "The two rows part for the typing cue",
+    "delay_ms": 0.0,
+    "correlation": 0.1154,
+    "evidence": "match"
+  },
+  {
+    "frame": 1882,
+    "action": "The word three turns into an insertion point",
+    "delay_ms": 0.0,
+    "correlation": 0.7146,
+    "evidence": "match"
+  },
+  {
+    "frame": 1902,
+    "action": "First g lands in the draft",
+    "delay_ms": 0.0,
+    "correlation": 0.5068,
+    "evidence": "match"
+  },
+  {
+    "frame": 1912,
+    "action": "Second g lands in the draft",
+    "delay_ms": 0.0,
+    "correlation": 0.672,
+    "evidence": "match"
+  },
+  {
+    "frame": 1922,
+    "action": "Third g triggers the first invitation",
+    "delay_ms": 0.0,
+    "correlation": 0.9508,
+    "evidence": "match"
+  },
+  {
+    "frame": 1943,
+    "action": "The first complete invitation locks to its two baselines",
+    "delay_ms": -5.0,
+    "correlation": 0.9875,
+    "evidence": "match"
+  },
+  {
+    "frame": 2064,
+    "action": "The insertion point opens a second event listing",
+    "delay_ms": 2.0,
+    "correlation": 0.9865,
+    "evidence": "match"
+  },
+  {
+    "frame": 2145,
+    "action": "Sunday at 3 replaces the previous time",
+    "delay_ms": -0.021,
+    "correlation": 0.3509,
+    "evidence": "match"
+  },
+  {
+    "frame": 2226,
+    "action": "Lake House becomes the most recent copy",
+    "delay_ms": -0.021,
+    "correlation": 0.3138,
+    "evidence": "match"
+  },
+  {
+    "frame": 2266,
+    "action": "The carried e arrives in Same",
+    "delay_ms": 0.0,
+    "correlation": 0.1487,
+    "evidence": "match"
+  },
+  {
+    "frame": 2337,
+    "action": "First g starts the second trigger",
+    "delay_ms": 0.0,
+    "correlation": 0.32,
+    "evidence": "match"
+  },
+  {
+    "frame": 2347,
+    "action": "Second g enters the new draft",
+    "delay_ms": 0.0,
+    "correlation": 0.396,
+    "evidence": "match"
+  },
+  {
+    "frame": 2357,
+    "action": "Third g supplies the updated values",
+    "delay_ms": 0.0,
+    "correlation": 0.222,
+    "evidence": "match"
+  },
+  {
+    "frame": 2388,
+    "action": "The updated venue and time settle in the draft",
+    "delay_ms": 0.0,
+    "correlation": 0.1556,
+    "evidence": "match"
+  },
+  {
+    "frame": 2509,
+    "action": "Next gig arrives with the last drum fill",
+    "delay_ms": 0.0,
+    "correlation": 0.9651,
+    "evidence": "match"
+  },
+  {
+    "frame": 2590,
+    "action": "The whole Raycast wordmark locks in place",
+    "delay_ms": 0.0,
+    "correlation": 0.2837,
+    "evidence": "match"
+  }
+]

@@ -1,0 +1,99 @@
+{
+  "title": "Kiprill",
+  "python": "3.13.17",
+  "environment": {
+    "moderngl": "5.13.0",
+    "glcontext": "3.2.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "skia-python": "144.1",
+    "Pillow": "13.0.0",
+    "fonttools": "4.69.1",
+    "uharfbuzz": "0.57.0",
+    "opencv-python-headless": "5.1.0.95",
+    "soundfile": "0.14.0",
+    "pyloudnorm": "0.2.0"
+  },
+  "production_inputs": [
+    {
+      "path": "assets/InstrumentSans.ttf",
+      "bytes": 194336,
+      "sha256": "b24f1812584816958afcf22e22d08e44318c5e51651e25d2438efdde389b33b1",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/instrumentsans/InstrumentSans%5Bwdth,wght%5D.ttf",
+      "licence": "https://github.com/google/fonts/blob/main/ofl/instrumentsans/OFL.txt",
+      "use": "Shaped Instrument Sans outlines"
+    },
+    {
+      "path": "audio/fmt0-CC.mp3",
+      "bytes": 8399933,
+      "sha256": "fdfbc60d12b5ceffe6eef7d51a9062c2004a8eed5af6284053614c601f8e6844",
+      "source": "https://freemusicarchive.org/music/grumplefunk/single/baryon/",
+      "licence": "https://creativecommons.org/licenses/by/4.0/",
+      "use": "Baryon by Grumplefunk, four passages synchronized and mixed"
+    },
+    {
+      "path": "audio/655322.ogg",
+      "bytes": 101823,
+      "sha256": "b71ed6445225da0a78a37f96a36eae69e2ea2c0676f5d5538e5cb5ba947d3a6e",
+      "source": "https://freesound.org/people/21100495/sounds/655322/",
+      "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "bird wings flapping.wav by 21100495"
+    },
+    {
+      "path": "audio/696760.ogg",
+      "bytes": 310905,
+      "sha256": "e4f6e21948d08d83e2c261de5562daae8024215b153d095daafd04dc9862c84f",
+      "source": "https://freesound.org/people/Headphaze/sounds/696760/",
+      "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "INSTAX CAMERA - Mechanical wheel, ratchet.WAV by Headphaze"
+    },
+    {
+      "path": "audio/553077.ogg",
+      "bytes": 12872,
+      "sha256": "20f28bcfe10a5bd84ff17b5fba147af745af09cffe468681cefe8534ca7dd2cb",
+      "source": "https://freesound.org/people/Nox_Sound/sounds/553077/",
+      "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Foley_Mechanism_Camera_Button_Mono_H5.wav by Nox_Sound"
+    },
+    {
+      "path": "audio/696755.ogg",
+      "bytes": 1073475,
+      "sha256": "1cd9a3f73b15cec46b700d72158415d3effefbba7ffb22860e389eeef511bac1",
+      "source": "https://freesound.org/people/Headphaze/sounds/696755/",
+      "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "INSTAX CAMERA - Handling Photo Film.WAV by Headphaze"
+    },
+    {
+      "path": "audio/271010.ogg",
+      "bytes": 18874,
+      "sha256": "890fe0ae47625a39d5f7876d30221ce8dc08cb56db8d79f520ecab3f0091e8f6",
+      "source": "https://freesound.org/people/Kodack/sounds/271010/",
+      "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Camera Shutter Click by Kodack"
+    },
+    {
+      "path": "audio/352875.ogg",
+      "bytes": 23825,
+      "sha256": "e2933a018b686995b2ee21f88ac4d870f5c502813372225ffc39495b907c3bf9",
+      "source": "https://freesound.org/people/PotatokingXII/sounds/352875/",
+      "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Camera Slider Wheel Clicks by PotatokingXII"
+    },
+    {
+      "path": "audio/413838.ogg",
+      "bytes": 15805,
+      "sha256": "f619ca19547457a693862a3e08d0d2f4e41662006f2850b69c6581ff968f7d2e",
+      "source": "https://freesound.org/people/twisterad3/sounds/413838/",
+      "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Thermal Receipt Print & Cut by twisterad3"
+    },
+    {
+      "path": "audio/696763.ogg",
+      "bytes": 178918,
+      "sha256": "5f5cfc111cfe03d6cb22ef2367740a7fac2d591dec54579e5180f2594ac564b7",
+      "source": "https://freesound.org/people/Headphaze/sounds/696763/",
+      "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "INSTAX CAMERA - Taking picture and dispensing picture, printing, servo, close.WAV by Headphaze"
+    }
+  ]
+}

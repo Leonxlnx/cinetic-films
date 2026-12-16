@@ -1,0 +1,142 @@
+[
+  {
+    "frame": 6,
+    "action": "The loaded brush pulls the name into view"
+  },
+  {
+    "frame": 46,
+    "action": "The brush lifts across the name"
+  },
+  {
+    "frame": 133,
+    "action": "The selection closes at the left edge"
+  },
+  {
+    "frame": 209,
+    "action": "The monospaced phrase completes on a snare"
+  },
+  {
+    "frame": 282,
+    "action": "The caret pulls a fresh sheet across the line"
+  },
+  {
+    "frame": 336,
+    "action": "The request settles as the bass steps down"
+  },
+  {
+    "frame": 412,
+    "action": "New Chat takes its final dimensions"
+  },
+  {
+    "frame": 479,
+    "action": "The send button depresses under the arrow"
+  },
+  {
+    "frame": 558,
+    "action": "The file underline reaches jump.js"
+  },
+  {
+    "frame": 615,
+    "action": "The source starts to write its first movement"
+  },
+  {
+    "frame": 754,
+    "action": "The first word settles behind the pointer"
+  },
+  {
+    "frame": 793,
+    "action": "The bright phrase reaches the central word"
+  },
+  {
+    "frame": 817,
+    "action": "The word jump lands on the first pass"
+  },
+  {
+    "frame": 1020,
+    "action": "The editor returns on a downbeat"
+  },
+  {
+    "frame": 1097,
+    "action": "The typed height is complete"
+  },
+  {
+    "frame": 1224,
+    "action": "Accept the matching value in the return line"
+  },
+  {
+    "frame": 1300,
+    "action": "The taller word returns to its baseline"
+  },
+  {
+    "frame": 1401,
+    "action": "Local focus reaches the word eye"
+  },
+  {
+    "frame": 1502,
+    "action": "The Design pen is pressed"
+  },
+  {
+    "frame": 1629,
+    "action": "The crosshair selects the span"
+  },
+  {
+    "frame": 1705,
+    "action": "A stroke runs below the word paint"
+  },
+  {
+    "frame": 1760,
+    "action": "The last word of the instruction lands"
+  },
+  {
+    "frame": 1831,
+    "action": "Send the visual request"
+  },
+  {
+    "frame": 1984,
+    "action": "The selected word returns to paper"
+  },
+  {
+    "frame": 1999,
+    "action": "The selected word takes off"
+  },
+  {
+    "frame": 2034,
+    "action": "The printed letters land and eject paint"
+  },
+  {
+    "frame": 2076,
+    "action": "The arrow falls back into the wet edge"
+  },
+  {
+    "frame": 2118,
+    "action": "The wet word passes into the added line"
+  },
+  {
+    "frame": 2136,
+    "action": "The dark editor fills the frame"
+  },
+  {
+    "frame": 2339,
+    "action": "Keep the added line"
+  },
+  {
+    "frame": 2391,
+    "action": "The next line rises onto paper"
+  },
+  {
+    "frame": 2460,
+    "action": "The brush draws the closing line"
+  },
+  {
+    "frame": 2527,
+    "action": "The returning brush covers the word write"
+  },
+  {
+    "frame": 2542,
+    "action": "The final chord lands on the fully loaded brush"
+  },
+  {
+    "frame": 2566,
+    "action": "The dry edge uncovers the signature"
+  }
+]

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playback study</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<main aria-label="Audio player">
+  <header>
+    <div><h1 id="song">Playback</h1><p id="artist"></p></div>
+    <div id="clock"><output id="time">00:00.00</output><span> / </span><span id="duration"></span></div>
+  </header>
+  <div id="scope">
+    <output id="hover" hidden></output>
+    <canvas id="wave" role="slider" tabindex="0" aria-label="Track position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></canvas>
+  </div>
+  <footer>
+    <button id="back" title="Start again" aria-label="Start again">
+      <svg viewBox="0 0 32 32"><rect x="5" y="6" width="3" height="20" rx="1"/><path d="M25 7Q25 5 23 6L10 15Q9 16 10 17L23 26Q25 27 25 25Z"/></svg>
+    </button>
+    <button id="toggle" aria-label="Play" title="Play">
+      <svg viewBox="0 0 32 32">
+        <path id="play" d="M10 5Q8 4 8 7V25Q8 28 10 27L27 17Q29 16 27 15Z"/>
+        <g id="pause"><rect x="7" y="5" width="6" height="22" rx="1.7"/><rect x="19" y="5" width="6" height="22" rx="1.7"/></g>
+      </svg>
+    </button>
+    <button id="repeat" aria-label="Repeat" title="Repeat" aria-pressed="false">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" style="fill:none" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17V13Q4 7 11 7H26M22 3L26.5 7L22 11M28 15V19Q28 25 21 25H6M10 21L5.5 25L10 29"/></svg>
+    </button>
+  </footer>
+</main>
+<script type="module" src="player.js"></script>
+</body></html>
+

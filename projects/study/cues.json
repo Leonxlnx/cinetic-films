@@ -1,0 +1,4366 @@
+[
+  {
+    "frame": 10,
+    "action": "Read the engraving",
+    "attack_sample": 7968,
+    "start_sample": -6075,
+    "recording": "glide",
+    "trim": [
+      0.669,
+      1.543
+    ],
+    "attack": 1.117,
+    "speed": 1.456,
+    "rms_db": -32.65,
+    "pan": 0.06,
+    "passband": [
+      127.0,
+      8600.0
+    ],
+    "taper": [
+      0.119,
+      0.197
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 27,
+    "action": "First word",
+    "attack_sample": 21408,
+    "start_sample": 20514,
+    "recording": "chalk",
+    "trim": [
+      0.011,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 1.074,
+    "rms_db": -31.5,
+    "pan": -0.25,
+    "passband": [
+      141.0,
+      13500.0
+    ],
+    "taper": [
+      0.004,
+      0.021
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 42,
+    "action": "Three units across",
+    "attack_sample": 33504,
+    "start_sample": 33302,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.1730782672617485,
+    "rms_db": -29.72,
+    "pan": 0.19,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 42,
+    "action": "Three across, octave",
+    "attack_sample": 33936,
+    "start_sample": 33835,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.346156534523497,
+    "rms_db": -36.5,
+    "pan": 0.117,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 48,
+    "action": "Second word",
+    "attack_sample": 38448,
+    "start_sample": 37638,
+    "recording": "chalk",
+    "trim": [
+      0.011,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 1.185,
+    "rms_db": -31.1,
+    "pan": -0.27,
+    "passband": [
+      141.0,
+      13500.0
+    ],
+    "taper": [
+      0.004,
+      0.021
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 58,
+    "action": "Four units up",
+    "attack_sample": 46032,
+    "start_sample": 45881,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.23077102301566466,
+    "rms_db": -28.76,
+    "pan": 0.35,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 58,
+    "action": "Four up, octave",
+    "attack_sample": 46512,
+    "start_sample": 46436,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.4615420460313293,
+    "rms_db": -37.1,
+    "pan": 0.29,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 169,
+    "action": "Along the empty side",
+    "attack_sample": 135552,
+    "start_sample": 106364,
+    "recording": "chalk",
+    "trim": [
+      0.426,
+      1.918
+    ],
+    "attack": 1.478,
+    "speed": 1.73,
+    "rms_db": -35.8,
+    "pan": 0.11,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.27,
+      0.094
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 180,
+    "action": "The dot inverts",
+    "attack_sample": 144000,
+    "start_sample": 142692,
+    "recording": "block",
+    "trim": [
+      0.129,
+      0.358
+    ],
+    "attack": 0.162,
+    "speed": 1.211,
+    "rms_db": -29.5,
+    "pan": 0.0,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.01,
+      0.108
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 181,
+    "action": "Through the counter",
+    "attack_sample": 144576,
+    "start_sample": 133041,
+    "recording": "tilt",
+    "trim": [
+      2.722,
+      3.396
+    ],
+    "attack": 3.048,
+    "speed": 1.448,
+    "rms_db": -35.23,
+    "pan": -0.027,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.151,
+      0.13
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 203,
+    "action": "Vertical stroke",
+    "attack_sample": 162720,
+    "start_sample": 162623,
+    "recording": "ui/select_002",
+    "trim": [
+      0.0,
+      0.0429
+    ],
+    "attack": 0.0022,
+    "speed": 1.09,
+    "rms_db": -33.0,
+    "pan": -0.09,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.011583000000000001
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 216,
+    "action": "Enter '@'",
+    "attack_sample": 172800,
+    "start_sample": 172750,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.892,
+    "rms_db": -28.0,
+    "pan": -0.13,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 220,
+    "action": "Enter 's'",
+    "attack_sample": 176000,
+    "start_sample": 175981,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 0.771,
+    "rms_db": -34.5,
+    "pan": -0.1086,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 225,
+    "action": "Enter 't'",
+    "attack_sample": 180000,
+    "start_sample": 179987,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 1.116,
+    "rms_db": -31.1,
+    "pan": -0.0872,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 230,
+    "action": "Enter 'u'",
+    "attack_sample": 184000,
+    "start_sample": 183957,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 1.042,
+    "rms_db": -34.2,
+    "pan": -0.0658,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 235,
+    "action": "Enter 'd'",
+    "attack_sample": 188000,
+    "start_sample": 187983,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 0.903,
+    "rms_db": -33.4,
+    "pan": -0.044399999999999995,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 240,
+    "action": "Enter 'y'",
+    "attack_sample": 192000,
+    "start_sample": 191963,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 1.229,
+    "rms_db": -27.549999999999997,
+    "pan": -0.022999999999999993,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 245,
+    "action": "Suggestion",
+    "attack_sample": 196128,
+    "start_sample": 195535,
+    "recording": "chalk",
+    "trim": [
+      0.011,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 1.62,
+    "rms_db": -33.4,
+    "pan": -0.18,
+    "passband": [
+      141.0,
+      13500.0
+    ],
+    "taper": [
+      0.004,
+      0.021
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 312,
+    "action": "Choose Study",
+    "attack_sample": 249600,
+    "start_sample": 249464,
+    "recording": "ui/select_002",
+    "trim": [
+      0.0,
+      0.0429
+    ],
+    "attack": 0.0022,
+    "speed": 0.781,
+    "rms_db": -26.55,
+    "pan": 0.216,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.011583000000000001
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 312,
+    "action": "Press",
+    "attack_sample": 249600,
+    "start_sample": 248734,
+    "recording": "block",
+    "trim": [
+      0.129,
+      0.358
+    ],
+    "attack": 0.162,
+    "speed": 1.83,
+    "rms_db": -33.5,
+    "pan": 0.21,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.01,
+      0.108
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 321,
+    "action": "Into the composer",
+    "attack_sample": 257088,
+    "start_sample": 249059,
+    "recording": "tilt",
+    "trim": [
+      2.722,
+      3.396
+    ],
+    "attack": 3.048,
+    "speed": 1.949,
+    "rms_db": -37.3,
+    "pan": 0.03,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.151,
+      0.13
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 331,
+    "action": "Study is active",
+    "attack_sample": 264912,
+    "start_sample": 264836,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.4615420460313293,
+    "rms_db": -33.0,
+    "pan": -0.21,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 359,
+    "action": "Prompt 'L'",
+    "attack_sample": 287200,
+    "start_sample": 287150,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.892,
+    "rms_db": -38.25,
+    "pan": 0.032,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 363,
+    "action": "Prompt 's'",
+    "attack_sample": 290400,
+    "start_sample": 290387,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 1.116,
+    "rms_db": -36.85,
+    "pan": 0.06384000000000001,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 366,
+    "action": "Prompt '3'",
+    "attack_sample": 292800,
+    "start_sample": 292757,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 1.042,
+    "rms_db": -34.800000000000004,
+    "pan": 0.07976,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 370,
+    "action": "Prompt 'an'",
+    "attack_sample": 296000,
+    "start_sample": 295988,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 1.229,
+    "rms_db": -37.8,
+    "pan": 0.1116,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 375,
+    "action": "Prompt '4'",
+    "attack_sample": 300000,
+    "start_sample": 299950,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.892,
+    "rms_db": -33.1,
+    "pan": 0.14344,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 382,
+    "action": "Prompt 'W'",
+    "attack_sample": 305600,
+    "start_sample": 305560,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 1.116,
+    "rms_db": -36.85,
+    "pan": 0.17528,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 384,
+    "action": "Prompt 'h'",
+    "attack_sample": 307200,
+    "start_sample": 307186,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 1.042,
+    "rms_db": -39.95,
+    "pan": 0.1912,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 389,
+    "action": "Prompt 'i'",
+    "attack_sample": 311200,
+    "start_sample": 311163,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 1.229,
+    "rms_db": -37.8,
+    "pan": 0.22304000000000002,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 392,
+    "action": "Prompt 'th'",
+    "attack_sample": 313600,
+    "start_sample": 313583,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 0.892,
+    "rms_db": -38.25,
+    "pan": 0.25488,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 394,
+    "action": "Prompt 'e'",
+    "attack_sample": 315200,
+    "start_sample": 315142,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.771,
+    "rms_db": -40.25,
+    "pan": 0.27080000000000004,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 399,
+    "action": "Prompt 'p'",
+    "attack_sample": 319200,
+    "start_sample": 319186,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 1.042,
+    "rms_db": -39.95,
+    "pan": 0.30264,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 403,
+    "action": "Prompt 't'",
+    "attack_sample": 322400,
+    "start_sample": 322388,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 1.229,
+    "rms_db": -37.8,
+    "pan": 0.33448,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 405,
+    "action": "Prompt 'en'",
+    "attack_sample": 324000,
+    "start_sample": 323984,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 0.956,
+    "rms_db": -40.45,
+    "pan": 0.35040000000000004,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 409,
+    "action": "Prompt 's'",
+    "attack_sample": 327200,
+    "start_sample": 327181,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 0.771,
+    "rms_db": -40.25,
+    "pan": 0.38224,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 416,
+    "action": "Prompt '5'",
+    "attack_sample": 332800,
+    "start_sample": 332757,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 1.042,
+    "rms_db": -39.95,
+    "pan": 0.41408,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 420,
+    "action": "Prompt '?'",
+    "attack_sample": 336000,
+    "start_sample": 335950,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.903,
+    "rms_db": -34.0,
+    "pan": 0.43000000000000005,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 490,
+    "action": "Pull back",
+    "attack_sample": 391872,
+    "start_sample": 380432,
+    "recording": "tilt",
+    "trim": [
+      2.722,
+      3.396
+    ],
+    "attack": 3.048,
+    "speed": 1.46,
+    "rms_db": -38.0,
+    "pan": 0.17,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.151,
+      0.13
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 528,
+    "action": "Send question",
+    "attack_sample": 422400,
+    "start_sample": 422366,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 1.31,
+    "rms_db": -28.25,
+    "pan": 0.543,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 528,
+    "action": "Send arrow",
+    "attack_sample": 422400,
+    "start_sample": 421322,
+    "recording": "block",
+    "trim": [
+      0.129,
+      0.358
+    ],
+    "attack": 0.162,
+    "speed": 1.47,
+    "rms_db": -32.4,
+    "pan": 0.5,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.01,
+      0.108
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 541,
+    "action": "First turn",
+    "attack_sample": 432816,
+    "start_sample": 425679,
+    "recording": "chalk",
+    "trim": [
+      0.637,
+      1.7
+    ],
+    "attack": 1.471,
+    "speed": 1.54,
+    "rms_db": -36.8,
+    "pan": 0.21,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.18,
+      0.05
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 553,
+    "action": "Fit",
+    "attack_sample": 442400,
+    "start_sample": 441260,
+    "recording": "chalk",
+    "trim": [
+      0.011,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 0.842,
+    "rms_db": -31.0,
+    "pan": -0.38,
+    "passband": [
+      141.0,
+      13500.0
+    ],
+    "taper": [
+      0.004,
+      0.021
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 595,
+    "action": "How much",
+    "attack_sample": 476000,
+    "start_sample": 475065,
+    "recording": "chalk",
+    "trim": [
+      0.011,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 1.027,
+    "rms_db": -33.0,
+    "pan": -0.38,
+    "passband": [
+      141.0,
+      13500.0
+    ],
+    "taper": [
+      0.004,
+      0.021
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 617,
+    "action": "Left",
+    "attack_sample": 493680,
+    "start_sample": 488094,
+    "recording": "chalk",
+    "trim": [
+      2.12,
+      2.426
+    ],
+    "attack": 2.277,
+    "speed": 1.349,
+    "rms_db": -33.3,
+    "pan": 0.17,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.037,
+      0.08
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 736,
+    "action": "Move into the dimensions",
+    "attack_sample": 589104,
+    "start_sample": 573919,
+    "recording": "tilt",
+    "trim": [
+      2.722,
+      3.396
+    ],
+    "attack": 3.048,
+    "speed": 1.1,
+    "rms_db": -33.8,
+    "pan": 0.051,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.151,
+      0.13
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 750,
+    "action": "Set the frame",
+    "attack_sample": 600144,
+    "start_sample": 598278,
+    "recording": "block",
+    "trim": [
+      0.129,
+      0.358
+    ],
+    "attack": 0.162,
+    "speed": 0.849,
+    "rms_db": -29.6,
+    "pan": 0.09,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.01,
+      0.108
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 768,
+    "action": "Tip the sevens",
+    "attack_sample": 614400,
+    "start_sample": 611890,
+    "recording": "block",
+    "trim": [
+      0.129,
+      0.358
+    ],
+    "attack": 0.162,
+    "speed": 0.631,
+    "rms_db": -29.4,
+    "pan": 0.19,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.01,
+      0.108
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 784,
+    "action": "Cross turns",
+    "attack_sample": 627504,
+    "start_sample": 626295,
+    "recording": "chalk",
+    "trim": [
+      0.011,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 0.794,
+    "rms_db": -30.0,
+    "pan": 0.0,
+    "passband": [
+      141.0,
+      13500.0
+    ],
+    "taper": [
+      0.004,
+      0.021
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 790,
+    "action": "Ruling 1",
+    "attack_sample": 632352,
+    "start_sample": 632318,
+    "recording": "ui/tick_002",
+    "trim": [
+      0.0,
+      0.0231
+    ],
+    "attack": 0.00059,
+    "speed": 0.82,
+    "rms_db": -37.0,
+    "pan": -0.21299999999999997,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.006237
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 793,
+    "action": "Ruling 2",
+    "attack_sample": 634704,
+    "start_sample": 634672,
+    "recording": "ui/tick_002",
+    "trim": [
+      0.0,
+      0.0231
+    ],
+    "attack": 0.00059,
+    "speed": 0.865,
+    "rms_db": -36.63,
+    "pan": -0.142,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.006237
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 796,
+    "action": "Ruling 3",
+    "attack_sample": 637056,
+    "start_sample": 637025,
+    "recording": "ui/tick_002",
+    "trim": [
+      0.0,
+      0.0231
+    ],
+    "attack": 0.00059,
+    "speed": 0.9099999999999999,
+    "rms_db": -36.26,
+    "pan": -0.071,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.006237
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 799,
+    "action": "Ruling 4",
+    "attack_sample": 639408,
+    "start_sample": 639379,
+    "recording": "ui/tick_002",
+    "trim": [
+      0.0,
+      0.0231
+    ],
+    "attack": 0.00059,
+    "speed": 0.955,
+    "rms_db": -35.89,
+    "pan": 0.0,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.006237
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 802,
+    "action": "Ruling 5",
+    "attack_sample": 641760,
+    "start_sample": 641732,
+    "recording": "ui/tick_002",
+    "trim": [
+      0.0,
+      0.0231
+    ],
+    "attack": 0.00059,
+    "speed": 1.0,
+    "rms_db": -35.52,
+    "pan": 0.071,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.006237
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 804,
+    "action": "Draw the grid",
+    "attack_sample": 643008,
+    "start_sample": 629550,
+    "recording": "glide",
+    "trim": [
+      1.112,
+      1.977
+    ],
+    "attack": 1.472,
+    "speed": 1.284,
+    "rms_db": -34.9,
+    "pan": 0.093,
+    "passband": [
+      202.0,
+      5571.0
+    ],
+    "taper": [
+      0.24,
+      0.207
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 805,
+    "action": "Ruling 6",
+    "attack_sample": 644112,
+    "start_sample": 644085,
+    "recording": "ui/tick_002",
+    "trim": [
+      0.0,
+      0.0231
+    ],
+    "attack": 0.00059,
+    "speed": 1.045,
+    "rms_db": -35.15,
+    "pan": 0.142,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.006237
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 808,
+    "action": "Ruling 7",
+    "attack_sample": 646464,
+    "start_sample": 646438,
+    "recording": "ui/tick_002",
+    "trim": [
+      0.0,
+      0.0231
+    ],
+    "attack": 0.00059,
+    "speed": 1.0899999999999999,
+    "rms_db": -34.78,
+    "pan": 0.21299999999999997,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.006237
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 820,
+    "action": "Seventh mark",
+    "attack_sample": 655632,
+    "start_sample": 654557,
+    "recording": "block",
+    "trim": [
+      0.129,
+      0.358
+    ],
+    "attack": 0.162,
+    "speed": 1.473,
+    "rms_db": -33.0,
+    "pan": -0.13,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.01,
+      0.108
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 841,
+    "action": "Open the face",
+    "attack_sample": 672912,
+    "start_sample": 658665,
+    "recording": "chalk",
+    "trim": [
+      0.352,
+      1.474
+    ],
+    "attack": 0.921,
+    "speed": 1.917,
+    "rms_db": -31.2,
+    "pan": -0.19,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.126,
+      0.187
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 851,
+    "action": "Foot",
+    "attack_sample": 681168,
+    "start_sample": 680966,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.1730782672617485,
+    "rms_db": -30.5,
+    "pan": -0.17,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 860,
+    "action": "Upright",
+    "attack_sample": 687792,
+    "start_sample": 687641,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.23077102301566466,
+    "rms_db": -30.0,
+    "pan": 0.24,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 870,
+    "action": "Question returns",
+    "attack_sample": 696144,
+    "start_sample": 695475,
+    "recording": "chalk",
+    "trim": [
+      0.011,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 1.434,
+    "rms_db": -32.8,
+    "pan": -0.03,
+    "passband": [
+      141.0,
+      13500.0
+    ],
+    "taper": [
+      0.004,
+      0.021
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 927,
+    "action": "Lift one copy",
+    "attack_sample": 741600,
+    "start_sample": 724198,
+    "recording": "glide",
+    "trim": [
+      0.741,
+      1.742
+    ],
+    "attack": 1.316,
+    "speed": 1.175,
+    "rms_db": -33.4,
+    "pan": -0.27,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.14,
+      0.28
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 937,
+    "action": "Half turn",
+    "attack_sample": 749376,
+    "start_sample": 734544,
+    "recording": "tilt",
+    "trim": [
+      2.722,
+      3.396
+    ],
+    "attack": 3.048,
+    "speed": 1.055,
+    "rms_db": -32.8,
+    "pan": -0.171,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.151,
+      0.13
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 960,
+    "action": "First pair lands",
+    "attack_sample": 768000,
+    "start_sample": 765995,
+    "recording": "block",
+    "trim": [
+      0.129,
+      0.358
+    ],
+    "attack": 0.162,
+    "speed": 0.79,
+    "rms_db": -27.51,
+    "pan": -0.245,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.01,
+      0.108
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 960,
+    "action": "Third harmonic at rest",
+    "attack_sample": 768240,
+    "start_sample": 768038,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.1730782672617485,
+    "rms_db": -28.0,
+    "pan": -0.193,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 999,
+    "action": "Lift a pair",
+    "attack_sample": 798912,
+    "start_sample": 776492,
+    "recording": "glide",
+    "trim": [
+      3.3,
+      4.646
+    ],
+    "attack": 3.882,
+    "speed": 1.246,
+    "rms_db": -33.43,
+    "pan": 0.065,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.169,
+      0.264
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1015,
+    "action": "Quarter turn",
+    "attack_sample": 812064,
+    "start_sample": 794046,
+    "recording": "tilt",
+    "trim": [
+      2.722,
+      3.396
+    ],
+    "attack": 3.048,
+    "speed": 0.927,
+    "rms_db": -34.0,
+    "pan": 0.198,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.151,
+      0.13
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 1032,
+    "action": "Second pair lands",
+    "attack_sample": 825600,
+    "start_sample": 823311,
+    "recording": "block",
+    "trim": [
+      0.129,
+      0.358
+    ],
+    "attack": 0.162,
+    "speed": 0.692,
+    "rms_db": -26.26,
+    "pan": 0.26,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.01,
+      0.108
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1032,
+    "action": "Fourth harmonic at rest",
+    "attack_sample": 825840,
+    "start_sample": 825689,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.23077102301566466,
+    "rms_db": -27.0,
+    "pan": 0.203,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 1049,
+    "action": "Three by three",
+    "attack_sample": 839232,
+    "start_sample": 838226,
+    "recording": "chalk",
+    "trim": [
+      0.011,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 0.954,
+    "rms_db": -31.3,
+    "pan": -0.192,
+    "passband": [
+      141.0,
+      13500.0
+    ],
+    "taper": [
+      0.004,
+      0.021
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1056,
+    "action": "Four by four",
+    "attack_sample": 844656,
+    "start_sample": 843927,
+    "recording": "chalk",
+    "trim": [
+      0.011,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 1.317,
+    "rms_db": -32.0,
+    "pan": 0.183,
+    "passband": [
+      141.0,
+      13500.0
+    ],
+    "taper": [
+      0.004,
+      0.021
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1091,
+    "action": "Half-turn 3 row 1",
+    "attack_sample": 872640,
+    "start_sample": 872590,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.892,
+    "rms_db": -35.3,
+    "pan": -0.287,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1094,
+    "action": "Half-turn 3 row 2",
+    "attack_sample": 874968,
+    "start_sample": 874922,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.979,
+    "rms_db": -36.3,
+    "pan": -0.287,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1097,
+    "action": "Half-turn 3 row 3",
+    "attack_sample": 877296,
+    "start_sample": 877255,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 1.103,
+    "rms_db": -35.3,
+    "pan": -0.287,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1100,
+    "action": "Half-turn 3 row 4",
+    "attack_sample": 879624,
+    "start_sample": 879576,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.943,
+    "rms_db": -36.3,
+    "pan": -0.287,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1102,
+    "action": "Half-turn 3 row 5",
+    "attack_sample": 881952,
+    "start_sample": 881914,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 1.173,
+    "rms_db": -35.3,
+    "pan": -0.287,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1109,
+    "action": "Half-turn 4 row 1",
+    "attack_sample": 887520,
+    "start_sample": 887470,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.892,
+    "rms_db": -35.3,
+    "pan": 0.218,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1112,
+    "action": "Half-turn 4 row 2",
+    "attack_sample": 889992,
+    "start_sample": 889946,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.979,
+    "rms_db": -36.3,
+    "pan": 0.218,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1114,
+    "action": "Nine",
+    "attack_sample": 891600,
+    "start_sample": 891499,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.346156534523497,
+    "rms_db": -31.0,
+    "pan": -0.287,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 1116,
+    "action": "Half-turn 4 row 3",
+    "attack_sample": 892464,
+    "start_sample": 892423,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 1.103,
+    "rms_db": -35.3,
+    "pan": 0.218,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1119,
+    "action": "Half-turn 4 row 4",
+    "attack_sample": 894936,
+    "start_sample": 894888,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.943,
+    "rms_db": -36.3,
+    "pan": 0.218,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1122,
+    "action": "Half-turn 4 row 5",
+    "attack_sample": 897408,
+    "start_sample": 897370,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 1.173,
+    "rms_db": -35.3,
+    "pan": 0.218,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1125,
+    "action": "Half-turn 4 row 6",
+    "attack_sample": 899880,
+    "start_sample": 899827,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.852,
+    "rms_db": -36.3,
+    "pan": 0.218,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1128,
+    "action": "Half-turn 4 row 7",
+    "attack_sample": 902352,
+    "start_sample": 902303,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.91,
+    "rms_db": -35.3,
+    "pan": 0.218,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1141,
+    "action": "Sixteen",
+    "attack_sample": 912816,
+    "start_sample": 912740,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.4615420460313293,
+    "rms_db": -31.0,
+    "pan": 0.218,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 1165,
+    "action": "Unthread the corners",
+    "attack_sample": 931776,
+    "start_sample": 914651,
+    "recording": "glide",
+    "trim": [
+      0.59,
+      1.77
+    ],
+    "attack": 1.192,
+    "speed": 1.62,
+    "rms_db": -33.2,
+    "pan": -0.192,
+    "passband": [
+      76.0,
+      6273.0
+    ],
+    "taper": [
+      0.134,
+      0.197
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 1168,
+    "action": "Change type weight",
+    "attack_sample": 934704,
+    "start_sample": 923113,
+    "recording": "tilt",
+    "trim": [
+      2.722,
+      3.396
+    ],
+    "attack": 3.048,
+    "speed": 1.35,
+    "rms_db": -34.0,
+    "pan": 0.17,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.151,
+      0.13
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1189,
+    "action": "Addition",
+    "attack_sample": 950976,
+    "start_sample": 949812,
+    "recording": "chalk",
+    "trim": [
+      0.011,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 0.825,
+    "rms_db": -30.7,
+    "pan": 0.0,
+    "passband": [
+      141.0,
+      13500.0
+    ],
+    "taper": [
+      0.004,
+      0.021
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1209,
+    "action": "Reply '='",
+    "attack_sample": 967200,
+    "start_sample": 967142,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.771,
+    "rms_db": -30.0,
+    "pan": 0.3952,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1216,
+    "action": "Reply '2'",
+    "attack_sample": 972800,
+    "start_sample": 972757,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 1.042,
+    "rms_db": -34.2,
+    "pan": 0.3676,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1222,
+    "action": "Reply '5'",
+    "attack_sample": 977600,
+    "start_sample": 977583,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 0.903,
+    "rms_db": -33.4,
+    "pan": 0.3538,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1226,
+    "action": "Reply '.'",
+    "attack_sample": 980800,
+    "start_sample": 980788,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 1.229,
+    "rms_db": -32.05,
+    "pan": 0.34,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1274,
+    "action": "Return",
+    "attack_sample": 1019200,
+    "start_sample": 1017786,
+    "recording": "block",
+    "trim": [
+      0.129,
+      0.358
+    ],
+    "attack": 0.162,
+    "speed": 1.12,
+    "rms_db": -29.5,
+    "pan": -0.14,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.01,
+      0.108
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1284,
+    "action": "Answer leaves",
+    "attack_sample": 1027104,
+    "start_sample": 1017082,
+    "recording": "tilt",
+    "trim": [
+      2.722,
+      3.396
+    ],
+    "attack": 3.048,
+    "speed": 1.667,
+    "rms_db": -38.0,
+    "pan": 0.234,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.151,
+      0.13
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 1296,
+    "action": "Can you",
+    "attack_sample": 1036800,
+    "start_sample": 1035700,
+    "recording": "chalk",
+    "trim": [
+      0.011,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 0.873,
+    "rms_db": -32.7,
+    "pan": -0.163,
+    "passband": [
+      141.0,
+      13500.0
+    ],
+    "taper": [
+      0.004,
+      0.021
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1312,
+    "action": "One square",
+    "attack_sample": 1049600,
+    "start_sample": 1043606,
+    "recording": "chalk",
+    "trim": [
+      1.795,
+      2.046
+    ],
+    "attack": 1.928,
+    "speed": 1.065,
+    "rms_db": -31.0,
+    "pan": -0.14,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.031,
+      0.066
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1324,
+    "action": "Instead",
+    "attack_sample": 1059200,
+    "start_sample": 1059188,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 1.233,
+    "rms_db": -31.0,
+    "pan": 0.25,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1404,
+    "action": "Keep the thought",
+    "attack_sample": 1122816,
+    "start_sample": 1111927,
+    "recording": "tilt",
+    "trim": [
+      2.722,
+      3.396
+    ],
+    "attack": 3.048,
+    "speed": 1.437,
+    "rms_db": -34.5,
+    "pan": 0.25,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.151,
+      0.13
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1420,
+    "action": "One last square",
+    "attack_sample": 1135968,
+    "start_sample": 1119540,
+    "recording": "glide",
+    "trim": [
+      1.173,
+      1.912
+    ],
+    "attack": 1.66,
+    "speed": 1.423,
+    "rms_db": -35.3,
+    "pan": 0.38,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.18,
+      0.094
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1429,
+    "action": "Register",
+    "attack_sample": 1142976,
+    "start_sample": 1141275,
+    "recording": "block",
+    "trim": [
+      0.129,
+      0.358
+    ],
+    "attack": 0.162,
+    "speed": 0.931,
+    "rms_db": -30.4,
+    "pan": 0.18,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.01,
+      0.108
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1447,
+    "action": "Nine cells",
+    "attack_sample": 1157808,
+    "start_sample": 1157707,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.346156534523497,
+    "rms_db": -30.0,
+    "pan": -0.32,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 1471,
+    "action": "Sixteen cells",
+    "attack_sample": 1177008,
+    "start_sample": 1176932,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.4615420460313293,
+    "rms_db": -30.0,
+    "pan": 0.21,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 1514,
+    "action": "Equation retracts",
+    "attack_sample": 1211184,
+    "start_sample": 1201018,
+    "recording": "tilt",
+    "trim": [
+      2.705,
+      3.389
+    ],
+    "attack": 3.046,
+    "speed": 1.61,
+    "rms_db": -32.0,
+    "pan": -0.37,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.09,
+      0.12
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1530,
+    "action": "Same",
+    "attack_sample": 1224096,
+    "start_sample": 1214967,
+    "recording": "chalk",
+    "trim": [
+      1.331,
+      1.702
+    ],
+    "attack": 1.544,
+    "speed": 1.12,
+    "rms_db": -30.7,
+    "pan": -0.36,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.051,
+      0.077
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1542,
+    "action": "Pieces",
+    "attack_sample": 1233792,
+    "start_sample": 1226480,
+    "recording": "chalk",
+    "trim": [
+      1.768,
+      2.067
+    ],
+    "attack": 1.931,
+    "speed": 1.07,
+    "rms_db": -29.3,
+    "pan": -0.32,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.085
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1606,
+    "action": "Three strides away",
+    "attack_sample": 1285104,
+    "start_sample": 1264357,
+    "recording": "glide",
+    "trim": [
+      0.384,
+      1.483
+    ],
+    "attack": 1.041,
+    "speed": 1.52,
+    "rms_db": -34.2,
+    "pan": -0.17,
+    "passband": [
+      76.0,
+      3400.0
+    ],
+    "taper": [
+      0.142,
+      0.177
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1623,
+    "action": "Four strides out",
+    "attack_sample": 1298688,
+    "start_sample": 1273124,
+    "recording": "tilt",
+    "trim": [
+      2.588,
+      3.38
+    ],
+    "attack": 3.062,
+    "speed": 0.89,
+    "rms_db": -31.6,
+    "pan": 0.33,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.16,
+      0.19
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1627,
+    "action": "Corner locks 3",
+    "attack_sample": 1301760,
+    "start_sample": 1299016,
+    "recording": "block",
+    "trim": [
+      0.112,
+      0.417
+    ],
+    "attack": 0.1614,
+    "speed": 0.864,
+    "rms_db": -28.3,
+    "pan": -0.25,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.014,
+      0.15
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1627,
+    "action": "Length 3",
+    "attack_sample": 1301904,
+    "start_sample": 1301702,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.1730782672617485,
+    "rms_db": -29.0,
+    "pan": -0.25,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 1649,
+    "action": "Corner locks 4",
+    "attack_sample": 1318896,
+    "start_sample": 1316834,
+    "recording": "block",
+    "trim": [
+      0.112,
+      0.417
+    ],
+    "attack": 0.1614,
+    "speed": 1.15,
+    "rms_db": -28.3,
+    "pan": 0.34,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.014,
+      0.15
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1649,
+    "action": "Length 4",
+    "attack_sample": 1319040,
+    "start_sample": 1318889,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.23077102301566466,
+    "rms_db": -29.0,
+    "pan": 0.34,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 1676,
+    "action": "Passing row 1",
+    "attack_sample": 1340604,
+    "start_sample": 1339966,
+    "recording": "chalk",
+    "trim": [
+      0.014,
+      0.126
+    ],
+    "attack": 0.031,
+    "speed": 1.28,
+    "rms_db": -35.0,
+    "pan": -0.0,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.004,
+      0.025
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1686,
+    "action": "Passing row 2",
+    "attack_sample": 1349078,
+    "start_sample": 1348503,
+    "recording": "chalk",
+    "trim": [
+      0.014,
+      0.126
+    ],
+    "attack": 0.031,
+    "speed": 1.4180000000000001,
+    "rms_db": -35.0,
+    "pan": -0.067,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.004,
+      0.025
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1693,
+    "action": "Parallel slide",
+    "attack_sample": 1354080,
+    "start_sample": 1322535,
+    "recording": "glide",
+    "trim": [
+      0.532,
+      1.62
+    ],
+    "attack": 1.02,
+    "speed": 0.913,
+    "rms_db": -32.6,
+    "pan": 0.13,
+    "passband": [
+      48.0,
+      7300.0
+    ],
+    "taper": [
+      0.34,
+      0.234
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 1694,
+    "action": "Passing row 3",
+    "attack_sample": 1355328,
+    "start_sample": 1354804,
+    "recording": "chalk",
+    "trim": [
+      0.014,
+      0.126
+    ],
+    "attack": 0.031,
+    "speed": 1.556,
+    "rms_db": -35.0,
+    "pan": -0.134,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.004,
+      0.025
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1702,
+    "action": "Passing row 4",
+    "attack_sample": 1361578,
+    "start_sample": 1361096,
+    "recording": "chalk",
+    "trim": [
+      0.014,
+      0.126
+    ],
+    "attack": 0.031,
+    "speed": 1.694,
+    "rms_db": -35.0,
+    "pan": -0.201,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.004,
+      0.025
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1713,
+    "action": "Passing row 5",
+    "attack_sample": 1370052,
+    "start_sample": 1369607,
+    "recording": "chalk",
+    "trim": [
+      0.014,
+      0.126
+    ],
+    "attack": 0.031,
+    "speed": 1.832,
+    "rms_db": -35.0,
+    "pan": -0.268,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.004,
+      0.025
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1728,
+    "action": "Diagonal fits",
+    "attack_sample": 1382400,
+    "start_sample": 1379092,
+    "recording": "block",
+    "trim": [
+      0.118,
+      0.515
+    ],
+    "attack": 0.161,
+    "speed": 0.624,
+    "rms_db": -25.0,
+    "pan": 0.0,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.018,
+      0.151
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1728,
+    "action": "Long side rings",
+    "attack_sample": 1382640,
+    "start_sample": 1382518,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.2884637787695808,
+    "rms_db": -27.0,
+    "pan": -0.11,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 1729,
+    "action": "Octave reflection",
+    "attack_sample": 1383024,
+    "start_sample": 1382964,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.5769275575391616,
+    "rms_db": -33.0,
+    "pan": 0.16,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 1797,
+    "action": "Straighten",
+    "attack_sample": 1437360,
+    "start_sample": 1408182,
+    "recording": "tilt",
+    "trim": [
+      2.764,
+      3.56
+    ],
+    "attack": 3.067,
+    "speed": 0.811,
+    "rms_db": -35.1,
+    "pan": -0.024,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.18,
+      0.365
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 1825,
+    "action": "Rows reset",
+    "attack_sample": 1459872,
+    "start_sample": 1458754,
+    "recording": "block",
+    "trim": [
+      0.133,
+      0.352
+    ],
+    "attack": 0.162,
+    "speed": 1.245,
+    "rms_db": -28.9,
+    "pan": 0.19,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.012,
+      0.094
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1853,
+    "action": "Column 1",
+    "attack_sample": 1482240,
+    "start_sample": 1481492,
+    "recording": "chalk",
+    "trim": [
+      0.012,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 1.22,
+    "rms_db": -39.1,
+    "pan": -0.38,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.004,
+      0.036
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1861,
+    "action": "Column 2",
+    "attack_sample": 1488912,
+    "start_sample": 1488226,
+    "recording": "chalk",
+    "trim": [
+      0.012,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 1.329,
+    "rms_db": -39.1,
+    "pan": -0.19,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.004,
+      0.036
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1869,
+    "action": "Column 3",
+    "attack_sample": 1495584,
+    "start_sample": 1494950,
+    "recording": "chalk",
+    "trim": [
+      0.012,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 1.438,
+    "rms_db": -39.1,
+    "pan": 0.0,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.004,
+      0.036
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1872,
+    "action": "Axle 1",
+    "attack_sample": 1497600,
+    "start_sample": 1497566,
+    "recording": "ui/tick_002",
+    "trim": [
+      0.0,
+      0.0231
+    ],
+    "attack": 0.00059,
+    "speed": 0.813,
+    "rms_db": -37.84,
+    "pan": -0.226,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.006237
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1874,
+    "action": "Axle 2",
+    "attack_sample": 1499088,
+    "start_sample": 1499058,
+    "recording": "ui/tick_002",
+    "trim": [
+      0.0,
+      0.0231
+    ],
+    "attack": 0.00059,
+    "speed": 0.9269999999999999,
+    "rms_db": -37.330000000000005,
+    "pan": -0.226,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.006237
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1876,
+    "action": "Axle 3",
+    "attack_sample": 1500576,
+    "start_sample": 1500549,
+    "recording": "ui/tick_002",
+    "trim": [
+      0.0,
+      0.0231
+    ],
+    "attack": 0.00059,
+    "speed": 1.041,
+    "rms_db": -36.82,
+    "pan": -0.226,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.006237
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1876,
+    "action": "Two turns",
+    "attack_sample": 1501200,
+    "start_sample": 1490593,
+    "recording": "tilt",
+    "trim": [
+      2.716,
+      3.396
+    ],
+    "attack": 3.074,
+    "speed": 1.62,
+    "rms_db": -37.9,
+    "pan": -0.21,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.11,
+      0.144
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1878,
+    "action": "Axle 4",
+    "attack_sample": 1502064,
+    "start_sample": 1502040,
+    "recording": "ui/tick_002",
+    "trim": [
+      0.0,
+      0.0231
+    ],
+    "attack": 0.00059,
+    "speed": 1.155,
+    "rms_db": -36.31,
+    "pan": -0.226,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.006237
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1878,
+    "action": "Column 4",
+    "attack_sample": 1502256,
+    "start_sample": 1501666,
+    "recording": "chalk",
+    "trim": [
+      0.012,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 1.547,
+    "rms_db": -39.1,
+    "pan": 0.19,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.004,
+      0.036
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1879,
+    "action": "Axle 5",
+    "attack_sample": 1503552,
+    "start_sample": 1503530,
+    "recording": "ui/tick_002",
+    "trim": [
+      0.0,
+      0.0231
+    ],
+    "attack": 0.00059,
+    "speed": 1.269,
+    "rms_db": -35.800000000000004,
+    "pan": -0.226,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.006237
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1886,
+    "action": "Column 5",
+    "attack_sample": 1508928,
+    "start_sample": 1508377,
+    "recording": "chalk",
+    "trim": [
+      0.012,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 1.656,
+    "rms_db": -39.1,
+    "pan": 0.38,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.004,
+      0.036
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1893,
+    "action": "Row 1",
+    "attack_sample": 1514400,
+    "start_sample": 1512831,
+    "recording": "chalk",
+    "trim": [
+      1.494,
+      1.658
+    ],
+    "attack": 1.545,
+    "speed": 1.56,
+    "rms_db": -39.1,
+    "pan": 0.31,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.012,
+      0.036
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1898,
+    "action": "Factor",
+    "attack_sample": 1518528,
+    "start_sample": 1518406,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.2884637787695808,
+    "rms_db": -28.74,
+    "pan": -0.09,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 1899,
+    "action": "Multiplication sign",
+    "attack_sample": 1519248,
+    "start_sample": 1518351,
+    "recording": "block",
+    "trim": [
+      0.127,
+      0.281
+    ],
+    "attack": 0.161,
+    "speed": 1.82,
+    "rms_db": -35.0,
+    "pan": 0.12,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.006,
+      0.03
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1901,
+    "action": "Row 2",
+    "attack_sample": 1521072,
+    "start_sample": 1519427,
+    "recording": "chalk",
+    "trim": [
+      1.494,
+      1.658
+    ],
+    "attack": 1.545,
+    "speed": 1.488,
+    "rms_db": -39.1,
+    "pan": 0.31,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.012,
+      0.036
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1910,
+    "action": "Row 3",
+    "attack_sample": 1527744,
+    "start_sample": 1526015,
+    "recording": "chalk",
+    "trim": [
+      1.494,
+      1.658
+    ],
+    "attack": 1.545,
+    "speed": 1.4160000000000001,
+    "rms_db": -39.1,
+    "pan": 0.31,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.012,
+      0.036
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1918,
+    "action": "Row 4",
+    "attack_sample": 1534416,
+    "start_sample": 1532595,
+    "recording": "chalk",
+    "trim": [
+      1.494,
+      1.658
+    ],
+    "attack": 1.545,
+    "speed": 1.344,
+    "rms_db": -39.1,
+    "pan": 0.31,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.012,
+      0.036
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1926,
+    "action": "Row 5",
+    "attack_sample": 1541088,
+    "start_sample": 1539163,
+    "recording": "chalk",
+    "trim": [
+      1.494,
+      1.658
+    ],
+    "attack": 1.545,
+    "speed": 1.272,
+    "rms_db": -39.1,
+    "pan": 0.31,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.012,
+      0.036
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 1995,
+    "action": "Split the product",
+    "attack_sample": 1596096,
+    "start_sample": 1578849,
+    "recording": "glide",
+    "trim": [
+      1.411,
+      2.218
+    ],
+    "attack": 1.932,
+    "speed": 1.45,
+    "rms_db": -36.0,
+    "pan": 0.09,
+    "passband": [
+      71.0,
+      2920.0
+    ],
+    "taper": [
+      0.12,
+      0.168
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2017,
+    "action": "Upper edge",
+    "attack_sample": 1613424,
+    "start_sample": 1613364,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.5769275575391616,
+    "rms_db": -30.5,
+    "pan": -0.05,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 2019,
+    "action": "Right edge",
+    "attack_sample": 1614816,
+    "start_sample": 1614694,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.2884637787695808,
+    "rms_db": -29.0,
+    "pan": 0.29,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 2053,
+    "action": "Read along the ruled edge",
+    "attack_sample": 1642080,
+    "start_sample": 1620007,
+    "recording": "chalk",
+    "trim": [
+      0.429,
+      1.818
+    ],
+    "attack": 1.142,
+    "speed": 1.47,
+    "rms_db": -32.0,
+    "pan": -0.15,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.32,
+      0.19
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 2070,
+    "action": "Change of ink",
+    "attack_sample": 1656131,
+    "start_sample": 1653187,
+    "recording": "block",
+    "trim": [
+      0.117,
+      0.488
+    ],
+    "attack": 0.163,
+    "speed": 0.75,
+    "rms_db": -27.5,
+    "pan": 0.0,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.007,
+      0.17
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2070,
+    "action": "The diagonal",
+    "attack_sample": 1656371,
+    "start_sample": 1656249,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.2884637787695808,
+    "rms_db": -29.42,
+    "pan": 0.0,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 2112,
+    "action": "Return to four",
+    "attack_sample": 1689744,
+    "start_sample": 1678672,
+    "recording": "tilt",
+    "trim": [
+      2.723,
+      3.381
+    ],
+    "attack": 3.039,
+    "speed": 1.37,
+    "rms_db": -33.0,
+    "pan": 0.13,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.17,
+      0.142
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2132,
+    "action": "I see it",
+    "attack_sample": 1705632,
+    "start_sample": 1698270,
+    "recording": "chalk",
+    "trim": [
+      2.126,
+      2.443
+    ],
+    "attack": 2.274,
+    "speed": 0.965,
+    "rms_db": -29.4,
+    "pan": -0.3,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.066,
+      0.07
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2199,
+    "action": "Separate the edge",
+    "attack_sample": 1758864,
+    "start_sample": 1747501,
+    "recording": "glide",
+    "trim": [
+      0.654,
+      1.348
+    ],
+    "attack": 0.908,
+    "speed": 1.073,
+    "rms_db": -32.5,
+    "pan": 0.08,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.14,
+      0.115
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2200,
+    "action": "Base leaves",
+    "attack_sample": 1759824,
+    "start_sample": 1759622,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.1730782672617485,
+    "rms_db": -32.2,
+    "pan": -0.282,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 2207,
+    "action": "Upright leaves",
+    "attack_sample": 1765824,
+    "start_sample": 1765673,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.23077102301566466,
+    "rms_db": -31.4,
+    "pan": 0.327,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 2215,
+    "action": "The weight of a sentence",
+    "attack_sample": 1771680,
+    "start_sample": 1754578,
+    "recording": "tilt",
+    "trim": [
+      2.722,
+      3.396
+    ],
+    "attack": 3.048,
+    "speed": 0.915,
+    "rms_db": -36.43,
+    "pan": -0.086,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.151,
+      0.13
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2239,
+    "action": "Back at the keyboard",
+    "attack_sample": 1791216,
+    "start_sample": 1790314,
+    "recording": "chalk",
+    "trim": [
+      0.011,
+      0.133
+    ],
+    "attack": 0.031,
+    "speed": 1.064,
+    "rms_db": -33.9,
+    "pan": -0.05,
+    "passband": [
+      141.0,
+      13500.0
+    ],
+    "taper": [
+      0.004,
+      0.021
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2244,
+    "action": "Answer 'T'",
+    "attack_sample": 1795200,
+    "start_sample": 1795142,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.771,
+    "rms_db": -32.0,
+    "pan": 0.15666666666666668,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2246,
+    "action": "Answer 'he'",
+    "attack_sample": 1796800,
+    "start_sample": 1796787,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 1.116,
+    "rms_db": -33.1,
+    "pan": 0.18333333333333335,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2250,
+    "action": "Answer 'hy'",
+    "attack_sample": 1800000,
+    "start_sample": 1799957,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 1.042,
+    "rms_db": -36.2,
+    "pan": 0.21,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2253,
+    "action": "Answer 'po'",
+    "attack_sample": 1802400,
+    "start_sample": 1802383,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 0.903,
+    "rms_db": -35.4,
+    "pan": 0.23666666666666666,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2257,
+    "action": "Answer 'te'",
+    "attack_sample": 1805600,
+    "start_sample": 1805588,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 1.229,
+    "rms_db": -34.05,
+    "pan": 0.2633333333333333,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2260,
+    "action": "Answer 'nu'",
+    "attack_sample": 1808000,
+    "start_sample": 1807953,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 0.956,
+    "rms_db": -36.7,
+    "pan": 0.29,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2263,
+    "action": "Answer 'se'",
+    "attack_sample": 1810400,
+    "start_sample": 1810383,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 0.892,
+    "rms_db": -34.5,
+    "pan": 0.31666666666666665,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2268,
+    "action": "Answer 'i'",
+    "attack_sample": 1814400,
+    "start_sample": 1814381,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 0.771,
+    "rms_db": -36.5,
+    "pan": 0.3433333333333333,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2272,
+    "action": "Answer 's'",
+    "attack_sample": 1817600,
+    "start_sample": 1817560,
+    "recording": "ui/click_001",
+    "trim": [
+      0.0,
+      0.096
+    ],
+    "attack": 0.00093,
+    "speed": 1.116,
+    "rms_db": -33.1,
+    "pan": 0.37,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.019
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2293,
+    "action": "Ink rolls off",
+    "attack_sample": 1834128,
+    "start_sample": 1826554,
+    "recording": "chalk",
+    "trim": [
+      1.347,
+      1.754
+    ],
+    "attack": 1.54,
+    "speed": 1.356,
+    "rms_db": -31.5,
+    "pan": 0.38,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.066,
+      0.058
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 2304,
+    "action": "Length becomes text",
+    "attack_sample": 1843200,
+    "start_sample": 1841192,
+    "recording": "block",
+    "trim": [
+      0.129,
+      0.358
+    ],
+    "attack": 0.162,
+    "speed": 0.789,
+    "rms_db": -29.74,
+    "pan": 0.326,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.01,
+      0.108
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2304,
+    "action": "Found",
+    "attack_sample": 1843488,
+    "start_sample": 1843366,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.2884637787695808,
+    "rms_db": -26.4,
+    "pan": 0.04,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 2305,
+    "action": "Overtone",
+    "attack_sample": 1843872,
+    "start_sample": 1843812,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.5769275575391616,
+    "rms_db": -34.0,
+    "pan": -0.21,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 2314,
+    "action": "Period",
+    "attack_sample": 1851200,
+    "start_sample": 1851182,
+    "recording": "ui/click_004",
+    "trim": [
+      0.0,
+      0.0099
+    ],
+    "attack": 0.00032,
+    "speed": 0.821,
+    "rms_db": -29.9,
+    "pan": 0.451,
+    "passband": [
+      114.0,
+      10991.0
+    ],
+    "taper": [
+      0.00014,
+      0.0026730000000000005
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2377,
+    "action": "Last return",
+    "attack_sample": 1901520,
+    "start_sample": 1900123,
+    "recording": "block",
+    "trim": [
+      0.129,
+      0.358
+    ],
+    "attack": 0.162,
+    "speed": 1.134,
+    "rms_db": -32.0,
+    "pan": 0.211,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.01,
+      0.108
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2378,
+    "action": "Sent",
+    "attack_sample": 1902013,
+    "start_sample": 1895513,
+    "recording": "chalk",
+    "trim": [
+      0.541,
+      1.803
+    ],
+    "attack": 1.54138,
+    "speed": 1.932,
+    "rms_db": -38.5,
+    "pan": 0.31,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.18,
+      0.11
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 2415,
+    "action": "The leaf opens",
+    "attack_sample": 1931904,
+    "start_sample": 1911283,
+    "recording": "tilt",
+    "trim": [
+      2.722,
+      3.396
+    ],
+    "attack": 3.048,
+    "speed": 0.81,
+    "rms_db": -34.32,
+    "pan": -0.19,
+    "passband": [
+      48.0,
+      17500.0
+    ],
+    "taper": [
+      0.151,
+      0.13
+    ],
+    "reverse": true
+  },
+  {
+    "frame": 2436,
+    "action": "Book",
+    "attack_sample": 1948608,
+    "start_sample": 1948507,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.346156534523497,
+    "rms_db": -34.34,
+    "pan": -0.21,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 2448,
+    "action": "Page",
+    "attack_sample": 1958592,
+    "start_sample": 1958516,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.4615420460313293,
+    "rms_db": -34.9,
+    "pan": 0.15,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 2464,
+    "action": "Turn a page",
+    "attack_sample": 1971600,
+    "start_sample": 1952916,
+    "recording": "glide",
+    "trim": [
+      0.47,
+      1.811
+    ],
+    "attack": 1.02,
+    "speed": 1.413,
+    "rms_db": -40.0,
+    "pan": 0.134,
+    "passband": [
+      235.0,
+      4856.0
+    ],
+    "taper": [
+      0.213,
+      0.344
+    ],
+    "reverse": false
+  },
+  {
+    "frame": 2477,
+    "action": "ChatGPT",
+    "attack_sample": 1981488,
+    "start_sample": 1981428,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0077,
+    "speed": 0.5769275575391616,
+    "rms_db": -34.55,
+    "pan": 0.03,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.003,
+      0.17
+    ],
+    "reverse": false,
+    "bridge": {
+      "skip": 335,
+      "lead": 25,
+      "blend": 42
+    }
+  },
+  {
+    "frame": 2477,
+    "action": "Low fifth",
+    "attack_sample": 1981584,
+    "start_sample": 1981400,
+    "recording": "bar",
+    "trim": [
+      0.0,
+      0.142
+    ],
+    "attack": 0.0011,
+    "speed": 0.2884637787695808,
+    "rms_db": -34.6,
+    "pan": -0.057,
+    "passband": [
+      72.0,
+      9000.0
+    ],
+    "taper": [
+      0.00082,
+      0.17
+    ],
+    "reverse": false
+  }
+]

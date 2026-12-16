@@ -1,0 +1,1531 @@
+{
+  "track": "Modern Jazz Samba",
+  "artist": "Kevin MacLeod",
+  "entry_seconds": 0.041,
+  "source_joins": [
+    [
+      48.0,
+      320.0,
+      -0.094,
+      0.018
+    ],
+    [
+      56.0,
+      332.0,
+      -0.096,
+      0.021
+    ]
+  ],
+  "edit": "D",
+  "frames": 2730,
+  "fps": 60,
+  "bpm": 85,
+  "rate": 48000,
+  "max_quantization_ms": 8.25,
+  "pcm_sha256": "776e159dc228837d818285d10d99edfda99245c38531e1c428cfa2d88cb75a83",
+  "cues": [
+    {
+      "frame": 2,
+      "sample": 1968,
+      "beat": 0.0,
+      "action": "yellow unfurls",
+      "source": "original synthesis",
+      "peak_sample": 2125
+    },
+    {
+      "frame": 55,
+      "sample": 44321,
+      "beat": 1.250002,
+      "action": "red",
+      "source": "original synthesis",
+      "peak_sample": 44613
+    },
+    {
+      "frame": 77,
+      "sample": 61262,
+      "beat": 1.749997,
+      "action": "green",
+      "source": "original synthesis",
+      "peak_sample": 61566
+    },
+    {
+      "frame": 105,
+      "sample": 83624,
+      "beat": 2.409986,
+      "action": "aperture",
+      "source": "original synthesis",
+      "peak_sample": 103182
+    },
+    {
+      "frame": 171,
+      "sample": 137159,
+      "beat": 3.990012,
+      "action": "through",
+      "source": "original synthesis",
+      "peak_sample": 137315
+    },
+    {
+      "frame": 181,
+      "sample": 144613,
+      "beat": 4.210009,
+      "action": "stripes",
+      "source": "original synthesis",
+      "peak_sample": 144676
+    },
+    {
+      "frame": 235,
+      "sample": 188321,
+      "beat": 5.500002,
+      "action": "red cell",
+      "source": "original synthesis",
+      "peak_sample": 188613
+    },
+    {
+      "frame": 276,
+      "sample": 221187,
+      "beat": 6.470005,
+      "action": "turn",
+      "source": "original synthesis",
+      "peak_sample": 236044
+    },
+    {
+      "frame": 278,
+      "sample": 222203,
+      "beat": 6.499991,
+      "action": "green cell",
+      "source": "original synthesis",
+      "peak_sample": 222507
+    },
+    {
+      "frame": 320,
+      "sample": 256086,
+      "beat": 7.50001,
+      "action": "where",
+      "source": "original synthesis",
+      "peak_sample": 256379
+    },
+    {
+      "frame": 337,
+      "sample": 269639,
+      "beat": 7.900012,
+      "action": "yellow",
+      "source": "original synthesis",
+      "peak_sample": 269973
+    },
+    {
+      "frame": 414,
+      "sample": 330966,
+      "beat": 9.71001,
+      "action": "turn",
+      "source": "original synthesis",
+      "peak_sample": 348019
+    },
+    {
+      "frame": 422,
+      "sample": 337844,
+      "beat": 9.913007,
+      "action": "scan",
+      "source": "original synthesis",
+      "peak_sample": 337907
+    },
+    {
+      "frame": 427,
+      "sample": 341808,
+      "beat": 10.03,
+      "action": "paper",
+      "source": "original synthesis",
+      "peak_sample": 362330
+    },
+    {
+      "frame": 470,
+      "sample": 376029,
+      "beat": 11.039995,
+      "action": "source 1",
+      "source": "original synthesis",
+      "peak_sample": 376322
+    },
+    {
+      "frame": 476,
+      "sample": 380434,
+      "beat": 11.170003,
+      "action": "source 2",
+      "source": "original synthesis",
+      "peak_sample": 380738
+    },
+    {
+      "frame": 481,
+      "sample": 384839,
+      "beat": 11.300012,
+      "action": "source 3",
+      "source": "original synthesis",
+      "peak_sample": 385091
+    },
+    {
+      "frame": 559,
+      "sample": 446843,
+      "beat": 13.129991,
+      "action": "board",
+      "source": "original synthesis",
+      "peak_sample": 473883
+    },
+    {
+      "frame": 619,
+      "sample": 494956,
+      "beat": 14.549993,
+      "action": "into chip",
+      "source": "original synthesis",
+      "peak_sample": 511922
+    },
+    {
+      "frame": 711,
+      "sample": 569159,
+      "beat": 16.740012,
+      "action": "generate Mind Map",
+      "source": "original synthesis",
+      "peak_sample": 569197
+    },
+    {
+      "frame": 712,
+      "sample": 569497,
+      "beat": 16.749988,
+      "action": "map",
+      "source": "original synthesis",
+      "peak_sample": 569694
+    },
+    {
+      "frame": 717,
+      "sample": 573733,
+      "beat": 16.875009,
+      "action": "leaves",
+      "source": "original synthesis",
+      "peak_sample": 594554
+    },
+    {
+      "frame": 718,
+      "sample": 574207,
+      "beat": 16.888998,
+      "action": "inside the map",
+      "source": "original synthesis",
+      "peak_sample": 574362
+    },
+    {
+      "frame": 724,
+      "sample": 579222,
+      "beat": 17.03701,
+      "action": "open",
+      "source": "original synthesis",
+      "peak_sample": 579286
+    },
+    {
+      "frame": 760,
+      "sample": 608293,
+      "beat": 17.895009,
+      "action": "light 1",
+      "source": "original synthesis",
+      "peak_sample": 608587
+    },
+    {
+      "frame": 764,
+      "sample": 611037,
+      "beat": 17.975995,
+      "action": "light 2",
+      "source": "original synthesis",
+      "peak_sample": 611235
+    },
+    {
+      "frame": 765,
+      "sample": 612359,
+      "beat": 18.015012,
+      "action": "hinge",
+      "source": "original synthesis",
+      "peak_sample": 612457
+    },
+    {
+      "frame": 767,
+      "sample": 613782,
+      "beat": 18.05701,
+      "action": "light 3",
+      "source": "original synthesis",
+      "peak_sample": 614037
+    },
+    {
+      "frame": 804,
+      "sample": 643158,
+      "beat": 18.92401,
+      "action": "in Studio",
+      "source": "original synthesis",
+      "peak_sample": 643395
+    },
+    {
+      "frame": 871,
+      "sample": 696455,
+      "beat": 20.497012,
+      "action": "open map",
+      "source": "original synthesis",
+      "peak_sample": 696495
+    },
+    {
+      "frame": 879,
+      "sample": 702926,
+      "beat": 20.687997,
+      "action": "skim",
+      "source": "original synthesis",
+      "peak_sample": 722072
+    },
+    {
+      "frame": 946,
+      "sample": 756867,
+      "beat": 22.280005,
+      "action": "node",
+      "source": "original synthesis",
+      "peak_sample": 757023
+    },
+    {
+      "frame": 974,
+      "sample": 779229,
+      "beat": 22.939995,
+      "action": "branches",
+      "source": "original synthesis",
+      "peak_sample": 795095
+    },
+    {
+      "frame": 1026,
+      "sample": 820498,
+      "beat": 24.158003,
+      "action": "branch 1",
+      "source": "original synthesis",
+      "peak_sample": 820739
+    },
+    {
+      "frame": 1031,
+      "sample": 824530,
+      "beat": 24.277003,
+      "action": "branch 2",
+      "source": "original synthesis",
+      "peak_sample": 824835
+    },
+    {
+      "frame": 1036,
+      "sample": 828562,
+      "beat": 24.396003,
+      "action": "branch 3",
+      "source": "original synthesis",
+      "peak_sample": 828815
+    },
+    {
+      "frame": 1106,
+      "sample": 884536,
+      "beat": 26.048014,
+      "action": "arrive",
+      "source": "original synthesis",
+      "peak_sample": 899143
+    },
+    {
+      "frame": 1166,
+      "sample": 932920,
+      "beat": 27.476014,
+      "action": "expand Mixing light",
+      "source": "original synthesis",
+      "peak_sample": 932955
+    },
+    {
+      "frame": 1173,
+      "sample": 938578,
+      "beat": 27.643003,
+      "action": "turn arrow",
+      "source": "original synthesis",
+      "peak_sample": 938736
+    },
+    {
+      "frame": 1180,
+      "sample": 944338,
+      "beat": 27.813003,
+      "action": "line",
+      "source": "original synthesis",
+      "peak_sample": 944401
+    },
+    {
+      "frame": 1182,
+      "sample": 945693,
+      "beat": 27.852995,
+      "action": "thread 1",
+      "source": "original synthesis",
+      "peak_sample": 964551
+    },
+    {
+      "frame": 1187,
+      "sample": 949522,
+      "beat": 27.966003,
+      "action": "thread 2",
+      "source": "original synthesis",
+      "peak_sample": 977417
+    },
+    {
+      "frame": 1195,
+      "sample": 956231,
+      "beat": 28.164012,
+      "action": "thread 3",
+      "source": "original synthesis",
+      "peak_sample": 977668
+    },
+    {
+      "frame": 1265,
+      "sample": 1012103,
+      "beat": 29.813012,
+      "action": "leaf 1",
+      "source": "original synthesis",
+      "peak_sample": 1012393
+    },
+    {
+      "frame": 1271,
+      "sample": 1016812,
+      "beat": 29.951993,
+      "action": "leaf 2",
+      "source": "original synthesis",
+      "peak_sample": 1017112
+    },
+    {
+      "frame": 1277,
+      "sample": 1021522,
+      "beat": 30.091003,
+      "action": "leaf 3",
+      "source": "original synthesis",
+      "peak_sample": 1021776
+    },
+    {
+      "frame": 1386,
+      "sample": 1108972,
+      "beat": 32.671993,
+      "action": "choose Yellow",
+      "source": "original synthesis",
+      "peak_sample": 1109010
+    },
+    {
+      "frame": 1386,
+      "sample": 1108972,
+      "beat": 32.671993,
+      "action": "Yellow",
+      "source": "original synthesis",
+      "peak_sample": 1109274
+    },
+    {
+      "frame": 1437,
+      "sample": 1149360,
+      "beat": 33.864,
+      "action": "prompt",
+      "source": "original synthesis",
+      "peak_sample": 1160276
+    },
+    {
+      "frame": 1468,
+      "sample": 1174738,
+      "beat": 34.613003,
+      "action": "question",
+      "source": "original synthesis",
+      "peak_sample": 1175034
+    },
+    {
+      "frame": 1483,
+      "sample": 1186190,
+      "beat": 34.950997,
+      "action": "thinking 1",
+      "source": "original synthesis",
+      "peak_sample": 1186320
+    },
+    {
+      "frame": 1487,
+      "sample": 1189307,
+      "beat": 35.042991,
+      "action": "thinking 2",
+      "source": "original synthesis",
+      "peak_sample": 1189505
+    },
+    {
+      "frame": 1491,
+      "sample": 1192424,
+      "beat": 35.134986,
+      "action": "thinking 3",
+      "source": "original synthesis",
+      "peak_sample": 1192599
+    },
+    {
+      "frame": 1578,
+      "sample": 1262595,
+      "beat": 37.206005,
+      "action": "answer",
+      "source": "original synthesis",
+      "peak_sample": 1262620
+    },
+    {
+      "frame": 1611,
+      "sample": 1289057,
+      "beat": 37.987002,
+      "action": "reply",
+      "source": "original synthesis",
+      "peak_sample": 1289208
+    },
+    {
+      "frame": 1769,
+      "sample": 1415506,
+      "beat": 41.719003,
+      "action": "Red",
+      "source": "original synthesis",
+      "peak_sample": 1415796
+    },
+    {
+      "frame": 1777,
+      "sample": 1421571,
+      "beat": 41.898005,
+      "action": "off the page",
+      "source": "original synthesis",
+      "peak_sample": 1435785
+    },
+    {
+      "frame": 1793,
+      "sample": 1434243,
+      "beat": 42.272005,
+      "action": "green",
+      "source": "original synthesis",
+      "peak_sample": 1434437
+    },
+    {
+      "frame": 1882,
+      "sample": 1505480,
+      "beat": 44.374486,
+      "action": "Red shutters",
+      "source": "original synthesis",
+      "peak_sample": 1505576
+    },
+    {
+      "frame": 1888,
+      "sample": 1510004,
+      "beat": 44.508007,
+      "action": "red fold",
+      "source": "original synthesis",
+      "peak_sample": 1534027
+    },
+    {
+      "frame": 1889,
+      "sample": 1511207,
+      "beat": 44.543512,
+      "action": "green shutters",
+      "source": "original synthesis",
+      "peak_sample": 1511234
+    },
+    {
+      "frame": 1896,
+      "sample": 1516882,
+      "beat": 44.711003,
+      "action": "green fold",
+      "source": "original synthesis",
+      "peak_sample": 1545526
+    },
+    {
+      "frame": 1972,
+      "sample": 1577260,
+      "beat": 46.492993,
+      "action": "in phase",
+      "source": "original synthesis",
+      "peak_sample": 1577502
+    },
+    {
+      "frame": 1975,
+      "sample": 1579971,
+      "beat": 46.573005,
+      "action": "see the o",
+      "source": "original synthesis",
+      "peak_sample": 1603985
+    },
+    {
+      "frame": 2037,
+      "sample": 1629371,
+      "beat": 48.030991,
+      "action": "yellow comes back",
+      "source": "original synthesis",
+      "peak_sample": 1629840
+    },
+    {
+      "frame": 2040,
+      "sample": 1631811,
+      "beat": 48.103005,
+      "action": "lift",
+      "source": "original synthesis",
+      "peak_sample": 1631858
+    },
+    {
+      "frame": 2181,
+      "sample": 1744707,
+      "beat": 51.435005,
+      "action": "flatten",
+      "source": "original synthesis",
+      "peak_sample": 1744736
+    },
+    {
+      "frame": 2327,
+      "sample": 1861940,
+      "beat": 54.895007,
+      "action": "first l",
+      "source": "original synthesis",
+      "peak_sample": 1862173
+    },
+    {
+      "frame": 2347,
+      "sample": 1877932,
+      "beat": 55.366993,
+      "action": "second l",
+      "source": "original synthesis",
+      "peak_sample": 1878328
+    },
+    {
+      "frame": 2378,
+      "sample": 1902090,
+      "beat": 56.07999,
+      "action": "fold again",
+      "source": "original synthesis",
+      "peak_sample": 1902156
+    },
+    {
+      "frame": 2390,
+      "sample": 1911747,
+      "beat": 56.365005,
+      "action": "white",
+      "source": "original synthesis",
+      "peak_sample": 1928867
+    },
+    {
+      "frame": 2426,
+      "sample": 1940411,
+      "beat": 57.210991,
+      "action": "shut",
+      "source": "original synthesis",
+      "peak_sample": 1940477
+    },
+    {
+      "frame": 2493,
+      "sample": 1994454,
+      "beat": 58.80601,
+      "action": "map icon",
+      "source": "original synthesis",
+      "peak_sample": 1994746
+    },
+    {
+      "frame": 2510,
+      "sample": 2008345,
+      "beat": 59.215988,
+      "action": "Mind Maps",
+      "source": "original synthesis",
+      "peak_sample": 2008627
+    },
+    {
+      "frame": 2542,
+      "sample": 2033927,
+      "beat": 59.971012,
+      "action": "NotebookLM",
+      "source": "original synthesis",
+      "peak_sample": 2034303
+    }
+  ],
+  "contacts": [
+    {
+      "frame": 0,
+      "seconds": 0.0,
+      "beat": -0.05808,
+      "action": "Yellow splits into red and green"
+    },
+    {
+      "frame": 55,
+      "seconds": 0.916667,
+      "beat": 1.25,
+      "action": "First red stroke"
+    },
+    {
+      "frame": 77,
+      "seconds": 1.283333,
+      "beat": 1.75,
+      "action": "Second green stroke"
+    },
+    {
+      "frame": 105,
+      "seconds": 1.75,
+      "beat": 2.43,
+      "action": "Into the o"
+    },
+    {
+      "frame": 157,
+      "seconds": 2.616667,
+      "beat": 3.64,
+      "action": "Three subpixels resolve"
+    },
+    {
+      "frame": 235,
+      "seconds": 3.916667,
+      "beat": 5.5,
+      "action": "Red is lit"
+    },
+    {
+      "frame": 278,
+      "seconds": 4.633333,
+      "beat": 6.5,
+      "action": "Green is lit"
+    },
+    {
+      "frame": 339,
+      "seconds": 5.65,
+      "beat": 7.94,
+      "action": "Where’s the yellow?"
+    },
+    {
+      "frame": 447,
+      "seconds": 7.45,
+      "beat": 10.49,
+      "action": "The apertures turn into three sources"
+    },
+    {
+      "frame": 491,
+      "seconds": 8.183333,
+      "beat": 11.54,
+      "action": "Subpixels, Mixing light, Viewing distance"
+    },
+    {
+      "frame": 604,
+      "seconds": 10.066667,
+      "beat": 14.2,
+      "action": "RGB screens in NotebookLM"
+    },
+    {
+      "frame": 676,
+      "seconds": 11.266667,
+      "beat": 15.905,
+      "action": "Mind Map"
+    },
+    {
+      "frame": 711,
+      "seconds": 11.85,
+      "beat": 16.74,
+      "action": "Select Mind Map"
+    },
+    {
+      "frame": 761,
+      "seconds": 12.683333,
+      "beat": 17.911,
+      "action": "Inside the folds"
+    },
+    {
+      "frame": 824,
+      "seconds": 13.733333,
+      "beat": 19.39,
+      "action": "Color on RGB screens in Studio"
+    },
+    {
+      "frame": 871,
+      "seconds": 14.516667,
+      "beat": 20.497,
+      "action": "Open the saved map"
+    },
+    {
+      "frame": 934,
+      "seconds": 15.566667,
+      "beat": 21.99,
+      "action": "RGB screens becomes the root"
+    },
+    {
+      "frame": 1040,
+      "seconds": 17.333333,
+      "beat": 24.507,
+      "action": "Three linked topics"
+    },
+    {
+      "frame": 1166,
+      "seconds": 19.433333,
+      "beat": 27.476,
+      "action": "Expand Mixing light"
+    },
+    {
+      "frame": 1215,
+      "seconds": 20.25,
+      "beat": 28.631,
+      "action": "Split into pairs of light"
+    },
+    {
+      "frame": 1265,
+      "seconds": 21.083333,
+      "beat": 29.813,
+      "action": "Red and green make yellow"
+    },
+    {
+      "frame": 1271,
+      "seconds": 21.183333,
+      "beat": 29.952,
+      "action": "Green and blue make cyan"
+    },
+    {
+      "frame": 1277,
+      "seconds": 21.283333,
+      "beat": 30.091,
+      "action": "Blue and red make magenta"
+    },
+    {
+      "frame": 1310,
+      "seconds": 21.833333,
+      "beat": 30.87,
+      "action": "Yellow, Cyan and Magenta"
+    },
+    {
+      "frame": 1386,
+      "seconds": 23.1,
+      "beat": 32.672,
+      "action": "Select Yellow"
+    },
+    {
+      "frame": 1433,
+      "seconds": 23.883333,
+      "beat": 33.78,
+      "action": "The selected node becomes the chat prompt"
+    },
+    {
+      "frame": 1483,
+      "seconds": 24.716667,
+      "beat": 34.965,
+      "action": "A question in the context of Mixing light"
+    },
+    {
+      "frame": 1611,
+      "seconds": 26.85,
+      "beat": 37.987,
+      "action": "Red and green subpixels blend into yellow from afar."
+    },
+    {
+      "frame": 1769,
+      "seconds": 29.483333,
+      "beat": 41.719,
+      "action": "Red lifts off the page"
+    },
+    {
+      "frame": 1793,
+      "seconds": 29.883333,
+      "beat": 42.272,
+      "action": "Green lifts off the page"
+    },
+    {
+      "frame": 1882,
+      "seconds": 31.366667,
+      "beat": 44.3745,
+      "action": "The middle red shutter turns"
+    },
+    {
+      "frame": 1889,
+      "seconds": 31.483333,
+      "beat": 44.5435,
+      "action": "The middle green shutter turns"
+    },
+    {
+      "frame": 1922,
+      "seconds": 32.033333,
+      "beat": 45.322,
+      "action": "The two channels weave together"
+    },
+    {
+      "frame": 1975,
+      "seconds": 32.916667,
+      "beat": 46.585,
+      "action": "A yellow aperture"
+    },
+    {
+      "frame": 2037,
+      "seconds": 33.95,
+      "beat": 48.031,
+      "action": "Pull back through the same o"
+    },
+    {
+      "frame": 2067,
+      "seconds": 34.45,
+      "beat": 48.751,
+      "action": "Both channels read as yellow"
+    },
+    {
+      "frame": 2289,
+      "seconds": 38.15,
+      "beat": 53.991,
+      "action": "The word settles"
+    },
+    {
+      "frame": 2327,
+      "seconds": 38.783333,
+      "beat": 54.895,
+      "action": "The first l lights red"
+    },
+    {
+      "frame": 2347,
+      "seconds": 39.116667,
+      "beat": 55.367,
+      "action": "The second l lights green"
+    },
+    {
+      "frame": 2395,
+      "seconds": 39.916667,
+      "beat": 56.48,
+      "action": "The three leaves become a map"
+    },
+    {
+      "frame": 2493,
+      "seconds": 41.55,
+      "beat": 58.806,
+      "action": "The purple feature icon"
+    },
+    {
+      "frame": 2542,
+      "seconds": 42.366667,
+      "beat": 59.971,
+      "action": "NotebookLM Mind Maps"
+    },
+    {
+      "frame": 2729,
+      "seconds": 45.483333,
+      "beat": 64.37664,
+      "action": "Last frame"
+    }
+  ],
+  "shutters": [
+    {
+      "frame": 1892,
+      "sample": 1513317,
+      "channel": "red",
+      "index": 0,
+      "offset_ms": -0.00273
+    },
+    {
+      "frame": 1891,
+      "sample": 1512795,
+      "channel": "red",
+      "index": 1,
+      "offset_ms": 0.00652
+    },
+    {
+      "frame": 1890,
+      "sample": 1512272,
+      "channel": "red",
+      "index": 2,
+      "offset_ms": -0.00506
+    },
+    {
+      "frame": 1890,
+      "sample": 1511750,
+      "channel": "red",
+      "index": 3,
+      "offset_ms": 0.00419
+    },
+    {
+      "frame": 1889,
+      "sample": 1511227,
+      "channel": "red",
+      "index": 4,
+      "offset_ms": -0.00739
+    },
+    {
+      "frame": 1888,
+      "sample": 1510705,
+      "channel": "red",
+      "index": 5,
+      "offset_ms": 0.00186
+    },
+    {
+      "frame": 1888,
+      "sample": 1510182,
+      "channel": "red",
+      "index": 6,
+      "offset_ms": -0.00972
+    },
+    {
+      "frame": 1887,
+      "sample": 1509660,
+      "channel": "red",
+      "index": 7,
+      "offset_ms": -0.00047
+    },
+    {
+      "frame": 1886,
+      "sample": 1509138,
+      "channel": "red",
+      "index": 8,
+      "offset_ms": 0.00878
+    },
+    {
+      "frame": 1886,
+      "sample": 1508615,
+      "channel": "red",
+      "index": 9,
+      "offset_ms": -0.00281
+    },
+    {
+      "frame": 1885,
+      "sample": 1508093,
+      "channel": "red",
+      "index": 10,
+      "offset_ms": 0.00644
+    },
+    {
+      "frame": 1884,
+      "sample": 1507570,
+      "channel": "red",
+      "index": 11,
+      "offset_ms": -0.00514
+    },
+    {
+      "frame": 1884,
+      "sample": 1507048,
+      "channel": "red",
+      "index": 12,
+      "offset_ms": 0.00411
+    },
+    {
+      "frame": 1883,
+      "sample": 1506525,
+      "channel": "red",
+      "index": 13,
+      "offset_ms": -0.00747
+    },
+    {
+      "frame": 1883,
+      "sample": 1506003,
+      "channel": "red",
+      "index": 14,
+      "offset_ms": 0.00178
+    },
+    {
+      "frame": 1882,
+      "sample": 1505480,
+      "channel": "red",
+      "index": 15,
+      "offset_ms": -0.0098
+    },
+    {
+      "frame": 1881,
+      "sample": 1504958,
+      "channel": "red",
+      "index": 16,
+      "offset_ms": -0.00055
+    },
+    {
+      "frame": 1881,
+      "sample": 1504436,
+      "channel": "red",
+      "index": 17,
+      "offset_ms": 0.0087
+    },
+    {
+      "frame": 1880,
+      "sample": 1503913,
+      "channel": "red",
+      "index": 18,
+      "offset_ms": -0.00289
+    },
+    {
+      "frame": 1879,
+      "sample": 1503391,
+      "channel": "red",
+      "index": 19,
+      "offset_ms": 0.00636
+    },
+    {
+      "frame": 1879,
+      "sample": 1502868,
+      "channel": "red",
+      "index": 20,
+      "offset_ms": -0.00522
+    },
+    {
+      "frame": 1878,
+      "sample": 1502346,
+      "channel": "red",
+      "index": 21,
+      "offset_ms": 0.00403
+    },
+    {
+      "frame": 1877,
+      "sample": 1501823,
+      "channel": "red",
+      "index": 22,
+      "offset_ms": -0.00755
+    },
+    {
+      "frame": 1877,
+      "sample": 1501301,
+      "channel": "red",
+      "index": 23,
+      "offset_ms": 0.0017
+    },
+    {
+      "frame": 1876,
+      "sample": 1500778,
+      "channel": "red",
+      "index": 24,
+      "offset_ms": -0.00988
+    },
+    {
+      "frame": 1875,
+      "sample": 1500256,
+      "channel": "red",
+      "index": 25,
+      "offset_ms": -0.00063
+    },
+    {
+      "frame": 1875,
+      "sample": 1499734,
+      "channel": "red",
+      "index": 26,
+      "offset_ms": 0.00862
+    },
+    {
+      "frame": 1874,
+      "sample": 1499211,
+      "channel": "red",
+      "index": 27,
+      "offset_ms": -0.00296
+    },
+    {
+      "frame": 1873,
+      "sample": 1498689,
+      "channel": "red",
+      "index": 28,
+      "offset_ms": 0.00629
+    },
+    {
+      "frame": 1873,
+      "sample": 1498166,
+      "channel": "red",
+      "index": 29,
+      "offset_ms": -0.0053
+    },
+    {
+      "frame": 1872,
+      "sample": 1497644,
+      "channel": "red",
+      "index": 30,
+      "offset_ms": 0.00395
+    },
+    {
+      "frame": 1881,
+      "sample": 1504878,
+      "channel": "green",
+      "index": 0,
+      "offset_ms": -0.00498
+    },
+    {
+      "frame": 1882,
+      "sample": 1505300,
+      "channel": "green",
+      "index": 1,
+      "offset_ms": -0.00269
+    },
+    {
+      "frame": 1882,
+      "sample": 1505722,
+      "channel": "green",
+      "index": 2,
+      "offset_ms": -0.0004
+    },
+    {
+      "frame": 1883,
+      "sample": 1506144,
+      "channel": "green",
+      "index": 3,
+      "offset_ms": 0.0019
+    },
+    {
+      "frame": 1883,
+      "sample": 1506566,
+      "channel": "green",
+      "index": 4,
+      "offset_ms": 0.00419
+    },
+    {
+      "frame": 1884,
+      "sample": 1506988,
+      "channel": "green",
+      "index": 5,
+      "offset_ms": 0.00648
+    },
+    {
+      "frame": 1884,
+      "sample": 1507410,
+      "channel": "green",
+      "index": 6,
+      "offset_ms": 0.00878
+    },
+    {
+      "frame": 1885,
+      "sample": 1507831,
+      "channel": "green",
+      "index": 7,
+      "offset_ms": -0.00976
+    },
+    {
+      "frame": 1885,
+      "sample": 1508253,
+      "channel": "green",
+      "index": 8,
+      "offset_ms": -0.00747
+    },
+    {
+      "frame": 1886,
+      "sample": 1508675,
+      "channel": "green",
+      "index": 9,
+      "offset_ms": -0.00518
+    },
+    {
+      "frame": 1886,
+      "sample": 1509097,
+      "channel": "green",
+      "index": 10,
+      "offset_ms": -0.00289
+    },
+    {
+      "frame": 1887,
+      "sample": 1509519,
+      "channel": "green",
+      "index": 11,
+      "offset_ms": -0.00059
+    },
+    {
+      "frame": 1887,
+      "sample": 1509941,
+      "channel": "green",
+      "index": 12,
+      "offset_ms": 0.0017
+    },
+    {
+      "frame": 1888,
+      "sample": 1510363,
+      "channel": "green",
+      "index": 13,
+      "offset_ms": 0.00399
+    },
+    {
+      "frame": 1888,
+      "sample": 1510785,
+      "channel": "green",
+      "index": 14,
+      "offset_ms": 0.00629
+    },
+    {
+      "frame": 1889,
+      "sample": 1511207,
+      "channel": "green",
+      "index": 15,
+      "offset_ms": 0.00858
+    },
+    {
+      "frame": 1890,
+      "sample": 1511628,
+      "channel": "green",
+      "index": 16,
+      "offset_ms": -0.00996
+    },
+    {
+      "frame": 1890,
+      "sample": 1512050,
+      "channel": "green",
+      "index": 17,
+      "offset_ms": -0.00767
+    },
+    {
+      "frame": 1891,
+      "sample": 1512472,
+      "channel": "green",
+      "index": 18,
+      "offset_ms": -0.00538
+    },
+    {
+      "frame": 1891,
+      "sample": 1512894,
+      "channel": "green",
+      "index": 19,
+      "offset_ms": -0.00308
+    },
+    {
+      "frame": 1892,
+      "sample": 1513316,
+      "channel": "green",
+      "index": 20,
+      "offset_ms": -0.00079
+    },
+    {
+      "frame": 1892,
+      "sample": 1513738,
+      "channel": "green",
+      "index": 21,
+      "offset_ms": 0.0015
+    },
+    {
+      "frame": 1893,
+      "sample": 1514160,
+      "channel": "green",
+      "index": 22,
+      "offset_ms": 0.0038
+    },
+    {
+      "frame": 1893,
+      "sample": 1514582,
+      "channel": "green",
+      "index": 23,
+      "offset_ms": 0.00609
+    },
+    {
+      "frame": 1894,
+      "sample": 1515004,
+      "channel": "green",
+      "index": 24,
+      "offset_ms": 0.00838
+    },
+    {
+      "frame": 1894,
+      "sample": 1515425,
+      "channel": "green",
+      "index": 25,
+      "offset_ms": -0.01016
+    },
+    {
+      "frame": 1895,
+      "sample": 1515847,
+      "channel": "green",
+      "index": 26,
+      "offset_ms": -0.00787
+    },
+    {
+      "frame": 1895,
+      "sample": 1516269,
+      "channel": "green",
+      "index": 27,
+      "offset_ms": -0.00557
+    },
+    {
+      "frame": 1896,
+      "sample": 1516691,
+      "channel": "green",
+      "index": 28,
+      "offset_ms": -0.00328
+    },
+    {
+      "frame": 1896,
+      "sample": 1517113,
+      "channel": "green",
+      "index": 29,
+      "offset_ms": -0.00099
+    },
+    {
+      "frame": 1897,
+      "sample": 1517535,
+      "channel": "green",
+      "index": 30,
+      "offset_ms": 0.0013
+    }
+  ],
+  "color_pairs": [
+    {
+      "result": "yellow",
+      "notes": [
+        {
+          "color": "red",
+          "beat": 29.813,
+          "sample": 1012103,
+          "frame": 1265
+        },
+        {
+          "color": "green",
+          "beat": 29.84,
+          "sample": 1013017,
+          "frame": 1266
+        }
+      ]
+    },
+    {
+      "result": "cyan",
+      "notes": [
+        {
+          "color": "green",
+          "beat": 29.952,
+          "sample": 1016812,
+          "frame": 1271
+        },
+        {
+          "color": "blue",
+          "beat": 29.979,
+          "sample": 1017727,
+          "frame": 1272
+        }
+      ]
+    },
+    {
+      "result": "magenta",
+      "notes": [
+        {
+          "color": "blue",
+          "beat": 30.091,
+          "sample": 1021522,
+          "frame": 1277
+        },
+        {
+          "color": "red",
+          "beat": 30.118,
+          "sample": 1022437,
+          "frame": 1278
+        }
+      ]
+    }
+  ],
+  "recorded_effects": [
+    {
+      "action": "generate Mind Map",
+      "gesture": "press",
+      "recording": "tick_002.ogg",
+      "artist": "Kenney",
+      "collection": "Interface Sounds 1.0",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b",
+      "sample": 569159,
+      "frame": 711,
+      "peak_sample": 569189,
+      "beat": 16.740012,
+      "duration_samples": 1186,
+      "rate": 48000,
+      "speed": 0.94,
+      "gain": 0.132,
+      "pan": -0.02
+    },
+    {
+      "action": "generate Mind Map",
+      "gesture": "release",
+      "recording": "click_001.ogg",
+      "artist": "Kenney",
+      "collection": "Interface Sounds 1.0",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "sample": 571175,
+      "frame": 714,
+      "peak_sample": 571233,
+      "beat": 16.799512,
+      "duration_samples": 3840,
+      "rate": 48000,
+      "speed": 0.94,
+      "gain": 0.084,
+      "pan": 0.0086
+    },
+    {
+      "action": "open map",
+      "gesture": "press",
+      "recording": "tick_002.ogg",
+      "artist": "Kenney",
+      "collection": "Interface Sounds 1.0",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b",
+      "sample": 696455,
+      "frame": 871,
+      "peak_sample": 696486,
+      "beat": 20.497012,
+      "duration_samples": 1253,
+      "rate": 48000,
+      "speed": 0.89,
+      "gain": 0.132,
+      "pan": 0.1
+    },
+    {
+      "action": "open map",
+      "gesture": "release",
+      "recording": "click_001.ogg",
+      "artist": "Kenney",
+      "collection": "Interface Sounds 1.0",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "sample": 698471,
+      "frame": 873,
+      "peak_sample": 698521,
+      "beat": 20.556512,
+      "duration_samples": 3840,
+      "rate": 48000,
+      "speed": 0.89,
+      "gain": 0.084,
+      "pan": -0.043
+    },
+    {
+      "action": "expand Mixing light",
+      "gesture": "press",
+      "recording": "tick_002.ogg",
+      "artist": "Kenney",
+      "collection": "Interface Sounds 1.0",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b",
+      "sample": 932920,
+      "frame": 1166,
+      "peak_sample": 932946,
+      "beat": 27.476014,
+      "duration_samples": 1032,
+      "rate": 48000,
+      "speed": 1.08,
+      "gain": 0.132,
+      "pan": 0.24
+    },
+    {
+      "action": "expand Mixing light",
+      "gesture": "release",
+      "recording": "click_001.ogg",
+      "artist": "Kenney",
+      "collection": "Interface Sounds 1.0",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "sample": 934936,
+      "frame": 1169,
+      "peak_sample": 934977,
+      "beat": 27.535514,
+      "duration_samples": 3840,
+      "rate": 48000,
+      "speed": 1.08,
+      "gain": 0.084,
+      "pan": -0.1032
+    },
+    {
+      "action": "choose Yellow",
+      "gesture": "press",
+      "recording": "tick_002.ogg",
+      "artist": "Kenney",
+      "collection": "Interface Sounds 1.0",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b",
+      "sample": 1108972,
+      "frame": 1386,
+      "peak_sample": 1108997,
+      "beat": 32.671993,
+      "duration_samples": 987,
+      "rate": 48000,
+      "speed": 1.13,
+      "gain": 0.132,
+      "pan": 0.225
+    },
+    {
+      "action": "choose Yellow",
+      "gesture": "release",
+      "recording": "click_001.ogg",
+      "artist": "Kenney",
+      "collection": "Interface Sounds 1.0",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/interface-sounds",
+      "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "sample": 1110988,
+      "frame": 1389,
+      "peak_sample": 1111036,
+      "beat": 32.731493,
+      "duration_samples": 3840,
+      "rate": 48000,
+      "speed": 1.13,
+      "gain": 0.084,
+      "pan": -0.09675
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "fx-1111.wav": {
+    "title": "Mouse hard clicking",
+    "role": "click.hard",
+    "align_ms": 24.1,
+    "audio": {
+      "codec_name": "pcm_s16le",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "seconds": 1.227959,
+    "sha256": "115ad8d1eee7e8c0ca5976f6ef79ff755b5e381eb0024b5bd58c17b7b3f0ac60",
+    "license": "Mixkit Sound Effects Free License",
+    "scope": "Local recording only"
+  },
+  "fx-1122.wav": {
+    "title": "Metal click",
+    "role": "click.hard",
+    "align_ms": 100,
+    "audio": {
+      "codec_name": "pcm_s24le",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "seconds": 0.99,
+    "sha256": "7363ecab59a837ebb782ee4620e6de013f25b0a7c359e950230cf0bd7f17ee17",
+    "license": "Mixkit Sound Effects Free License",
+    "scope": "Local recording only"
+  },
+  "fx-1471.wav": {
+    "title": "Cinematic wind swoosh",
+    "role": "air",
+    "align_ms": 430,
+    "audio": {
+      "codec_name": "pcm_s24le",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "seconds": 1.451995,
+    "sha256": "4b1372bb5caf024d854a657a23d6c55a0bf18b408785190acd937858cc3bd5bf",
+    "license": "Mixkit Sound Effects Free License",
+    "scope": "Local recording only"
+  },
+  "fx-1486.wav": {
+    "title": "Cinematic tunnel reverb woosh",
+    "role": "air",
+    "align_ms": 1040,
+    "audio": {
+      "codec_name": "pcm_s24le",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "seconds": 6.746984,
+    "sha256": "0c5943e1f934e51d6d40f62ce6448f38be1cbaada103fe6e4ce95c82b660733b",
+    "license": "Mixkit Sound Effects Free License",
+    "scope": "Local recording only"
+  },
+  "fx-166.wav": {
+    "title": "Fast small sweep transition",
+    "role": "air",
+    "align_ms": 330,
+    "audio": {
+      "codec_name": "pcm_s16le",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "seconds": 0.781383,
+    "sha256": "ca5a0206a7e6b12893a5727cb98a9d43ab02893153465eb21d43fb7b9e6616c3",
+    "license": "Mixkit Sound Effects Free License",
+    "scope": "Local recording only"
+  },
+  "fx-1830.wav": {
+    "title": "Metal button push",
+    "role": "click.hard",
+    "align_ms": 108.6,
+    "audio": {
+      "codec_name": "pcm_s24le",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "seconds": 0.60898,
+    "sha256": "aa0835fa6c332f3c0c877d5e1274662d4658c75c011ed0adf3833f8571224819",
+    "license": "Mixkit Sound Effects Free License",
+    "scope": "Local recording only"
+  },
+  "fx-2182.wav": {
+    "title": "Wood hard hit",
+    "role": "impact",
+    "align_ms": 55.1,
+    "audio": {
+      "codec_name": "pcm_s16le",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "seconds": 0.416667,
+    "sha256": "3076e618e5402652e2d978ec6285d990f8529fda52f59e451464104fe7f96dd4",
+    "license": "Mixkit Sound Effects Free License",
+    "scope": "Local recording only"
+  },
+  "fx-2534.wav": {
+    "title": "Keyboard key presses",
+    "role": "key",
+    "align_ms": 11.1,
+    "audio": {
+      "codec_name": "pcm_s16le",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "seconds": 1.608073,
+    "sha256": "c6a008072c18cf3cc1244c8361e39974a097a7d6192e497bb7b9c23e72b04773",
+    "license": "Mixkit Sound Effects Free License",
+    "scope": "Local recording only"
+  },
+  "fx-2857.wav": {
+    "title": "Gear fast lock tap",
+    "role": "click.hard",
+    "align_ms": 14.3,
+    "audio": {
+      "codec_name": "pcm_s16le",
+      "sample_rate": "44100",
+      "channels": 2
+    },
+    "seconds": 1.137778,
+    "sha256": "c05e7e46c1d5b9d18e9fe64161d1cc567ebfcfc2674959b6e3dd4947904cc2af",
+    "license": "Mixkit Sound Effects Free License",
+    "scope": "Local recording only"
+  },
+  "music-133.mp3": {
+    "title": "Dub Techno Groove",
+    "artist": "Alejandro Magaña (A. M.)",
+    "bpm": 123.0,
+    "grid_start_s": 0.09,
+    "tags": "dub techno, propulsive, minimal, restless",
+    "audio": {
+      "codec_name": "mp3",
+      "sample_rate": "48000",
+      "channels": 2
+    },
+    "seconds": 101.544,
+    "sha256": "6c0ce7af5afa2e983340d74cda85e93b18a62d1af99ee5f2ebb42a5f7348a536",
+    "license": "Mixkit Stock Music Free License",
+    "scope": "Local recording only"
+  },
+  "unruly.zip": {
+    "url": "https://audizer.com/sample-packs/unruly-snares-wav.zip",
+    "title": "Unruly Drums",
+    "artist": "Karoryfer Samples, Punchy mix from Audizer",
+    "page": "https://audizer.com/free-drum-kits/unruly-snares/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "059be44ec4f7357da82afa4371dc1366bc5398c68a4733b4a68d8ccfc9762578"
+  },
+  "Jost.ttf": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/jost/Jost%5Bwght%5D.ttf",
+    "title": "Jost",
+    "artist": "Jost Project Authors",
+    "page": "https://fonts.google.com/specimen/Jost",
+    "license": "SIL Open Font License 1.1",
+    "sha256": "6343b70971000b04c5d401c96ae08ce371086135e999d5e1e1413039c0213076"
+  },
+  "Jost-LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/jost/OFL.txt",
+    "title": "Jost license",
+    "artist": "Jost Project Authors",
+    "page": "https://fonts.google.com/specimen/Jost",
+    "license": "SIL Open Font License 1.1",
+    "sha256": "1af3438a4d5f0ed2bdbc5751a5a67ebf6d537334161184b7fbb68503ef0ea0c5"
+  }
+}

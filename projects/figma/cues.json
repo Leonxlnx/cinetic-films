@@ -1,0 +1,1460 @@
+[
+  {
+    "recording": "160.mp3",
+    "role": "Music",
+    "placeBeat": 0,
+    "frame": 0,
+    "sourceSeconds": 7.5295,
+    "durationBeats": 80,
+    "action": "Music"
+  },
+  {
+    "recording": "2111.wav",
+    "role": "Far stand",
+    "hitBeat": 0.63,
+    "frame": 18,
+    "inSample": -955,
+    "sourceRange": [
+      0,
+      3.8
+    ],
+    "sourceAttack": 0.29,
+    "speed": 0.92,
+    "pan": -0.17,
+    "lowpassHz": 3400,
+    "reverse": false,
+    "rms": -27,
+    "attack": 0.069,
+    "release": 1.64,
+    "action": "Far stand"
+  },
+  {
+    "recording": "1471.wav",
+    "role": "Ball rolls into focus",
+    "hitBeat": 0.66,
+    "frame": 19,
+    "inSample": -3255,
+    "sourceRange": [
+      0,
+      1.12
+    ],
+    "sourceAttack": 0.43,
+    "speed": 1.14,
+    "pan": -0.33,
+    "lowpassHz": 4700,
+    "reverse": false,
+    "rms": -23,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Ball rolls into focus"
+  },
+  {
+    "recording": "tennis.mp3",
+    "role": "Baseline contact",
+    "hitBeat": 2.03,
+    "frame": 57,
+    "inSample": 43301,
+    "sourceRange": [
+      1.112,
+      1.5470000000000002
+    ],
+    "sourceAttack": 1.157,
+    "speed": 0.91,
+    "pan": -0.14,
+    "lowpassHz": 9600,
+    "reverse": false,
+    "rms": -18,
+    "attack": 0.005,
+    "release": 0.116,
+    "action": "Baseline contact"
+  },
+  {
+    "recording": "dribble.mp3",
+    "role": "Near baseline",
+    "hitBeat": 2.045,
+    "frame": 58,
+    "inSample": 42453,
+    "sourceRange": [
+      0.158,
+      0.496
+    ],
+    "sourceAttack": 0.224,
+    "speed": 0.89,
+    "pan": -0.12,
+    "lowpassHz": 11000,
+    "reverse": false,
+    "rms": -19,
+    "attack": 0.005,
+    "release": 0.095,
+    "action": "Near baseline"
+  },
+  {
+    "recording": "2083.wav",
+    "role": "Court body",
+    "hitBeat": 2.05,
+    "frame": 58,
+    "inSample": 39325,
+    "sourceRange": [
+      0.148,
+      0.75
+    ],
+    "sourceAttack": 0.25,
+    "speed": 0.72,
+    "pan": -0.08,
+    "lowpassHz": 780,
+    "reverse": false,
+    "rms": -25,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Court body"
+  },
+  {
+    "recording": "1111.wav",
+    "role": "Select ball",
+    "hitBeat": 4.0,
+    "frame": 112,
+    "inSample": 88987,
+    "sourceRange": [
+      0.006000000000000002,
+      0.10800000000000001
+    ],
+    "sourceAttack": 0.025,
+    "speed": 0.9,
+    "pan": 0.18,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -18.5,
+    "attack": 0.002,
+    "release": 0.018,
+    "action": "Select ball"
+  },
+  {
+    "recording": "catch.mp3",
+    "role": "Freeze frame",
+    "hitBeat": 4.01,
+    "frame": 113,
+    "inSample": 87806,
+    "sourceRange": [
+      1.489,
+      1.806
+    ],
+    "sourceAttack": 1.554,
+    "speed": 1.29,
+    "pan": 0.16,
+    "lowpassHz": 6500,
+    "reverse": false,
+    "rms": -24,
+    "attack": 0.005,
+    "release": 0.079,
+    "action": "Freeze frame"
+  },
+  {
+    "recording": "1530.wav",
+    "role": "Pull back to poster",
+    "hitBeat": 5.33,
+    "frame": 150,
+    "inSample": 105765,
+    "sourceRange": [
+      0.12,
+      0.58
+    ],
+    "sourceAttack": 0.356,
+    "speed": 0.8,
+    "pan": -0.16,
+    "lowpassHz": 5800,
+    "reverse": false,
+    "rms": -26,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Pull back to poster"
+  },
+  {
+    "recording": "1461.wav",
+    "role": "Inspector push",
+    "hitBeat": 9.98,
+    "frame": 281,
+    "inSample": 215184,
+    "sourceRange": [
+      0,
+      0.49
+    ],
+    "sourceAttack": 0.16,
+    "speed": 0.82,
+    "pan": 0.32,
+    "lowpassHz": 2700,
+    "reverse": false,
+    "rms": -29,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Inspector push"
+  },
+  {
+    "recording": "1111.wav",
+    "role": "Prototype tab",
+    "hitBeat": 11.16,
+    "frame": 314,
+    "inSample": 250293,
+    "sourceRange": [
+      0.128,
+      0.22999999999999998
+    ],
+    "sourceAttack": 0.147,
+    "speed": 1.13,
+    "pan": 0.24,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -17.5,
+    "attack": 0.002,
+    "release": 0.018,
+    "action": "Prototype tab"
+  },
+  {
+    "recording": "2073.wav",
+    "role": "Connection point",
+    "hitBeat": 13.26,
+    "frame": 373,
+    "inSample": 298171,
+    "sourceRange": [
+      0,
+      0.24
+    ],
+    "sourceAttack": 0.006,
+    "speed": 1.61,
+    "pan": 0.13,
+    "lowpassHz": 4200,
+    "reverse": false,
+    "rms": -29,
+    "attack": 0.001,
+    "release": 0.05,
+    "action": "Connection point"
+  },
+  {
+    "recording": "1111.wav",
+    "role": "Drag starts",
+    "hitBeat": 15.0,
+    "frame": 422,
+    "inSample": 336475,
+    "sourceRange": [
+      0.255,
+      0.35700000000000004
+    ],
+    "sourceAttack": 0.274,
+    "speed": 0.89,
+    "pan": 0.12,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -22.5,
+    "attack": 0.002,
+    "release": 0.018,
+    "action": "Drag starts"
+  },
+  {
+    "recording": "1471.wav",
+    "role": "Draw wire",
+    "hitBeat": 16.9,
+    "frame": 475,
+    "inSample": 359679,
+    "sourceRange": [
+      0.04,
+      1.12
+    ],
+    "sourceAttack": 0.43,
+    "speed": 0.91,
+    "pan": 0.12,
+    "lowpassHz": 2300,
+    "reverse": false,
+    "rms": -33,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Draw wire"
+  },
+  {
+    "recording": "2077.wav",
+    "role": "Snap destination",
+    "hitBeat": 18.42,
+    "frame": 518,
+    "inSample": 413566,
+    "sourceRange": [
+      0,
+      0.53
+    ],
+    "sourceAttack": 0.028,
+    "speed": 1.52,
+    "pan": 0.29,
+    "lowpassHz": 6500,
+    "reverse": false,
+    "rms": -24,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Snap destination"
+  },
+  {
+    "recording": "1111.wav",
+    "role": "Release destination",
+    "hitBeat": 18.45,
+    "frame": 519,
+    "inSample": 414311,
+    "sourceRange": [
+      0.38,
+      0.48200000000000004
+    ],
+    "sourceAttack": 0.399,
+    "speed": 1.12,
+    "pan": 0.31,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -24.5,
+    "attack": 0.002,
+    "release": 0.018,
+    "action": "Release destination"
+  },
+  {
+    "recording": "1530.wav",
+    "role": "Poster pair",
+    "hitBeat": 19.65,
+    "frame": 553,
+    "inSample": 429782,
+    "sourceRange": [
+      0.12,
+      0.59
+    ],
+    "sourceAttack": 0.356,
+    "speed": 0.91,
+    "pan": -0.13,
+    "lowpassHz": 6600,
+    "reverse": true,
+    "rms": -25,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Poster pair"
+  },
+  {
+    "recording": "1461.wav",
+    "role": "Interaction inspector",
+    "hitBeat": 22.64,
+    "frame": 637,
+    "inSample": 499800,
+    "sourceRange": [
+      0,
+      0.44
+    ],
+    "sourceAttack": 0.16,
+    "speed": 0.8,
+    "pan": 0.24,
+    "lowpassHz": 3700,
+    "reverse": false,
+    "rms": -28,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Interaction inspector"
+  },
+  {
+    "recording": "1111.wav",
+    "role": "Open animation picker",
+    "hitBeat": 27.0,
+    "frame": 759,
+    "inSample": 606597,
+    "sourceRange": [
+      0.006000000000000002,
+      0.10800000000000001
+    ],
+    "sourceAttack": 0.025,
+    "speed": 1.01,
+    "pan": 0.15,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -19.5,
+    "attack": 0.002,
+    "release": 0.018,
+    "action": "Open animation picker"
+  },
+  {
+    "recording": "3124.wav",
+    "role": "Dissolve row",
+    "hitBeat": 27.76,
+    "frame": 781,
+    "inSample": 623830,
+    "sourceRange": [
+      0,
+      0.08
+    ],
+    "sourceAttack": 0.013,
+    "speed": 0.81,
+    "pan": 0.16,
+    "lowpassHz": 5600,
+    "reverse": false,
+    "rms": -30,
+    "attack": 0.001,
+    "release": 0.012,
+    "action": "Dissolve row"
+  },
+  {
+    "recording": "3124.wav",
+    "role": "Smart animate row",
+    "hitBeat": 28.27,
+    "frame": 795,
+    "inSample": 635523,
+    "sourceRange": [
+      0,
+      0.08
+    ],
+    "sourceAttack": 0.013,
+    "speed": 1.13,
+    "pan": 0.16,
+    "lowpassHz": 5600,
+    "reverse": false,
+    "rms": -27,
+    "attack": 0.001,
+    "release": 0.012,
+    "action": "Smart animate row"
+  },
+  {
+    "recording": "1111.wav",
+    "role": "Smart animate",
+    "hitBeat": 30.0,
+    "frame": 844,
+    "inSample": 673975,
+    "sourceRange": [
+      0.13,
+      0.23199999999999998
+    ],
+    "sourceAttack": 0.149,
+    "speed": 0.89,
+    "pan": 0.13,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -18.5,
+    "attack": 0.002,
+    "release": 0.018,
+    "action": "Smart animate"
+  },
+  {
+    "recording": "catch.mp3",
+    "role": "Transition catch",
+    "hitBeat": 30.01,
+    "frame": 844,
+    "inSample": 672439,
+    "sourceRange": [
+      2.171,
+      2.539
+    ],
+    "sourceAttack": 2.236,
+    "speed": 1.12,
+    "pan": 0.13,
+    "lowpassHz": 5800,
+    "reverse": false,
+    "rms": -26,
+    "attack": 0.005,
+    "release": 0.089,
+    "action": "Transition catch"
+  },
+  {
+    "recording": "2073.wav",
+    "role": "Transition engages",
+    "hitBeat": 30.05,
+    "frame": 845,
+    "inSample": 675883,
+    "sourceRange": [
+      0,
+      0.22
+    ],
+    "sourceAttack": 0.006,
+    "speed": 1.19,
+    "pan": 0.21,
+    "lowpassHz": 4100,
+    "reverse": false,
+    "rms": -26,
+    "attack": 0.001,
+    "release": 0.05,
+    "action": "Transition engages"
+  },
+  {
+    "recording": "1111.wav",
+    "role": "Select duration",
+    "hitBeat": 32.64,
+    "frame": 918,
+    "inSample": 733563,
+    "sourceRange": [
+      0.255,
+      0.35700000000000004
+    ],
+    "sourceAttack": 0.274,
+    "speed": 1.09,
+    "pan": 0.05,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -21.5,
+    "attack": 0.002,
+    "release": 0.018,
+    "action": "Select duration"
+  },
+  {
+    "recording": "2534.wav",
+    "role": "Duration key",
+    "hitBeat": 33.14,
+    "frame": 932,
+    "inSample": 745209,
+    "sourceRange": [
+      0.002,
+      0.14300000000000002
+    ],
+    "sourceAttack": 0.011,
+    "speed": 0.98,
+    "pan": 0.12,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -25,
+    "attack": 0.001,
+    "release": 0.03,
+    "action": "Duration key"
+  },
+  {
+    "recording": "2534.wav",
+    "role": "Duration key",
+    "hitBeat": 33.43,
+    "frame": 940,
+    "inSample": 751747,
+    "sourceRange": [
+      0.212,
+      0.353
+    ],
+    "sourceAttack": 0.221,
+    "speed": 1.01,
+    "pan": 0.12,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -25,
+    "attack": 0.001,
+    "release": 0.03,
+    "action": "Duration key"
+  },
+  {
+    "recording": "2534.wav",
+    "role": "Duration key",
+    "hitBeat": 33.64,
+    "frame": 946,
+    "inSample": 756485,
+    "sourceRange": [
+      0.433,
+      0.5740000000000001
+    ],
+    "sourceAttack": 0.442,
+    "speed": 1.04,
+    "pan": 0.12,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -25,
+    "attack": 0.001,
+    "release": 0.03,
+    "action": "Duration key"
+  },
+  {
+    "recording": "2534.wav",
+    "role": "Duration key",
+    "hitBeat": 34.24,
+    "frame": 963,
+    "inSample": 769996,
+    "sourceRange": [
+      0.002,
+      0.14300000000000002
+    ],
+    "sourceAttack": 0.011,
+    "speed": 1.07,
+    "pan": 0.12,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -22,
+    "attack": 0.001,
+    "release": 0.03,
+    "action": "Duration key"
+  },
+  {
+    "recording": "1461.wav",
+    "role": "Pan to play",
+    "hitBeat": 36.64,
+    "frame": 1030,
+    "inSample": 814295,
+    "sourceRange": [
+      0.0,
+      0.55
+    ],
+    "sourceAttack": 0.16,
+    "speed": 0.76,
+    "pan": 0.35,
+    "lowpassHz": 4100,
+    "reverse": false,
+    "rms": -24,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Pan to play"
+  },
+  {
+    "recording": "1111.wav",
+    "role": "Present",
+    "hitBeat": 38.0,
+    "frame": 1069,
+    "inSample": 853901,
+    "sourceRange": [
+      0.002999999999999999,
+      0.10500000000000001
+    ],
+    "sourceAttack": 0.022,
+    "speed": 0.83,
+    "pan": 0.14,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -15.0,
+    "attack": 0.002,
+    "release": 0.018,
+    "action": "Present"
+  },
+  {
+    "recording": "2384.wav",
+    "role": "Presentation cut",
+    "hitBeat": 38.24,
+    "frame": 1076,
+    "inSample": 856392,
+    "sourceRange": [
+      0.02,
+      0.28
+    ],
+    "sourceAttack": 0.106,
+    "speed": 1.03,
+    "pan": 0.18,
+    "lowpassHz": 6500,
+    "reverse": false,
+    "rms": -21,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Presentation cut"
+  },
+  {
+    "recording": "1111.wav",
+    "role": "Trigger hotspot",
+    "hitBeat": 42.0,
+    "frame": 1181,
+    "inSample": 944123,
+    "sourceRange": [
+      0.377,
+      0.47900000000000004
+    ],
+    "sourceAttack": 0.396,
+    "speed": 1.04,
+    "pan": 0.32,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -16.0,
+    "attack": 0.002,
+    "release": 0.018,
+    "action": "Trigger hotspot"
+  },
+  {
+    "recording": "smash.mp3",
+    "role": "First serve",
+    "hitBeat": 42.027,
+    "frame": 1182,
+    "inSample": 945522,
+    "sourceRange": [
+      0,
+      0.47
+    ],
+    "sourceAttack": 0.002,
+    "speed": 1.12,
+    "pan": 0.22,
+    "lowpassHz": 9800,
+    "reverse": false,
+    "rms": -15.5,
+    "attack": 0.0003,
+    "release": 0.114,
+    "action": "First serve"
+  },
+  {
+    "recording": "tennis.mp3",
+    "role": "Ball changes ends",
+    "hitBeat": 42.06,
+    "frame": 1183,
+    "inSample": 944594,
+    "sourceRange": [
+      2.386,
+      2.821
+    ],
+    "sourceAttack": 2.431,
+    "speed": 1.23,
+    "pan": 0.22,
+    "lowpassHz": 9600,
+    "reverse": false,
+    "rms": -23,
+    "attack": 0.005,
+    "release": 0.116,
+    "action": "Ball changes ends"
+  },
+  {
+    "recording": "1471.wav",
+    "role": "Follow Smart animate",
+    "hitBeat": 42.66,
+    "frame": 1200,
+    "inSample": 944899,
+    "sourceRange": [
+      0.05,
+      1.16
+    ],
+    "sourceAttack": 0.43,
+    "speed": 1.22,
+    "pan": -0.24,
+    "lowpassHz": 4600,
+    "reverse": false,
+    "rms": -24,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Follow Smart animate"
+  },
+  {
+    "recording": "2077.wav",
+    "role": "Ace lands",
+    "hitBeat": 43.84,
+    "frame": 1233,
+    "inSample": 985211,
+    "sourceRange": [
+      0,
+      0.51
+    ],
+    "sourceAttack": 0.028,
+    "speed": 1.13,
+    "pan": -0.32,
+    "lowpassHz": 3800,
+    "reverse": false,
+    "rms": -22,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Ace lands"
+  },
+  {
+    "recording": "2111.wav",
+    "role": "First cheer",
+    "hitBeat": 45.46,
+    "frame": 1279,
+    "inSample": 969707,
+    "sourceRange": [
+      0.05,
+      4.52
+    ],
+    "sourceAttack": 0.98,
+    "speed": 0.84,
+    "pan": 0.1,
+    "lowpassHz": 4300,
+    "reverse": false,
+    "rms": -28,
+    "attack": 0.58,
+    "release": 1.04,
+    "action": "First cheer"
+  },
+  {
+    "recording": "1482.wav",
+    "role": "Cut through felt",
+    "hitBeat": 47.78,
+    "frame": 1344,
+    "inSample": 1045793,
+    "sourceRange": [
+      0.21,
+      1.6
+    ],
+    "sourceAttack": 0.96,
+    "speed": 1.05,
+    "pan": -0.07,
+    "lowpassHz": 4300,
+    "reverse": true,
+    "rms": -21,
+    "attack": 0.005,
+    "release": 0.55,
+    "action": "Cut through felt"
+  },
+  {
+    "recording": "1486.wav",
+    "role": "Ride over net",
+    "hitBeat": 48.56,
+    "frame": 1366,
+    "inSample": 1060468,
+    "sourceRange": [
+      0.23,
+      4.88
+    ],
+    "sourceAttack": 1.04,
+    "speed": 1.21,
+    "pan": 0.16,
+    "lowpassHz": 6900,
+    "reverse": false,
+    "rms": -25,
+    "attack": 0.005,
+    "release": 1.07,
+    "action": "Ride over net"
+  },
+  {
+    "recording": "1461.wav",
+    "role": "Tape passes below lens",
+    "hitBeat": 50.57,
+    "frame": 1422,
+    "inSample": 1131618,
+    "sourceRange": [
+      0.01,
+      0.46
+    ],
+    "sourceAttack": 0.16,
+    "speed": 1.16,
+    "pan": -0.24,
+    "lowpassHz": 3900,
+    "reverse": false,
+    "rms": -23,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Tape passes below lens"
+  },
+  {
+    "recording": "2384.wav",
+    "role": "Sideline cut",
+    "hitBeat": 52.55,
+    "frame": 1478,
+    "inSample": 1177083,
+    "sourceRange": [
+      0.02,
+      0.32
+    ],
+    "sourceAttack": 0.106,
+    "speed": 0.78,
+    "pan": 0.26,
+    "lowpassHz": 4100,
+    "reverse": false,
+    "rms": -28,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Sideline cut"
+  },
+  {
+    "recording": "tennis.mp3",
+    "role": "Line call",
+    "hitBeat": 54.02,
+    "frame": 1519,
+    "inSample": 1212645,
+    "sourceRange": [
+      3.716,
+      4.151
+    ],
+    "sourceAttack": 3.761,
+    "speed": 0.77,
+    "pan": 0.03,
+    "lowpassHz": 9600,
+    "reverse": false,
+    "rms": -16,
+    "attack": 0.005,
+    "release": 0.116,
+    "action": "Line call"
+  },
+  {
+    "recording": "smash.mp3",
+    "role": "Felt under pressure",
+    "hitBeat": 54.047,
+    "frame": 1520,
+    "inSample": 1215922,
+    "sourceRange": [
+      0,
+      0.71
+    ],
+    "sourceAttack": 0.002,
+    "speed": 0.71,
+    "pan": 0.02,
+    "lowpassHz": 8400,
+    "reverse": false,
+    "rms": -17,
+    "attack": 0.0003,
+    "release": 0.16,
+    "action": "Felt under pressure"
+  },
+  {
+    "recording": "2082.wav",
+    "role": "Low court impact",
+    "hitBeat": 54.05,
+    "frame": 1520,
+    "inSample": 1207741,
+    "sourceRange": [
+      0.05,
+      0.79
+    ],
+    "sourceAttack": 0.181,
+    "speed": 0.75,
+    "pan": 0.09,
+    "lowpassHz": 780,
+    "reverse": false,
+    "rms": -22,
+    "attack": 0.005,
+    "release": 0.26,
+    "action": "Low court impact"
+  },
+  {
+    "recording": "354.wav",
+    "role": "Match applause",
+    "hitBeat": 54.63,
+    "frame": 1536,
+    "inSample": 1195961,
+    "sourceRange": [
+      0.41,
+      4.74
+    ],
+    "sourceAttack": 1.185,
+    "speed": 1.12,
+    "pan": 0.07,
+    "lowpassHz": 3200,
+    "reverse": false,
+    "rms": -30,
+    "attack": 0.41,
+    "release": 0.65,
+    "action": "Match applause"
+  },
+  {
+    "recording": "dribble.mp3",
+    "role": "Hard court",
+    "hitBeat": 58.038000000000004,
+    "frame": 1632,
+    "inSample": 1302577,
+    "sourceRange": [
+      0.688,
+      1.076
+    ],
+    "sourceAttack": 0.744,
+    "speed": 0.82,
+    "pan": 0.34,
+    "lowpassHz": 8800,
+    "reverse": false,
+    "rms": -20.3,
+    "attack": 0.005,
+    "release": 0.108,
+    "action": "Hard court"
+  },
+  {
+    "recording": "tennis.mp3",
+    "role": "Game",
+    "hitBeat": 58.03,
+    "frame": 1632,
+    "inSample": 1303301,
+    "sourceRange": [
+      1.6940000000000002,
+      2.129
+    ],
+    "sourceAttack": 1.739,
+    "speed": 0.91,
+    "pan": 0.34,
+    "lowpassHz": 9600,
+    "reverse": false,
+    "rms": -17.7,
+    "attack": 0.005,
+    "release": 0.116,
+    "action": "Game"
+  },
+  {
+    "recording": "2083.wav",
+    "role": "Print flex",
+    "hitBeat": 58.043,
+    "frame": 1632,
+    "inSample": 1301775,
+    "sourceRange": [
+      0.181,
+      0.69
+    ],
+    "sourceAttack": 0.25,
+    "speed": 0.79,
+    "pan": 0.34,
+    "lowpassHz": 790,
+    "reverse": false,
+    "rms": -26,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Print flex"
+  },
+  {
+    "recording": "1530.wav",
+    "role": "Game turns",
+    "hitBeat": 59.68,
+    "frame": 1678,
+    "inSample": 1333302,
+    "sourceRange": [
+      0.17,
+      0.59
+    ],
+    "sourceAttack": 0.356,
+    "speed": 0.94,
+    "pan": -0.11,
+    "lowpassHz": 5100,
+    "reverse": false,
+    "rms": -27,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Game turns"
+  },
+  {
+    "recording": "dribble.mp3",
+    "role": "Hard court",
+    "hitBeat": 61.048,
+    "frame": 1717,
+    "inSample": 1370626,
+    "sourceRange": [
+      1.178,
+      1.566
+    ],
+    "sourceAttack": 1.234,
+    "speed": 0.9099999999999999,
+    "pan": -0.34,
+    "lowpassHz": 8800,
+    "reverse": false,
+    "rms": -20.470000000000002,
+    "attack": 0.005,
+    "release": 0.108,
+    "action": "Hard court"
+  },
+  {
+    "recording": "tennis.mp3",
+    "role": "Set",
+    "hitBeat": 61.04,
+    "frame": 1717,
+    "inSample": 1371282,
+    "sourceRange": [
+      3.0700000000000003,
+      3.5050000000000003
+    ],
+    "sourceAttack": 3.115,
+    "speed": 1.02,
+    "pan": -0.34,
+    "lowpassHz": 9600,
+    "reverse": false,
+    "rms": -17.2,
+    "attack": 0.005,
+    "release": 0.116,
+    "action": "Set"
+  },
+  {
+    "recording": "2083.wav",
+    "role": "Print flex",
+    "hitBeat": 61.053,
+    "frame": 1717,
+    "inSample": 1370012,
+    "sourceRange": [
+      0.181,
+      0.69
+    ],
+    "sourceAttack": 0.25,
+    "speed": 0.9,
+    "pan": -0.34,
+    "lowpassHz": 790,
+    "reverse": false,
+    "rms": -26,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Print flex"
+  },
+  {
+    "recording": "1530.wav",
+    "role": "Set turns",
+    "hitBeat": 63.55,
+    "frame": 1787,
+    "inSample": 1422178,
+    "sourceRange": [
+      0.17,
+      0.59
+    ],
+    "sourceAttack": 0.356,
+    "speed": 1.16,
+    "pan": 0.11,
+    "lowpassHz": 5100,
+    "reverse": false,
+    "rms": -26,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Set turns"
+  },
+  {
+    "recording": "dribble.mp3",
+    "role": "Hard court",
+    "hitBeat": 64.88799999999999,
+    "frame": 1825,
+    "inSample": 1457292,
+    "sourceRange": [
+      1.638,
+      2.026
+    ],
+    "sourceAttack": 1.694,
+    "speed": 1.0,
+    "pan": 0.32,
+    "lowpassHz": 8800,
+    "reverse": false,
+    "rms": -20.64,
+    "attack": 0.005,
+    "release": 0.108,
+    "action": "Hard court"
+  },
+  {
+    "recording": "tennis.mp3",
+    "role": "Match",
+    "hitBeat": 64.88,
+    "frame": 1825,
+    "inSample": 1457888,
+    "sourceRange": [
+      1.112,
+      1.5470000000000002
+    ],
+    "sourceAttack": 1.157,
+    "speed": 1.1300000000000001,
+    "pan": 0.32,
+    "lowpassHz": 9600,
+    "reverse": false,
+    "rms": -16.2,
+    "attack": 0.005,
+    "release": 0.116,
+    "action": "Match"
+  },
+  {
+    "recording": "2083.wav",
+    "role": "Print flex",
+    "hitBeat": 64.893,
+    "frame": 1825,
+    "inSample": 1456813,
+    "sourceRange": [
+      0.181,
+      0.69
+    ],
+    "sourceAttack": 0.25,
+    "speed": 1.01,
+    "pan": 0.32,
+    "lowpassHz": 790,
+    "reverse": false,
+    "rms": -26,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Print flex"
+  },
+  {
+    "recording": "1471.wav",
+    "role": "Pull out to the print",
+    "hitBeat": 67.48,
+    "frame": 1898,
+    "inSample": 1497239,
+    "sourceRange": [
+      0.0,
+      1.12
+    ],
+    "sourceAttack": 0.43,
+    "speed": 0.98,
+    "pan": 0.17,
+    "lowpassHz": 3100,
+    "reverse": false,
+    "rms": -27,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Pull out to the print"
+  },
+  {
+    "recording": "1461.wav",
+    "role": "Cursor racquet",
+    "hitBeat": 70.99,
+    "frame": 1997,
+    "inSample": 1586897,
+    "sourceRange": [
+      0.0,
+      0.48
+    ],
+    "sourceAttack": 0.16,
+    "speed": 0.74,
+    "pan": 0.37,
+    "lowpassHz": 3700,
+    "reverse": false,
+    "rms": -25,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Cursor racquet"
+  },
+  {
+    "recording": "tennis.mp3",
+    "role": "Return volley",
+    "hitBeat": 72.33,
+    "frame": 2034,
+    "inSample": 1624620,
+    "sourceRange": [
+      4.991,
+      5.425999999999999
+    ],
+    "sourceAttack": 5.036,
+    "speed": 0.77,
+    "pan": 0.12,
+    "lowpassHz": 9600,
+    "reverse": false,
+    "rms": -17,
+    "attack": 0.005,
+    "release": 0.116,
+    "action": "Return volley"
+  },
+  {
+    "recording": "smash.mp3",
+    "role": "String bed",
+    "hitBeat": 72.36,
+    "frame": 2035,
+    "inSample": 1627991,
+    "sourceRange": [
+      0,
+      0.71
+    ],
+    "sourceAttack": 0.002,
+    "speed": 0.88,
+    "pan": 0.12,
+    "lowpassHz": 12400,
+    "reverse": false,
+    "rms": -14,
+    "attack": 0.0003,
+    "release": 0.16,
+    "action": "String bed"
+  },
+  {
+    "recording": "2082.wav",
+    "role": "Strings tighten",
+    "hitBeat": 72.35,
+    "frame": 2035,
+    "inSample": 1623118,
+    "sourceRange": [
+      0.07,
+      0.87
+    ],
+    "sourceAttack": 0.181,
+    "speed": 1.12,
+    "pan": 0.08,
+    "lowpassHz": 4100,
+    "reverse": false,
+    "rms": -21,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Strings tighten"
+  },
+  {
+    "recording": "462.wav",
+    "role": "Crowd breaks",
+    "hitBeat": 73.84,
+    "frame": 2077,
+    "inSample": 1621844,
+    "sourceRange": [
+      0.46,
+      5.85
+    ],
+    "sourceAttack": 1.35,
+    "speed": 1.08,
+    "pan": -0.05,
+    "lowpassHz": 3700,
+    "reverse": false,
+    "rms": -27,
+    "attack": 0.46,
+    "release": 1.37,
+    "action": "Crowd breaks"
+  },
+  {
+    "recording": "1482.wav",
+    "role": "Full stop",
+    "hitBeat": 74.62,
+    "frame": 2099,
+    "inSample": 1646036,
+    "sourceRange": [
+      0.0,
+      1.9
+    ],
+    "sourceAttack": 0.96,
+    "speed": 1.4,
+    "pan": 0.17,
+    "lowpassHz": 4700,
+    "reverse": false,
+    "rms": -25,
+    "attack": 0.005,
+    "release": 0.38,
+    "action": "Full stop"
+  },
+  {
+    "recording": "tennis.mp3",
+    "role": "Dot bounce",
+    "hitBeat": 78.38,
+    "frame": 2204,
+    "inSample": 1761473,
+    "sourceRange": [
+      1.112,
+      1.5470000000000002
+    ],
+    "sourceAttack": 1.157,
+    "speed": 1.04,
+    "pan": 0.29,
+    "lowpassHz": 9600,
+    "reverse": false,
+    "rms": -19,
+    "attack": 0.005,
+    "release": 0.116,
+    "action": "Dot bounce"
+  },
+  {
+    "recording": "tennis.mp3",
+    "role": "Dot bounce",
+    "hitBeat": 79.7,
+    "frame": 2242,
+    "inSample": 1791372,
+    "sourceRange": [
+      1.6940000000000002,
+      2.129
+    ],
+    "sourceAttack": 1.739,
+    "speed": 1.1500000000000001,
+    "pan": 0.29,
+    "lowpassHz": 9600,
+    "reverse": false,
+    "rms": -21,
+    "attack": 0.005,
+    "release": 0.116,
+    "action": "Dot bounce"
+  },
+  {
+    "recording": "160.mp3",
+    "role": "Music",
+    "placeBeat": 80,
+    "frame": 2250,
+    "sourceSeconds": 112.5295,
+    "durationBeats": 16,
+    "action": "Music"
+  },
+  {
+    "recording": "tennis.mp3",
+    "role": "Dot bounce",
+    "hitBeat": 80.43,
+    "frame": 2262,
+    "inSample": 1807961,
+    "sourceRange": [
+      2.386,
+      2.821
+    ],
+    "sourceAttack": 2.431,
+    "speed": 1.26,
+    "pan": 0.29,
+    "lowpassHz": 9600,
+    "reverse": false,
+    "rms": -23,
+    "attack": 0.005,
+    "release": 0.116,
+    "action": "Dot bounce"
+  },
+  {
+    "recording": "1111.wav",
+    "role": "Final prototype click",
+    "hitBeat": 81.62,
+    "frame": 2296,
+    "inSample": 1835664,
+    "sourceRange": [
+      0.255,
+      0.35700000000000004
+    ],
+    "sourceAttack": 0.274,
+    "speed": 1.16,
+    "pan": 0.36,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -19.5,
+    "attack": 0.002,
+    "release": 0.018,
+    "action": "Final prototype click"
+  },
+  {
+    "recording": "catch.mp3",
+    "role": "Catch the dot",
+    "hitBeat": 81.64,
+    "frame": 2296,
+    "inSample": 1833929,
+    "sourceRange": [
+      1.489,
+      1.806
+    ],
+    "sourceAttack": 1.554,
+    "speed": 1.05,
+    "pan": 0.31,
+    "lowpassHz": 7100,
+    "reverse": false,
+    "rms": -22,
+    "attack": 0.005,
+    "release": 0.079,
+    "action": "Catch the dot"
+  },
+  {
+    "recording": "1530.wav",
+    "role": "Rally slides in",
+    "hitBeat": 82.19,
+    "frame": 2312,
+    "inSample": 1840018,
+    "sourceRange": [
+      0.14,
+      0.56
+    ],
+    "sourceAttack": 0.356,
+    "speed": 1.12,
+    "pan": 0.22,
+    "lowpassHz": 5900,
+    "reverse": false,
+    "rms": -29,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Rally slides in"
+  },
+  {
+    "recording": "1111.wav",
+    "role": "Punctuation settles",
+    "hitBeat": 83.52,
+    "frame": 2349,
+    "inSample": 1878219,
+    "sourceRange": [
+      0.38,
+      0.48200000000000004
+    ],
+    "sourceAttack": 0.399,
+    "speed": 0.93,
+    "pan": 0.25,
+    "lowpassHz": 8600,
+    "reverse": false,
+    "rms": -25.5,
+    "attack": 0.002,
+    "release": 0.018,
+    "action": "Punctuation settles"
+  },
+  {
+    "recording": "1530.wav",
+    "role": "Period arc",
+    "hitBeat": 86.64,
+    "frame": 2437,
+    "inSample": 1935867,
+    "sourceRange": [
+      0.08,
+      0.59
+    ],
+    "sourceAttack": 0.356,
+    "speed": 0.83,
+    "pan": -0.11,
+    "lowpassHz": 4100,
+    "reverse": true,
+    "rms": -27.0,
+    "attack": 0.005,
+    "release": 0.05,
+    "action": "Period arc"
+  },
+  {
+    "recording": "catch.mp3",
+    "role": "Signature",
+    "hitBeat": 86.925,
+    "frame": 2445,
+    "inSample": 1952346,
+    "sourceRange": [
+      2.171,
+      2.539
+    ],
+    "sourceAttack": 2.236,
+    "speed": 0.9,
+    "pan": 0.0,
+    "lowpassHz": 7700,
+    "reverse": false,
+    "rms": -21.0,
+    "attack": 0.005,
+    "release": 0.089,
+    "action": "Signature"
+  }
+]

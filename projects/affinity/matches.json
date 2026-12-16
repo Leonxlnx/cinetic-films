@@ -1,0 +1,212 @@
+[
+  {
+    "frame": 10,
+    "action": "The facing pages admit the second word",
+    "delay_ms": 0.0,
+    "correlation": 0.367,
+    "evidence": "match"
+  },
+  {
+    "frame": 119,
+    "action": "The two ink fronts fold across the first line",
+    "delay_ms": 0.0,
+    "correlation": 0.4862,
+    "evidence": "match"
+  },
+  {
+    "frame": 181,
+    "action": "The Pen begins to trace the lower bank",
+    "delay_ms": 0.0,
+    "correlation": 0.1049,
+    "evidence": "match"
+  },
+  {
+    "frame": 334,
+    "action": "The river reaches the gap between river and bank",
+    "delay_ms": 0.0,
+    "correlation": 0.3152,
+    "evidence": "match"
+  },
+  {
+    "frame": 398,
+    "action": "Vector lands on its Studio button above the live curve",
+    "delay_ms": 0.0,
+    "correlation": 0.1963,
+    "evidence": "match"
+  },
+  {
+    "frame": 501,
+    "action": "The photo drops into the Riverbank layer",
+    "delay_ms": 0.0,
+    "correlation": 0.3182,
+    "evidence": "match"
+  },
+  {
+    "frame": 545,
+    "action": "The water sample expands into individual cells",
+    "delay_ms": 0.0,
+    "correlation": 0.4889,
+    "evidence": "match"
+  },
+  {
+    "frame": 646,
+    "action": "The cyan Hue Shift control starts to move",
+    "delay_ms": 0.0,
+    "correlation": 0.1082,
+    "evidence": "match"
+  },
+  {
+    "frame": 681,
+    "action": "Hue Shift reaches −51° in the cyan channel",
+    "delay_ms": 0.0,
+    "correlation": 0.1346,
+    "evidence": "match"
+  },
+  {
+    "frame": 766,
+    "action": "The color plate lifts from the photograph",
+    "delay_ms": 0.0,
+    "correlation": 0.187,
+    "evidence": "match"
+  },
+  {
+    "frame": 872,
+    "action": "HSL Shift Adjustment seats under the image",
+    "delay_ms": 0.0,
+    "correlation": 0.1035,
+    "evidence": "match"
+  },
+  {
+    "frame": 939,
+    "action": "The text frame opens around Layout",
+    "delay_ms": null,
+    "correlation": 0.0921,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1012,
+    "action": "The lower edge of the frame becomes the baseline",
+    "delay_ms": 0.0,
+    "correlation": 0.1339,
+    "evidence": "match"
+  },
+  {
+    "frame": 1106,
+    "action": "The new line rides the top edge of the river",
+    "delay_ms": 0.0,
+    "correlation": 0.1271,
+    "evidence": "match"
+  },
+  {
+    "frame": 1193,
+    "action": "Tight releases the square measure",
+    "delay_ms": 0.0,
+    "correlation": 0.1916,
+    "evidence": "match"
+  },
+  {
+    "frame": 1316,
+    "action": "The adjective enters the note",
+    "delay_ms": 0.0,
+    "correlation": 0.2675,
+    "evidence": "match"
+  },
+  {
+    "frame": 1473,
+    "action": "River reaches its widest setting in the request",
+    "delay_ms": 0.0,
+    "correlation": 0.4412,
+    "evidence": "match"
+  },
+  {
+    "frame": 1621,
+    "action": "The middle node is selected",
+    "delay_ms": 0.0,
+    "correlation": 0.479,
+    "evidence": "match"
+  },
+  {
+    "frame": 1678,
+    "action": "The moving edge passes through the instruction",
+    "delay_ms": null,
+    "correlation": 0.08,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1704,
+    "action": "The point stops and reveals the extra bend",
+    "delay_ms": 0.0,
+    "correlation": 0.1313,
+    "evidence": "match"
+  },
+  {
+    "frame": 1802,
+    "action": "The final phrase moves down to free a line",
+    "delay_ms": 0.0,
+    "correlation": 0.1108,
+    "evidence": "match"
+  },
+  {
+    "frame": 1991,
+    "action": "Blue lifts out of the first column",
+    "delay_ms": 0.0,
+    "correlation": 0.1094,
+    "evidence": "match"
+  },
+  {
+    "frame": 2083,
+    "action": "The same adjustment row is selected again",
+    "delay_ms": 0.0,
+    "correlation": 0.1365,
+    "evidence": "match"
+  },
+  {
+    "frame": 2174,
+    "action": "The Hue Shift thumb reaches zero and turns back",
+    "delay_ms": 0.0,
+    "correlation": 0.1359,
+    "evidence": "match"
+  },
+  {
+    "frame": 2321,
+    "action": "The print preset catches and feeds the proof",
+    "delay_ms": 0.0,
+    "correlation": 0.2643,
+    "evidence": "match"
+  },
+  {
+    "frame": 2371,
+    "action": "The paper proof leaves to the right",
+    "delay_ms": 0.0,
+    "correlation": 0.4123,
+    "evidence": "match"
+  },
+  {
+    "frame": 2416,
+    "action": "The vector and the photograph part company",
+    "delay_ms": 0.0,
+    "correlation": 0.1063,
+    "evidence": "match"
+  },
+  {
+    "frame": 2505,
+    "action": "The photo and its curve return to registration",
+    "delay_ms": 0.0,
+    "correlation": 0.2519,
+    "evidence": "match"
+  },
+  {
+    "frame": 2543,
+    "action": "The closed folio opens to the green field",
+    "delay_ms": 0.0,
+    "correlation": 0.2424,
+    "evidence": "match"
+  },
+  {
+    "frame": 2592,
+    "action": "The signature comes to rest",
+    "delay_ms": 0.0,
+    "correlation": 0.2004,
+    "evidence": "match"
+  }
+]

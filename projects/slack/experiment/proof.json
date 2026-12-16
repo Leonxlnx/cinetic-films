@@ -1,0 +1,155 @@
+{
+  "frames": {
+    "samples": 894,
+    "start": 2048,
+    "end_exclusive": 2400,
+    "frames": 352,
+    "seconds": 5.866666666666666,
+    "first_changed": 2134,
+    "last_changed": 2313,
+    "changed_count": 180,
+    "unchecked_outside": 0,
+    "recovered_existing_excerpt": true
+  },
+  "clearance": {
+    "count_per_edge": 361499,
+    "native_samples_per_axis": 3.0,
+    "timeline_samples": 1360,
+    "target_dot": [
+      1259.4458114594102,
+      807.0034292078018
+    ],
+    "clearance_px": [
+      [
+        9.913437619395914,
+        2278.125
+      ],
+      [
+        9.212563359544223,
+        2170.75
+      ],
+      [
+        5.918696939721265,
+        2295.0
+      ]
+    ],
+    "locked_read_clearance_px": [
+      [
+        9.913437619395914,
+        2278.125
+      ],
+      [
+        9.212563359544223,
+        2170.75
+      ]
+    ]
+  },
+  "source_audio": {
+    "access_units": 276,
+    "offset": 0,
+    "program_samples": 281600,
+    "identical_to_master": true
+  },
+  "cut": {
+    "file": "return.mp4",
+    "bytes": 1295882,
+    "sha256": "9201e58a26f477f0ea621c2d0849854e10c11c38258149a70dd9f573aaeb42db",
+    "picture": [
+      960,
+      540
+    ],
+    "pts": {
+      "first_pts": 0,
+      "pts_step": 1000,
+      "dts_step": 1000,
+      "timebase": 60000,
+      "packet_count": 352,
+      "keyframes": [
+        0,
+        180
+      ],
+      "chapters": [
+        0
+      ]
+    },
+    "aac": {
+      "access_units": 276,
+      "offset": 0,
+      "program_samples": 281600,
+      "identical_to_master": true
+    },
+    "strict_decode": true
+  },
+  "pair": {
+    "file": "paired.mp4",
+    "bytes": 835986,
+    "sha256": "f4e4f462a43c7477c755420d709d78e8d1368a94db091802e8f40b6bbed275ba",
+    "picture": [
+      640,
+      180
+    ],
+    "pts": {
+      "first_pts": 0,
+      "pts_step": 1000,
+      "dts_step": 1000,
+      "timebase": 60000,
+      "packet_count": 352,
+      "keyframes": [
+        0,
+        180
+      ],
+      "chapters": [
+        0
+      ]
+    },
+    "aac": {
+      "access_units": 276,
+      "offset": 0,
+      "program_samples": 281600,
+      "identical_to_master": true
+    },
+    "strict_decode": true
+  },
+  "inspection": {
+    "first_frame": 2048,
+    "frames": 352,
+    "max_top_mean_abs": [
+      2287,
+      1.17352
+    ],
+    "max_other_scene_mean_abs": [
+      2399,
+      0.98729
+    ],
+    "layouts": {
+      "01-passing.png": [
+        2087,
+        2117,
+        2138,
+        2151,
+        2165,
+        2184
+      ],
+      "02-release.png": [
+        2209,
+        2238,
+        2266,
+        2275,
+        2280,
+        2284
+      ],
+      "03-print.png": [
+        2288,
+        2292,
+        2295,
+        2298,
+        2302,
+        2311,
+        2334,
+        2377
+      ]
+    }
+  },
+  "approved_inputs_unchanged": true,
+  "elapsed_seconds": 3.514
+}

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Explore approximate peak lava fountain heights for all 36 Kīlauea summit eruption episodes that began in 2025.">
+<title>How high? · Kīlauea, 2025</title>
+<link rel="icon" href="data:image/svg+xml;base64,@icon@">
+<style>
+@font-face{font-family:Figtree;src:url(data:font/ttf;base64,@font@) format('truetype');font-style:normal;font-weight:300 900;font-display:swap}
+:root{--ink:#242623;--paper:#f9f8f2;--faint:#d6d4c8;--ash:#62655e;--coral:#d85b31;--burnt:#a94324;--slate:#2d5157}
+*{box-sizing:border-box}
+body{margin:0 auto;background:var(--paper);color:var(--ink);font:440 16px/1.44 Figtree,Arial,sans-serif;max-width:1260px;padding:0 clamp(16px,5vw,74px) 7vh;letter-spacing:-.009em}
+h1,h2,p{margin:0}
+form{margin:0}button,input,select{font:inherit;color:inherit;letter-spacing:inherit}button{border:0;background:none;padding:0;cursor:pointer}
+a{color:var(--slate);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-color:var(--coral)}:focus-visible{outline:2.5px solid var(--slate);outline-offset:4px}
+button:disabled{opacity:.27;cursor:default}
+.initial{margin-right:.076em}
+header{display:flex;flex-flow:row wrap;align-items:center;justify-content:space-between;gap:12px;padding:clamp(17px,3.8vh,48px) 0 clamp(15px,2.6vh,30px);border-bottom:1px solid var(--faint)}
+h1{font-size:clamp(22px,2.5vw,31px);font-weight:490;line-height:1.15;letter-spacing:-.03em;display:flex;align-items:center;gap:13px}
+h1 svg{display:block;width:1.21em;height:1.1em}
+.compare{display:inline-flex;gap:10px;align-items:center;cursor:pointer;font-size:16px;user-select:none;min-height:36px}
+.compare input{width:18px;height:18px;margin:0;accent-color:var(--slate)}
+main{display:block}.info{margin:clamp(16px,2.3vh,30px) auto 0;text-align:center;min-height:4.7em}
+.info h2{font-weight:461;letter-spacing:-.026em;line-height:1.15;font-size:clamp(26px,3.5vw,42px)}
+.meta{margin-top:5px;color:var(--ash);font-size:clamp(15px,1.52vw,18px)}
+#figure{width:100%;height:clamp(310px,49vh,552px);display:block}
+nav{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;align-items:center;gap:18px;margin:2px 0 0}
+nav>button{display:flex;align-items:center;justify-content:center;min-width:42px;min-height:46px;color:var(--slate)}
+nav>button:not(:disabled):hover{color:var(--coral)}
+nav>button svg{width:25px;height:25px;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;fill:none}
+#profile{position:relative;display:grid;grid-template-columns:repeat(36,minmax(0,1fr));height:clamp(94px,12.4vh,128px);cursor:pointer;touch-action:pan-y;user-select:none}
+#profile:before{content:"";position:absolute;left:1%;right:1%;height:1px;bottom:28px;background:#a5a79d}
+#profile button{position:relative;min-width:0;height:100%;padding-bottom:28px;display:flex;align-items:flex-end;justify-content:center;isolation:isolate}
+#profile button:focus-visible{outline:2px solid var(--slate);outline-offset:0;border-radius:4px}
+#profile button i{display:block;width:clamp(3.2px,32%,11px);background:#8c978f;height:var(--peak);border-radius:1.2px 1.2px 0 0;transition:background .16s ease}
+#profile button span{position:absolute;left:50%;bottom:.05em;transform:translateX(-50%);color:var(--ash);font-size:14px}
+#profile button:hover i{background:var(--slate)}
+#profile button[aria-pressed=true] i{background:var(--coral)}
+#profile button[aria-pressed=true] i:after{content:"";width:8px;height:8px;border-radius:50%;background:var(--coral);position:absolute;bottom:23px;left:50%;transform:translateX(-50%);box-shadow:0 0 0 2px var(--paper)}
+#profile button[aria-pressed=true] span{font-weight:590;color:var(--burnt)}
+.instruction{font-size:15px;text-align:center;color:var(--ash);margin:.9em auto 0}
+details{border-top:1px solid var(--faint);margin:clamp(18px,3.6vh,44px) auto 0;padding-top:1.05em}
+summary{display:flex;align-items:center;justify-content:space-between;color:var(--slate);list-style:none;width:fit-content;cursor:pointer;font-weight:510;gap:.45em}
+summary::-webkit-details-marker{display:none}summary:before{content:"+";font-size:21px;line-height:1.2}details[open] summary:before{content:"−"}
+.section{max-width:770px;margin:1.5em 0;line-height:1.55}
+.section p+p{margin-top:.7em}
+table{width:100%;border-spacing:0;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:.51em .38em;text-align:left;border-bottom:1px solid var(--faint);vertical-align:baseline}
+th{font-weight:520;color:var(--ash)}
+td:last-child,th:last-child{text-align:right}
+tr.active{color:var(--burnt);font-weight:540}
+caption{font-size:18px;text-align:left;padding:.8em .2em .5em}
+footer{color:var(--ash);font-size:14px;margin:1.2em 0}
+.no-js main,.no-js .compare{display:none}
+@media(min-width:1060px) and (max-height:768px){
+header{padding-top:18px;padding-bottom:14px}.info{margin-top:13px;min-height:4.3em}#figure{height:45vh}#profile{height:89px}details{margin-top:16px}.info h2{font-size:34px}}
+@media(max-width:720px){
+header{gap:7px}.compare{font-size:15px}nav{gap:7px;grid-template-columns:30px minmax(0,1fr) 30px}
+nav>button{min-width:30px}nav>button svg{width:22px;height:22px}#figure{height:clamp(282px,45vh,412px)}
+#profile button span{font-size:13px}#profile button.minor span{display:none}
+#profile{height:92px}.instruction{font-size:14px;margin-top:12px}.info{min-height:4.45em}details{font-size:15px}
+td,th{padding:.52em 0}th:last-child{max-width:6em}}
+@media(max-width:465px){
+header{padding-top:18px;padding-bottom:10px;align-items:center;flex-direction:column;justify-content:center}
+h1{font-size:25px}#figure{height:clamp(274px,41vh,370px)}.info{min-height:3.95em}.compare{min-height:32px}
+#profile button i{min-width:3.7px}#profile button[aria-pressed=true] i:after{width:6.4px;height:6.4px;bottom:24px;box-shadow:0 0 0 1px var(--paper)}
+nav{gap:3px}h1 svg{width:30px}.instruction .desktop{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<h1>@symbol@<span><span class="initial">K</span>īlauea, 2025</span></h1>
+<label class="compare"><input type="checkbox" id="compare" checked>Compare with the Eiffel Tower</label>
+</header>
+<main>
+<section class="info" aria-live="polite" aria-atomic="true">
+<h2 id="heading">About 149 m higher</h2>
+<p class="meta"><span id="number">Episode 35</span> &nbsp;·&nbsp; <span id="dates">October 17–18, 2025</span></p>
+</section>
+<canvas id="figure" width="1160" height="528" role="img" aria-label="Kīlauea’s lava fountain reached about 479 metres above the vent. The Eiffel Tower is 330 metres tall."></canvas>
+<nav aria-label="Select an eruption episode">
+<button id="prior" aria-label="Previous episode"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></button>
+<div id="profile" role="group" aria-label="Peak height by episode" aria-describedby="instruction"></div>
+<button id="next" aria-label="Next episode"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button>
+</nav>
+<p class="instruction" id="instruction">Choose a bar<span class="desktop"> or use the arrow keys</span> to explore all 36 episodes.</p>
+</main>
+<noscript><p>JavaScript powers the interactive graphic. All observations and sources appear below.</p></noscript>
+<details id="sources" open>
+<summary>Data and sources</summary>
+<div class="section">
+<p>Each bar shows the approximate maximum lava fountain height above the vent for one summit eruption episode that began in 2025. The dates use Hawaiʻi Standard Time. They describe the whole episode, so a peak may have come on a different day from the start.</p>
+<p>The drawings share the same vertical scale and zero. Only their heights are measured. The <a href="https://www.usgs.gov/observatories/hvo/news/volcano-watch-such-great-heights-measuring-kilaueas-lava-fountains" target="_blank" rel="noopener noreferrer">USGS measurement method</a> uses the top of the continuous fountain and excludes separate flying particles. The shape and spread of the fountain are illustrative. The 330 m reference includes the antenna.</p>
+<p>The <a href="https://www.usgs.gov/volcanoes/kilauea/science/eruption-information" target="_blank" rel="noopener noreferrer">USGS Hawaiian Volcano Observatory eruption timeline</a> supplies the heights and dates. The <a href="https://www.toureiffel.paris/en/news/events/eiffel-tower-grows-330-meters-tall" target="_blank" rel="noopener noreferrer">Eiffel Tower’s official height announcement</a> supplies the comparison.</p>
+<p><a href="data:text/csv;base64,@csv@" download="Kilauea-2025.csv">Download the 2025 data as CSV</a></p>
+<table>
+<caption>Approximate lava fountain peaks in 2025</caption>
+<thead><tr><th scope="col">Episode</th><th scope="col">Dates in Hawaiʻi</th><th scope="col">Peak height</th></tr></thead>
+<tbody>@rows@</tbody>
+</table>
+<footer>Independent application study. Original drawings and code. Figtree is used under the SIL Open Font License.</footer>
+</div>
+</details>
+<script type="application/json" id="archive">@archive@</script>
+<script>
+@program@
+</script>
+<script type="text/plain" id="font-license">
+@license@
+</script>
+</body>
+</html>
+

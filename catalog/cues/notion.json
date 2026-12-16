@@ -1,0 +1,330 @@
+[
+  {
+    "frame": 3,
+    "action": "Pencil flick 1"
+  },
+  {
+    "frame": 15,
+    "action": "Pencil flick 2"
+  },
+  {
+    "frame": 29,
+    "action": "Pencil flick 3"
+  },
+  {
+    "frame": 71,
+    "action": "Pencil crosses the proof"
+  },
+  {
+    "frame": 100,
+    "action": "Letters press down"
+  },
+  {
+    "frame": 122,
+    "action": "Pencil point lands"
+  },
+  {
+    "frame": 127,
+    "action": "Underline draw"
+  },
+  {
+    "frame": 203,
+    "action": "Yellow shaft fills the lens"
+  },
+  {
+    "frame": 217,
+    "action": "Stitched paper catches air"
+  },
+  {
+    "frame": 262,
+    "action": "First bird"
+  },
+  {
+    "frame": 283,
+    "action": "Air behind the kite"
+  },
+  {
+    "frame": 305,
+    "action": "Underline fly"
+  },
+  {
+    "frame": 399,
+    "action": "Sail pulls away"
+  },
+  {
+    "frame": 415,
+    "action": "Ribbon trailing"
+  },
+  {
+    "frame": 434,
+    "action": "Blue time slip"
+  },
+  {
+    "frame": 443,
+    "action": "Yellow time slip"
+  },
+  {
+    "frame": 457,
+    "action": "Four meets four"
+  },
+  {
+    "frame": 530,
+    "action": "Fold the slips flat"
+  },
+  {
+    "frame": 557,
+    "action": "Day view resolves"
+  },
+  {
+    "frame": 688,
+    "action": "Dolly to Day"
+  },
+  {
+    "frame": 815,
+    "action": "Move in to task"
+  },
+  {
+    "frame": 883,
+    "action": "Press the Notion entry"
+  },
+  {
+    "frame": 929,
+    "action": "Move the task up the grid"
+  },
+  {
+    "frame": 1003,
+    "action": "Release at two"
+  },
+  {
+    "frame": 1013,
+    "action": "Slot closes"
+  },
+  {
+    "frame": 1040,
+    "action": "Follow to the Page panel"
+  },
+  {
+    "frame": 1106,
+    "action": "Manage in Notion"
+  },
+  {
+    "frame": 1134,
+    "action": "Turn over to the database page"
+  },
+  {
+    "frame": 1276,
+    "action": "Look into the attachment"
+  },
+  {
+    "frame": 1317,
+    "action": "Back on the desk"
+  },
+  {
+    "frame": 1361,
+    "action": "Circle two"
+  },
+  {
+    "frame": 1412,
+    "action": "Turn the rough proof"
+  },
+  {
+    "frame": 1442,
+    "action": "Jacket lands"
+  },
+  {
+    "frame": 1514,
+    "action": "Flick from two to four"
+  },
+  {
+    "frame": 1528,
+    "action": "Four strikes the desk"
+  },
+  {
+    "frame": 1593,
+    "action": "Cover clears the spine"
+  },
+  {
+    "frame": 1612,
+    "action": "The paper opens"
+  },
+  {
+    "frame": 1635,
+    "action": "Hills spring up"
+  },
+  {
+    "frame": 1652,
+    "action": "Puppets stand"
+  },
+  {
+    "frame": 1704,
+    "action": "Birds behind the ridge"
+  },
+  {
+    "frame": 1761,
+    "action": "Through the spread"
+  },
+  {
+    "frame": 1787,
+    "action": "Run through long grass"
+  },
+  {
+    "frame": 1799,
+    "action": "Grass contact 1"
+  },
+  {
+    "frame": 1811,
+    "action": "Grass contact 2"
+  },
+  {
+    "frame": 1833,
+    "action": "Grass contact 3"
+  },
+  {
+    "frame": 1845,
+    "action": "Grass contact 4"
+  },
+  {
+    "frame": 1867,
+    "action": "Grass contact 5"
+  },
+  {
+    "frame": 1894,
+    "action": "Paper world into air"
+  },
+  {
+    "frame": 1902,
+    "action": "Grass contact 6"
+  },
+  {
+    "frame": 1914,
+    "action": "Grass contact 7"
+  },
+  {
+    "frame": 1979,
+    "action": "Sail tugs the line"
+  },
+  {
+    "frame": 2016,
+    "action": "Small bird beyond the kite"
+  },
+  {
+    "frame": 2085,
+    "action": "Grass contact 8"
+  },
+  {
+    "frame": 2104,
+    "action": "Wide reveal"
+  },
+  {
+    "frame": 2107,
+    "action": "Grass contact 9"
+  },
+  {
+    "frame": 2137,
+    "action": "Grass contact 10"
+  },
+  {
+    "frame": 2162,
+    "action": "Grass contact 11"
+  },
+  {
+    "frame": 2172,
+    "action": "Grass contact 12"
+  },
+  {
+    "frame": 2177,
+    "action": "Last push"
+  },
+  {
+    "frame": 2185,
+    "action": "Pencil returns 1"
+  },
+  {
+    "frame": 2189,
+    "action": "Pencil returns 2"
+  },
+  {
+    "frame": 2194,
+    "action": "Pencil returns 3"
+  },
+  {
+    "frame": 2212,
+    "action": "Hang in the air"
+  },
+  {
+    "frame": 2224,
+    "action": "Grass contact 13"
+  },
+  {
+    "frame": 2225,
+    "action": "Grass brushes the paws"
+  },
+  {
+    "frame": 2238,
+    "action": "Grass contact 14"
+  },
+  {
+    "frame": 2260,
+    "action": "Grass contact 15"
+  },
+  {
+    "frame": 2272,
+    "action": "Grass contact 16"
+  },
+  {
+    "frame": 2295,
+    "action": "Grass contact 17"
+  },
+  {
+    "frame": 2307,
+    "action": "Grass contact 18"
+  },
+  {
+    "frame": 2327,
+    "action": "Run out of the picture"
+  },
+  {
+    "frame": 2353,
+    "action": "Taro pulls the next leaf"
+  },
+  {
+    "frame": 2401,
+    "action": "Set the answer"
+  },
+  {
+    "frame": 2489,
+    "action": "The cord unspools"
+  },
+  {
+    "frame": 2512,
+    "action": "Taro signs off"
+  },
+  {
+    "frame": 2542,
+    "action": "Ticket skates onto the table"
+  },
+  {
+    "frame": 2559,
+    "action": "Pass the lettering"
+  },
+  {
+    "frame": 2581,
+    "action": "Perforation opens"
+  },
+  {
+    "frame": 2583,
+    "action": "Stiff paper tears"
+  },
+  {
+    "frame": 2611,
+    "action": "Turn the square over"
+  },
+  {
+    "frame": 2636,
+    "action": "Calendar lands"
+  },
+  {
+    "frame": 2671,
+    "action": "Wordmark lands"
+  }
+]

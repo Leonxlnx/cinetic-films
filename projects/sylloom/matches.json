@@ -1,0 +1,408 @@
+[
+  {
+    "frame": 10,
+    "action": "The two ends of the sign meet at the first kick",
+    "delay_ms": 0.0,
+    "correlation": 0.95912,
+    "evidence": "match"
+  },
+  {
+    "frame": 39,
+    "action": "The last letter of “words” lands on the first backbeat",
+    "delay_ms": -3.3333,
+    "correlation": 0.99807,
+    "evidence": "match"
+  },
+  {
+    "frame": 96,
+    "action": "A wave crosses the middle of “motion”",
+    "delay_ms": 6.6667,
+    "correlation": 0.99828,
+    "evidence": "match"
+  },
+  {
+    "frame": 111,
+    "action": "The warm diagonal opens through “your”",
+    "delay_ms": -3.3333,
+    "correlation": 0.99995,
+    "evidence": "match"
+  },
+  {
+    "frame": 154,
+    "action": "The baseline bends under “beat”",
+    "delay_ms": 0.0,
+    "correlation": 0.99837,
+    "evidence": "match"
+  },
+  {
+    "frame": 240,
+    "action": "The ribbons close into “Play” on a low note",
+    "delay_ms": 6.6667,
+    "correlation": 0.99855,
+    "evidence": "match"
+  },
+  {
+    "frame": 269,
+    "action": "The two halves of “it” meet",
+    "delay_ms": 3.3333,
+    "correlation": 0.9973,
+    "evidence": "match"
+  },
+  {
+    "frame": 298,
+    "action": "“Again” completes the first line",
+    "delay_ms": 0.0,
+    "correlation": 0.99979,
+    "evidence": "match"
+  },
+  {
+    "frame": 356,
+    "action": "“Kick” lands on the lilac field",
+    "delay_ms": -6.6667,
+    "correlation": 0.83589,
+    "evidence": "match"
+  },
+  {
+    "frame": 413,
+    "action": "A second kick answers the marked word",
+    "delay_ms": 3.3333,
+    "correlation": 0.91911,
+    "evidence": "match"
+  },
+  {
+    "frame": 442,
+    "action": "The folded selection turns from “word” to “Play”",
+    "delay_ms": 0.0,
+    "correlation": 0.99893,
+    "evidence": "match"
+  },
+  {
+    "frame": 471,
+    "action": "The playhead reaches the first kick in the score",
+    "delay_ms": -3.3333,
+    "correlation": 0.8321,
+    "evidence": "match"
+  },
+  {
+    "frame": 528,
+    "action": "“Play” compresses on its linked kick",
+    "delay_ms": 6.6667,
+    "correlation": 0.71815,
+    "evidence": "match"
+  },
+  {
+    "frame": 615,
+    "action": "The clap brings the second target into focus",
+    "delay_ms": -3.3333,
+    "correlation": 0.98302,
+    "evidence": "match"
+  },
+  {
+    "frame": 672,
+    "action": "The clap label lands under “it”",
+    "delay_ms": 6.6667,
+    "correlation": 0.91754,
+    "evidence": "match"
+  },
+  {
+    "frame": 701,
+    "action": "“Play” compresses on the downbeat",
+    "delay_ms": 3.3333,
+    "correlation": 0.92011,
+    "evidence": "match"
+  },
+  {
+    "frame": 730,
+    "action": "The i and t meet on the backbeat",
+    "delay_ms": 0.0,
+    "correlation": 0.96662,
+    "evidence": "match"
+  },
+  {
+    "frame": 874,
+    "action": "The kick crosses into its new word",
+    "delay_ms": 0.0,
+    "correlation": 0.93528,
+    "evidence": "match"
+  },
+  {
+    "frame": 903,
+    "action": "“Play” receives its first clap",
+    "delay_ms": -3.3333,
+    "correlation": 0.96289,
+    "evidence": "match"
+  },
+  {
+    "frame": 932,
+    "action": "The next kick goes to “it”",
+    "delay_ms": -6.6667,
+    "correlation": 0.84315,
+    "evidence": "match"
+  },
+  {
+    "frame": 960,
+    "action": "“Play” closes on the next clap",
+    "delay_ms": 6.6667,
+    "correlation": 0.93059,
+    "evidence": "match"
+  },
+  {
+    "frame": 1018,
+    "action": "The last clap starts the gold shutter",
+    "delay_ms": 0.0,
+    "correlation": 0.9487,
+    "evidence": "match"
+  },
+  {
+    "frame": 1104,
+    "action": "The first segment, “syl”, lifts from the line",
+    "delay_ms": 6.6667,
+    "correlation": 0.99774,
+    "evidence": "match"
+  },
+  {
+    "frame": 1119,
+    "action": "The middle segment, “la”, rises on the half beat",
+    "delay_ms": -3.3333,
+    "correlation": 0.99828,
+    "evidence": "match"
+  },
+  {
+    "frame": 1133,
+    "action": "The last segment, “bles”, takes its own stroke",
+    "delay_ms": 3.3333,
+    "correlation": 0.99748,
+    "evidence": "match"
+  },
+  {
+    "frame": 1220,
+    "action": "The pickup stops halfway between the two beats",
+    "delay_ms": -6.6667,
+    "correlation": 0.9968,
+    "evidence": "match"
+  },
+  {
+    "frame": 1335,
+    "action": "The e doubles in width as Hold reaches two beats",
+    "delay_ms": -3.3333,
+    "correlation": 0.99974,
+    "evidence": "match"
+  },
+  {
+    "frame": 1392,
+    "action": "The kick bends the baseline under “it”",
+    "delay_ms": 6.6667,
+    "correlation": 0.94007,
+    "evidence": "match"
+  },
+  {
+    "frame": 1421,
+    "action": "“Play” closes above the two crests",
+    "delay_ms": 3.3333,
+    "correlation": 0.9782,
+    "evidence": "match"
+  },
+  {
+    "frame": 1436,
+    "action": "The a lands in its new half-beat slot",
+    "delay_ms": -6.6667,
+    "correlation": 0.98711,
+    "evidence": "match"
+  },
+  {
+    "frame": 1450,
+    "action": "The stress falls on “gain”",
+    "delay_ms": 0.0,
+    "correlation": 0.99636,
+    "evidence": "match"
+  },
+  {
+    "frame": 1508,
+    "action": "The live line enters the type editor",
+    "delay_ms": -6.6667,
+    "correlation": 0.99233,
+    "evidence": "match"
+  },
+  {
+    "frame": 1565,
+    "action": "The selection reaches the second letter",
+    "delay_ms": 3.3333,
+    "correlation": 0.99967,
+    "evidence": "match"
+  },
+  {
+    "frame": 1623,
+    "action": "The last timing pin lights",
+    "delay_ms": -3.3333,
+    "correlation": 0.99923,
+    "evidence": "match"
+  },
+  {
+    "frame": 1652,
+    "action": "One S replaces the selected P and l",
+    "delay_ms": -6.6667,
+    "correlation": 0.99876,
+    "evidence": "match"
+  },
+  {
+    "frame": 1738,
+    "action": "The pulse returns under “it”",
+    "delay_ms": 0.0,
+    "correlation": 0.94115,
+    "evidence": "match"
+  },
+  {
+    "frame": 1767,
+    "action": "“Say” inherits the two-part clap",
+    "delay_ms": -3.3333,
+    "correlation": 0.97318,
+    "evidence": "match"
+  },
+  {
+    "frame": 1781,
+    "action": "The a lands ahead of the long stress",
+    "delay_ms": 3.3333,
+    "correlation": 0.99642,
+    "evidence": "match"
+  },
+  {
+    "frame": 1796,
+    "action": "The nine sections of ink prepare to open",
+    "delay_ms": -6.6667,
+    "correlation": 0.99943,
+    "evidence": "match"
+  },
+  {
+    "frame": 1853,
+    "action": "“It” strikes again as the field changes to lilac",
+    "delay_ms": 3.3333,
+    "correlation": 0.94196,
+    "evidence": "match"
+  },
+  {
+    "frame": 1882,
+    "action": "“Say” closes above the double crest",
+    "delay_ms": 0.0,
+    "correlation": 0.98012,
+    "evidence": "match"
+  },
+  {
+    "frame": 1896,
+    "action": "The pickup lands on “loud”",
+    "delay_ms": 6.6667,
+    "correlation": 0.99888,
+    "evidence": "match"
+  },
+  {
+    "frame": 1911,
+    "action": "The swell passes to “er”",
+    "delay_ms": -3.3333,
+    "correlation": 0.99945,
+    "evidence": "match"
+  },
+  {
+    "frame": 1968,
+    "action": "“You” lands below the r in flight",
+    "delay_ms": 6.6667,
+    "correlation": 0.99936,
+    "evidence": "match"
+  },
+  {
+    "frame": 2026,
+    "action": "The pressure returns under “beat”",
+    "delay_ms": 0.0,
+    "correlation": 0.99946,
+    "evidence": "match"
+  },
+  {
+    "frame": 2084,
+    "action": "The music starts to lose its lower frequencies",
+    "delay_ms": -6.6667,
+    "correlation": 0.99957,
+    "evidence": "match"
+  },
+  {
+    "frame": 2314,
+    "action": "The exact silent kick position returns with sound",
+    "delay_ms": 0.0,
+    "correlation": 0.95096,
+    "evidence": "match"
+  },
+  {
+    "frame": 2343,
+    "action": "The two halves of “Play” fold in on the clap",
+    "delay_ms": -3.3333,
+    "correlation": 0.96321,
+    "evidence": "match"
+  },
+  {
+    "frame": 2357,
+    "action": "The pickup reaches “loud”",
+    "delay_ms": 3.3333,
+    "correlation": 0.99783,
+    "evidence": "match"
+  },
+  {
+    "frame": 2372,
+    "action": "The held syllable “er” unfolds",
+    "delay_ms": -6.6667,
+    "correlation": 0.97007,
+    "evidence": "match"
+  },
+  {
+    "frame": 2400,
+    "action": "“Play” takes the second clap of the bar",
+    "delay_ms": 6.6667,
+    "correlation": 0.97992,
+    "evidence": "match"
+  },
+  {
+    "frame": 2429,
+    "action": "“Play it again” returns to the plum field",
+    "delay_ms": 3.3333,
+    "correlation": 0.93472,
+    "evidence": "match"
+  },
+  {
+    "frame": 2458,
+    "action": "The last “Play” closes on the handclap",
+    "delay_ms": 0.0,
+    "correlation": 0.97159,
+    "evidence": "match"
+  },
+  {
+    "frame": 2472,
+    "action": "The a lands once more on the pickup",
+    "delay_ms": 6.6667,
+    "correlation": 0.99713,
+    "evidence": "match"
+  },
+  {
+    "frame": 2487,
+    "action": "The light starts to move through “gain”",
+    "delay_ms": -3.3333,
+    "correlation": 0.99959,
+    "evidence": "match"
+  },
+  {
+    "frame": 2540,
+    "action": "The fabric catches as the two hooks approach",
+    "delay_ms": -0.8958,
+    "correlation": 0.31039,
+    "evidence": "match"
+  },
+  {
+    "frame": 2544,
+    "action": "The two stems close into the sign",
+    "delay_ms": 6.6667,
+    "correlation": 0.9998,
+    "evidence": "match"
+  },
+  {
+    "frame": 2573,
+    "action": "The final musical answer lands inside the lettering",
+    "delay_ms": 3.3333,
+    "correlation": 0.99959,
+    "evidence": "match"
+  }
+]

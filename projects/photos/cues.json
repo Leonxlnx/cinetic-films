@@ -1,0 +1,361 @@
+[
+  {
+    "frame": 8,
+    "action": "Memories rise under the product name",
+    "beat": 115,
+    "source_beat": 115
+  },
+  {
+    "frame": 41,
+    "action": "The app header takes over",
+    "beat": 116,
+    "source_beat": 116
+  },
+  {
+    "frame": 73,
+    "action": "Follow the day down to Photos",
+    "beat": 117,
+    "source_beat": 117
+  },
+  {
+    "frame": 107,
+    "action": "Open classic search",
+    "take": "pad1",
+    "onset_sample": 85600,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 147,
+    "action": "Type b",
+    "take": "key1",
+    "onset_sample": 117600,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 157,
+    "action": "Type a",
+    "take": "key3",
+    "onset_sample": 125600,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 165,
+    "action": "Type the first l",
+    "take": "key4",
+    "onset_sample": 132000,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 171,
+    "action": "Type the second l",
+    "take": "key4",
+    "onset_sample": 136800,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 187,
+    "action": "Type the first o",
+    "take": "key6",
+    "onset_sample": 149600,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 194,
+    "action": "Type the second o",
+    "take": "key6",
+    "onset_sample": 155200,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 203,
+    "action": "Type n",
+    "take": "key3",
+    "onset_sample": 162400,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 220,
+    "action": "Type s",
+    "take": "key8",
+    "onset_sample": 176000,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 240,
+    "action": "Submit balloons",
+    "take": "pad6",
+    "onset_sample": 192000,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 264,
+    "action": "First matching exposures arrive",
+    "take": "expose",
+    "onset_sample": 211056,
+    "offset_ms": -3
+  },
+  {
+    "frame": 368,
+    "action": "Choose the 6:09 exposure",
+    "take": "pad2",
+    "onset_sample": 294400,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 433,
+    "action": "Favorite the picture",
+    "take": "lock",
+    "onset_sample": 346400,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 484,
+    "action": "Open the photo menu",
+    "take": "pad1",
+    "onset_sample": 387200,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 548,
+    "action": "Open Create",
+    "take": "pad7",
+    "onset_sample": 438400,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 630,
+    "action": "Select Cinematic photo",
+    "take": "pad8",
+    "onset_sample": 504000,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 695,
+    "action": "A still becomes a moving view",
+    "beat": 136,
+    "source_beat": 136
+  },
+  {
+    "frame": 826,
+    "action": "The moving view resolves into the phone",
+    "beat": 140,
+    "source_beat": 140
+  },
+  {
+    "frame": 892,
+    "action": "Save the cinematic photo",
+    "take": "wind",
+    "onset_sample": 713600,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 945,
+    "action": "Hold the saved clip on the day grid",
+    "take": "pad1",
+    "onset_sample": 756000,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 963,
+    "action": "The clip selects under the thumb",
+    "take": "detent",
+    "onset_sample": 770400,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 991,
+    "action": "Sweep through the next pictures",
+    "take": "key4",
+    "onset_sample": 792800,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 1012,
+    "action": "Reach the first row boundary",
+    "take": "key6",
+    "onset_sample": 809600,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 1048,
+    "action": "Complete the selection of ten",
+    "take": "pad4",
+    "onset_sample": 838400,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 1088,
+    "action": "Choose Create from the selection",
+    "take": "pad7",
+    "onset_sample": 870400,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 1154,
+    "action": "Open Video maker",
+    "take": "wind",
+    "onset_sample": 923200,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 1219,
+    "action": "The chosen pictures run along the edit track",
+    "beat": 152,
+    "source_beat": 152
+  },
+  {
+    "frame": 1284,
+    "action": "Open Music",
+    "take": "pad2",
+    "onset_sample": 1027200,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 1366,
+    "action": "Choose On device",
+    "take": "pad3",
+    "onset_sample": 1092800,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 1414,
+    "action": "Preview So Good",
+    "take": "detent",
+    "onset_sample": 1131200,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 1481,
+    "action": "Select the recording",
+    "take": "lock",
+    "onset_sample": 1184800,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 1596,
+    "action": "Match beats",
+    "take": "pad8",
+    "onset_sample": 1276800,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 1644,
+    "action": "Pick up the right trim handle",
+    "beat": 165,
+    "source_beat": 165
+  },
+  {
+    "frame": 1677,
+    "action": "Align it with the music",
+    "beat": 166,
+    "source_beat": 166
+  },
+  {
+    "frame": 1707,
+    "action": "Play the result",
+    "take": "key1",
+    "onset_sample": 1365600,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 1710,
+    "action": "Begin the moving preview",
+    "beat": 167,
+    "source_beat": 167
+  },
+  {
+    "frame": 1743,
+    "action": "A real burner catches at the basket",
+    "take": "flame",
+    "onset_sample": 1394256,
+    "offset_ms": -3
+  },
+  {
+    "frame": 1808,
+    "action": "Cut inside the canopy",
+    "beat": 170,
+    "source_beat": 170
+  },
+  {
+    "frame": 1824,
+    "action": "Step outside on the half beat",
+    "beat": 170.5,
+    "source_beat": 170.5
+  },
+  {
+    "frame": 1873,
+    "action": "The yellow envelope clears the ridge",
+    "beat": 172,
+    "source_beat": 172
+  },
+  {
+    "frame": 1939,
+    "action": "Register the near striped canopy",
+    "beat": 174,
+    "source_beat": 174
+  },
+  {
+    "frame": 1972,
+    "action": "Match the stripe against open ground",
+    "beat": 175,
+    "source_beat": 175
+  },
+  {
+    "frame": 2037,
+    "action": "A wider view of the landing line",
+    "beat": 177,
+    "source_beat": 177
+  },
+  {
+    "frame": 2070,
+    "action": "Cross the panorama",
+    "beat": 178,
+    "source_beat": 178
+  },
+  {
+    "frame": 2168,
+    "action": "Reach first light",
+    "beat": 181,
+    "source_beat": 181
+  },
+  {
+    "frame": 2266,
+    "action": "The playhead reaches the end",
+    "beat": 184,
+    "source_beat": 224
+  },
+  {
+    "frame": 2299,
+    "action": "Save the video",
+    "take": "lock",
+    "onset_sample": 1839200,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 2364,
+    "action": "Open the share sheet",
+    "take": "pad2",
+    "onset_sample": 1891200,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 2430,
+    "action": "Choose Create link in the illustrative share sheet",
+    "take": "wind",
+    "onset_sample": 1944000,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 2495,
+    "action": "Copy the illustrative link preview",
+    "take": "detent",
+    "onset_sample": 1996000,
+    "offset_ms": 0.0
+  },
+  {
+    "frame": 2528,
+    "action": "Reveal the Google Photos signature",
+    "beat": 192,
+    "source_beat": 232
+  }
+]

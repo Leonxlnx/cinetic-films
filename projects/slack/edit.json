@@ -1,0 +1,417 @@
+[
+  {
+    "frame": 0,
+    "kind": "copy",
+    "label": "A caret acquires a speaking voice",
+    "line": "Talk where you type.",
+    "role": "hook",
+    "readable": 52,
+    "read_until": 119,
+    "carry": "the insertion point",
+    "motion": "speak"
+  },
+  {
+    "frame": 98,
+    "kind": "effect",
+    "label": "The last stroke opens space for the name",
+    "sample": 116,
+    "motion": "wipe",
+    "carry": "the blade of blue ink"
+  },
+  {
+    "frame": 119,
+    "kind": "copy",
+    "label": "The feature name appears",
+    "line": "Start a Slack huddle.",
+    "role": "instruction",
+    "readable": 147,
+    "read_until": 205,
+    "carry": "the two lowercase d counters",
+    "motion": "open"
+  },
+  {
+    "frame": 210,
+    "kind": "copy",
+    "label": "The editors come out of the letters",
+    "line": "It’s a live call",
+    "role": "purpose",
+    "readable": 226,
+    "read_until": 282,
+    "motion": "split",
+    "carry": "the two speakers and the letter a"
+  },
+  {
+    "frame": 280,
+    "kind": "copy",
+    "label": "The channel header takes over",
+    "line": "right in your channel.",
+    "role": "place",
+    "readable": 295,
+    "read_until": 372,
+    "carry": "the two faces enter the same channel",
+    "motion": "recompose"
+  },
+  {
+    "frame": 314,
+    "kind": "product",
+    "label": "The headphone control in the channel header",
+    "readable": 330,
+    "feature": "Huddles",
+    "sample": 332,
+    "motion": "dock",
+    "carry": "the same profile pictures"
+  },
+  {
+    "frame": 350,
+    "kind": "action",
+    "label": "The designer clicks the headphones",
+    "readable": 350,
+    "feature": "Huddles",
+    "sample": 360,
+    "motion": "press",
+    "carry": "headphone control"
+  },
+  {
+    "frame": 374,
+    "kind": "result",
+    "label": "A second editor joins the audio discussion",
+    "readable": 391,
+    "feature": "Huddles",
+    "sample": 401,
+    "motion": "join",
+    "carry": "the two-person huddle"
+  },
+  {
+    "frame": 410,
+    "kind": "copy",
+    "label": "The huddle has an optional notes control",
+    "line": "Turn on AI notes.",
+    "role": "capability",
+    "readable": 432,
+    "read_until": 491,
+    "motion": "focus",
+    "carry": "AI notes status"
+  },
+  {
+    "frame": 456,
+    "kind": "action",
+    "label": "Open the AI notes menu",
+    "readable": 472,
+    "feature": "AI notes",
+    "sample": 480,
+    "motion": "press",
+    "carry": "AI notes menu"
+  },
+  {
+    "frame": 490,
+    "kind": "action",
+    "label": "Choose Start AI notes",
+    "readable": 490,
+    "feature": "AI notes",
+    "sample": 496,
+    "motion": "choose",
+    "carry": "selection in the open menu"
+  },
+  {
+    "frame": 501,
+    "kind": "action",
+    "label": "Mae confirms that everyone is ready for notes",
+    "readable": 513,
+    "feature": "AI notes",
+    "sample": 526,
+    "motion": "arc",
+    "carry": "confirmation beneath the pointer"
+  },
+  {
+    "frame": 551,
+    "kind": "result",
+    "label": "The visible status changes to active",
+    "readable": 571,
+    "feature": "AI notes",
+    "sample": 586,
+    "motion": "magnify",
+    "carry": "the red status light"
+  },
+  {
+    "frame": 607,
+    "kind": "copy",
+    "label": "A time limit arrives in type",
+    "line": "The cover goes to print at noon.",
+    "role": "example",
+    "readable": 648,
+    "read_until": 775,
+    "motion": "imprint",
+    "carry": "the T and the two acoustic colors"
+  },
+  {
+    "frame": 690,
+    "kind": "effect",
+    "label": "The two voices roll into the cover art",
+    "sample": 724,
+    "carry": "each wave becomes its cover",
+    "motion": "wind"
+  },
+  {
+    "frame": 787,
+    "kind": "copy",
+    "label": "Both covers are ready for a choice",
+    "line": "Which one?",
+    "role": "question",
+    "readable": 805,
+    "read_until": 880,
+    "motion": "open",
+    "carry": "the two covers"
+  },
+  {
+    "frame": 884,
+    "kind": "copy",
+    "label": "The two covers pass into the shared area",
+    "line": "Share your screen.",
+    "role": "capability",
+    "readable": 907,
+    "read_until": 969,
+    "motion": "nest",
+    "carry": "the original pair side by side"
+  },
+  {
+    "frame": 962,
+    "kind": "product",
+    "label": "The designer shows both covers to a colleague",
+    "readable": 989,
+    "feature": "Screen sharing",
+    "sample": 1001,
+    "motion": "reveal",
+    "carry": "shared screen toolbar"
+  },
+  {
+    "frame": 1020,
+    "kind": "action",
+    "label": "The colleague selects the drawing pencil",
+    "readable": 1044,
+    "feature": "Draw on a screen",
+    "sample": 1048,
+    "motion": "press",
+    "carry": "the pencil replacing the cursor"
+  },
+  {
+    "frame": 1051,
+    "kind": "copy",
+    "label": "The mark travels with the actual pencil tip",
+    "line": "Draw right on it.",
+    "role": "action",
+    "readable": 1083,
+    "read_until": 1182,
+    "motion": "write",
+    "carry": "the pencil and a stroke of gold"
+  },
+  {
+    "frame": 1124,
+    "kind": "result",
+    "label": "A drawn mark singles out the blue cover",
+    "readable": 1179,
+    "feature": "Draw on a screen",
+    "sample": 1184,
+    "motion": "circle",
+    "carry": "the blue cover inside the loop"
+  },
+  {
+    "frame": 1201,
+    "kind": "copy",
+    "label": "The two editors agree on blue",
+    "line": "Pick a cover together.",
+    "role": "benefit",
+    "readable": 1225,
+    "read_until": 1325,
+    "motion": "reshape",
+    "carry": "the blue cover surface"
+  },
+  {
+    "frame": 1229,
+    "kind": "effect",
+    "label": "The chosen design fills the word the two editors say",
+    "line": "Blue",
+    "role": "spoken answer",
+    "readable": 1236,
+    "read_until": 1322,
+    "sample": 1264,
+    "motion": "transfer",
+    "carry": "each editor’s acoustic impression"
+  },
+  {
+    "frame": 1306,
+    "kind": "effect",
+    "label": "Two voices leave the same impression",
+    "sample": 1327,
+    "motion": "respond",
+    "carry": "the two speakers"
+  },
+  {
+    "frame": 1340,
+    "kind": "copy",
+    "label": "Other voices leave the line",
+    "line": "When the huddle ends,",
+    "role": "condition",
+    "readable": 1369,
+    "read_until": 1470,
+    "motion": "return",
+    "carry": "the question’s two editors"
+  },
+  {
+    "frame": 1430,
+    "kind": "action",
+    "label": "The last participant leaves",
+    "readable": 1468,
+    "feature": "Huddles",
+    "sample": 1468,
+    "motion": "depart",
+    "carry": "the word the"
+  },
+  {
+    "frame": 1485,
+    "kind": "copy",
+    "label": "One clear word survives",
+    "line": "the decision stays.",
+    "role": "payoff",
+    "readable": 1512,
+    "read_until": 1629,
+    "carry": "ink from the chosen cover",
+    "motion": "print"
+  },
+  {
+    "frame": 1631,
+    "kind": "copy",
+    "label": "Spoken information goes into writing",
+    "line": "Slack AI posts the notes",
+    "role": "result",
+    "readable": 1650,
+    "read_until": 1719,
+    "motion": "turn",
+    "carry": "the three printed edges"
+  },
+  {
+    "frame": 1761,
+    "kind": "copy",
+    "label": "The notes land beside the call",
+    "line": "and next steps in the thread.",
+    "role": "result",
+    "readable": 1798,
+    "read_until": 1900,
+    "motion": "unfold",
+    "carry": "the strokes in notes and next steps"
+  },
+  {
+    "frame": 1881,
+    "kind": "product",
+    "label": "The huddle thread contains a canvas",
+    "readable": 1905,
+    "feature": "AI notes",
+    "sample": 1917,
+    "motion": "post",
+    "carry": "the title of the notes"
+  },
+  {
+    "frame": 1949,
+    "kind": "action",
+    "label": "A channel member opens the posted canvas",
+    "readable": 1950,
+    "feature": "AI notes",
+    "sample": 1957,
+    "motion": "open",
+    "carry": "the same title at a larger size"
+  },
+  {
+    "frame": 1973,
+    "kind": "result",
+    "label": "The selected color and deadline have come through",
+    "readable": 1991,
+    "feature": "AI notes",
+    "sample": 2036,
+    "motion": "read",
+    "carry": "the task in the canvas"
+  },
+  {
+    "frame": 2089,
+    "kind": "copy",
+    "label": "One colleague was away",
+    "line": "So the teammate",
+    "role": "consequence",
+    "readable": 2111,
+    "read_until": 2191,
+    "motion": "pass",
+    "carry": "the open action and its owner"
+  },
+  {
+    "frame": 2133,
+    "kind": "effect",
+    "label": "An amber stroke from the live choice circles blue cover",
+    "sample": 2184,
+    "motion": "circle",
+    "carry": "the amber editorial loop around blue cover"
+  },
+  {
+    "frame": 2197,
+    "kind": "copy",
+    "label": "The absent colleague returns to the choice",
+    "line": "who missed the call",
+    "role": "consequence",
+    "readable": 2216,
+    "read_until": 2286,
+    "motion": "receive",
+    "carry": "the word print in the action"
+  },
+  {
+    "frame": 2254,
+    "kind": "effect",
+    "label": "Blue ink leaves the written choice and follows the opening loop",
+    "sample": 2281,
+    "motion": "unwind",
+    "carry": "the end of the loop carries blue ink"
+  },
+  {
+    "frame": 2295,
+    "kind": "effect",
+    "label": "The ink meets the dot of the i in print and spreads through the letters",
+    "sample": 2300,
+    "motion": "transfer",
+    "carry": "the dot of the i in print"
+  },
+  {
+    "frame": 2334,
+    "kind": "copy",
+    "label": "Kit has the decision and the deadline",
+    "line": "knows exactly what to print.",
+    "role": "payoff",
+    "readable": 2362,
+    "read_until": 2486,
+    "motion": "align",
+    "carry": "the same word in a new sentence"
+  },
+  {
+    "frame": 2386,
+    "kind": "effect",
+    "label": "The four process inks meet the page",
+    "sample": 2420,
+    "motion": "press",
+    "carry": "the original blue folds"
+  },
+  {
+    "frame": 2486,
+    "kind": "result",
+    "label": "The chosen cover clears the press",
+    "sample": 2540,
+    "motion": "release",
+    "carry": "the h in the printed masthead"
+  },
+  {
+    "frame": 2567,
+    "kind": "brand",
+    "label": "The printed h becomes the h in huddles",
+    "line": "Slack huddles",
+    "role": "signature",
+    "readable": 2583,
+    "read_until": 2700,
+    "sample": 2640,
+    "motion": "register",
+    "carry": "the h in huddles"
+  }
+]

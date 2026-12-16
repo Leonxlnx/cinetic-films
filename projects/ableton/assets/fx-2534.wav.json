@@ -1,0 +1,13 @@
+{
+  "title": "Keyboard key presses",
+  "role": "key",
+  "align_ms": 11.1,
+  "audio": {
+    "codec_name": "pcm_s16le",
+    "sample_rate": "44100",
+    "channels": 2
+  },
+  "seconds": 1.608073,
+  "sha256": "c6a008072c18cf3cc1244c8361e39974a097a7d6192e497bb7b9c23e72b04773",
+  "license": "Mixkit Sound Effects Free License"
+}

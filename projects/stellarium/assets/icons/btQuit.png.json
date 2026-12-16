@@ -1,0 +1,8 @@
+{
+  "path": "assets/icons/btQuit.png",
+  "url": "https://raw.githubusercontent.com/Stellarium/stellarium/v26.3/data/gui/btQuit.png",
+  "source": "https://github.com/Stellarium/stellarium/blob/v26.3/data/gui/btQuit.png",
+  "kind": "interface reference",
+  "bytes": 4623,
+  "sha256": "b0d84b092b19600671813ec8e67007279057ce7d18fb4b58d6b2913edd2ce44f"
+}

@@ -1,0 +1,1114 @@
+{
+  "module": "register_page",
+  "variant": 1,
+  "width": 1152,
+  "start": 648,
+  "stop": 1158,
+  "score_sha": "c2437f7ed043243495d3087c8dd2f79b5162cd1770bd97061e368bf365b9b360",
+  "movement": [
+    [
+      792,
+      0.36,
+      "tag:38/formal_example:78"
+    ],
+    [
+      793,
+      0.751,
+      "rule:102/formal_example:79"
+    ],
+    [
+      794,
+      1.232,
+      "tag:38/formal_example:78"
+    ],
+    [
+      795,
+      1.777,
+      "formal_example:88"
+    ],
+    [
+      796,
+      3.74,
+      "formal_example:88"
+    ],
+    [
+      797,
+      6.2,
+      "formal_example:88"
+    ],
+    [
+      798,
+      8.977,
+      "formal_example:88"
+    ],
+    [
+      799,
+      11.924,
+      "formal_example:88"
+    ],
+    [
+      800,
+      14.856,
+      "formal_example:88"
+    ],
+    [
+      801,
+      17.651,
+      "formal_example:88"
+    ],
+    [
+      802,
+      20.177,
+      "formal_example:88"
+    ],
+    [
+      803,
+      22.313,
+      "formal_example:88"
+    ],
+    [
+      804,
+      24.361,
+      "formal_example:98"
+    ],
+    [
+      805,
+      27.025,
+      "formal_example:98"
+    ],
+    [
+      806,
+      29.492,
+      "formal_example:98"
+    ],
+    [
+      807,
+      31.718,
+      "formal_example:98"
+    ],
+    [
+      808,
+      33.663,
+      "formal_example:98"
+    ],
+    [
+      809,
+      35.299,
+      "formal_example:98"
+    ],
+    [
+      810,
+      36.597,
+      "formal_example:98"
+    ],
+    [
+      811,
+      37.539,
+      "formal_example:98"
+    ],
+    [
+      812,
+      38.11,
+      "formal_example:98"
+    ],
+    [
+      813,
+      38.301,
+      "formal_example:98"
+    ],
+    [
+      814,
+      38.11,
+      "formal_example:98"
+    ],
+    [
+      815,
+      37.538,
+      "formal_example:98"
+    ],
+    [
+      816,
+      36.597,
+      "formal_example:98"
+    ],
+    [
+      817,
+      35.299,
+      "formal_example:98"
+    ],
+    [
+      818,
+      33.663,
+      "formal_example:98"
+    ],
+    [
+      819,
+      31.718,
+      "formal_example:98"
+    ],
+    [
+      820,
+      29.493,
+      "formal_example:98"
+    ],
+    [
+      821,
+      27.026,
+      "formal_example:98"
+    ],
+    [
+      822,
+      24.36,
+      "formal_example:98"
+    ],
+    [
+      823,
+      21.545,
+      "formal_example:98"
+    ],
+    [
+      824,
+      18.634,
+      "formal_example:98"
+    ],
+    [
+      825,
+      15.688,
+      "formal_example:98"
+    ],
+    [
+      826,
+      12.774,
+      "formal_example:98"
+    ],
+    [
+      827,
+      9.964,
+      "formal_example:98"
+    ],
+    [
+      828,
+      7.332,
+      "formal_example:98"
+    ],
+    [
+      829,
+      4.966,
+      "formal_example:98"
+    ],
+    [
+      830,
+      2.952,
+      "formal_example:98"
+    ],
+    [
+      831,
+      1.385,
+      "formal_example:98"
+    ],
+    [
+      832,
+      0.367,
+      "formal_example:98"
+    ],
+    [
+      833,
+      4.655,
+      "drawRoundRect:50/rect:112"
+    ],
+    [
+      834,
+      4.439,
+      "rect:113/run:55"
+    ],
+    [
+      835,
+      7.33,
+      "rect:113/run:55"
+    ],
+    [
+      836,
+      10.594,
+      "rect:113/run:55"
+    ],
+    [
+      837,
+      14.046,
+      "rect:113/run:55"
+    ],
+    [
+      838,
+      17.514,
+      "rect:113/run:55"
+    ],
+    [
+      839,
+      20.842,
+      "rect:113/run:55"
+    ],
+    [
+      840,
+      23.898,
+      "rect:113/run:55"
+    ],
+    [
+      841,
+      26.57,
+      "rect:113/run:55"
+    ],
+    [
+      842,
+      28.772,
+      "rect:113/run:55"
+    ],
+    [
+      843,
+      30.443,
+      "rect:113/run:55"
+    ],
+    [
+      844,
+      31.551,
+      "rect:113/run:55"
+    ],
+    [
+      845,
+      32.081,
+      "rect:113/run:55"
+    ],
+    [
+      846,
+      32.047,
+      "rect:113/run:55"
+    ],
+    [
+      847,
+      31.715,
+      "rect:113/run:55"
+    ],
+    [
+      848,
+      32.635,
+      "rect:113/run:55"
+    ],
+    [
+      849,
+      33.029,
+      "rect:113/run:52"
+    ],
+    [
+      850,
+      32.899,
+      "rect:113/run:52"
+    ],
+    [
+      851,
+      32.878,
+      "rect:113/run:52"
+    ],
+    [
+      852,
+      33.698,
+      "rect:113/run:52"
+    ],
+    [
+      853,
+      33.862,
+      "rect:113/run:52"
+    ],
+    [
+      854,
+      33.319,
+      "rect:113/run:52"
+    ],
+    [
+      855,
+      32.047,
+      "rect:113/run:52"
+    ],
+    [
+      856,
+      24.636,
+      "rect:113/run:55"
+    ],
+    [
+      857,
+      27.413,
+      "rect:113/run:52"
+    ],
+    [
+      858,
+      24.196,
+      "rect:113/run:52"
+    ],
+    [
+      859,
+      20.541,
+      "rect:113/run:52"
+    ],
+    [
+      860,
+      12.571,
+      "drawRoundRect:50/rect:112"
+    ],
+    [
+      861,
+      9.443,
+      "drawRoundRect:50/rect:112"
+    ],
+    [
+      862,
+      6.518,
+      "drawRoundRect:50/rect:112"
+    ],
+    [
+      863,
+      3.944,
+      "drawRoundRect:50/rect:112"
+    ],
+    [
+      864,
+      0.895,
+      "paper:153/roll_open:204"
+    ],
+    [
+      865,
+      6.8,
+      "paper:153/roll_open:204"
+    ],
+    [
+      866,
+      17.158,
+      "paper:153/roll_open:204"
+    ],
+    [
+      867,
+      29.718,
+      "paper:153/roll_open:204"
+    ],
+    [
+      868,
+      42.237,
+      "paper:153/roll_open:204"
+    ],
+    [
+      869,
+      52.77,
+      "paper:153/roll_open:204"
+    ],
+    [
+      870,
+      59.951,
+      "paper:153/roll_open:204"
+    ],
+    [
+      871,
+      65.208,
+      "paper:153/roll_open:204"
+    ],
+    [
+      872,
+      77.412,
+      "paper:155/roll_open:204"
+    ],
+    [
+      873,
+      85.721,
+      "paper:155/roll_open:204"
+    ],
+    [
+      874,
+      89.745,
+      "paper:155/roll_open:204"
+    ],
+    [
+      875,
+      89.663,
+      "paper:155/roll_open:204"
+    ],
+    [
+      876,
+      86.082,
+      "paper:155/roll_open:204"
+    ],
+    [
+      877,
+      79.861,
+      "paper:155/roll_open:204"
+    ],
+    [
+      878,
+      71.832,
+      "paper:155/roll_open:204"
+    ],
+    [
+      879,
+      72.387,
+      "paper:151/roll_open:204"
+    ],
+    [
+      880,
+      81.966,
+      "paper:151/roll_open:204"
+    ],
+    [
+      881,
+      89.255,
+      "paper:151/roll_open:204"
+    ],
+    [
+      882,
+      92.958,
+      "paper:151/roll_open:204"
+    ],
+    [
+      883,
+      92.049,
+      "paper:151/roll_open:204"
+    ],
+    [
+      884,
+      86.029,
+      "paper:151/roll_open:204"
+    ],
+    [
+      885,
+      75.124,
+      "paper:151/roll_open:204"
+    ],
+    [
+      886,
+      60.344,
+      "paper:151/roll_open:204"
+    ],
+    [
+      887,
+      43.408,
+      "paper:151/roll_open:204"
+    ],
+    [
+      888,
+      26.535,
+      "paper:151/roll_open:204"
+    ],
+    [
+      889,
+      12.155,
+      "paper:151/roll_open:204"
+    ],
+    [
+      890,
+      2.65,
+      "paper:151/roll_open:204"
+    ],
+    [
+      891,
+      0.0,
+      "flat"
+    ],
+    [
+      892,
+      0.0,
+      "live:214/return_to_control:267"
+    ],
+    [
+      893,
+      0.0,
+      "live:214/return_to_control:267"
+    ],
+    [
+      894,
+      0.0,
+      "live:214/return_to_control:267"
+    ],
+    [
+      895,
+      0.0,
+      "live:214/return_to_control:267"
+    ],
+    [
+      896,
+      0.0,
+      "live:214/return_to_control:267"
+    ],
+    [
+      897,
+      0.0,
+      "live:214/return_to_control:267"
+    ],
+    [
+      898,
+      0.0,
+      "live:214/return_to_control:267"
+    ],
+    [
+      899,
+      0.0,
+      "live:214/return_to_control:267"
+    ],
+    [
+      900,
+      0.0,
+      "live:214/return_to_control:267"
+    ],
+    [
+      901,
+      0.0,
+      "live:214/return_to_control:267"
+    ],
+    [
+      902,
+      0.0,
+      "live:214/return_to_control:267"
+    ],
+    [
+      903,
+      0.0,
+      "live:214/return_to_control:267"
+    ],
+    [
+      904,
+      0.0,
+      "live:214/return_to_control:267"
+    ],
+    [
+      905,
+      0.0,
+      "live:214/return_to_control:267"
+    ],
+    [
+      906,
+      0.007,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      907,
+      1.55,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      908,
+      5.722,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      909,
+      11.876,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      910,
+      19.36,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      911,
+      27.538,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      912,
+      35.807,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      913,
+      43.618,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      914,
+      50.502,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      915,
+      56.089,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      916,
+      60.122,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      917,
+      62.458,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      918,
+      63.073,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      919,
+      62.047,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      920,
+      59.549,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      921,
+      59.449,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      922,
+      61.755,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      923,
+      62.611,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      924,
+      61.859,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      925,
+      59.43,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      926,
+      55.355,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      927,
+      54.744,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      928,
+      63.523,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      929,
+      70.636,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      930,
+      75.71,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      931,
+      78.526,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      932,
+      79.017,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      933,
+      77.269,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      934,
+      76.021,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      935,
+      74.509,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      936,
+      70.801,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      937,
+      66.99,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      938,
+      70.47,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      939,
+      73.874,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      940,
+      75.132,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      941,
+      74.005,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      942,
+      70.417,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      943,
+      64.474,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      944,
+      56.475,
+      "inked:255/return_to_control:273"
+    ],
+    [
+      945,
+      60.003,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      946,
+      69.192,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      947,
+      75.557,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      948,
+      78.689,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      949,
+      78.355,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      950,
+      74.638,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      951,
+      69.017,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      952,
+      64.02,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      953,
+      61.535,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      954,
+      61.751,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      955,
+      62.833,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      956,
+      62.74,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      957,
+      59.719,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      958,
+      52.188,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      959,
+      41.092,
+      "inked:255/return_to_control:288"
+    ],
+    [
+      960,
+      33.36,
+      "live:233/return_to_control:274"
+    ],
+    [
+      961,
+      34.915,
+      "live:233/return_to_control:274"
+    ],
+    [
+      962,
+      35.963,
+      "live:233/return_to_control:274"
+    ],
+    [
+      963,
+      36.52,
+      "live:233/return_to_control:274"
+    ],
+    [
+      964,
+      36.606,
+      "live:233/return_to_control:274"
+    ],
+    [
+      965,
+      36.25,
+      "live:233/return_to_control:274"
+    ],
+    [
+      966,
+      35.481,
+      "live:233/return_to_control:274"
+    ],
+    [
+      967,
+      157.516,
+      "anyface:46/print_into:111"
+    ],
+    [
+      968,
+      124.215,
+      "anyface:46/print_into:111"
+    ],
+    [
+      969,
+      35.299,
+      "bend_f:44/print_into:113"
+    ],
+    [
+      970,
+      36.238,
+      "whole_shape:159/print_into:115"
+    ],
+    [
+      971,
+      37.977,
+      "whole_shape:159/print_into:115"
+    ],
+    [
+      972,
+      39.179,
+      "whole_shape:159/print_into:115"
+    ],
+    [
+      973,
+      39.796,
+      "whole_shape:159/print_into:115"
+    ],
+    [
+      974,
+      50.608,
+      "whole_shape:159/print_into:115"
+    ],
+    [
+      975,
+      52.588,
+      "whole_shape:159/print_into:115"
+    ],
+    [
+      976,
+      30.626,
+      "anyface:46/print_into:104"
+    ],
+    [
+      977,
+      27.894,
+      "anyface:46/print_into:104"
+    ],
+    [
+      978,
+      30.105,
+      "anyface:46/print_into:104"
+    ],
+    [
+      979,
+      28.124,
+      "anyface:46/print_into:104"
+    ],
+    [
+      980,
+      25.754,
+      "anyface:46/print_into:104"
+    ],
+    [
+      981,
+      22.97,
+      "anyface:46/print_into:104"
+    ],
+    [
+      982,
+      19.74,
+      "anyface:46/print_into:104"
+    ],
+    [
+      983,
+      16.302,
+      "anyface:46/print_into:104"
+    ],
+    [
+      984,
+      12.997,
+      "anyface:46/print_into:104"
+    ],
+    [
+      985,
+      9.975,
+      "drawRoundRect:50/rect:112"
+    ],
+    [
+      986,
+      9.165,
+      "drawRoundRect:50/rect:112"
+    ],
+    [
+      987,
+      8.324,
+      "drawRoundRect:50/rect:112"
+    ]
+  ],
+  "native_count": 510,
+  "bytes": 1628155,
+  "sha256": "2df023cad1e1601d42527cd7b9d9953f6478a8bbeed2029ee90c649d88d7519b",
+  "exposures": 2262,
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "width": 1152,
+    "height": 648,
+    "coded_width": 1152,
+    "coded_height": 648,
+    "has_b_frames": 2,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "16:9",
+    "pix_fmt": "yuv420p",
+    "level": 41,
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "refs": 1,
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/60000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 510000,
+    "duration": "8.500000",
+    "bit_rate": "1257352",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "510",
+    "nb_read_packets": "510",
+    "extradata_size": 49,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "vendor_id": "[0][0][0][0]",
+      "encoder": "Lavc62.11.100 libx264"
+    }
+  },
+  "audio": {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_long_name": "AAC (Advanced Audio Coding)",
+    "profile": "LC",
+    "codec_type": "audio",
+    "codec_tag_string": "mp4a",
+    "codec_tag": "0x6134706d",
+    "sample_fmt": "fltp",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "bits_per_sample": 0,
+    "initial_padding": 0,
+    "id": "0x2",
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "time_base": "1/48000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 408000,
+    "duration": "8.500000",
+    "bit_rate": "260099",
+    "nb_frames": "400",
+    "nb_read_packets": "400",
+    "extradata_size": 5,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "SoundHandler",
+      "vendor_id": "[0][0][0][0]"
+    }
+  }
+}

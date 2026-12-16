@@ -1,0 +1,194 @@
+[
+  {
+    "frame": 75,
+    "action": "The two banks of peaks close over the name.",
+    "delay_ms": 0.0,
+    "correlation": 0.3549,
+    "next_peak": 0.0924,
+    "evidence": "match"
+  },
+  {
+    "frame": 209,
+    "action": "The first request is fully typed.",
+    "delay_ms": 0.0,
+    "correlation": 0.2729,
+    "next_peak": 0.1264,
+    "evidence": "match"
+  },
+  {
+    "frame": 292,
+    "action": "Return sends the waveform request.",
+    "delay_ms": 0.0,
+    "correlation": 0.5762,
+    "next_peak": 0.1124,
+    "evidence": "match"
+  },
+  {
+    "frame": 319,
+    "action": "The insertion point catches on the player ruler.",
+    "delay_ms": 0.0,
+    "correlation": 0.6695,
+    "next_peak": 0.1481,
+    "evidence": "match"
+  },
+  {
+    "frame": 397,
+    "action": "The pointer reaches the playing waveform.",
+    "delay_ms": 0.0,
+    "correlation": 0.2917,
+    "next_peak": 0.0389,
+    "evidence": "match"
+  },
+  {
+    "frame": 444,
+    "action": "The waveform strokes resolve into rows of code.",
+    "delay_ms": 0.0,
+    "correlation": 0.3908,
+    "next_peak": 0.1044,
+    "evidence": "match"
+  },
+  {
+    "frame": 552,
+    "action": "Claude finishes reading player.js.",
+    "delay_ms": 0.0,
+    "correlation": 0.2147,
+    "next_peak": 0.1027,
+    "evidence": "match"
+  },
+  {
+    "frame": 596,
+    "action": "Claude finishes reading waveform.js.",
+    "delay_ms": 0.0,
+    "correlation": 0.2163,
+    "next_peak": 0.1719,
+    "evidence": "match"
+  },
+  {
+    "frame": 699,
+    "action": "The source opens below the preview call.",
+    "delay_ms": 0.0,
+    "correlation": 0.729,
+    "next_peak": 0.1024,
+    "evidence": "match"
+  },
+  {
+    "frame": 855,
+    "action": "The proposed seek call settles in the added line.",
+    "delay_ms": 0.0,
+    "correlation": 0.8448,
+    "next_peak": 0.0208,
+    "evidence": "match"
+  },
+  {
+    "frame": 1109,
+    "action": "The user approves the edit once.",
+    "delay_ms": 0.0,
+    "correlation": 0.7126,
+    "next_peak": 0.0577,
+    "evidence": "match"
+  },
+  {
+    "frame": 1232,
+    "action": "The follow-up asking for edge tests is complete.",
+    "delay_ms": 0.0,
+    "correlation": 0.3374,
+    "next_peak": 0.2076,
+    "evidence": "match"
+  },
+  {
+    "frame": 1313,
+    "action": "Return sends the request to test both ends.",
+    "delay_ms": 0.0,
+    "correlation": 0.4662,
+    "next_peak": 0.1129,
+    "evidence": "match"
+  },
+  {
+    "frame": 1394,
+    "action": "The user allows the test command.",
+    "delay_ms": 0.0,
+    "correlation": 0.3132,
+    "next_peak": 0.1601,
+    "evidence": "match"
+  },
+  {
+    "frame": 1472,
+    "action": "The drag before the track stops at zero.",
+    "delay_ms": 0.0,
+    "correlation": 0.565,
+    "next_peak": 0.1164,
+    "evidence": "match"
+  },
+  {
+    "frame": 1543,
+    "action": "The playhead reaches the halfway test point.",
+    "delay_ms": 0.0,
+    "correlation": 0.5047,
+    "next_peak": 0.1058,
+    "evidence": "match"
+  },
+  {
+    "frame": 1604,
+    "action": "The far edge stops the final test drag.",
+    "delay_ms": 0.0,
+    "correlation": 0.3555,
+    "next_peak": 0.1333,
+    "evidence": "match"
+  },
+  {
+    "frame": 1666,
+    "action": "The terminal reports three passing tests.",
+    "delay_ms": 0.0,
+    "correlation": 0.2291,
+    "next_peak": 0.1086,
+    "evidence": "match"
+  },
+  {
+    "frame": 1860,
+    "action": "The player starts the five-bar excerpt.",
+    "delay_ms": 0.0,
+    "correlation": 0.6153,
+    "next_peak": 0.0833,
+    "evidence": "match"
+  },
+  {
+    "frame": 2063,
+    "action": "The playhead reaches the pickup.",
+    "delay_ms": 1.5,
+    "correlation": 0.9719,
+    "next_peak": 0.1461,
+    "evidence": "match"
+  },
+  {
+    "frame": 2098,
+    "action": "The pointer grabs the playhead.",
+    "delay_ms": 0.0,
+    "correlation": 0.718,
+    "next_peak": 0.0921,
+    "evidence": "match"
+  },
+  {
+    "frame": 2171,
+    "action": "The playhead is released and normal playback resumes.",
+    "delay_ms": 0.0,
+    "correlation": 0.5494,
+    "next_peak": 0.0651,
+    "evidence": "match"
+  },
+  {
+    "frame": 2295,
+    "action": "The same pickup plays again after the rewind.",
+    "delay_ms": 5.792,
+    "correlation": 0.932,
+    "next_peak": 0.1477,
+    "evidence": "match"
+  },
+  {
+    "frame": 2557,
+    "action": "The product name resolves beside the mark.",
+    "delay_ms": -6.021,
+    "correlation": 0.9569,
+    "next_peak": 0.1579,
+    "evidence": "match"
+  }
+]

@@ -1,0 +1,186 @@
+[
+  {
+    "frame": 25,
+    "action": "The Pilot mark brings in the first report",
+    "delay_ms": 0.0,
+    "correlation": 0.2566,
+    "next_peak": 0.1367,
+    "evidence": "match"
+  },
+  {
+    "frame": 36,
+    "action": "Circa adds a second report",
+    "delay_ms": 0.0,
+    "correlation": 0.3599,
+    "next_peak": 0.1615,
+    "evidence": "match"
+  },
+  {
+    "frame": 47,
+    "action": "Daymark joins the reports",
+    "delay_ms": 0.0,
+    "correlation": 0.3304,
+    "next_peak": 0.1851,
+    "evidence": "match"
+  },
+  {
+    "frame": 97,
+    "action": "The three instances of blank meet on same",
+    "delay_ms": 0.0,
+    "correlation": 0.1804,
+    "next_peak": 0.057,
+    "evidence": "match"
+  },
+  {
+    "frame": 185,
+    "action": "The leading face sweeps toward the word same",
+    "delay_ms": 0.0,
+    "correlation": 0.3986,
+    "next_peak": 0.0806,
+    "evidence": "match"
+  },
+  {
+    "frame": 569,
+    "action": "Mark as duplicate is pressed for ENG-433",
+    "delay_ms": 0.0,
+    "correlation": 0.5289,
+    "next_peak": 0.0733,
+    "evidence": "match"
+  },
+  {
+    "frame": 650,
+    "action": "Apply is pressed for ENG-441",
+    "delay_ms": 0.0,
+    "correlation": 0.6727,
+    "next_peak": 0.1002,
+    "evidence": "match"
+  },
+  {
+    "frame": 688,
+    "action": "The first indigo face turns past 45 degrees",
+    "delay_ms": 0.0,
+    "correlation": 0.3439,
+    "next_peak": 0.0636,
+    "evidence": "match"
+  },
+  {
+    "frame": 1128,
+    "action": "The status control is pressed on ENG-421",
+    "delay_ms": 0.0,
+    "correlation": 0.258,
+    "next_peak": 0.0863,
+    "evidence": "match"
+  },
+  {
+    "frame": 1236,
+    "action": "The arrow of the open pull request seats between the graph points",
+    "delay_ms": 0.0,
+    "correlation": 0.3295,
+    "next_peak": 0.1212,
+    "evidence": "match"
+  },
+  {
+    "frame": 1362,
+    "action": "The team prefix is typed in the pull request",
+    "delay_ms": 0.0,
+    "correlation": 0.4649,
+    "next_peak": 0.0901,
+    "evidence": "match"
+  },
+  {
+    "frame": 1547,
+    "action": "The merge rule control is pressed",
+    "delay_ms": 0.0,
+    "correlation": 0.5594,
+    "next_peak": 0.0596,
+    "evidence": "match"
+  },
+  {
+    "frame": 1688,
+    "action": "The open and merged colors move through the outer letters",
+    "delay_ms": 0.0,
+    "correlation": 0.3718,
+    "next_peak": 0.0986,
+    "evidence": "match"
+  },
+  {
+    "frame": 1768,
+    "action": "The linked pull request changes from Opened to Merged",
+    "delay_ms": 0.0,
+    "correlation": 0.1754,
+    "next_peak": 0.0283,
+    "evidence": "match"
+  },
+  {
+    "frame": 2054,
+    "action": "Pilot appears inside the o of reopen",
+    "delay_ms": 0.0,
+    "correlation": 0.3286,
+    "next_peak": 0.1435,
+    "evidence": "match"
+  },
+  {
+    "frame": 2062,
+    "action": "Circa appears inside the p of reopen",
+    "delay_ms": 0.0,
+    "correlation": 0.404,
+    "next_peak": 0.1877,
+    "evidence": "match"
+  },
+  {
+    "frame": 2070,
+    "action": "Daymark appears inside the second e of reopen",
+    "delay_ms": 0.0,
+    "correlation": 0.6027,
+    "next_peak": 0.3275,
+    "evidence": "match"
+  },
+  {
+    "frame": 2094,
+    "action": "The aperture cuts through the three occupied counters",
+    "delay_ms": 0.0,
+    "correlation": 0.389,
+    "next_peak": 0.0533,
+    "evidence": "match"
+  },
+  {
+    "frame": 2245,
+    "action": "One opens out into everyone",
+    "delay_ms": 0.0,
+    "correlation": 0.293,
+    "next_peak": 0.1109,
+    "evidence": "match"
+  },
+  {
+    "frame": 2358,
+    "action": "The first sheet picks up its customer ink",
+    "delay_ms": 0.0,
+    "correlation": 0.4013,
+    "next_peak": 0.0577,
+    "evidence": "match"
+  },
+  {
+    "frame": 2392,
+    "action": "The support reply begins",
+    "delay_ms": 0.0,
+    "correlation": 0.514,
+    "next_peak": 0.075,
+    "evidence": "match"
+  },
+  {
+    "frame": 2412,
+    "action": "The first two letters of fixed are typed",
+    "delay_ms": 0.0,
+    "correlation": 0.2206,
+    "next_peak": 0.072,
+    "evidence": "match"
+  },
+  {
+    "frame": 2426,
+    "action": "The human reply is finished",
+    "delay_ms": 0.0,
+    "correlation": 0.3961,
+    "next_peak": 0.0615,
+    "evidence": "match"
+  }
+]

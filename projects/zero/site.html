@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" type="image/svg+xml" href="__FAVICON__">
+<meta name="theme-color" content="#10241c">
+<meta name="description" content="Open a sacred lotus one petal at a time. An interactive botanical study.">
+<title>Anthesis · Sacred lotus</title>
+<style>
+@font-face{font-family:Geist;src:url(data:font/ttf;base64,__FONT__) format('truetype');font-style:normal;font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--petal:#fbcfe8;--paper:#fbfbf2;--ink:#13251b;background:#0d2117;font-family:Geist,Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body,h1,h2,p{margin:0}
+body{overflow:hidden}
+button{color:inherit;background:transparent;font:inherit;border:0;cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center;letter-spacing:inherit;-webkit-tap-highlight-color:transparent}
+button:hover{color:var(--petal)}
+button:active{scale:.95}
+:focus-visible{outline:2px solid currentColor;outline-offset:6px;border-radius:4px}
+svg{display:block;flex:none}
+main{width:100%;height:100vh;height:100dvh;position:relative;overflow:hidden;color:var(--paper);isolation:isolate;--pos:21%;--unit:min(1vw,1.77778vh);--side:clamp(23px,4.6vw,124px);--head:clamp(44px,7.8vh,119px);--foot:clamp(49px,9.25vh,138px);--knob:clamp(25px,1.77vw,50px)}
+#pond,#proof{position:absolute;inset:0;width:100%;height:100%;touch-action:none;object-fit:cover}
+#pond{cursor:grab}
+#pond:active{cursor:grabbing}
+#pond:focus-visible{outline-offset:-9px}
+#phase:focus-visible{outline:none}
+#phase:focus-visible+.scale #handle{outline:2px solid var(--paper);outline-offset:2px}
+#proof,.plate{display:none}
+:is(main.still,main.startup) #proof{display:block;object-position:50% 50%;max-width:none;pointer-events:none;inset:auto}
+main.still .plate{display:inline}
+main.still #pond,main.still #turn,main.still .orbital{display:none}
+main.startup #turn{opacity:.52}
+main.startup #proof{width:max(100vw,112dvh);height:max(100vw,112dvh);left:50%;top:44.2%;transform:translate(-50%,-50%)}
+main.still #proof{transform:translate(-50%,-50%)}
+main::before{content:"";position:absolute;inset:65% 0 0;background:linear-gradient(transparent,rgba(4,17,13,.71));z-index:1;pointer-events:none}
+header{position:absolute;inset:max(var(--head),calc(env(safe-area-inset-top) + 24px)) max(var(--side),calc(env(safe-area-inset-right) + 13px)) auto max(var(--side),calc(env(safe-area-inset-left) + 13px));display:flex;align-items:center;justify-content:space-between;transform:translateY(-50%);z-index:2;pointer-events:none}
+h1{display:inline-flex;gap:.39em;align-items:center;font-size:clamp(22px,1.6vw,44px);font-weight:500;letter-spacing:-.043em;line-height:1}
+h1 svg{color:var(--petal);width:1.28em;height:1.28em}
+nav{display:flex;align-items:center;gap:clamp(18px,1.55vw,42px);line-height:1;font-size:clamp(15px,1.14vw,31px);letter-spacing:-.022em;pointer-events:auto}
+nav button{min-height:44px}
+#turn{width:2.1em;font-size:1.08em}
+#turn svg{width:1.34em;height:1.34em}
+#turn[aria-pressed=false] .pause,#turn[aria-pressed=true] .play{display:none}
+#notes{gap:.52em}
+#notes svg{width:.94em;height:.94em}
+#bloom{position:absolute;bottom:max(var(--foot),calc(env(safe-area-inset-bottom) + 26px));left:50%;transform:translate(-50%,50%);display:flex;align-items:center;gap:clamp(12px,1.46vw,42px);z-index:3}
+#bloom button{width:clamp(40px,2.4vw,70px);aspect-ratio:1}
+#bloom button svg{width:clamp(28px,1.98vw,58px);height:auto}
+.track{width:clamp(168px,30.2vw,860px);height:clamp(44px,3.54vw,100px);position:relative;display:grid;align-items:center}
+input[type=range]{appearance:none;display:block;position:absolute;inset:0;width:100%;height:100%;margin:0;background:transparent;cursor:grab;z-index:3;touch-action:none}
+input[type=range]:active{cursor:grabbing}
+input[type=range]::-webkit-slider-runnable-track{appearance:none;height:var(--knob);background:transparent}
+input[type=range]::-webkit-slider-thumb{appearance:none;background:transparent;border:none;height:var(--knob);width:var(--knob)}
+input[type=range]::-moz-range-track{height:var(--knob);background:transparent}
+input[type=range]::-moz-range-thumb{background:transparent;border:none;height:var(--knob);width:var(--knob)}
+.scale{position:absolute;top:50%;inset-inline:calc(var(--knob)*.5);height:3px;transform:translateY(-50%);border-radius:8px;background:linear-gradient(90deg, var(--petal) 0%, var(--petal) var(--pos), rgba(251,251,242,.32) var(--pos), rgba(251,251,242,.32) 100%);pointer-events:none}
+#handle{position:absolute;top:50%;left:var(--pos);width:var(--knob);height:var(--knob);transform:translate(-50%,-50%);border-radius:50%;background:var(--petal);display:flex;align-items:center;justify-content:center;gap:calc(.12*var(--knob));color:var(--ink);box-shadow:0 3px 8px #08130b47}
+#handle::before,#handle::after{content:'';height:29%;width:max(1.3px,calc(var(--knob)*.048));border-radius:2px;background:currentColor}
+#status{position:absolute;left:var(--pos);bottom:calc(var(--knob)*.86);transform:translateX(-50%);font-size:clamp(16px,1.09vw,30px);letter-spacing:-.024em;font-variant-numeric:tabular-nums;font-weight:450;text-shadow:0 1px 5px #071a0b50}
+input:active+.scale #handle{transform:translate(-50%,-50%) scale(.94)}
+input:is(:hover,:active):not(:disabled)+.scale #handle{box-shadow:0 0 0 7px rgba(251,207,232,.16)}
+#field-notes{color:var(--ink);background:var(--paper);border:0;border-radius:22px;width:min(92vw,510px);padding:0;box-shadow:0 10px 60px #03121054;overflow:auto;max-height:90dvh}
+#field-notes::backdrop{background:#07190f87}
+article{padding:clamp(22px,3.15vw,44px)}
+article form{display:flex;align-items:center;justify-content:space-between;margin-bottom:19px;font-size:16px;font-weight:480}
+article form svg{width:22px;height:22px}
+article button:hover{color:#7b274c}
+article button{width:42px;height:42px;margin:-8px -8px -8px 0}
+.origin{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.origin img{mix-blend-mode:multiply;width:clamp(72px,22vw,108px);height:auto}
+h2{font-size:clamp(24px,8.2vw,34px);font-weight:490;letter-spacing:-.042em;line-height:1.1;margin-bottom:6px}
+article p{font-size:17px;line-height:1.48;letter-spacing:-.012em;margin-top:20px}
+article p.latin{margin-top:0;font-size:clamp(15px,4.6vw,18px);color:#53674e}
+article p.instructions{border-top:1px solid #d5dacd;padding-top:20px;font-size:15px;line-height:1.53}
+@media (max-aspect-ratio:1){
+  #bloom{gap:1.7vw}.track{width:60vw}
+  main{--foot:max(75px,13.2dvh);--head:max(56px,8.5dvh)}
+  nav{gap:8px}
+}
+@media (max-width:380px){nav{font-size:14px}h1{font-size:20px}main{--side:16px}}
+@media (max-height:460px){
+  main{--head:34px;--foot:32px;--knob:21px}
+  h1{font-size:20px}.track{width:32vw}
+  #status{font-size:14px}
+}
+@media (max-width:339px){
+  nav{font-size:13px;gap:2px}
+  h1{font-size:18px}
+  main{--side:13px}
+}
+@media (max-width:280px){
+  #bloom{gap:1vw}.track{width:53vw}
+  h1 svg,.origin img{display:none}
+}
+@media (prefers-reduced-motion:no-preference){button{transition:color .18s,scale .16s}#handle{transition:box-shadow .16s}}
+</style>
+<noscript><style>nav,#bloom,#pond{display:none}</style></noscript>
+</head>
+<body>
+<main id="specimen" class="startup" aria-label="Sacred lotus">
+  <canvas id="pond" role="img" tabindex="0" aria-label="Three-dimensional pink lotus. Drag or use arrow keys to view it from another angle."></canvas>
+  <img id="proof" src="__FIRST__" data-frame="21" alt="Pink sacred lotus" draggable="false">
+  <header>
+    <h1>__BRAND__Anthesis</h1>
+    <nav aria-label="View controls">
+      <button id="turn" type="button" aria-pressed="true" aria-label="Pause rotation">__ORBIT__</button>
+      <button type="button" id="notes" aria-haspopup="dialog" aria-controls="field-notes">Field notes__EXPAND__</button>
+    </nav>
+  </header>
+  <div id="bloom">
+    <button id="bud" type="button" title="Close the bud" aria-label="Close the bud">__BUD__</button>
+    <div class="track">
+      <input id="phase" type="range" min="0" max="100" step="1" value="21" aria-label="Bloom">
+      <div class="scale" aria-hidden="true"><span id="handle"></span><span id="status">21%</span></div>
+    </div>
+    <button id="open" type="button" title="Open the flower" aria-label="Open the flower">__OPEN__</button>
+  </div>
+  <dialog id="field-notes" aria-labelledby="subject">
+    <article>
+      <form method="dialog">Field notes<button aria-label="Close field notes" autofocus>__CLOSE__</button></form>
+      <div class="origin">
+        <div><h2 id="subject">Sacred lotus</h2><p class="latin">Nelumbo nucifera</p></div>
+        __CAMEO__
+      </div>
+      <p>Look at the gold center. Each small dot marks the top of a carpel, tucked into a cone that widens toward the light.</p>
+      <p>In this model, four green sepals part first. Twenty-four petals follow, revealing a ring of 208 stamens.</p>
+      <p class="instructions">Drag the pink handle or scroll to open the flower. <span class="orbital">Drag the flower to turn it. The arrow keys work on both controls.</span><span class="plate">This view uses __COUNT__ still poses rendered from the model.</span></p>
+    </article>
+  </dialog>
+</main>
+<script>window.botanical = __DATA__;</script>
+<script>__SCRIPT__</script>
+<!-- __OFL__ -->
+</body></html>

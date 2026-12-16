@@ -1,0 +1,186 @@
+[
+  {
+    "frame": 83,
+    "action": "Open Dive films"
+  },
+  {
+    "frame": 103,
+    "action": "Enter the dive"
+  },
+  {
+    "frame": 218,
+    "action": "See the extended tentacles"
+  },
+  {
+    "frame": 298,
+    "action": "A side view"
+  },
+  {
+    "frame": 380,
+    "action": "Pop out this video"
+  },
+  {
+    "frame": 386,
+    "action": "Surface tension"
+  },
+  {
+    "frame": 410,
+    "action": "Lift away from the tab"
+  },
+  {
+    "frame": 433,
+    "action": "Float into place"
+  },
+  {
+    "frame": 487,
+    "action": "Open the toolbar menu"
+  },
+  {
+    "frame": 567,
+    "action": "Turn on Vertical Tabs"
+  },
+  {
+    "frame": 596,
+    "action": "First row drops"
+  },
+  {
+    "frame": 615,
+    "action": "The tab row turns the corner"
+  },
+  {
+    "frame": 675,
+    "action": "Open Field guides"
+  },
+  {
+    "frame": 687,
+    "action": "Four guide tabs settle"
+  },
+  {
+    "frame": 742,
+    "action": "Choose Ocean zones"
+  },
+  {
+    "frame": 756,
+    "action": "Descend through the water column"
+  },
+  {
+    "frame": 813,
+    "action": "Reach 3,700 metres"
+  },
+  {
+    "frame": 863,
+    "action": "Check the plankton library"
+  },
+  {
+    "frame": 917,
+    "action": "Visit the jellyfish gallery"
+  },
+  {
+    "frame": 970,
+    "action": "Open the French field guide"
+  },
+  {
+    "frame": 981,
+    "action": "Open the illustrated index"
+  },
+  {
+    "frame": 1128,
+    "action": "Open page translation"
+  },
+  {
+    "frame": 1254,
+    "action": "Translate to English"
+  },
+  {
+    "frame": 1289,
+    "action": "The page changes language"
+  },
+  {
+    "frame": 1426,
+    "action": "Back to tab"
+  },
+  {
+    "frame": 1495,
+    "action": "Collapse the sidebar"
+  },
+  {
+    "frame": 1545,
+    "action": "Open the tab menu"
+  },
+  {
+    "frame": 1620,
+    "action": "Add Split View"
+  },
+  {
+    "frame": 1708,
+    "action": "Put the guide beside the recording"
+  },
+  {
+    "frame": 1722,
+    "action": "See two pages at once"
+  },
+  {
+    "frame": 1764,
+    "action": "Take hold of the divider"
+  },
+  {
+    "frame": 1814,
+    "action": "Release the divider"
+  },
+  {
+    "frame": 1830,
+    "action": "Line up the two bells"
+  },
+  {
+    "frame": 1937,
+    "action": "Pause the recording"
+  },
+  {
+    "frame": 2018,
+    "action": "Reveal the genus"
+  },
+  {
+    "frame": 2043,
+    "action": "Crossota"
+  },
+  {
+    "frame": 2152,
+    "action": "Take a screenshot"
+  },
+  {
+    "frame": 2202,
+    "action": "Start the custom region"
+  },
+  {
+    "frame": 2233,
+    "action": "Open the square selection"
+  },
+  {
+    "frame": 2265,
+    "action": "Finish the selection"
+  },
+  {
+    "frame": 2361,
+    "action": "Copy the plate"
+  },
+  {
+    "frame": 2398,
+    "action": "Switch to Dive log"
+  },
+  {
+    "frame": 2450,
+    "action": "Place the insertion point"
+  },
+  {
+    "frame": 2469,
+    "action": "Hold Control"
+  },
+  {
+    "frame": 2475,
+    "action": "Paste into the entry"
+  },
+  {
+    "frame": 2494,
+    "action": "Save the observation"
+  }
+]

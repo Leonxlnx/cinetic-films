@@ -1,0 +1,212 @@
+[
+  {
+    "frame": 7,
+    "action": "The orchestral attack opens over the real fountain.",
+    "delay_ms": 0.0,
+    "correlation": 0.93585,
+    "evidence": "match"
+  },
+  {
+    "frame": 119,
+    "action": "An ember breaks away from the vent.",
+    "delay_ms": 0.0,
+    "correlation": 0.43705,
+    "evidence": "match"
+  },
+  {
+    "frame": 141,
+    "action": "The first copper print takes the shape of the cloud.",
+    "delay_ms": 0.0,
+    "correlation": 0.78273,
+    "evidence": "match"
+  },
+  {
+    "frame": 221,
+    "action": "The falling ember lands in the question mark.",
+    "delay_ms": 0.0,
+    "correlation": 0.11847,
+    "evidence": "match"
+  },
+  {
+    "frame": 309,
+    "action": "The dated rows spread out from the January observation.",
+    "delay_ms": 0.0,
+    "correlation": 0.78868,
+    "evidence": "match"
+  },
+  {
+    "frame": 385,
+    "action": "The January rule releases the measured profile.",
+    "delay_ms": 0.0,
+    "correlation": 0.85239,
+    "evidence": "match"
+  },
+  {
+    "frame": 438,
+    "action": "The rows close into the point before the CSV suffix.",
+    "delay_ms": 0.0,
+    "correlation": 0.25938,
+    "evidence": "match"
+  },
+  {
+    "frame": 473,
+    "action": "The small profile folds into the departing file point.",
+    "delay_ms": 0.0,
+    "correlation": 0.40879,
+    "evidence": "match"
+  },
+  {
+    "frame": 537,
+    "action": "The point completes the request for a plot.",
+    "delay_ms": 0.0,
+    "correlation": 0.21897,
+    "evidence": "match"
+  },
+  {
+    "frame": 615,
+    "action": "The chart baseline reaches under the first request.",
+    "delay_ms": 0.0,
+    "correlation": 0.45687,
+    "evidence": "match"
+  },
+  {
+    "frame": 647,
+    "action": "The ink columns climb with the new string phrase.",
+    "delay_ms": 0.0,
+    "correlation": 0.9674,
+    "evidence": "match"
+  },
+  {
+    "frame": 782,
+    "action": "The January bar is picked out of the annual profile.",
+    "delay_ms": 0.0,
+    "correlation": 0.14965,
+    "evidence": "match"
+  },
+  {
+    "frame": 861,
+    "action": "The scale breaks to a close view of the molten fragment.",
+    "delay_ms": 0.0,
+    "correlation": 0.34948,
+    "evidence": "match"
+  },
+  {
+    "frame": 967,
+    "action": "The charcoal field clears back to the full 41 m scale.",
+    "delay_ms": 0.0,
+    "correlation": 0.66098,
+    "evidence": "match"
+  },
+  {
+    "frame": 1074,
+    "action": "The pointer selects episode 16.",
+    "delay_ms": 0.0,
+    "correlation": 0.28538,
+    "evidence": "match"
+  },
+  {
+    "frame": 1274,
+    "action": "The pointer selects episode 35.",
+    "delay_ms": 0.0,
+    "correlation": 0.40019,
+    "evidence": "match"
+  },
+  {
+    "frame": 1474,
+    "action": "The annual strip releases the second request.",
+    "delay_ms": 0.0,
+    "correlation": 0.40276,
+    "evidence": "match"
+  },
+  {
+    "frame": 1514,
+    "action": "Eiffel lifts into the space between the two halves of the request.",
+    "delay_ms": 0.0,
+    "correlation": 0.9985,
+    "evidence": "match"
+  },
+  {
+    "frame": 1554,
+    "action": "The point lands on the i as the second word settles.",
+    "delay_ms": 0.0,
+    "correlation": 0.99937,
+    "evidence": "match"
+  },
+  {
+    "frame": 1609,
+    "action": "The first truss lifts from the outer corner of the E.",
+    "delay_ms": 0.0,
+    "correlation": 0.842,
+    "evidence": "match"
+  },
+  {
+    "frame": 1661,
+    "action": "The lettering separates into iron members.",
+    "delay_ms": 0.0,
+    "correlation": 0.77641,
+    "evidence": "match"
+  },
+  {
+    "frame": 1714,
+    "action": "The returning brass turns the tower drawing into a blue negative.",
+    "delay_ms": 0.0,
+    "correlation": 0.88891,
+    "evidence": "match"
+  },
+  {
+    "frame": 1735,
+    "action": "The copper point reaches the tower antenna.",
+    "delay_ms": 0.0,
+    "correlation": 0.29644,
+    "evidence": "match"
+  },
+  {
+    "frame": 1882,
+    "action": "The October jet starts beside the tower.",
+    "delay_ms": 0.0,
+    "correlation": 0.26237,
+    "evidence": "match"
+  },
+  {
+    "frame": 2040,
+    "action": "The lower guide departs from the antenna tip.",
+    "delay_ms": 0.0,
+    "correlation": 0.47799,
+    "evidence": "match"
+  },
+  {
+    "frame": 2133,
+    "action": "The measuring point stops at the higher mark.",
+    "delay_ms": 0.0,
+    "correlation": 0.27475,
+    "evidence": "match"
+  },
+  {
+    "frame": 2330,
+    "action": "The opposing levels pass one another.",
+    "delay_ms": 0.0,
+    "correlation": 0.3513,
+    "evidence": "match"
+  },
+  {
+    "frame": 2420,
+    "action": "The sentence settles as the orchestra stops.",
+    "delay_ms": 0.0,
+    "correlation": 0.98062,
+    "evidence": "match"
+  },
+  {
+    "frame": 2501,
+    "action": "A final gong releases the copper drop.",
+    "delay_ms": 0.0,
+    "correlation": 0.99248,
+    "evidence": "match"
+  },
+  {
+    "frame": 2561,
+    "action": "The last copper point joins the centered signature.",
+    "delay_ms": 0.0,
+    "correlation": 0.17584,
+    "evidence": "weak"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "path": "assets/icons/btNightView-off.png",
+  "url": "https://raw.githubusercontent.com/Stellarium/stellarium/v26.3/data/gui/btNightView-off.png",
+  "source": "https://github.com/Stellarium/stellarium/blob/v26.3/data/gui/btNightView-off.png",
+  "kind": "interface reference",
+  "bytes": 6379,
+  "sha256": "3af202118bb0e64e31d8444c20e4cd4a5a827f8bddcdec36d1ab20119796b77c"
+}

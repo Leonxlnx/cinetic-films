@@ -1,0 +1,154 @@
+[
+  {
+    "frame": 5,
+    "action": "The play surface compresses before opening",
+    "delay_ms": 0.0,
+    "correlation": 0.3601,
+    "next_peak": 0.198,
+    "evidence": "match"
+  },
+  {
+    "frame": 69,
+    "action": "The play sign finds the counter in play",
+    "delay_ms": 0.0,
+    "correlation": 0.153,
+    "next_peak": 0.0986,
+    "evidence": "match"
+  },
+  {
+    "frame": 151,
+    "action": "The camera enters the triangular counter",
+    "delay_ms": 0.0,
+    "correlation": 0.1247,
+    "next_peak": 0.0836,
+    "evidence": "match"
+  },
+  {
+    "frame": 227,
+    "action": "The folded edge crosses the Rive title",
+    "delay_ms": 0.0,
+    "correlation": 0.2621,
+    "next_peak": 0.0594,
+    "evidence": "match"
+  },
+  {
+    "frame": 326,
+    "action": "The cursor presses the split in interactive",
+    "delay_ms": 0.0,
+    "correlation": 0.2138,
+    "next_peak": 0.0767,
+    "evidence": "match"
+  },
+  {
+    "frame": 457,
+    "action": "The cursor picks up the right control point",
+    "delay_ms": 0.0,
+    "correlation": 0.2271,
+    "next_peak": 0.1006,
+    "evidence": "match"
+  },
+  {
+    "frame": 584,
+    "action": "The scrubber reaches the first keyed shoulder",
+    "delay_ms": 0.0,
+    "correlation": 0.1252,
+    "next_peak": 0.0803,
+    "evidence": "match"
+  },
+  {
+    "frame": 697,
+    "action": "The pointer bottoms out on the play button",
+    "delay_ms": 0.0,
+    "correlation": 0.4702,
+    "next_peak": 0.0782,
+    "evidence": "match"
+  },
+  {
+    "frame": 809,
+    "action": "The Hover output catches the connector",
+    "delay_ms": 0.0,
+    "correlation": 0.2449,
+    "next_peak": 0.0908,
+    "evidence": "match"
+  },
+  {
+    "frame": 864,
+    "action": "The blue transition seats in Press",
+    "delay_ms": 0.0,
+    "correlation": 0.3021,
+    "next_peak": 0.0417,
+    "evidence": "match"
+  },
+  {
+    "frame": 1003,
+    "action": "Press fires in the staged control",
+    "delay_ms": 0.0,
+    "correlation": 0.5122,
+    "next_peak": 0.0788,
+    "evidence": "match"
+  },
+  {
+    "frame": 1155,
+    "action": "The two pause stems lock into the double t",
+    "delay_ms": 0.0,
+    "correlation": 0.256,
+    "next_peak": 0.0642,
+    "evidence": "match"
+  },
+  {
+    "frame": 1329,
+    "action": "The app bass property is selected",
+    "delay_ms": 0.0,
+    "correlation": 0.2185,
+    "next_peak": 0.0835,
+    "evidence": "match"
+  },
+  {
+    "frame": 1911,
+    "action": "The pause command cuts the song",
+    "delay_ms": 0.0,
+    "correlation": 0.9987,
+    "next_peak": 0.3222,
+    "evidence": "match"
+  },
+  {
+    "frame": 1998,
+    "action": "The play command releases the next downbeat",
+    "delay_ms": 0.0,
+    "correlation": 0.7335,
+    "next_peak": 0.1407,
+    "evidence": "match"
+  },
+  {
+    "frame": 2091,
+    "action": "The left face opens to fill the screen",
+    "delay_ms": 0.0,
+    "correlation": 0.2758,
+    "next_peak": 0.0548,
+    "evidence": "match"
+  },
+  {
+    "frame": 2244,
+    "action": "The transition lands in the playing state",
+    "delay_ms": 0.0,
+    "correlation": 0.2705,
+    "next_peak": 0.0482,
+    "evidence": "match"
+  },
+  {
+    "frame": 2322,
+    "action": "The full surface resolves into the file extension",
+    "delay_ms": 0.0,
+    "correlation": 0.4029,
+    "next_peak": 0.0775,
+    "evidence": "match"
+  },
+  {
+    "frame": 2519,
+    "action": "The final chord opens the .riv extension",
+    "delay_ms": 0.0,
+    "correlation": 0.4465,
+    "next_peak": 0.1115,
+    "evidence": "match"
+  }
+]

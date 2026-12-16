@@ -1,0 +1,94 @@
+{
+  "final": "final.mp4",
+  "sha256": "eb12ebab9c983f80730b54597b92f83830ef359139b24251bbfa6ba8649df602",
+  "bytes": 78467277,
+  "source_edition": "scratch/rift-master",
+  "archive_sha256": "e52d603298881e745d7799838d9dd406b064d29b1d8e2c5be191360ffe122147",
+  "remux": "Decode lead normalised around a two-frame chapter. All video and audio packet hashes, sizes, flags and presentation times compared with the source by verify.certify.",
+  "poster_sha256": "db43aff2fef4268855676aa6c42803edaa3af1cdc49a61766ce0de37f7c332d7",
+  "gallery_still": 1215,
+  "video": {
+    "seconds": 43.2,
+    "count": 2592,
+    "step_s": "1/60",
+    "keyframes": [
+      0,
+      55,
+      128,
+      298,
+      434,
+      535,
+      646,
+      725,
+      867,
+      941,
+      1008,
+      1116,
+      1153,
+      1179,
+      1183,
+      1316,
+      1385,
+      1453,
+      1536,
+      1673,
+      1780,
+      1844,
+      1920,
+      1949,
+      1988,
+      2086,
+      2088,
+      2237,
+      2355,
+      2454
+    ],
+    "each_section_random_access": true
+  },
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "frames": 2592,
+  "repeated_rgb": [],
+  "rgb_tests": {
+    "witness_count": 169,
+    "mean_mae": 2.19677,
+    "worst_mae": 3.054158,
+    "worst_block": 7
+  },
+  "joins": {
+    "edition": "rift-master",
+    "master_sha256": "e52d603298881e745d7799838d9dd406b064d29b1d8e2c5be191360ffe122147",
+    "independent_frames": 106,
+    "bit_identical": 87,
+    "maximum_mae": 0.014607,
+    "maximum_32px_block": 1,
+    "inherited_sections": []
+  },
+  "cues_sha256": "99922b7f5e40802bd806e4ce866ea5e7d8a1504c7ef84b4f68dedbedb5151561",
+  "matches_sha256": "57ff82dc107e4ef12484c24caf31ae7fb82b2312cad577314fab59464b67d8fd",
+  "audio": {
+    "stereo": {
+      "LUFS": -14.7,
+      "dBTP": -1.4,
+      "LRA": 3.1
+    },
+    "mono": {
+      "LUFS": -19.5,
+      "dBTP": -2.5,
+      "LRA": 3.0
+    },
+    "sample_rate": 48000,
+    "decoded_samples": 2073600,
+    "program_samples": 2073600,
+    "left_right_correlation": 0.389638
+  },
+  "proofs": {
+    "audio/audio-measurements.json": "ad89d7709ce2a3f9649ca30d10269dec579874927107893f4ab813433c1b844c",
+    "audio/matches.json": "57ff82dc107e4ef12484c24caf31ae7fb82b2312cad577314fab59464b67d8fd",
+    "controls/absolute.json": "c0ff5ba1602aa0ffd1f629276217b0f7bd46a72e78d62902f4ba9f001fe187f1",
+    "picture/decoded.json": "88c5180347fa78132b5eb4ebb602a4f98e10caa30cb889effbb231304da037da",
+    "picture/frames.json": "ad0d9d64bd1465ed4c89b7c59e91632eb8301735a464ddc6ed4e66917c62ab00"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "smash.mp3": {
+    "title": "Tennis smash",
+    "artist": "gprosser",
+    "sha256": "accd9ae7ec5de50ff19fa697d456b1d5d900ccefc28c75e129d781e31e9479f7",
+    "license": "CC0",
+    "library": "Freesound",
+    "page": "https://freesound.org/people/gprosser/sounds/412863/"
+  },
+  "catch.mp3": {
+    "title": "tennis ball.wav",
+    "artist": "rasskot",
+    "sha256": "2e6f88f42d65c557603d4f2eea6d063077f48e05c6c00482b2bed0d35fab4983",
+    "license": "CC0",
+    "library": "Freesound",
+    "page": "https://freesound.org/people/rasskot/sounds/245428/"
+  },
+  "dribble.mp3": {
+    "title": "Dribbling tennis ball with rakket on tile floor.wav",
+    "artist": "MioMeg",
+    "sha256": "d2b40ab74648c6f3c98173617d6273b25f7cdda17ffd3079c1491d090c444026",
+    "license": "CC0",
+    "library": "Freesound",
+    "page": "https://freesound.org/people/MioMeg/sounds/707021/"
+  }
+}

@@ -1,0 +1,701 @@
+{
+  "final": {
+    "bytes": 41110111,
+    "sha256": "7574d7bfe3412405d83f8d5864201ccb238752916e163fde32cc67fad2b01890",
+    "video": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "field_order": "progressive",
+      "sample_aspect_ratio": "1:1",
+      "color_space": "bt709",
+      "color_range": "tv",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "60/1",
+      "start_time": "0.000000",
+      "duration": "45.000000",
+      "nb_frames": "2700",
+      "bit_rate": "7034049"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "profile": "LC",
+      "sample_rate": "48000",
+      "channels": 2,
+      "bit_rate": "261355",
+      "start_time": "0.000000",
+      "duration": "45.000000",
+      "duration_ts": 2160000
+    },
+    "title": "How High? · Claude custom visuals · Independent application study",
+    "atoms": [
+      "ftyp",
+      "moov",
+      "free",
+      "mdat"
+    ],
+    "nclx": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "vui": {
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709"
+    },
+    "sps": "802fa3014ff4c6b65575f66c4dbc90c2a2ee4aae537dde3854539ee1eeb3902d",
+    "pps": "7d7bd099e28cc0d2b4f1256719d0a207f2e2d314188dcd8013f45ac893396cd2",
+    "sps_count": 34,
+    "pps_count": 34,
+    "idr_count": 34,
+    "timing": {
+      "frames": 2700,
+      "timebase": "1/60000",
+      "frame_delta": 1000,
+      "keyframes": [
+        0,
+        95,
+        197,
+        221,
+        309,
+        429,
+        438,
+        477,
+        537,
+        616,
+        736,
+        782,
+        855,
+        861,
+        967,
+        1074,
+        1194,
+        1274,
+        1394,
+        1445,
+        1541,
+        1661,
+        1714,
+        1719,
+        1810,
+        1911,
+        2031,
+        2040,
+        2133,
+        2253,
+        2305,
+        2419,
+        2501,
+        2592
+      ],
+      "dts_min": -2000,
+      "dts_max": 2697000
+    },
+    "sound_timing": {
+      "packets": 2111,
+      "priming_samples": 1024,
+      "final_packet_duration": 384,
+      "presentation_samples": 2160000
+    },
+    "mix": {
+      "input_i": -14.67,
+      "input_lra": 11.4,
+      "input_tp": -2.23,
+      "input_thresh": -25.28,
+      "aac_sha256": "e9190e653930412ad2b9ce098a048c92d77585c616b8c40a09b3f7debc18efa5"
+    },
+    "images": {
+      "decoded": 2700,
+      "common_rgb_hash": "673716bced09bc03bfbbceb4aa0b2acd187ac08af73fae46b948071c40d7e18e",
+      "low_motion": [
+        [
+          221,
+          272
+        ],
+        [
+          342,
+          375
+        ],
+        [
+          445,
+          475
+        ],
+        [
+          763,
+          777
+        ],
+        [
+          967,
+          993
+        ],
+        [
+          1035,
+          1051
+        ],
+        [
+          1544,
+          1606
+        ],
+        [
+          1637,
+          1668
+        ],
+        [
+          1794,
+          1809
+        ],
+        [
+          2398,
+          2488
+        ],
+        [
+          2510,
+          2699
+        ]
+      ],
+      "largest_changes": [
+        [
+          864,
+          99.999
+        ],
+        [
+          972,
+          99.997
+        ],
+        [
+          1716,
+          99.644
+        ],
+        [
+          138,
+          35.25
+        ],
+        [
+          174,
+          21.122
+        ],
+        [
+          1848,
+          16.014
+        ],
+        [
+          210,
+          12.334
+        ],
+        [
+          1884,
+          12.326
+        ],
+        [
+          1464,
+          11.111
+        ],
+        [
+          822,
+          7.325
+        ]
+      ],
+      "locked_max_mean_delta": 0.0,
+      "locked_avg_mean_delta": 0.0,
+      "uniform_tail_positions": 108,
+      "tail_change_pct": 0.0,
+      "seek_test": [
+        [
+          58,
+          0
+        ],
+        [
+          476,
+          0
+        ],
+        [
+          477,
+          0
+        ],
+        [
+          854,
+          0
+        ],
+        [
+          855,
+          0
+        ],
+        [
+          860,
+          0
+        ],
+        [
+          861,
+          0
+        ],
+        [
+          967,
+          0
+        ],
+        [
+          1434,
+          0
+        ],
+        [
+          1719,
+          0
+        ],
+        [
+          2304,
+          0
+        ],
+        [
+          2305,
+          0
+        ],
+        [
+          2419,
+          0
+        ],
+        [
+          2592,
+          0
+        ],
+        [
+          2699,
+          0
+        ]
+      ]
+    },
+    "identity": {
+      "2591": {
+        "bounds": [
+          889,
+          469,
+          1031,
+          611
+        ],
+        "center_offset": [
+          0.0,
+          0.0
+        ],
+        "stock_bgr": [
+          241.0,
+          247.0,
+          249.0
+        ]
+      },
+      "2592": {
+        "bounds": [
+          889,
+          469,
+          1031,
+          611
+        ],
+        "center_offset": [
+          0.0,
+          0.0
+        ],
+        "stock_bgr": [
+          241.0,
+          247.0,
+          249.0
+        ]
+      },
+      "2630": {
+        "bounds": [
+          889,
+          469,
+          1031,
+          611
+        ],
+        "center_offset": [
+          0.0,
+          0.0
+        ],
+        "stock_bgr": [
+          241.0,
+          247.0,
+          249.0
+        ]
+      },
+      "2699": {
+        "bounds": [
+          889,
+          469,
+          1031,
+          611
+        ],
+        "center_offset": [
+          0.0,
+          0.0
+        ],
+        "stock_bgr": [
+          241.0,
+          247.0,
+          249.0
+        ]
+      },
+      "end_delta": 0.0
+    }
+  },
+  "public-share": {
+    "bytes": 41078422,
+    "sha256": "20ff599a2b02832c29de6c2b66ea70ad34750de9a882eee7a5a6d899345bfde6",
+    "video": {
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "field_order": "progressive",
+      "sample_aspect_ratio": "1:1",
+      "color_space": "bt709",
+      "color_range": "tv",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "60/1",
+      "start_time": "0.000000",
+      "duration": "45.000000",
+      "nb_frames": "2700",
+      "bit_rate": "7028416"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "profile": "LC",
+      "sample_rate": "48000",
+      "channels": 2,
+      "bit_rate": "261355",
+      "start_time": "0.000000",
+      "duration": "45.000000",
+      "duration_ts": 2160000
+    },
+    "title": "How High? · Kīlauea · Independent application study",
+    "atoms": [
+      "ftyp",
+      "moov",
+      "free",
+      "mdat"
+    ],
+    "nclx": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "vui": {
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709"
+    },
+    "sps": "802fa3014ff4c6b65575f66c4dbc90c2a2ee4aae537dde3854539ee1eeb3902d",
+    "pps": "7d7bd099e28cc0d2b4f1256719d0a207f2e2d314188dcd8013f45ac893396cd2",
+    "sps_count": 34,
+    "pps_count": 34,
+    "idr_count": 34,
+    "timing": {
+      "frames": 2700,
+      "timebase": "1/60000",
+      "frame_delta": 1000,
+      "keyframes": [
+        0,
+        95,
+        197,
+        221,
+        309,
+        429,
+        438,
+        477,
+        537,
+        616,
+        736,
+        782,
+        855,
+        861,
+        967,
+        1074,
+        1194,
+        1274,
+        1394,
+        1445,
+        1541,
+        1661,
+        1714,
+        1719,
+        1810,
+        1911,
+        2031,
+        2040,
+        2133,
+        2253,
+        2305,
+        2419,
+        2501,
+        2592
+      ],
+      "dts_min": -2000,
+      "dts_max": 2697000
+    },
+    "sound_timing": {
+      "packets": 2111,
+      "priming_samples": 1024,
+      "final_packet_duration": 384,
+      "presentation_samples": 2160000
+    },
+    "mix": {
+      "input_i": -14.67,
+      "input_lra": 11.4,
+      "input_tp": -2.23,
+      "input_thresh": -25.28,
+      "aac_sha256": "e9190e653930412ad2b9ce098a048c92d77585c616b8c40a09b3f7debc18efa5"
+    },
+    "images": {
+      "decoded": 2700,
+      "common_rgb_hash": "673716bced09bc03bfbbceb4aa0b2acd187ac08af73fae46b948071c40d7e18e",
+      "low_motion": [
+        [
+          221,
+          272
+        ],
+        [
+          342,
+          375
+        ],
+        [
+          445,
+          475
+        ],
+        [
+          762,
+          777
+        ],
+        [
+          967,
+          993
+        ],
+        [
+          1035,
+          1051
+        ],
+        [
+          1544,
+          1606
+        ],
+        [
+          1637,
+          1668
+        ],
+        [
+          1794,
+          1809
+        ],
+        [
+          2398,
+          2489
+        ],
+        [
+          2515,
+          2548
+        ],
+        [
+          2554,
+          2699
+        ]
+      ],
+      "largest_changes": [
+        [
+          864,
+          99.999
+        ],
+        [
+          972,
+          99.997
+        ],
+        [
+          1716,
+          99.644
+        ],
+        [
+          138,
+          35.25
+        ],
+        [
+          174,
+          21.122
+        ],
+        [
+          1848,
+          16.014
+        ],
+        [
+          210,
+          12.334
+        ],
+        [
+          1884,
+          12.326
+        ],
+        [
+          1464,
+          11.111
+        ],
+        [
+          822,
+          7.28
+        ]
+      ],
+      "locked_max_mean_delta": 0.0001,
+      "locked_avg_mean_delta": 0.0,
+      "uniform_tail_positions": 108,
+      "tail_change_pct": 0.0,
+      "seek_test": [
+        [
+          58,
+          0
+        ],
+        [
+          476,
+          0
+        ],
+        [
+          477,
+          0
+        ],
+        [
+          854,
+          0
+        ],
+        [
+          855,
+          0
+        ],
+        [
+          860,
+          0
+        ],
+        [
+          861,
+          0
+        ],
+        [
+          967,
+          0
+        ],
+        [
+          1434,
+          0
+        ],
+        [
+          1719,
+          0
+        ],
+        [
+          2304,
+          0
+        ],
+        [
+          2305,
+          0
+        ],
+        [
+          2419,
+          0
+        ],
+        [
+          2592,
+          0
+        ],
+        [
+          2699,
+          0
+        ]
+      ]
+    },
+    "identity": {
+      "2591": {
+        "bounds": [
+          881,
+          473,
+          1039,
+          607
+        ],
+        "center_offset": [
+          0.0,
+          0.0
+        ],
+        "stock_bgr": [
+          241.0,
+          247.0,
+          249.0
+        ]
+      },
+      "2592": {
+        "bounds": [
+          881,
+          473,
+          1039,
+          607
+        ],
+        "center_offset": [
+          0.0,
+          0.0
+        ],
+        "stock_bgr": [
+          241.0,
+          247.0,
+          249.0
+        ]
+      },
+      "2630": {
+        "bounds": [
+          881,
+          473,
+          1039,
+          607
+        ],
+        "center_offset": [
+          0.0,
+          0.0
+        ],
+        "stock_bgr": [
+          241.0,
+          247.0,
+          249.0
+        ]
+      },
+      "2699": {
+        "bounds": [
+          881,
+          473,
+          1039,
+          607
+        ],
+        "center_offset": [
+          0.0,
+          0.0
+        ],
+        "stock_bgr": [
+          241.0,
+          247.0,
+          249.0
+        ]
+      },
+      "end_delta": 0.00272
+    }
+  },
+  "sync": {
+    "match": 29,
+    "weak": 1
+  },
+  "poster": {
+    "frame": 58,
+    "sha256": "65889bf979654c9d02b03f7c294887813191e4ad27236b26fa12f585a5d3d218",
+    "bytes": 853254
+  }
+}

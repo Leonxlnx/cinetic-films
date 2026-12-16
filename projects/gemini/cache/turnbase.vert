@@ -1,0 +1,37 @@
+in vec4 rail;
+in float index;
+uniform float clock;
+uniform float start;
+uniform vec2 jitter;
+out vec4 pos;
+out vec4 angle;
+out vec3 local;
+float ease(float x){
+ x=sat(x);return x*x*x*(x*(x*6.-15.)+10.);
+}
+void main(){
+ float x=rail.x;
+ float u=sat(x/1920.+.5);
+ float row=floor(index/4.);
+ float key=mod(index,4.);
+ float delay=.51*u+.092*row+.047*key+.039*sin(TAU*u+row*1.89);
+ float t=(clock-start-delay)/.557;
+ float a=PI*ease(t);
+ float k=sin(a);
+ float h=45.-1.3*k;
+ float w=1.1+11.8*k;
+ float y=(index-5.5)*90.;
+ vec2 yz=turn(rail.yz*vec2(h,w),a);
+ bool closed=t<=0.||t>=1.;
+ if(closed)yz=rail.yz*vec2(45.,w)*(t<=0.?1.:-1.);
+ float z=yz.y+11.6*k*sin(.014*x+index*.714+3.16*clock);
+ vec3 q=vec3(x,y+yz.x,z);
+ local=q;
+ angle=vec4(k,cos(a),row,index);
+ pos=vec4(x,y+rail.y*45.*rail.w,rail.z,rail.w);
+ float d=1981.1-z;
+ // A tenth of a pixel of raster overdraw closes adjacent ink edges
+ // on a fractional-size proof. The actual folded band stays 90 high.
+ if(closed)q.y+=.11*rail.y*(t<=0.?1.:-1.);
+ gl_Position=vec4(q.xy*1980./(FRAME*.5)+2.*jitter*d,d*1.0001-6.,d);
+}

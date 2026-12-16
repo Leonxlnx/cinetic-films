@@ -1,0 +1,68 @@
+in vec3 world;
+in vec3 normal;
+in vec2 st;
+in vec4 crest;
+out vec4 color;
+void main(){
+    vec3 ray=norm(world-eye);
+    vec3 N=norm(normal);
+    bool inner=dot(ray,N)<.0;
+    if(!inner)N=-N;
+    vec3 R=reflect(ray,N);
+    float width=max(.014,.84*max(length(dFdx(st)),length(dFdy(st))));
+    float bias=1.-sat(-dot(N,ray));
+    float theta=crest.x;
+    float front=crest.y;
+    float radius=crest.z;
+    float k=(progress-65.);
+    float exposure=smoothstep(64.93,65.74,progress);
+    float lit=dot(N,light);
+    float shine=dot(R,light);
+    float edgeY=min(st.y,954.-st.y);
+    float edgeX=min(st.x,440.-st.x);
+    float micro=texture(fields,st/vec2(288.,186.)).x-.5;
+    float gloss=smoothstep(.0,.6,theta);
+    float paper=screenDistance((st-logoCenter)*vec2(1.,-1.)/108.);
+    if(paper>.0 && chorus.z<.35)discard;
+    vec2 anchor=(st-vec2(220.,732.8))*vec2(1.,-1.);
+    vec2 uv=anchor/vec2(362.,201.)+.5;
+    float stamp=texture(letters,vec3(uv,.0)).r;
+    vec3 surf=filmWave(anchor/vec2(530.,322.)+vec2(.482,.478));
+    vec3 breakwater=silkWave(anchor/vec2(670.,534.)+vec2(.587,.584));
+    float grey=lum(breakwater);
+    float foam=smoothstep(.37,.721,grey);
+    float water=lum(surf);
+    vec3 c;
+    if(inner){
+        c=button((st-logoCenter)*vec2(1.,-1.)/108.,ray,width/108.);
+        c+=glass(R)*(.00129+.113*pow(1.-abs(ray.z),3.));
+        float shade=exp(-sq((st.y-front+radius*.17)/max(1.,radius*1.41)));
+        c*=1.-.78*shade*smoothstep(.0,.927,crest.w);
+        vec2 g=st/vec2(440.,954.);
+        vec3 actual=filmWave(vec2(g.x*.94+.03,.912-g.y*.894));
+        float tone=lum(actual);
+        vec3 blue=mix(vec3(.004,.017,.101),vec3(.006,.221,1.06),smoothstep(.17,.72,tone));
+        blue=mix(blue,vec3(.649,1.34,2.44),smoothstep(.74,.884,tone));
+        vec3 tint=vec3(.973,.136,.021)*pow(sat(1.-g.x),3.);
+        vec3 curl=blue*(.52+.71*pow(sin(g.y*2.934),2.))+tint;
+        curl+=vec3(.019,.087,.152)*sq(length(R.xy));
+        float glaze=smoothstep(65.164,66.09,progress)*smoothstep(.01,.61,theta)+chorus.y;
+        c=mix(c,curl,sat(glaze));
+    }else{
+        vec3 cream=vec3(1.973,1.591,.91);
+        vec3 hot=mix(vec3(.71,.019,.011),vec3(1.86,.107,.008),foam);
+        vec3 plate=hot*(.746+.379*water);
+        vec3 word=mix(cream,vec3(2.04,2.16,2.7),water);
+        c=mix(plate,word,stamp);
+        c*=.661+.43*sat(lit+.031)+.068*micro;
+        c+=vec3(.163,.029,.006)*pow(sat(-lit),1.2);
+    }
+    float polish=pow(sat(shine),11.)+.58*pow(sat(shine),118.);
+    float rim=exp(-sq(edgeX*.619))+exp(-sq(edgeY*.861));
+    float grazing=pow(bias,3.12);
+    vec3 studio=bath(R,2.67);
+    c=mix(c,studio,(.063+.46*grazing)*gloss);
+    c+=vec3(.72,.478,.176)*polish*gloss*.31;
+    c+=vec3(1.12,.459,.164)*rim*(.7+.3*lit)*gloss;
+    color=vec4(c,1.);
+}

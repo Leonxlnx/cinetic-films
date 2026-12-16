@@ -1,0 +1,367 @@
+[
+  {
+    "frame": 0,
+    "kind": "effect",
+    "label": "One control opens at its crease",
+    "sample": 24,
+    "carry": "the play triangle"
+  },
+  {
+    "frame": 41,
+    "kind": "copy",
+    "label": "The sign finds a smaller home in one letter",
+    "sample": 95,
+    "line": "What if play listened back?",
+    "role": "question",
+    "readable": 70,
+    "read_until": 136,
+    "carry": "the aperture in the p"
+  },
+  {
+    "frame": 133,
+    "kind": "effect",
+    "label": "A name inside the aperture",
+    "sample": 191,
+    "line": "In Rive,",
+    "role": "product",
+    "readable": 161,
+    "read_until": 223,
+    "carry": "the incoming folded edge"
+  },
+  {
+    "frame": 209,
+    "kind": "copy",
+    "label": "A curved edge opens the interactive promise",
+    "sample": 268,
+    "line": "design interactive animation",
+    "role": "purpose",
+    "readable": 257,
+    "read_until": 325,
+    "carry": "the word interactive"
+  },
+  {
+    "frame": 279,
+    "kind": "effect",
+    "label": "The pointer finds the split between inter and active",
+    "sample": 331,
+    "carry": "the split moves apart"
+  },
+  {
+    "frame": 334,
+    "kind": "copy",
+    "label": "The destination appears inside the split",
+    "sample": 374,
+    "line": "for your app.",
+    "role": "purpose",
+    "readable": 346,
+    "read_until": 399,
+    "carry": "a change in scale"
+  },
+  {
+    "frame": 395,
+    "kind": "product",
+    "label": "The play shape is two paths",
+    "sample": 441,
+    "feature": "Edit Vertices",
+    "line": "Start with a play button.",
+    "role": "example",
+    "readable": 415,
+    "read_until": 496
+  },
+  {
+    "frame": 455,
+    "kind": "action",
+    "label": "The control point pulls the tip outward",
+    "sample": 473,
+    "feature": "Edit Vertices"
+  },
+  {
+    "frame": 493,
+    "kind": "product",
+    "label": "Two paths have distinct keyframes",
+    "sample": 540,
+    "feature": "Timeline",
+    "line": "Animate the hover.",
+    "role": "proof",
+    "readable": 524,
+    "read_until": 634
+  },
+  {
+    "frame": 558,
+    "kind": "action",
+    "label": "Scrub the timeline to separate the two faces",
+    "sample": 591,
+    "feature": "Timeline"
+  },
+  {
+    "frame": 631,
+    "kind": "copy",
+    "label": "Words open on either side of the control",
+    "sample": 679,
+    "line": "Give the press a little punch.",
+    "role": "response",
+    "readable": 662,
+    "read_until": 742,
+    "carry": "the press target"
+  },
+  {
+    "frame": 686,
+    "kind": "action",
+    "label": "Press turns the seam into two pause bars",
+    "sample": 709,
+    "feature": "Button states"
+  },
+  {
+    "frame": 744,
+    "kind": "effect",
+    "label": "Both bars become state nodes",
+    "sample": 788,
+    "line": "Connect the states",
+    "role": "proof",
+    "readable": 768,
+    "read_until": 809,
+    "carry": "the edge crossing Connect"
+  },
+  {
+    "frame": 809,
+    "kind": "action",
+    "label": "The pointer pulls the letters into a transition",
+    "sample": 838,
+    "feature": "State Machine"
+  },
+  {
+    "frame": 847,
+    "kind": "product",
+    "label": "The connection registers and the condition enters",
+    "sample": 892,
+    "feature": "State Machine",
+    "line": "in Rive’s State Machine.",
+    "role": "feature",
+    "readable": 867,
+    "read_until": 1016,
+    "carry": "the blue chevron"
+  },
+  {
+    "frame": 923,
+    "kind": "result",
+    "label": "Hover opens the two faces",
+    "sample": 963,
+    "feature": "State Machine"
+  },
+  {
+    "frame": 982,
+    "kind": "result",
+    "label": "Press changes the live pose",
+    "sample": 1018,
+    "feature": "State Machine",
+    "carry": "the two stems"
+  },
+  {
+    "frame": 1036,
+    "kind": "effect",
+    "label": "The surfaces fill the frame",
+    "sample": 1096,
+    "line": "Now let the song",
+    "role": "invitation",
+    "readable": 1062,
+    "read_until": 1127,
+    "carry": "the two colored stems"
+  },
+  {
+    "frame": 1122,
+    "kind": "copy",
+    "label": "Two stems turn into two letters",
+    "sample": 1178,
+    "line": "play the button.",
+    "role": "payoff",
+    "readable": 1155,
+    "read_until": 1198,
+    "carry": "play and the two stems in button"
+  },
+  {
+    "frame": 1194,
+    "kind": "product",
+    "label": "Play briefly joins the two stems as the inspector enters",
+    "sample": 1254,
+    "feature": "Data Binding",
+    "line": "With Data Binding,",
+    "role": "feature",
+    "readable": 1215,
+    "read_until": 1273
+  },
+  {
+    "frame": 1274,
+    "kind": "action",
+    "label": "Open the app property list",
+    "sample": 1313,
+    "feature": "Data Binding",
+    "line": "your app supplies the audio levels.",
+    "role": "source",
+    "readable": 1290,
+    "read_until": 1380
+  },
+  {
+    "frame": 1329,
+    "kind": "result",
+    "label": "The selected property starts feeding the bound value",
+    "sample": 1349,
+    "feature": "Data Binding"
+  },
+  {
+    "frame": 1391,
+    "kind": "result",
+    "label": "The low band drives width at the outer edges",
+    "sample": 1454,
+    "feature": "Data Binding",
+    "line": "The bass pushes out.",
+    "role": "proof",
+    "readable": 1431,
+    "read_until": 1543
+  },
+  {
+    "frame": 1471,
+    "kind": "effect",
+    "label": "A warm surface crosses the ink",
+    "sample": 1540,
+    "carry": "the moving silhouette"
+  },
+  {
+    "frame": 1553,
+    "kind": "result",
+    "label": "The high band opens an inward notch",
+    "sample": 1588,
+    "feature": "Data Binding",
+    "line": "The highs pinch in.",
+    "role": "proof",
+    "readable": 1573,
+    "read_until": 1709
+  },
+  {
+    "frame": 1627,
+    "kind": "effect",
+    "label": "The notch frames the phrase",
+    "sample": 1675,
+    "carry": "the waist of each bar"
+  },
+  {
+    "frame": 1718,
+    "kind": "copy",
+    "label": "Return to the working control",
+    "sample": 1761,
+    "line": "And when you hit pause?",
+    "role": "question",
+    "readable": 1758,
+    "read_until": 1954,
+    "carry": "the moving pause faces"
+  },
+  {
+    "frame": 1792,
+    "kind": "action",
+    "label": "Approach the moving button",
+    "sample": 1873,
+    "feature": "Button states"
+  },
+  {
+    "frame": 1911,
+    "kind": "result",
+    "label": "One bar of real silence",
+    "sample": 1941,
+    "feature": "Button states"
+  },
+  {
+    "frame": 1952,
+    "kind": "effect",
+    "label": "The h becomes an uppercase H while three letters stay",
+    "sample": 1987,
+    "line": "Hit play.",
+    "role": "invitation",
+    "readable": 1974,
+    "read_until": 2040,
+    "carry": "the solid play sign"
+  },
+  {
+    "frame": 1998,
+    "kind": "result",
+    "label": "Audio resumes and shapes the control again",
+    "sample": 2010,
+    "feature": "Data Binding"
+  },
+  {
+    "frame": 2073,
+    "kind": "effect",
+    "label": "The left face opens to a warm field",
+    "sample": 2132,
+    "line": "Your animation",
+    "role": "benefit",
+    "readable": 2102,
+    "read_until": 2291,
+    "carry": "the left face"
+  },
+  {
+    "frame": 2147,
+    "kind": "effect",
+    "label": "A curved transition links the two states",
+    "sample": 2215,
+    "line": "and its logic",
+    "role": "benefit",
+    "readable": 2188,
+    "read_until": 2289,
+    "carry": "the right edge"
+  },
+  {
+    "frame": 2269,
+    "kind": "effect",
+    "label": "The full design folds into the extension",
+    "sample": 2322,
+    "carry": "the stem of the lowercase r"
+  },
+  {
+    "frame": 2330,
+    "kind": "copy",
+    "label": "One lowercase extension holds both parts",
+    "sample": 2358,
+    "line": "ship in one .riv file.",
+    "role": "delivery",
+    "readable": 2349,
+    "read_until": 2499,
+    "carry": "the lowercase extension"
+  },
+  {
+    "frame": 2364,
+    "kind": "effect",
+    "label": "The two pause surfaces pinch the r and i on the treble",
+    "sample": 2369,
+    "carry": "the shoulders of the two stems"
+  },
+  {
+    "frame": 2400,
+    "kind": "effect",
+    "label": "The bass opens the stems and pushes the words apart",
+    "sample": 2440,
+    "carry": "the spacing around .riv"
+  },
+  {
+    "frame": 2476,
+    "kind": "effect",
+    "label": "A last pinch resolves into the original letter outlines",
+    "sample": 2488,
+    "carry": "the shared i and v"
+  },
+  {
+    "frame": 2491,
+    "kind": "effect",
+    "label": "The file extension opens on the last chord",
+    "sample": 2519,
+    "carry": "the i and v"
+  },
+  {
+    "frame": 2555,
+    "kind": "brand",
+    "label": "The shared letters settle on the editorial name",
+    "sample": 2631,
+    "line": "Rive",
+    "role": "signature",
+    "readable": 2603,
+    "read_until": 2700
+  }
+]

@@ -1,0 +1,206 @@
+{
+  "strava.html": {
+    "url": "https://www.strava.com/",
+    "sha256": "a26d3ad623904653f075d129a053664b7de24a1d64837bcb40f16b9acb8b3b9b"
+  },
+  "routesample.json": {
+    "url": "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=p_bz-TransportNetwork:LinksSequences-Queryable&bbox=611500,5153700,612100,5154100&outputFormat=application%2Fjson",
+    "sha256": "181cfbb1eca1d23443452094c07a268041c1df69dd45089ce2d476941d5feedd"
+  },
+  "terrain.tif": {
+    "url": "https://geoservices9.civis.bz.it/geoserver/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=p_bz-Elevation__DigitalTerrainModel-2.5m&format=image/tiff&subset=E(608000,618240)&subset=N(5148800,5159040)",
+    "sha256": "3db22d487e4f617b0258ed0ceca4adaa1a6c94c400c5c81c8c655db67f5e4ca0"
+  },
+  "outer-0-0.jpg": {
+    "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=609280,5155200,613120,5159040&format=image/jpeg&width=1920&height=1920",
+    "sha256": "a4e9d6873dd1d674d0f69ab248da514f2cefe757fc371ece0d9aa59439e06f02"
+  },
+  "outer-0-1.jpg": {
+    "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=613120,5155200,616960,5159040&format=image/jpeg&width=1920&height=1920",
+    "sha256": "d90a7146d09dc04a4f27c88bfac934549a40dba1786700551415ffae0d7ba6a5"
+  },
+  "outer-1-0.jpg": {
+    "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=609280,5151360,613120,5155200&format=image/jpeg&width=1920&height=1920",
+    "sha256": "c61e65be52a2b9baefddd0d0c2d8094c1d6f77b02630ae0cb704e70fc02f3131"
+  },
+  "outer-1-1.jpg": {
+    "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=613120,5151360,616960,5155200&format=image/jpeg&width=1920&height=1920",
+    "sha256": "8ed4de88ecf5b196a8a0eea46f23f9cba33094c770e4bc8e49379e2cfba3a6c4"
+  },
+  "pass-0-0.jpg": {
+    "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=610800,5154848,611824,5155872&format=image/jpeg&width=1920&height=1920",
+    "sha256": "b75e77c028dcebf8f6f157ef2d3e3fae1d61368bae5b07367dfa19585fe8b5fe"
+  },
+  "pass-0-1.jpg": {
+    "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=611824,5154848,612848,5155872&format=image/jpeg&width=1920&height=1920",
+    "sha256": "9c74d832570647f40588fc74b10cb84950c72b2afdabf5f1c86711a2d4e54ddd"
+  },
+  "pass-0-2.jpg": {
+    "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=612848,5154848,613872,5155872&format=image/jpeg&width=1920&height=1920",
+    "sha256": "a064f24a2bfa44d663f4d6e6d8642571019bb701f0966629d989aeb8fde64a4e"
+  },
+  "pass-1-0.jpg": {
+    "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=610800,5153824,611824,5154848&format=image/jpeg&width=1920&height=1920",
+    "sha256": "63ea9782af317d46a702a24a97059996884463432091db7b0832395616d96ebc"
+  },
+  "pass-1-1.jpg": {
+    "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=611824,5153824,612848,5154848&format=image/jpeg&width=1920&height=1920",
+    "sha256": "1c58ef30810d1ae2af16058555722e7985b0ae1cdf89aba41621d6c3d9516438"
+  },
+  "pass-1-2.jpg": {
+    "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=612848,5153824,613872,5154848&format=image/jpeg&width=1920&height=1920",
+    "sha256": "f1e3178e9e96b6440efad9b163830106c222ab8184f9158925a2f4349a138e5a"
+  },
+  "pass-2-0.jpg": {
+    "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=610800,5152800,611824,5153824&format=image/jpeg&width=1920&height=1920",
+    "sha256": "70096471f0450f59b8b161350013f16e56e404283a423a559d7fc8eb13d8128c"
+  },
+  "pass-2-1.jpg": {
+    "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=611824,5152800,612848,5153824&format=image/jpeg&width=1920&height=1920",
+    "sha256": "437ae89db0774f71b9c5b9c134e64d31d85ab37291106619aa8b73f89ec093bb"
+  },
+  "pass-2-2.jpg": {
+    "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows?service=WMS&version=1.3.0&request=GetMap&layers=p_bz-Orthoimagery:Aerial-2023-RGB&styles=&crs=EPSG:25832&bbox=612848,5152800,613872,5153824&format=image/jpeg&width=1920&height=1920",
+    "sha256": "cbf00daf237c9f481a4011447d5a61265c55184a8f5b5c918d8b20f76f18f9d1"
+  },
+  "bg-1081-721.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1081/721.png",
+    "sha256": "2ceb024f8b6b5e39c74a6bc6325b73111bc52e916ca73b7ea78687926d3e7738"
+  },
+  "bg-1082-721.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1082/721.png",
+    "sha256": "97092e9207ac83320d2a6a764c2e08269c2c03e48397d88db2a67ab887e25efa"
+  },
+  "bg-1083-721.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1083/721.png",
+    "sha256": "bef6797c8ffab9303d399150ba80c43b1cce213ba75e437397df504417749a69"
+  },
+  "bg-1084-721.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1084/721.png",
+    "sha256": "1b259236d3a8d9565cef9aea75e38294da8054cced9750f10b8c80fc1b8c3963"
+  },
+  "bg-1085-721.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1085/721.png",
+    "sha256": "a4d0cc46121915d1dacf9ae271cde86a3db742b4048d02f7e2e29eee1719ff3e"
+  },
+  "bg-1081-722.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1081/722.png",
+    "sha256": "e52dc268775ccc0fac3df3d5077658c3fd183b5e37e519abcc3fe30fa1f5fb45"
+  },
+  "bg-1082-722.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1082/722.png",
+    "sha256": "a5e514ddb8f1138650539c735da4441aa1e59082ab363d66005dd9e752dfa120"
+  },
+  "bg-1083-722.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1083/722.png",
+    "sha256": "2f91dfaa9f5cebd29cad0f0594f633a882fb8bb5dcb16c12cbc2fe8f16d1606d"
+  },
+  "bg-1084-722.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1084/722.png",
+    "sha256": "b9bd7328b245e3e35a25a877ae23430946a963afc1b03a879b39224a1d4bad5a"
+  },
+  "bg-1085-722.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1085/722.png",
+    "sha256": "d09a3fdf6a9b2f7f16b1ad9d6c3996a9f4e1ab9c6402c3a0b1234e06be3c9c3f"
+  },
+  "bg-1081-723.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1081/723.png",
+    "sha256": "250bf53e4477246dcd0fac6d00710c991e1d9bb32011075a1dc320b8361772d8"
+  },
+  "bg-1082-723.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1082/723.png",
+    "sha256": "1c68c108b843f91827d412551ea7b764d053d86a3e8bae2c0494ee84af9a3e53"
+  },
+  "bg-1083-723.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1083/723.png",
+    "sha256": "5e5b5269302cda7a9fe96cd136898217f6874f840b275ce69ee83f20a0cda396"
+  },
+  "bg-1084-723.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1084/723.png",
+    "sha256": "123752227bdc85017d79898e9d4f56440b2d8558b69c7422810492586f871488"
+  },
+  "bg-1085-723.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1085/723.png",
+    "sha256": "53777eb3dc2652b992852c5107cfaf2289ca402714afd16c3f73057503e94460"
+  },
+  "bg-1081-724.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1081/724.png",
+    "sha256": "395e4f1d28d4b86320d6d435e0433eceaa31f53c0c80a6d079c6b9f93eaf82d8"
+  },
+  "bg-1082-724.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1082/724.png",
+    "sha256": "64cd0fa2fd48b033c0fb3e9ff279907d5d77f4646895f5d005cb1e3585f55dbe"
+  },
+  "bg-1083-724.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1083/724.png",
+    "sha256": "1c63d2108bb7bf20ec4c5940bfbf4b39462b10671a7677e95ce5f6f8e0b621ce"
+  },
+  "bg-1084-724.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1084/724.png",
+    "sha256": "506fc6f2a2d1c3f4692fdca96d40d11e4309d6fb3744cb7ab62357ad6671337d"
+  },
+  "bg-1085-724.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1085/724.png",
+    "sha256": "60e0b446379e28c232d97e1384b38b37f56f5412f2810873d6a03c52d18b407a"
+  },
+  "bg-1081-725.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1081/725.png",
+    "sha256": "07a56bc9993e6aaa23d72e705f840c861bf294c06dcf54ac147bc7954b9bf834"
+  },
+  "bg-1082-725.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1082/725.png",
+    "sha256": "b85ceaddb2e1ff307d991d6f947448d2588d95760a800f41c661a3c555ac4296"
+  },
+  "bg-1083-725.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1083/725.png",
+    "sha256": "67beb274ee5e7b5c8c58b56dbe2551ba1f4c5ac812df65b3e6b5bee28e7ec21d"
+  },
+  "bg-1084-725.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1084/725.png",
+    "sha256": "bb19b810c9fde042d9564948b61b8ed7f4aaf796e6f5f8613c36afb41f34ea71"
+  },
+  "bg-1085-725.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1085/725.png",
+    "sha256": "84acfb995028063b603f5aa521b440071746dd9c9debddf29264a44eb44895ad"
+  },
+  "bg-1081-726.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1081/726.png",
+    "sha256": "c2dcaab962df13122530ab7258eadafd1ee147dc47b0d3273769a8462db8f1a3"
+  },
+  "bg-1082-726.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1082/726.png",
+    "sha256": "5816d9d0095b31707df6ea9d376c8e986a471cca078e1896dd2f2b9710a821c3"
+  },
+  "bg-1083-726.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1083/726.png",
+    "sha256": "09d14bdecdd46d090538f7f371790e6959d6f7ba9584d8e3b3c829af7007df2b"
+  },
+  "bg-1084-726.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1084/726.png",
+    "sha256": "44dd95eec392020583f5b69f3ab70aa3f615e12afecf073e63d9ef8ae099560d"
+  },
+  "bg-1085-726.png": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1085/726.png",
+    "sha256": "1a22770edb18171af5dd84a564bc5f514c498318edd809c22be820ed52b63fa4"
+  },
+  "roads.json": {
+    "url": "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=p_bz-TransportNetwork:LinksSequences-Queryable&bbox=610500,5153000,622100,5164100&outputFormat=application%2Fjson",
+    "sha256": "bb81f42327b883e8b52bfa036d18775bbe8aed5a1f0bb626e74b8c05a052e681"
+  },
+  "water.json": {
+    "url": "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=p_bz-Hydrology:Watercourses&bbox=610500,5153000,622100,5164100&outputFormat=application%2Fjson",
+    "sha256": "31c7142586b3184abcf8943f2f08902afd17da59c6afab485aaf80ac1de10b44"
+  },
+  "Race.ttf": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-BlackItalic.ttf",
+    "sha256": "e1ed5d7e50c6a4498454d40509ce2362384a2c7870df3418fdbd010f81dffad3"
+  },
+  "Drive.ttf": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-ExtraBoldItalic.ttf",
+    "sha256": "331783dae9ec0c398f4d32c9fd5a56d4c602caa0c1628c2b9cbfe93f48eb68c9"
+  },
+  "Barlow-OFL.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/OFL.txt",
+    "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+  }
+}

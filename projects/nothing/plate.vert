@@ -1,0 +1,47 @@
+#version 330
+in vec3 position;
+in vec3 normal;
+in vec3 local;
+in vec3 surface;
+uniform mat3 rot;
+uniform vec3 a;
+uniform vec2 xy;
+uniform float s, focal, frame;
+centroid out vec3 vNorm;
+centroid out vec3 vPos;
+centroid out vec3 vLocal;
+centroid out vec3 vView;
+centroid out float vBond;
+centroid out float vWave;
+flat out float vCode;
+void main(){
+    float f=frame;
+    float lane=local.z;
+    vec3 loc=position;
+    float start=smoothstep(1095.,1158.,f);
+    float beam=mix(-11.,12.,smoothstep(1176.,1271.,f))+69.*smoothstep(1273.,1331.,f);
+    float path=beam+loc.y+.32*loc.x+sin(lane*.461)*.38;
+    float b=smoothstep(-1.72,1.72,path);
+    float slope=1.5*max(.0,1.-path*path/(1.72*1.72))/3.44;
+    float cap=.016+start*(position.z-1.337)*.36;
+    float h=mix(cap,position.z,b);
+    float wave=sin(lane*.983+position.y*.59+.101*f)*.034;
+    h+=wave*(1.-b)*start;
+    loc.z=mix(h,1.557,smoothstep(1321.,1350.,f));
+    vec3 n=vec3(normal.x/normal.z,0.,1.);
+    n.x*=mix(smoothstep(1095.,1137.,f)*.38,1.,b);
+    n.xy-=vec2(.32,1.)*slope*(position.z-cap);
+    vNorm=normalize(n);
+    vBond=b;
+    vWave=path;
+    vPos=loc;
+    vLocal=local;
+    vCode=surface.x;
+    vec3 v=rot*(loc-a);
+    float d=focal/s;
+    vView=vec3(0.,0.,d)-v;
+    float w=d-v.z;
+    vec2 p=xy/vec2(960.,-540.)+vec2(-1.,1.);
+    vec2 q=v.xy*focal/vec2(960.,540.);
+    gl_Position=vec4(p*w+q,w*1.113402-.445361*d,w);
+}

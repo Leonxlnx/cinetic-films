@@ -1,0 +1,3594 @@
+[
+  {
+    "frame": 0,
+    "time": 0.0,
+    "source": "Wallpaper.mp3",
+    "trim": 165.16,
+    "length": 43.6,
+    "action": "Wallpaper musical excerpt",
+    "source_gain_db": -4.800000000000001
+  },
+  {
+    "frame": 2,
+    "time": 0.028333333333333332,
+    "action": "First crease under tension",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.5,
+    "pan": -0.22,
+    "reverse": false,
+    "band": [
+      80,
+      1265
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0060625,
+    "start_sample": 1069,
+    "source_gain_db": -7.66311
+  },
+  {
+    "frame": 2,
+    "time": 0.035,
+    "action": "Catch the bevel",
+    "source": "switch_005",
+    "trim": 0.0,
+    "length": 0.18,
+    "speed": 0.67,
+    "pan": -0.23,
+    "reverse": false,
+    "band": [
+      98,
+      3010
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.007333333333333333,
+    "start_sample": 1328,
+    "source_gain_db": -7.64678
+  },
+  {
+    "frame": 36,
+    "time": 0.6,
+    "action": "Travel the scored margin",
+    "source": "book_flip.5.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.532,
+    "pan": -0.18,
+    "reverse": false,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.6086875,
+    "start_sample": -417,
+    "source_gain_db": -14.75854
+  },
+  {
+    "frame": 39,
+    "time": 0.6533333333333334,
+    "action": "Pass the embossed Tab arrow",
+    "source": "click_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.687,
+    "pan": -0.31,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00047916666666666664,
+    "start_sample": 31337,
+    "source_gain_db": -14.64926
+  },
+  {
+    "frame": 62,
+    "time": 1.0333333333333334,
+    "action": "Reveal the violet plane",
+    "source": "snd_close_map.wav",
+    "trim": 0.245,
+    "length": 1.218,
+    "speed": 1.065,
+    "pan": 0.16,
+    "reverse": true,
+    "band": [
+      182,
+      4200
+    ],
+    "fade": [
+      0.19,
+      0.25
+    ],
+    "pin": 0.6468541666666666,
+    "start_sample": 18551,
+    "source_gain_db": -8.98149
+  },
+  {
+    "frame": 69,
+    "time": 1.15,
+    "action": "Front crease 1",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.66,
+    "pan": -0.61,
+    "reverse": false,
+    "band": [
+      190,
+      4500
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0002708333333333333,
+    "start_sample": 55187,
+    "source_gain_db": -11.51829
+  },
+  {
+    "frame": 73,
+    "time": 1.2135,
+    "action": "Front crease 2",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.7160000000000001,
+    "pan": -0.396,
+    "reverse": false,
+    "band": [
+      190,
+      4500
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0002708333333333333,
+    "start_sample": 58235,
+    "source_gain_db": -10.60546
+  },
+  {
+    "frame": 77,
+    "time": 1.2770000000000001,
+    "action": "Front crease 3",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.772,
+    "pan": -0.182,
+    "reverse": false,
+    "band": [
+      190,
+      4500
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00025,
+    "start_sample": 61284,
+    "source_gain_db": -9.85039
+  },
+  {
+    "frame": 80,
+    "time": 1.3405,
+    "action": "Front crease 4",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8280000000000001,
+    "pan": 0.03200000000000003,
+    "reverse": false,
+    "band": [
+      190,
+      4500
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00025,
+    "start_sample": 64332,
+    "source_gain_db": -8.96328
+  },
+  {
+    "frame": 84,
+    "time": 1.404,
+    "action": "Front crease 5",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.884,
+    "pan": 0.246,
+    "reverse": false,
+    "band": [
+      190,
+      4500
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 67381,
+    "source_gain_db": -9.39493
+  },
+  {
+    "frame": 88,
+    "time": 1.4675,
+    "action": "Front crease 6",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.9400000000000001,
+    "pan": 0.4600000000000001,
+    "reverse": false,
+    "band": [
+      190,
+      4500
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 70429,
+    "source_gain_db": -9.95984
+  },
+  {
+    "frame": 111,
+    "time": 1.8566666666666667,
+    "action": "Six hinges take their places",
+    "source": "keypress-012.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.653,
+    "pan": 0.03,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0345,
+    "start_sample": 87464,
+    "source_gain_db": 1.67563
+  },
+  {
+    "frame": 116,
+    "time": 1.9318333333333333,
+    "action": "The first pattern settles",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.46,
+    "pan": 0.0,
+    "reverse": false,
+    "band": [
+      80,
+      1265
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0064375,
+    "start_sample": 92419,
+    "source_gain_db": -6.43467
+  },
+  {
+    "frame": 149,
+    "time": 2.48,
+    "action": "The printed seam opens",
+    "source": "book_flip.4.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.71,
+    "pan": 0.12,
+    "reverse": true,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.5831041666666666,
+    "start_sample": 91051,
+    "source_gain_db": -9.21425
+  },
+  {
+    "frame": 153,
+    "time": 2.55,
+    "action": "Change",
+    "source": "click_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.72,
+    "pan": -0.34,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0018541666666666667,
+    "start_sample": 122311,
+    "source_gain_db": -11.67721
+  },
+  {
+    "frame": 163,
+    "time": 2.71,
+    "action": "One",
+    "source": "keypress-020.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.92,
+    "pan": 0.01,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.027291666666666665,
+    "start_sample": 128770,
+    "source_gain_db": 8.19823
+  },
+  {
+    "frame": 173,
+    "time": 2.878333333333333,
+    "action": "Thing",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.83,
+    "pan": 0.4,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.000625,
+    "start_sample": 138130,
+    "source_gain_db": -9.46017
+  },
+  {
+    "frame": 194,
+    "time": 3.2266666666666666,
+    "action": "Set the word between the leaves",
+    "source": "switch_007",
+    "trim": 0.0,
+    "length": 0.087,
+    "speed": 0.78,
+    "pan": 0.26,
+    "reverse": false,
+    "band": [
+      100,
+      3670
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0026458333333333334,
+    "start_sample": 154753,
+    "source_gain_db": -15.93525
+  },
+  {
+    "frame": 234,
+    "time": 3.9,
+    "action": "Fold the question back into the file",
+    "source": "book_flip.5.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.66,
+    "pan": -0.14,
+    "reverse": false,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.49066666666666664,
+    "start_sample": 163648,
+    "source_gain_db": -12.19109
+  },
+  {
+    "frame": 248,
+    "time": 4.128333333333333,
+    "action": "The editor appears",
+    "source": "switch_005",
+    "trim": 0.0,
+    "length": 0.18,
+    "speed": 0.73,
+    "pan": 0.02,
+    "reverse": false,
+    "band": [
+      83,
+      5020
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0067083333333333335,
+    "start_sample": 197838,
+    "source_gain_db": -5.00323
+  },
+  {
+    "frame": 271,
+    "time": 4.516666666666667,
+    "action": "File in focus",
+    "source": "keypress-028.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.78,
+    "pan": -0.31,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0306875,
+    "start_sample": 215327,
+    "source_gain_db": -5.8855
+  },
+  {
+    "frame": 340,
+    "time": 5.67,
+    "action": "Move to the top argument",
+    "source": "scratch_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.6,
+    "pan": -0.12,
+    "reverse": true,
+    "band": [
+      180,
+      2610
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.5085833333333334,
+    "start_sample": 247748,
+    "source_gain_db": -16.5009
+  },
+  {
+    "frame": 375,
+    "time": 6.25,
+    "action": "Select six",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.82,
+    "pan": -0.06,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.000625,
+    "start_sample": 299970,
+    "source_gain_db": -5.93172
+  },
+  {
+    "frame": 397,
+    "time": 6.616666666666666,
+    "action": "Enter one",
+    "source": "keypress-003.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.04,
+    "pan": -0.034,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0158125,
+    "start_sample": 316841,
+    "source_gain_db": 2.85114
+  },
+  {
+    "frame": 408,
+    "time": 6.8,
+    "action": "Enter two",
+    "source": "keypress-030.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.98,
+    "pan": 0.054,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.029645833333333333,
+    "start_sample": 324977,
+    "source_gain_db": -5.33557
+  },
+  {
+    "frame": 450,
+    "time": 7.5,
+    "action": "The caret opens the first row",
+    "source": "book_flip.4.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.65,
+    "pan": 0.1,
+    "reverse": true,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.6369166666666667,
+    "start_sample": 329428,
+    "source_gain_db": -6.87343
+  },
+  {
+    "frame": 455,
+    "time": 7.583333333333333,
+    "action": "First split travels through the print",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.39,
+    "pan": 0.02,
+    "reverse": false,
+    "band": [
+      80,
+      1265
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.012770833333333334,
+    "start_sample": 363387,
+    "source_gain_db": -4.99477
+  },
+  {
+    "frame": 488,
+    "time": 8.133333333333333,
+    "action": "Leaf pair 1",
+    "source": "keypress-006.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.62,
+    "pan": -0.58,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.018270833333333333,
+    "start_sample": 389523,
+    "source_gain_db": -12.93729
+  },
+  {
+    "frame": 489,
+    "time": 8.147333333333332,
+    "action": "Dry leaf corner 1",
+    "source": "tick_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.72,
+    "pan": -0.58,
+    "reverse": false,
+    "band": [
+      230,
+      4920
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00025,
+    "start_sample": 391060,
+    "source_gain_db": -13.65233
+  },
+  {
+    "frame": 494,
+    "time": 8.226666666666667,
+    "action": "Leaf pair 2",
+    "source": "keypress-007.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.663,
+    "pan": -0.36,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0145,
+    "start_sample": 394184,
+    "source_gain_db": -8.44784
+  },
+  {
+    "frame": 494,
+    "time": 8.240666666666666,
+    "action": "Dry leaf corner 2",
+    "source": "tick_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.764,
+    "pan": -0.36,
+    "reverse": false,
+    "band": [
+      230,
+      4920
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00025,
+    "start_sample": 395540,
+    "source_gain_db": -13.10002
+  },
+  {
+    "frame": 499,
+    "time": 8.32,
+    "action": "Leaf pair 3",
+    "source": "keypress-009.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.706,
+    "pan": -0.13999999999999996,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.07460416666666667,
+    "start_sample": 395779,
+    "source_gain_db": 0.24078
+  },
+  {
+    "frame": 500,
+    "time": 8.334,
+    "action": "Dry leaf corner 3",
+    "source": "tick_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8079999999999999,
+    "pan": -0.13999999999999996,
+    "reverse": false,
+    "band": [
+      230,
+      4920
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00025,
+    "start_sample": 400020,
+    "source_gain_db": -12.16988
+  },
+  {
+    "frame": 503,
+    "time": 8.383333333333333,
+    "action": "Tension in the green stack",
+    "source": "book_flip.5.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.78,
+    "pan": 0.05,
+    "reverse": false,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.46110416666666665,
+    "start_sample": 380267,
+    "source_gain_db": -13.37297
+  },
+  {
+    "frame": 505,
+    "time": 8.413333333333334,
+    "action": "Leaf pair 4",
+    "source": "keypress-010.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.749,
+    "pan": 0.08000000000000007,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0895625,
+    "start_sample": 399541,
+    "source_gain_db": -7.25485
+  },
+  {
+    "frame": 506,
+    "time": 8.427333333333333,
+    "action": "Dry leaf corner 4",
+    "source": "tick_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.852,
+    "pan": 0.08000000000000007,
+    "reverse": false,
+    "band": [
+      230,
+      4920
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 404501,
+    "source_gain_db": -12.01984
+  },
+  {
+    "frame": 510,
+    "time": 8.506666666666666,
+    "action": "Leaf pair 5",
+    "source": "keypress-012.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.792,
+    "pan": 0.30000000000000004,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.028458333333333332,
+    "start_sample": 406954,
+    "source_gain_db": -3.72969
+  },
+  {
+    "frame": 511,
+    "time": 8.520666666666665,
+    "action": "Dry leaf corner 5",
+    "source": "tick_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8959999999999999,
+    "pan": 0.30000000000000004,
+    "reverse": false,
+    "band": [
+      230,
+      4920
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 408981,
+    "source_gain_db": -12.86289
+  },
+  {
+    "frame": 516,
+    "time": 8.6,
+    "action": "Leaf pair 6",
+    "source": "keypress-025.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.835,
+    "pan": 0.5200000000000001,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.06010416666666667,
+    "start_sample": 409915,
+    "source_gain_db": -5.03708
+  },
+  {
+    "frame": 517,
+    "time": 8.614,
+    "action": "Dry leaf corner 6",
+    "source": "tick_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.94,
+    "pan": 0.5200000000000001,
+    "reverse": false,
+    "band": [
+      230,
+      4920
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 413461,
+    "source_gain_db": -13.493
+  },
+  {
+    "frame": 542,
+    "time": 9.03,
+    "action": "Unequal rows",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.39,
+    "pan": 0.0,
+    "reverse": false,
+    "band": [
+      80,
+      1265
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.012770833333333334,
+    "start_sample": 432827,
+    "source_gain_db": -5.80877
+  },
+  {
+    "frame": 573,
+    "time": 9.55,
+    "action": "Separate the halves",
+    "source": "book_flip.4.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.81,
+    "pan": 0.22,
+    "reverse": false,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.29172916666666665,
+    "start_sample": 444397,
+    "source_gain_db": -10.23618
+  },
+  {
+    "frame": 586,
+    "time": 9.766666666666667,
+    "action": "And the",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.69,
+    "pan": -0.36,
+    "reverse": false,
+    "band": [
+      150,
+      6510
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0004583333333333333,
+    "start_sample": 468778,
+    "source_gain_db": -10.23236
+  },
+  {
+    "frame": 593,
+    "time": 9.883333333333333,
+    "action": "other",
+    "source": "click_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.74,
+    "pan": -0.36,
+    "reverse": false,
+    "band": [
+      150,
+      6510
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0003333333333333333,
+    "start_sample": 474384,
+    "source_gain_db": -9.74141
+  },
+  {
+    "frame": 600,
+    "time": 10.0,
+    "action": "half",
+    "source": "click_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.7899999999999999,
+    "pan": -0.36,
+    "reverse": false,
+    "band": [
+      150,
+      6510
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0024375,
+    "start_sample": 479883,
+    "source_gain_db": -9.66515
+  },
+  {
+    "frame": 617,
+    "time": 10.283333333333333,
+    "action": "Hold the question",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.535,
+    "pan": -0.28,
+    "reverse": false,
+    "band": [
+      80,
+      1265
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0057708333333333335,
+    "start_sample": 493323,
+    "source_gain_db": -11.8724
+  },
+  {
+    "frame": 696,
+    "time": 11.6,
+    "action": "Gather both surfaces",
+    "source": "snd_close_map.wav",
+    "trim": 0.23,
+    "length": 1.128,
+    "speed": 0.97,
+    "pan": 0.16,
+    "reverse": false,
+    "band": [
+      178,
+      3390
+    ],
+    "fade": [
+      0.14,
+      0.24
+    ],
+    "pin": 0.5612916666666666,
+    "start_sample": 529858,
+    "source_gain_db": -6.02463
+  },
+  {
+    "frame": 706,
+    "time": 11.766666666666667,
+    "action": "Collect the edges 1",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.76,
+    "pan": 0.35,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.06245833333333333,
+    "start_sample": 561802,
+    "source_gain_db": -12.97795
+  },
+  {
+    "frame": 710,
+    "time": 11.84,
+    "action": "Collect the edges 2",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.715,
+    "pan": 0.19999999999999998,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.06639583333333333,
+    "start_sample": 565133,
+    "source_gain_db": -13.36894
+  },
+  {
+    "frame": 715,
+    "time": 11.913333333333332,
+    "action": "Collect the edges 3",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.67,
+    "pan": 0.04999999999999999,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.07085416666666666,
+    "start_sample": 568439,
+    "source_gain_db": -13.66173
+  },
+  {
+    "frame": 719,
+    "time": 11.986666666666668,
+    "action": "Collect the edges 4",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.625,
+    "pan": -0.09999999999999998,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.07595833333333334,
+    "start_sample": 571714,
+    "source_gain_db": -14.55598
+  },
+  {
+    "frame": 736,
+    "time": 12.258333333333333,
+    "action": "Paper becomes the gutter arrow",
+    "source": "keypress-002.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.74,
+    "pan": 0.1,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.06208333333333333,
+    "start_sample": 585420,
+    "source_gain_db": 1.87448
+  },
+  {
+    "frame": 736,
+    "time": 12.266666666666667,
+    "action": "Set the arrow upright",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.57,
+    "pan": 0.11,
+    "reverse": false,
+    "band": [
+      80,
+      1265
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.005520833333333333,
+    "start_sample": 588535,
+    "source_gain_db": -10.35586
+  },
+  {
+    "frame": 763,
+    "time": 12.716666666666667,
+    "action": "The suggestion lands in the gutter",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.74,
+    "pan": -0.47,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0007083333333333334,
+    "start_sample": 610366,
+    "source_gain_db": -8.07473
+  },
+  {
+    "frame": 830,
+    "time": 13.833333333333334,
+    "action": "Hover over the gutter",
+    "source": "click_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.78,
+    "pan": -0.38,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0011875,
+    "start_sample": 663943,
+    "source_gain_db": -15.9044
+  },
+  {
+    "frame": 840,
+    "time": 14.0,
+    "action": "Next Edit Suggestion menu",
+    "source": "switch_007",
+    "trim": 0.0,
+    "length": 0.085,
+    "speed": 0.81,
+    "pan": -0.31,
+    "reverse": false,
+    "band": [
+      210,
+      3280
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0025625,
+    "start_sample": 671877,
+    "source_gain_db": -13.55183
+  },
+  {
+    "frame": 900,
+    "time": 15.0,
+    "action": "Go To or Accept",
+    "source": "tick_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.75,
+    "pan": -0.24,
+    "reverse": false,
+    "band": [
+      132,
+      4210
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0002708333333333333,
+    "start_sample": 719987,
+    "source_gain_db": -7.84578
+  },
+  {
+    "frame": 940,
+    "time": 15.666666666666666,
+    "action": "Blue light lifts the key",
+    "source": "scroll_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.56,
+    "pan": 0.05,
+    "reverse": true,
+    "band": [
+      113,
+      4730
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.7133541666666666,
+    "start_sample": 717759,
+    "source_gain_db": -16.38608
+  },
+  {
+    "frame": 973,
+    "time": 16.216666666666665,
+    "action": "Key enters the gutter light",
+    "source": "scroll_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.47430000000000005,
+    "pan": 0.19,
+    "reverse": true,
+    "band": [
+      95,
+      7400
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.8422083333333333,
+    "start_sample": 737974,
+    "source_gain_db": -15.89902
+  },
+  {
+    "frame": 980,
+    "time": 16.333333333333332,
+    "action": "Stem comes to rest",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.6138,
+    "pan": 0.19,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00020833333333333335,
+    "start_sample": 783990,
+    "source_gain_db": -13.08054
+  },
+  {
+    "frame": 1004,
+    "time": 16.74,
+    "action": "Plastic stem",
+    "source": "switch_007",
+    "trim": 0.0,
+    "length": 0.083,
+    "speed": 0.7440000000000001,
+    "pan": 0.19,
+    "reverse": false,
+    "band": [
+      230,
+      4300
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00275,
+    "start_sample": 803388,
+    "source_gain_db": -13.60827
+  },
+  {
+    "frame": 1006,
+    "time": 16.766666666666666,
+    "action": "Keycap contact",
+    "source": "keypress-007.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8184,
+    "pan": 0.19,
+    "reverse": false,
+    "band": [
+      96,
+      6500
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.011770833333333333,
+    "start_sample": 804235,
+    "source_gain_db": -0.84442
+  },
+  {
+    "frame": 1006,
+    "time": 16.766666666666666,
+    "action": "Tab contact",
+    "source": "click_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.6324000000000001,
+    "pan": 0.19,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0021041666666666665,
+    "start_sample": 804699,
+    "source_gain_db": -8.26547
+  },
+  {
+    "frame": 1006,
+    "time": 16.768666666666668,
+    "action": "Bed under the key",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.39990000000000003,
+    "pan": 0.19,
+    "reverse": false,
+    "band": [
+      82,
+      970
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.012541666666666666,
+    "start_sample": 804294,
+    "source_gain_db": -6.06674
+  },
+  {
+    "frame": 1011,
+    "time": 16.855,
+    "action": "Scissor return",
+    "source": "click_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.6603,
+    "pan": 0.19,
+    "reverse": false,
+    "band": [
+      130,
+      4600
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0013125,
+    "start_sample": 808977,
+    "source_gain_db": -9.57124
+  },
+  {
+    "frame": 1014,
+    "time": 16.901666666666667,
+    "action": "Stem catches",
+    "source": "click_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8835,
+    "pan": 0.19,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.000375,
+    "start_sample": 811262,
+    "source_gain_db": -14.74301
+  },
+  {
+    "frame": 1024,
+    "time": 17.066666666666666,
+    "action": "Unroll the page",
+    "source": "book_flip.4.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.64,
+    "pan": -0.16,
+    "reverse": true,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.6468541666666666,
+    "start_sample": 788151,
+    "source_gain_db": -10.26036
+  },
+  {
+    "frame": 1093,
+    "time": 18.216666666666665,
+    "action": "Turn the color at line 10",
+    "source": "book_flip.5.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.83,
+    "pan": -0.29,
+    "reverse": false,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.43333333333333335,
+    "start_sample": 853600,
+    "source_gain_db": -13.46838
+  },
+  {
+    "frame": 1094,
+    "time": 18.233333333333334,
+    "action": "Ink hinge at line 10",
+    "source": "click_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.65,
+    "pan": -0.39,
+    "reverse": false,
+    "band": [
+      121,
+      4820
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.002979166666666667,
+    "start_sample": 875057,
+    "source_gain_db": -9.85643
+  },
+  {
+    "frame": 1107,
+    "time": 18.45,
+    "action": "Turn the color at line 11",
+    "source": "book_flip.4.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.94,
+    "pan": -0.11999999999999997,
+    "reverse": false,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.25504166666666667,
+    "start_sample": 873358,
+    "source_gain_db": -9.91994
+  },
+  {
+    "frame": 1108,
+    "time": 18.466666666666665,
+    "action": "Ink hinge at line 11",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.766,
+    "pan": -0.17,
+    "reverse": false,
+    "band": [
+      121,
+      4820
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 886389,
+    "source_gain_db": -10.94144
+  },
+  {
+    "frame": 1122,
+    "time": 18.7,
+    "action": "Turn the color at line 12",
+    "source": "book_flip.6.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.05,
+    "pan": 0.050000000000000044,
+    "reverse": false,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.37904166666666667,
+    "start_sample": 879406,
+    "source_gain_db": -11.82243
+  },
+  {
+    "frame": 1123,
+    "time": 18.716666666666665,
+    "action": "Ink hinge at line 12",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.882,
+    "pan": 0.04999999999999999,
+    "reverse": false,
+    "band": [
+      121,
+      4820
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.05325,
+    "start_sample": 895844,
+    "source_gain_db": -11.58877
+  },
+  {
+    "frame": 1137,
+    "time": 18.95,
+    "action": "Turn the color at line 13",
+    "source": "book_flip.8.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.16,
+    "pan": 0.22000000000000003,
+    "reverse": false,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.18870833333333334,
+    "start_sample": 900542,
+    "source_gain_db": -10.44428
+  },
+  {
+    "frame": 1138,
+    "time": 18.966666666666665,
+    "action": "Ink hinge at line 13",
+    "source": "click_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.998,
+    "pan": 0.27,
+    "reverse": false,
+    "band": [
+      121,
+      4820
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0009166666666666666,
+    "start_sample": 910356,
+    "source_gain_db": -10.92084
+  },
+  {
+    "frame": 1161,
+    "time": 19.351666666666667,
+    "action": "Cross from leaf to iris",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.593,
+    "pan": 0.0,
+    "reverse": false,
+    "band": [
+      80,
+      1265
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.005354166666666667,
+    "start_sample": 928623,
+    "source_gain_db": -7.8837
+  },
+  {
+    "frame": 1169,
+    "time": 19.476666666666667,
+    "action": "Take the turn between palettes",
+    "source": "scratch_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.58,
+    "pan": 0.12,
+    "reverse": true,
+    "band": [
+      140,
+      2340
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.5261458333333333,
+    "start_sample": 909625,
+    "source_gain_db": -15.44308
+  },
+  {
+    "frame": 1195,
+    "time": 19.916666666666668,
+    "action": "Turn the color at line 17",
+    "source": "book_flip.5.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.83,
+    "pan": 0.29,
+    "reverse": true,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.6159375,
+    "start_sample": 926435,
+    "source_gain_db": -12.56378
+  },
+  {
+    "frame": 1196,
+    "time": 19.933333333333334,
+    "action": "Ink hinge at line 17",
+    "source": "click_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.65,
+    "pan": -0.39,
+    "reverse": false,
+    "band": [
+      121,
+      4820
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.002979166666666667,
+    "start_sample": 956657,
+    "source_gain_db": -9.85643
+  },
+  {
+    "frame": 1209,
+    "time": 20.15,
+    "action": "Turn the color at line 18",
+    "source": "book_flip.4.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.94,
+    "pan": 0.11999999999999997,
+    "reverse": true,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.43677083333333333,
+    "start_sample": 946235,
+    "source_gain_db": -9.3543
+  },
+  {
+    "frame": 1210,
+    "time": 20.166666666666668,
+    "action": "Ink hinge at line 18",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.766,
+    "pan": -0.17,
+    "reverse": false,
+    "band": [
+      121,
+      4820
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 967989,
+    "source_gain_db": -10.94144
+  },
+  {
+    "frame": 1224,
+    "time": 20.4,
+    "action": "Turn the color at line 19",
+    "source": "book_flip.6.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.05,
+    "pan": -0.050000000000000044,
+    "reverse": true,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.4480625,
+    "start_sample": 957693,
+    "source_gain_db": -12.22587
+  },
+  {
+    "frame": 1225,
+    "time": 20.416666666666668,
+    "action": "Ink hinge at line 19",
+    "source": "tick_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.882,
+    "pan": 0.04999999999999999,
+    "reverse": false,
+    "band": [
+      121,
+      4820
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.05325,
+    "start_sample": 977444,
+    "source_gain_db": -11.58877
+  },
+  {
+    "frame": 1239,
+    "time": 20.65,
+    "action": "Turn the color at line 20",
+    "source": "book_flip.8.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.16,
+    "pan": -0.22000000000000003,
+    "reverse": true,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.3121041666666667,
+    "start_sample": 976219,
+    "source_gain_db": -10.4312
+  },
+  {
+    "frame": 1240,
+    "time": 20.666666666666668,
+    "action": "Ink hinge at line 20",
+    "source": "click_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.998,
+    "pan": 0.27,
+    "reverse": false,
+    "band": [
+      121,
+      4820
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0009166666666666666,
+    "start_sample": 991956,
+    "source_gain_db": -10.92084
+  },
+  {
+    "frame": 1273,
+    "time": 21.216666666666665,
+    "action": "The gutter enters the frame",
+    "source": "keypress-009.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.76,
+    "pan": -0.48,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0693125,
+    "start_sample": 1015073,
+    "source_gain_db": 1.30882
+  },
+  {
+    "frame": 1305,
+    "time": 21.755,
+    "action": "Focus moves to the six",
+    "source": "switch_006",
+    "trim": 0.0,
+    "length": 0.124,
+    "speed": 0.66,
+    "pan": -0.16,
+    "reverse": false,
+    "band": [
+      190,
+      3530
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00475,
+    "start_sample": 1044012,
+    "source_gain_db": -9.25523
+  },
+  {
+    "frame": 1316,
+    "time": 21.933333333333334,
+    "action": "The next change is ready",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.51,
+    "pan": 0.02,
+    "reverse": false,
+    "band": [
+      80,
+      1265
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0059791666666666665,
+    "start_sample": 1052513,
+    "source_gain_db": -8.02388
+  },
+  {
+    "frame": 1368,
+    "time": 22.793333333333333,
+    "action": "Bring up the suggested twelve",
+    "source": "scroll_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.61,
+    "pan": 0.18,
+    "reverse": false,
+    "band": [
+      114,
+      2890
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.3289166666666667,
+    "start_sample": 1078292,
+    "source_gain_db": -17.13444
+  },
+  {
+    "frame": 1394,
+    "time": 23.225,
+    "action": "Proposed edit",
+    "source": "keypress-012.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.74,
+    "pan": 0.19,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.030458333333333334,
+    "start_sample": 1113338,
+    "source_gain_db": -2.83753
+  },
+  {
+    "frame": 1515,
+    "time": 25.25,
+    "action": "Key enters the gutter light",
+    "source": "scroll_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.51,
+    "pan": 0.27,
+    "reverse": true,
+    "band": [
+      95,
+      7400
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.78325,
+    "start_sample": 1174404,
+    "source_gain_db": -16.0619
+  },
+  {
+    "frame": 1522,
+    "time": 25.366666666666667,
+    "action": "Stem comes to rest",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.66,
+    "pan": 0.27,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00020833333333333335,
+    "start_sample": 1217590,
+    "source_gain_db": -12.69473
+  },
+  {
+    "frame": 1546,
+    "time": 25.773333333333333,
+    "action": "Plastic stem",
+    "source": "switch_007",
+    "trim": 0.0,
+    "length": 0.083,
+    "speed": 0.8,
+    "pan": 0.27,
+    "reverse": false,
+    "band": [
+      230,
+      4300
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0025625,
+    "start_sample": 1236997,
+    "source_gain_db": -13.86435
+  },
+  {
+    "frame": 1548,
+    "time": 25.8,
+    "action": "Keycap contact",
+    "source": "keypress-007.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.88,
+    "pan": 0.27,
+    "reverse": false,
+    "band": [
+      96,
+      6500
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0109375,
+    "start_sample": 1237875,
+    "source_gain_db": -1.09064
+  },
+  {
+    "frame": 1548,
+    "time": 25.8,
+    "action": "Tab contact",
+    "source": "click_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.68,
+    "pan": 0.27,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.001958333333333333,
+    "start_sample": 1238306,
+    "source_gain_db": -8.50531
+  },
+  {
+    "frame": 1548,
+    "time": 25.802,
+    "action": "Bed under the key",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.43,
+    "pan": 0.27,
+    "reverse": false,
+    "band": [
+      82,
+      970
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.011833333333333333,
+    "start_sample": 1237928,
+    "source_gain_db": -6.82442
+  },
+  {
+    "frame": 1553,
+    "time": 25.888333333333332,
+    "action": "Scissor return",
+    "source": "click_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.71,
+    "pan": 0.27,
+    "reverse": false,
+    "band": [
+      130,
+      4600
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0012291666666666666,
+    "start_sample": 1242581,
+    "source_gain_db": -9.76389
+  },
+  {
+    "frame": 1556,
+    "time": 25.935,
+    "action": "Stem catches",
+    "source": "click_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.95,
+    "pan": 0.27,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0003541666666666667,
+    "start_sample": 1244863,
+    "source_gain_db": -13.2769
+  },
+  {
+    "frame": 1577,
+    "time": 26.283333333333335,
+    "action": "Release the numerical stamp",
+    "source": "click_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.61,
+    "pan": -0.12,
+    "reverse": false,
+    "band": [
+      84,
+      6200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0003958333333333333,
+    "start_sample": 1261581,
+    "source_gain_db": -8.38742
+  },
+  {
+    "frame": 1584,
+    "time": 26.391666666666666,
+    "action": "Flex the stem",
+    "source": "switch_007",
+    "trim": 0.0,
+    "length": 0.103,
+    "speed": 0.41,
+    "pan": -0.12,
+    "reverse": false,
+    "band": [
+      108,
+      1870
+    ],
+    "fade": [
+      0.017,
+      0.06
+    ],
+    "pin": 0.018375,
+    "start_sample": 1265918,
+    "source_gain_db": -7.05375
+  },
+  {
+    "frame": 1598,
+    "time": 26.633333333333333,
+    "action": "The first rib starts to bend",
+    "source": "book_flip.5.ogg",
+    "trim": 0.151,
+    "length": 0.39,
+    "speed": 0.74,
+    "pan": -0.26,
+    "reverse": false,
+    "band": [
+      142,
+      4730
+    ],
+    "fade": [
+      0.08,
+      0.08
+    ],
+    "pin": 0.2335625,
+    "start_sample": 1267189,
+    "source_gain_db": -13.14446
+  },
+  {
+    "frame": 1598,
+    "time": 26.633333333333333,
+    "action": "Carbon leaf 1",
+    "source": "tick_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.63,
+    "pan": -0.52,
+    "reverse": false,
+    "band": [
+      170,
+      6200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00025,
+    "start_sample": 1278388,
+    "source_gain_db": -12.80112
+  },
+  {
+    "frame": 1600,
+    "time": 26.6615,
+    "action": "Carbon leaf 2",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.6581818181818182,
+    "pan": -0.4254545454545455,
+    "reverse": false,
+    "band": [
+      170,
+      6200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 1279741,
+    "source_gain_db": -12.55598
+  },
+  {
+    "frame": 1601,
+    "time": 26.689666666666668,
+    "action": "Carbon leaf 3",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.6863636363636364,
+    "pan": -0.33090909090909093,
+    "reverse": false,
+    "band": [
+      170,
+      6200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00047916666666666664,
+    "start_sample": 1281081,
+    "source_gain_db": -13.04505
+  },
+  {
+    "frame": 1603,
+    "time": 26.71783333333333,
+    "action": "Carbon leaf 4",
+    "source": "tick_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.7145454545454546,
+    "pan": -0.2363636363636364,
+    "reverse": false,
+    "band": [
+      170,
+      6200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 1282445,
+    "source_gain_db": -11.95873
+  },
+  {
+    "frame": 1605,
+    "time": 26.746,
+    "action": "Carbon leaf 5",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.7427272727272727,
+    "pan": -0.1418181818181818,
+    "reverse": false,
+    "band": [
+      170,
+      6200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0004583333333333333,
+    "start_sample": 1283786,
+    "source_gain_db": -12.13754
+  },
+  {
+    "frame": 1606,
+    "time": 26.774166666666666,
+    "action": "Carbon leaf 6",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.7709090909090909,
+    "pan": -0.0472727272727273,
+    "reverse": false,
+    "band": [
+      170,
+      6200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0004166666666666667,
+    "start_sample": 1285140,
+    "source_gain_db": -12.60942
+  },
+  {
+    "frame": 1607,
+    "time": 26.783333333333335,
+    "action": "Rise over the cut",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.52,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0028333333333333335,
+    "start_sample": 1285464,
+    "source_gain_db": -9.8141
+  },
+  {
+    "frame": 1608,
+    "time": 26.802333333333333,
+    "action": "Carbon leaf 7",
+    "source": "tick_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.7990909090909091,
+    "pan": 0.047272727272727244,
+    "reverse": false,
+    "band": [
+      170,
+      6200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 1286501,
+    "source_gain_db": -11.43779
+  },
+  {
+    "frame": 1610,
+    "time": 26.830499999999997,
+    "action": "Carbon leaf 8",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8272727272727273,
+    "pan": 0.14181818181818184,
+    "reverse": false,
+    "band": [
+      170,
+      6200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0004166666666666667,
+    "start_sample": 1287844,
+    "source_gain_db": -12.74335
+  },
+  {
+    "frame": 1612,
+    "time": 26.858666666666668,
+    "action": "Carbon leaf 9",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8554545454545455,
+    "pan": 0.23636363636363644,
+    "reverse": false,
+    "band": [
+      170,
+      6200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0003958333333333333,
+    "start_sample": 1289197,
+    "source_gain_db": -13.99525
+  },
+  {
+    "frame": 1613,
+    "time": 26.886833333333335,
+    "action": "Carbon leaf 10",
+    "source": "tick_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8836363636363637,
+    "pan": 0.33090909090909093,
+    "reverse": false,
+    "band": [
+      170,
+      6200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00020833333333333335,
+    "start_sample": 1290558,
+    "source_gain_db": -12.57276
+  },
+  {
+    "frame": 1615,
+    "time": 26.915000000000003,
+    "action": "Carbon leaf 11",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.9118181818181819,
+    "pan": 0.4254545454545454,
+    "reverse": false,
+    "band": [
+      170,
+      6200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0003958333333333333,
+    "start_sample": 1291901,
+    "source_gain_db": -14.30652
+  },
+  {
+    "frame": 1616,
+    "time": 26.933333333333334,
+    "action": "Release the fan",
+    "source": "scratch_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.48,
+    "pan": 0.28,
+    "reverse": true,
+    "band": [
+      124,
+      2400
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.6357083333333333,
+    "start_sample": 1262286,
+    "source_gain_db": -14.56133
+  },
+  {
+    "frame": 1617,
+    "time": 26.943166666666666,
+    "action": "Carbon leaf 12",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.94,
+    "pan": 0.52,
+    "reverse": false,
+    "band": [
+      170,
+      6200
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0003541666666666667,
+    "start_sample": 1293255,
+    "source_gain_db": -15.53598
+  },
+  {
+    "frame": 1635,
+    "time": 27.25,
+    "action": "Iris pair 1",
+    "source": "switch_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.58,
+    "pan": -0.69,
+    "reverse": false,
+    "band": [
+      90,
+      6900
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.18520833333333334,
+    "start_sample": 1299110,
+    "source_gain_db": -13.59928
+  },
+  {
+    "frame": 1638,
+    "time": 27.297833333333333,
+    "action": "Iris pair 2",
+    "source": "switch_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.641,
+    "pan": -0.43999999999999995,
+    "reverse": false,
+    "band": [
+      90,
+      6900
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.009104166666666667,
+    "start_sample": 1309859,
+    "source_gain_db": -8.49774
+  },
+  {
+    "frame": 1641,
+    "time": 27.345666666666666,
+    "action": "Iris pair 3",
+    "source": "switch_006",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.702,
+    "pan": -0.18999999999999995,
+    "reverse": false,
+    "band": [
+      90,
+      6900
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0048125,
+    "start_sample": 1312361,
+    "source_gain_db": -12.39619
+  },
+  {
+    "frame": 1644,
+    "time": 27.3935,
+    "action": "Iris pair 4",
+    "source": "switch_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.7629999999999999,
+    "pan": 0.06000000000000005,
+    "reverse": false,
+    "band": [
+      90,
+      6900
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.1408125,
+    "start_sample": 1308129,
+    "source_gain_db": -12.90803
+  },
+  {
+    "frame": 1646,
+    "time": 27.441333333333333,
+    "action": "Iris pair 5",
+    "source": "switch_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.824,
+    "pan": 0.31000000000000005,
+    "reverse": false,
+    "band": [
+      90,
+      6900
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0059375,
+    "start_sample": 1316899,
+    "source_gain_db": -9.76592
+  },
+  {
+    "frame": 1649,
+    "time": 27.489166666666666,
+    "action": "Iris pair 6",
+    "source": "switch_006",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.885,
+    "pan": 0.56,
+    "reverse": false,
+    "band": [
+      90,
+      6900
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.003833333333333333,
+    "start_sample": 1319296,
+    "source_gain_db": -14.87596
+  },
+  {
+    "frame": 1677,
+    "time": 27.95,
+    "action": "Draw the central seam together",
+    "source": "scroll_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.42,
+    "pan": 0.0,
+    "reverse": true,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.47604166666666664,
+    "start_sample": 1318750,
+    "source_gain_db": -13.44672
+  },
+  {
+    "frame": 1700,
+    "time": 28.33,
+    "action": "Register",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.56,
+    "pan": -0.07,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 1359829,
+    "source_gain_db": -6.24722
+  },
+  {
+    "frame": 1703,
+    "time": 28.383333333333333,
+    "action": "Confirm flush",
+    "source": "toggle_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.65,
+    "pan": 0.09,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00020833333333333335,
+    "start_sample": 1362390,
+    "source_gain_db": -8.69851
+  },
+  {
+    "frame": 1703,
+    "time": 28.388333333333332,
+    "action": "Contact bloom",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.46,
+    "pan": 0.0,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00325,
+    "start_sample": 1362484,
+    "source_gain_db": -9.91278
+  },
+  {
+    "frame": 1743,
+    "time": 29.05,
+    "action": "Skim the spine",
+    "source": "book_flip.4.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.56,
+    "pan": 0.41,
+    "reverse": false,
+    "band": [
+      141,
+      3700
+    ],
+    "fade": [
+      0.14,
+      0.24
+    ],
+    "pin": 0.42189583333333336,
+    "start_sample": 1374149,
+    "source_gain_db": -15.38387
+  },
+  {
+    "frame": 1841,
+    "time": 30.683333333333334,
+    "action": "Unfold the print",
+    "source": "maximize_007",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.64,
+    "pan": 0.0,
+    "reverse": true,
+    "band": [
+      120,
+      5600
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.27829166666666666,
+    "start_sample": 1459442,
+    "source_gain_db": -12.02214
+  },
+  {
+    "frame": 1850,
+    "time": 30.833333333333332,
+    "action": "Pleat sweeps up 1",
+    "source": "click_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.54,
+    "pan": -0.62,
+    "reverse": false,
+    "band": [
+      150,
+      4800
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0015833333333333333,
+    "start_sample": 1479924,
+    "source_gain_db": -13.99497
+  },
+  {
+    "frame": 1853,
+    "time": 30.880822119231006,
+    "action": "Pleat sweeps up 2",
+    "source": "click_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.5700000000000001,
+    "pan": -0.5072727272727273,
+    "reverse": false,
+    "band": [
+      150,
+      4800
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 1482268,
+    "source_gain_db": -12.69115
+  },
+  {
+    "frame": 1856,
+    "time": 30.9394505527056,
+    "action": "Pleat sweeps up 3",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.6000000000000001,
+    "pan": -0.39454545454545453,
+    "reverse": false,
+    "band": [
+      150,
+      4800
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00025,
+    "start_sample": 1485082,
+    "source_gain_db": -13.02131
+  },
+  {
+    "frame": 1860,
+    "time": 31.003177924894633,
+    "action": "Pleat sweeps up 4",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.63,
+    "pan": -0.28181818181818186,
+    "reverse": false,
+    "band": [
+      150,
+      4800
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0002708333333333333,
+    "start_sample": 1488140,
+    "source_gain_db": -10.88926
+  },
+  {
+    "frame": 1864,
+    "time": 31.07046014199858,
+    "action": "Pleat sweeps up 5",
+    "source": "click_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.66,
+    "pan": -0.16909090909090907,
+    "reverse": false,
+    "band": [
+      150,
+      4800
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0013125,
+    "start_sample": 1491319,
+    "source_gain_db": -9.61859
+  },
+  {
+    "frame": 1868,
+    "time": 31.140515692558242,
+    "action": "Pleat sweeps up 6",
+    "source": "click_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.6900000000000001,
+    "pan": -0.056363636363636394,
+    "reverse": false,
+    "band": [
+      150,
+      4800
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0003958333333333333,
+    "start_sample": 1494726,
+    "source_gain_db": -7.77743
+  },
+  {
+    "frame": 1873,
+    "time": 31.212863688578466,
+    "action": "Pleat sweeps up 7",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.72,
+    "pan": 0.05636363636363628,
+    "reverse": false,
+    "band": [
+      150,
+      4800
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 1498206,
+    "source_gain_db": -10.18061
+  },
+  {
+    "frame": 1877,
+    "time": 31.287175446729933,
+    "action": "Pleat sweeps up 8",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.75,
+    "pan": 0.16909090909090907,
+    "reverse": false,
+    "band": [
+      150,
+      4800
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00025,
+    "start_sample": 1501772,
+    "source_gain_db": -9.33057
+  },
+  {
+    "frame": 1882,
+    "time": 31.36321080016092,
+    "action": "Pleat sweeps up 9",
+    "source": "click_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.78,
+    "pan": 0.28181818181818186,
+    "reverse": false,
+    "band": [
+      150,
+      4800
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.001125,
+    "start_sample": 1505380,
+    "source_gain_db": -10.20641
+  },
+  {
+    "frame": 1886,
+    "time": 31.440785908448294,
+    "action": "Pleat sweeps up 10",
+    "source": "click_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.81,
+    "pan": 0.39454545454545464,
+    "reverse": false,
+    "band": [
+      150,
+      4800
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0003541666666666667,
+    "start_sample": 1509141,
+    "source_gain_db": -10.13374
+  },
+  {
+    "frame": 1888,
+    "time": 31.466666666666665,
+    "action": "Lift the folded print by both ends",
+    "source": "snd_close_map.wav",
+    "trim": 0.182,
+    "length": 1.255,
+    "speed": 0.75,
+    "pan": -0.04,
+    "reverse": true,
+    "band": [
+      198,
+      3840
+    ],
+    "fade": [
+      0.28,
+      0.33
+    ],
+    "pin": 0.8838125,
+    "start_sample": 1467977,
+    "source_gain_db": -8.99993
+  },
+  {
+    "frame": 1891,
+    "time": 31.519755131342666,
+    "action": "Pleat sweeps up 11",
+    "source": "click_003",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8400000000000001,
+    "pan": 0.5072727272727272,
+    "reverse": false,
+    "band": [
+      150,
+      4800
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00020833333333333335,
+    "start_sample": 1512938,
+    "source_gain_db": -13.27927
+  },
+  {
+    "frame": 1896,
+    "time": 31.6,
+    "action": "Pleat sweeps up 12",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8700000000000001,
+    "pan": 0.62,
+    "reverse": false,
+    "band": [
+      150,
+      4800
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 1516789,
+    "source_gain_db": -12.46236
+  },
+  {
+    "frame": 1898,
+    "time": 31.625,
+    "action": "Reverse flex",
+    "source": "switch_007",
+    "trim": 0.0,
+    "length": 0.134,
+    "speed": 0.44,
+    "pan": 0.0,
+    "reverse": false,
+    "band": [
+      80,
+      1700
+    ],
+    "fade": [
+      0.009,
+      0.076
+    ],
+    "pin": 0.24625,
+    "start_sample": 1506180,
+    "source_gain_db": -11.47527
+  },
+  {
+    "frame": 1939,
+    "time": 32.31666666666667,
+    "action": "Saddle flattens",
+    "source": "switch_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.81,
+    "pan": -0.31,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0003125,
+    "start_sample": 1551185,
+    "source_gain_db": -11.98951
+  },
+  {
+    "frame": 1944,
+    "time": 32.403333333333336,
+    "action": "Back in register",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.72,
+    "pan": 0.34,
+    "reverse": false,
+    "band": null,
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0007083333333333334,
+    "start_sample": 1555326,
+    "source_gain_db": -12.12573
+  },
+  {
+    "frame": 2086,
+    "time": 34.775,
+    "action": "The program returns to the chevron",
+    "source": "book_flip.4.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.49,
+    "pan": -0.13,
+    "reverse": true,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.8448541666666667,
+    "start_sample": 1628647,
+    "source_gain_db": -12.82316
+  },
+  {
+    "frame": 2140,
+    "time": 35.666666666666664,
+    "action": "Turn the complete print",
+    "source": "snd_close_map.wav",
+    "trim": 0.119,
+    "length": 1.31,
+    "speed": 0.81,
+    "pan": 0.13,
+    "reverse": false,
+    "band": [
+      173,
+      3310
+    ],
+    "fade": [
+      0.22,
+      0.26
+    ],
+    "pin": 0.8091875,
+    "start_sample": 1673159,
+    "source_gain_db": -7.24512
+  },
+  {
+    "frame": 2171,
+    "time": 36.17666666666666,
+    "action": "Camera meets the centerline",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.45,
+    "pan": -0.04,
+    "reverse": false,
+    "band": [
+      80,
+      1265
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.006541666666666667,
+    "start_sample": 1736166,
+    "source_gain_db": -6.19402
+  },
+  {
+    "frame": 2223,
+    "time": 37.05,
+    "action": "Turn over fold 1",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.62,
+    "pan": -0.66,
+    "reverse": false,
+    "band": [
+      130,
+      5140
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0002708333333333333,
+    "start_sample": 1778387,
+    "source_gain_db": -12.67677
+  },
+  {
+    "frame": 2225,
+    "time": 37.083333333333336,
+    "action": "Reverse paper group 1",
+    "source": "book_flip.4.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.86,
+    "pan": -0.66,
+    "reverse": true,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.47739583333333335,
+    "start_sample": 1757085,
+    "source_gain_db": -11.91566
+  },
+  {
+    "frame": 2231,
+    "time": 37.18443333333333,
+    "action": "Turn over fold 2",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.655,
+    "pan": -0.54,
+    "reverse": false,
+    "band": [
+      130,
+      5140
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 1784842,
+    "source_gain_db": -13.82999
+  },
+  {
+    "frame": 2239,
+    "time": 37.318866666666665,
+    "action": "Turn over fold 3",
+    "source": "click_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.69,
+    "pan": -0.42000000000000004,
+    "reverse": false,
+    "band": [
+      130,
+      5140
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.000375,
+    "start_sample": 1791288,
+    "source_gain_db": -11.19873
+  },
+  {
+    "frame": 2247,
+    "time": 37.4533,
+    "action": "Turn over fold 4",
+    "source": "click_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.725,
+    "pan": -0.30000000000000004,
+    "reverse": false,
+    "band": [
+      130,
+      5140
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0026666666666666666,
+    "start_sample": 1797630,
+    "source_gain_db": -11.47994
+  },
+  {
+    "frame": 2249,
+    "time": 37.48663333333333,
+    "action": "Reverse paper group 2",
+    "source": "book_flip.5.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.956,
+    "pan": -0.30000000000000004,
+    "reverse": true,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.5347708333333333,
+    "start_sample": 1773689,
+    "source_gain_db": -13.64374
+  },
+  {
+    "frame": 2255,
+    "time": 37.58773333333333,
+    "action": "Turn over fold 5",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.76,
+    "pan": -0.18000000000000005,
+    "reverse": false,
+    "band": [
+      130,
+      5140
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00025,
+    "start_sample": 1804199,
+    "source_gain_db": -10.79424
+  },
+  {
+    "frame": 2263,
+    "time": 37.722166666666666,
+    "action": "Turn over fold 6",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.795,
+    "pan": -0.06000000000000005,
+    "reverse": false,
+    "band": [
+      130,
+      5140
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00020833333333333335,
+    "start_sample": 1810654,
+    "source_gain_db": -12.03817
+  },
+  {
+    "frame": 2271,
+    "time": 37.8566,
+    "action": "Turn over fold 7",
+    "source": "click_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.8300000000000001,
+    "pan": 0.05999999999999994,
+    "reverse": false,
+    "band": [
+      130,
+      5140
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0003333333333333333,
+    "start_sample": 1817101,
+    "source_gain_db": -10.06656
+  },
+  {
+    "frame": 2273,
+    "time": 37.88993333333334,
+    "action": "Reverse paper group 3",
+    "source": "book_flip.8.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.052,
+    "pan": 0.05999999999999994,
+    "reverse": true,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.366,
+    "start_sample": 1801149,
+    "source_gain_db": -9.95382
+  },
+  {
+    "frame": 2279,
+    "time": 37.991033333333334,
+    "action": "Turn over fold 8",
+    "source": "click_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.865,
+    "pan": 0.17999999999999994,
+    "reverse": false,
+    "band": [
+      130,
+      5140
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0022916666666666667,
+    "start_sample": 1823460,
+    "source_gain_db": -11.04051
+  },
+  {
+    "frame": 2288,
+    "time": 38.12546666666666,
+    "action": "Turn over fold 9",
+    "source": "tick_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.9,
+    "pan": 0.29999999999999993,
+    "reverse": false,
+    "band": [
+      130,
+      5140
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.00022916666666666666,
+    "start_sample": 1830011,
+    "source_gain_db": -10.66261
+  },
+  {
+    "frame": 2296,
+    "time": 38.2599,
+    "action": "Turn over fold 10",
+    "source": "click_002",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.935,
+    "pan": 0.42000000000000004,
+    "reverse": false,
+    "band": [
+      130,
+      5140
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.000375,
+    "start_sample": 1836457,
+    "source_gain_db": -13.28926
+  },
+  {
+    "frame": 2298,
+    "time": 38.29323333333333,
+    "action": "Reverse paper group 4",
+    "source": "book_flip.6.ogg",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.1480000000000001,
+    "pan": 0.42000000000000004,
+    "reverse": true,
+    "band": [
+      122,
+      3690
+    ],
+    "fade": [
+      0.102,
+      0.14
+    ],
+    "pin": 0.4098333333333333,
+    "start_sample": 1818403,
+    "source_gain_db": -12.7909
+  },
+  {
+    "frame": 2304,
+    "time": 38.39433333333333,
+    "action": "Turn over fold 11",
+    "source": "click_004",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.97,
+    "pan": 0.5399999999999999,
+    "reverse": false,
+    "band": [
+      130,
+      5140
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0002916666666666667,
+    "start_sample": 1842914,
+    "source_gain_db": -11.90015
+  },
+  {
+    "frame": 2312,
+    "time": 38.52876666666667,
+    "action": "Turn over fold 12",
+    "source": "click_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 1.005,
+    "pan": 0.6599999999999998,
+    "reverse": false,
+    "band": [
+      130,
+      5140
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0020208333333333332,
+    "start_sample": 1849284,
+    "source_gain_db": -13.11308
+  },
+  {
+    "frame": 2355,
+    "time": 39.25666666666667,
+    "action": "Last return settles",
+    "source": "keypress-020.wav",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.675,
+    "pan": 0.49,
+    "reverse": false,
+    "band": [
+      82,
+      6950
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0371875,
+    "start_sample": 1882535,
+    "source_gain_db": 7.19814
+  },
+  {
+    "frame": 2361,
+    "time": 39.35,
+    "action": "Impression on the reverse",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.44,
+    "pan": 0.0,
+    "reverse": false,
+    "band": [
+      80,
+      1265
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0066458333333333335,
+    "start_sample": 1888481,
+    "source_gain_db": -5.15515
+  },
+  {
+    "frame": 2477,
+    "time": 41.27833333333333,
+    "action": "Final seam lies flat",
+    "source": "click_005",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.82,
+    "pan": 0.05,
+    "reverse": false,
+    "band": [
+      151,
+      4030
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0023541666666666667,
+    "start_sample": 1981247,
+    "source_gain_db": -7.23835
+  },
+  {
+    "frame": 2478,
+    "time": 41.29333333333333,
+    "action": "Tail of the last beat",
+    "source": "bong_001",
+    "trim": 0.0,
+    "length": null,
+    "speed": 0.51,
+    "pan": 0.0,
+    "reverse": false,
+    "band": [
+      80,
+      1265
+    ],
+    "fade": [
+      0.0003,
+      0.012
+    ],
+    "pin": 0.0059791666666666665,
+    "start_sample": 1981793,
+    "source_gain_db": -10.03788
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "frame": 7,
+    "cc": 0.95239,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": true,
+    "peak_60ms": "score"
+  },
+  {
+    "frame": 119,
+    "cc": 0.43724,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 54.9
+  },
+  {
+    "frame": 141,
+    "cc": 0.78751,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 49.81
+  },
+  {
+    "frame": 221,
+    "cc": 0.10024,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 9.88
+  },
+  {
+    "frame": 309,
+    "cc": 0.79312,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 12.96
+  },
+  {
+    "frame": 438,
+    "cc": 0.26088,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 21.12
+  },
+  {
+    "frame": 537,
+    "cc": 0.21955,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 29.98
+  },
+  {
+    "frame": 615,
+    "cc": 0.45997,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 17.67
+  },
+  {
+    "frame": 647,
+    "cc": 0.9852,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": true,
+    "peak_60ms": "score"
+  },
+  {
+    "frame": 782,
+    "cc": 0.15295,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 24.56
+  },
+  {
+    "frame": 861,
+    "cc": 0.34967,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 22.9
+  },
+  {
+    "frame": 967,
+    "cc": 0.67653,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 45.79
+  },
+  {
+    "frame": 1074,
+    "cc": 0.29869,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 46.31
+  },
+  {
+    "frame": 1274,
+    "cc": 0.32624,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 31.33
+  },
+  {
+    "frame": 1474,
+    "cc": 0.41681,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 22.06
+  },
+  {
+    "frame": 1514,
+    "cc": 1.0,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": true,
+    "peak_60ms": "score"
+  },
+  {
+    "frame": 1554,
+    "cc": 1.0,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": true,
+    "peak_60ms": "score"
+  },
+  {
+    "frame": 1661,
+    "cc": 0.78247,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 5.4
+  },
+  {
+    "frame": 1714,
+    "cc": 0.89728,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": true,
+    "peak_60ms": "score"
+  },
+  {
+    "frame": 1735,
+    "cc": 0.29586,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 5.31
+  },
+  {
+    "frame": 1882,
+    "cc": 0.26296,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 38.5
+  },
+  {
+    "frame": 2040,
+    "cc": 0.48663,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 16.94
+  },
+  {
+    "frame": 2133,
+    "cc": 0.27586,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 20.19
+  },
+  {
+    "frame": 2330,
+    "cc": 0.36076,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": false,
+    "peak_60ms": 8.06
+  },
+  {
+    "frame": 2420,
+    "cc": 1.0,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": true,
+    "peak_60ms": "score"
+  },
+  {
+    "frame": 2501,
+    "cc": 0.99739,
+    "delay": 0.0,
+    "evidence": "match",
+    "music": true,
+    "peak_60ms": "score"
+  },
+  {
+    "frame": 2561,
+    "cc": 0.17653,
+    "delay": 0.0,
+    "evidence": "weak",
+    "music": false,
+    "peak_60ms": 5.35
+  }
+]

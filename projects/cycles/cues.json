@@ -1,0 +1,94 @@
+[
+  {
+    "frame": 25,
+    "action": "The Pilot mark brings in the first report"
+  },
+  {
+    "frame": 36,
+    "action": "Circa adds a second report"
+  },
+  {
+    "frame": 47,
+    "action": "Daymark joins the reports"
+  },
+  {
+    "frame": 97,
+    "action": "The three instances of blank meet on same"
+  },
+  {
+    "frame": 185,
+    "action": "The leading face sweeps toward the word same"
+  },
+  {
+    "frame": 569,
+    "action": "Mark as duplicate is pressed for ENG-433"
+  },
+  {
+    "frame": 650,
+    "action": "Apply is pressed for ENG-441"
+  },
+  {
+    "frame": 688,
+    "action": "The first indigo face turns past 45 degrees"
+  },
+  {
+    "frame": 1128,
+    "action": "The status control is pressed on ENG-421"
+  },
+  {
+    "frame": 1236,
+    "action": "The arrow of the open pull request seats between the graph points"
+  },
+  {
+    "frame": 1362,
+    "action": "The team prefix is typed in the pull request"
+  },
+  {
+    "frame": 1547,
+    "action": "The merge rule control is pressed"
+  },
+  {
+    "frame": 1688,
+    "action": "The open and merged colors move through the outer letters"
+  },
+  {
+    "frame": 1768,
+    "action": "The linked pull request changes from Opened to Merged"
+  },
+  {
+    "frame": 2054,
+    "action": "Pilot appears inside the o of reopen"
+  },
+  {
+    "frame": 2062,
+    "action": "Circa appears inside the p of reopen"
+  },
+  {
+    "frame": 2070,
+    "action": "Daymark appears inside the second e of reopen"
+  },
+  {
+    "frame": 2094,
+    "action": "The aperture cuts through the three occupied counters"
+  },
+  {
+    "frame": 2245,
+    "action": "One opens out into everyone"
+  },
+  {
+    "frame": 2358,
+    "action": "The first sheet picks up its customer ink"
+  },
+  {
+    "frame": 2392,
+    "action": "The support reply begins"
+  },
+  {
+    "frame": 2412,
+    "action": "The first two letters of fixed are typed"
+  },
+  {
+    "frame": 2426,
+    "action": "The human reply is finished"
+  }
+]

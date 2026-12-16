@@ -1,0 +1,470 @@
+[
+  {
+    "frame": 0,
+    "action": "The felt tip drops",
+    "seconds": 0.0,
+    "beat": 0.0
+  },
+  {
+    "frame": 15,
+    "action": "The head flexes under the first hit",
+    "seconds": 0.243902,
+    "beat": 0.5
+  },
+  {
+    "frame": 63,
+    "action": "One hit. and the Ableton Live 13 identity",
+    "seconds": 1.043415,
+    "beat": 2.139
+  },
+  {
+    "frame": 117,
+    "action": "The mallet becomes the Create Clip chooser",
+    "seconds": 1.95122,
+    "beat": 4.0
+  },
+  {
+    "frame": 164,
+    "action": "Create a Step Sequencer clip",
+    "seconds": 2.726829,
+    "beat": 5.59
+  },
+  {
+    "frame": 226,
+    "action": "Draw Kick on step 1",
+    "seconds": 3.765854,
+    "beat": 7.72
+  },
+  {
+    "frame": 234,
+    "action": "Start the four-bar drum pattern",
+    "seconds": 3.902439,
+    "beat": 8.0
+  },
+  {
+    "frame": 253,
+    "action": "Draw Kick on step 5",
+    "seconds": 4.214634,
+    "beat": 8.64
+  },
+  {
+    "frame": 282,
+    "action": "Draw Kick on step 9",
+    "seconds": 4.697561,
+    "beat": 9.63
+  },
+  {
+    "frame": 307,
+    "action": "Draw Kick on step 12",
+    "seconds": 5.121951,
+    "beat": 10.5
+  },
+  {
+    "frame": 338,
+    "action": "Draw Side Stick on step 1",
+    "seconds": 5.629268,
+    "beat": 11.54
+  },
+  {
+    "frame": 356,
+    "action": "Draw Side Stick on step 4",
+    "seconds": 5.941463,
+    "beat": 12.18
+  },
+  {
+    "frame": 378,
+    "action": "Draw Closed Hat on step 3",
+    "seconds": 6.307317,
+    "beat": 12.93
+  },
+  {
+    "frame": 391,
+    "action": "Draw Closed Hat on step 7",
+    "seconds": 6.521951,
+    "beat": 13.37
+  },
+  {
+    "frame": 417,
+    "action": "Draw Closed Hat on step 11",
+    "seconds": 6.946341,
+    "beat": 14.24
+  },
+  {
+    "frame": 443,
+    "action": "Draw Closed Hat on step 15",
+    "seconds": 7.37561,
+    "beat": 15.12
+  },
+  {
+    "frame": 484,
+    "action": "Shorten the Side Stick row",
+    "seconds": 8.058537,
+    "beat": 16.52
+  },
+  {
+    "frame": 530,
+    "action": "Seven steps against sixteen",
+    "seconds": 8.839024,
+    "beat": 18.12
+  },
+  {
+    "frame": 585,
+    "action": "The backing track enters",
+    "seconds": 9.756098,
+    "beat": 20.0
+  },
+  {
+    "frame": 702,
+    "action": "The grid lifts from the editor",
+    "seconds": 11.707317,
+    "beat": 24.0
+  },
+  {
+    "frame": 820,
+    "action": "The backing track returns on the first key",
+    "seconds": 13.658537,
+    "beat": 28.0
+  },
+  {
+    "frame": 937,
+    "action": "Two rows cycle independently",
+    "seconds": 15.609756,
+    "beat": 32.0
+  },
+  {
+    "frame": 1054,
+    "action": "The keys settle into the editor",
+    "seconds": 17.560976,
+    "beat": 36.0
+  },
+  {
+    "frame": 1076,
+    "action": "Draw Snare on step 5",
+    "seconds": 17.936585,
+    "beat": 36.77
+  },
+  {
+    "frame": 1133,
+    "action": "Draw Snare on step 13",
+    "seconds": 18.887805,
+    "beat": 38.72
+  },
+  {
+    "frame": 1175,
+    "action": "Lower the first snare velocity",
+    "seconds": 19.580488,
+    "beat": 40.14
+  },
+  {
+    "frame": 1200,
+    "action": "Play the softer snare",
+    "seconds": 20.0,
+    "beat": 41.0
+  },
+  {
+    "frame": 1276,
+    "action": "Select Repeat",
+    "seconds": 21.273171,
+    "beat": 43.61
+  },
+  {
+    "frame": 1320,
+    "action": "Subdivide the second snare",
+    "seconds": 22.004878,
+    "beat": 45.11
+  },
+  {
+    "frame": 1364,
+    "action": "Hold on four subdivisions",
+    "seconds": 22.741463,
+    "beat": 46.62
+  },
+  {
+    "frame": 1376,
+    "action": "Snare repeat 1 of 4",
+    "seconds": 22.926829,
+    "beat": 47.0
+  },
+  {
+    "frame": 1377,
+    "action": "Snare repeat 2 of 4",
+    "seconds": 22.957317,
+    "beat": 47.0625
+  },
+  {
+    "frame": 1379,
+    "action": "Snare repeat 3 of 4",
+    "seconds": 22.987805,
+    "beat": 47.125
+  },
+  {
+    "frame": 1381,
+    "action": "Snare repeat 4 of 4",
+    "seconds": 23.018293,
+    "beat": 47.1875
+  },
+  {
+    "frame": 1493,
+    "action": "Snare repeat 1 of 4",
+    "seconds": 24.878049,
+    "beat": 51.0
+  },
+  {
+    "frame": 1495,
+    "action": "Snare repeat 2 of 4",
+    "seconds": 24.908537,
+    "beat": 51.0625
+  },
+  {
+    "frame": 1496,
+    "action": "Snare repeat 3 of 4",
+    "seconds": 24.939024,
+    "beat": 51.125
+  },
+  {
+    "frame": 1498,
+    "action": "Snare repeat 4 of 4",
+    "seconds": 24.969512,
+    "beat": 51.1875
+  },
+  {
+    "frame": 1522,
+    "action": "The four subdivisions take physical form",
+    "seconds": 25.365854,
+    "beat": 52.0
+  },
+  {
+    "frame": 1551,
+    "action": "First black key presses down",
+    "seconds": 25.853659,
+    "beat": 53.0
+  },
+  {
+    "frame": 1610,
+    "action": "Snare repeat 1 of 4",
+    "seconds": 26.829268,
+    "beat": 55.0
+  },
+  {
+    "frame": 1612,
+    "action": "Snare repeat 2 of 4",
+    "seconds": 26.859756,
+    "beat": 55.0625
+  },
+  {
+    "frame": 1613,
+    "action": "Snare repeat 3 of 4",
+    "seconds": 26.890244,
+    "beat": 55.125
+  },
+  {
+    "frame": 1615,
+    "action": "Snare repeat 4 of 4",
+    "seconds": 26.920732,
+    "beat": 55.1875
+  },
+  {
+    "frame": 1639,
+    "action": "All four voices play as the keys encircle the skin",
+    "seconds": 27.317073,
+    "beat": 56.0
+  },
+  {
+    "frame": 1727,
+    "action": "Snare repeat 1 of 4",
+    "seconds": 28.780488,
+    "beat": 59.0
+  },
+  {
+    "frame": 1729,
+    "action": "Snare repeat 2 of 4",
+    "seconds": 28.810976,
+    "beat": 59.0625
+  },
+  {
+    "frame": 1730,
+    "action": "Snare repeat 3 of 4",
+    "seconds": 28.841463,
+    "beat": 59.125
+  },
+  {
+    "frame": 1732,
+    "action": "Snare repeat 4 of 4",
+    "seconds": 28.871951,
+    "beat": 59.1875
+  },
+  {
+    "frame": 1756,
+    "action": "Reveal both rings",
+    "seconds": 29.268293,
+    "beat": 60.0
+  },
+  {
+    "frame": 1844,
+    "action": "Snare repeat 1 of 4",
+    "seconds": 30.731707,
+    "beat": 63.0
+  },
+  {
+    "frame": 1846,
+    "action": "Snare repeat 2 of 4",
+    "seconds": 30.762195,
+    "beat": 63.0625
+  },
+  {
+    "frame": 1848,
+    "action": "Snare repeat 3 of 4",
+    "seconds": 30.792683,
+    "beat": 63.125
+  },
+  {
+    "frame": 1849,
+    "action": "Snare repeat 4 of 4",
+    "seconds": 30.823171,
+    "beat": 63.1875
+  },
+  {
+    "frame": 1873,
+    "action": "Follow a moving mechanical switch",
+    "seconds": 31.219512,
+    "beat": 64.0
+  },
+  {
+    "frame": 1961,
+    "action": "Snare repeat 1 of 4",
+    "seconds": 32.682927,
+    "beat": 67.0
+  },
+  {
+    "frame": 1963,
+    "action": "Snare repeat 2 of 4",
+    "seconds": 32.713415,
+    "beat": 67.0625
+  },
+  {
+    "frame": 1965,
+    "action": "Snare repeat 3 of 4",
+    "seconds": 32.743902,
+    "beat": 67.125
+  },
+  {
+    "frame": 1966,
+    "action": "Snare repeat 4 of 4",
+    "seconds": 32.77439,
+    "beat": 67.1875
+  },
+  {
+    "frame": 1990,
+    "action": "Read the two cycles from seven and sixteen blocks",
+    "seconds": 33.170732,
+    "beat": 68.0
+  },
+  {
+    "frame": 2078,
+    "action": "Snare repeat 1 of 4",
+    "seconds": 34.634146,
+    "beat": 71.0
+  },
+  {
+    "frame": 2080,
+    "action": "Snare repeat 2 of 4",
+    "seconds": 34.664634,
+    "beat": 71.0625
+  },
+  {
+    "frame": 2082,
+    "action": "Snare repeat 3 of 4",
+    "seconds": 34.695122,
+    "beat": 71.125
+  },
+  {
+    "frame": 2084,
+    "action": "Snare repeat 4 of 4",
+    "seconds": 34.72561,
+    "beat": 71.1875
+  },
+  {
+    "frame": 2107,
+    "action": "The two cycles meet on the downbeat",
+    "seconds": 35.121951,
+    "beat": 72.0
+  },
+  {
+    "frame": 2224,
+    "action": "Cut into the impulse",
+    "seconds": 37.073171,
+    "beat": 76.0
+  },
+  {
+    "frame": 2283,
+    "action": "A view inside the grains",
+    "seconds": 38.04878,
+    "beat": 78.0
+  },
+  {
+    "frame": 2341,
+    "action": "Last compression before release",
+    "seconds": 39.02439,
+    "beat": 80.0
+  },
+  {
+    "frame": 2429,
+    "action": "The grains form seven lobes",
+    "seconds": 40.487805,
+    "beat": 83.0
+  },
+  {
+    "frame": 2510,
+    "action": "The seven give way to sixteen",
+    "seconds": 41.829268,
+    "beat": 85.75
+  },
+  {
+    "frame": 2576,
+    "action": "The drum is seen from above",
+    "seconds": 42.926829,
+    "beat": 88.0
+  },
+  {
+    "frame": 2605,
+    "action": "The camera follows a group of airborne grains",
+    "seconds": 43.414634,
+    "beat": 89.0
+  },
+  {
+    "frame": 2634,
+    "action": "The cloud sorts into eight bars",
+    "seconds": 43.902439,
+    "beat": 90.0
+  },
+  {
+    "frame": 2680,
+    "action": "The full powder mark comes into view",
+    "seconds": 44.663415,
+    "beat": 91.56
+  },
+  {
+    "frame": 2693,
+    "action": "Match the particles to the vector mark",
+    "seconds": 44.878049,
+    "beat": 92.0
+  },
+  {
+    "frame": 2727,
+    "action": "The mark reaches the title",
+    "seconds": 45.44878,
+    "beat": 93.17
+  },
+  {
+    "frame": 2757,
+    "action": "Live 13 and Step Sequencer",
+    "seconds": 45.946341,
+    "beat": 94.19
+  },
+  {
+    "frame": 2926,
+    "action": "Last frame",
+    "seconds": 48.766667,
+    "beat": 99.97167
+  }
+]

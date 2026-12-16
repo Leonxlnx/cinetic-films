@@ -1,0 +1,253 @@
+{
+  "root": "projects/",
+  "credits": "lightroom/credits.md",
+  "inputs": [
+    {
+      "path": "lightroom/source/sun.jpg",
+      "title": "Kuhn · Matterhorn · 4 May 2016 · Wikimedia Commons original 23979169808",
+      "bytes": 5429643,
+      "sha256": "db6cadb600be97c553f631a6b35d64d0c61fe68432d76ce2113c043256b03767"
+    },
+    {
+      "path": "lightroom/source/blue.jpg",
+      "title": "Kuhn · Matterhorn, Switzerland · 13 July 2019 · Wikimedia Commons original 48833867251",
+      "bytes": 3092856,
+      "sha256": "fea9ecf62f0a3ec0bc07a476441a6f431466b9ea69ef11c19804c12c80da5333"
+    },
+    {
+      "path": "lightroom/source/brand.svg",
+      "title": "Adobe Lightroom app mark",
+      "bytes": 842,
+      "sha256": "cbce6085e01ea9f164fff067898e1d138e1f264eb5d04ced7e3cfef33b8d797b"
+    },
+    {
+      "path": "lightroom/source/snow.tif",
+      "title": "Copernicus DEM GLO-30 · Copernicus_DSM_COG_10_N45_00_E007_00_DEM.tif",
+      "bytes": 42594792,
+      "sha256": "638c155dd9a5f0b7ee818146def740093da33cee4606071b2bbf7ce3fa00ab95"
+    },
+    {
+      "path": "lightroom/source/air.hdr",
+      "title": "Poly Haven · Kloofendal 38d Partly Cloudy, Pure Sky · HDR 4096 by 2048",
+      "bytes": 20462635,
+      "sha256": "257fa01e23f33197156c4d69234a89111b143f747c8f1a356846256b747d150e"
+    },
+    {
+      "path": "lightroom/source/SourceSans3-Black.otf",
+      "title": "Adobe Source Sans 3 · Black",
+      "bytes": 337012,
+      "sha256": "2fef2100eb883a68f04495c98c900c9e0a6b2168a4edcd55837b6e8e05c65952"
+    },
+    {
+      "path": "lightroom/source/SourceSans3-Regular.otf",
+      "title": "Adobe Source Sans 3 · Regular",
+      "bytes": 334924,
+      "sha256": "08df266400933d3178d081a45f94a08814c3e55b4b7dd2e0ff69cb1329f13ab6"
+    },
+    {
+      "path": "lightroom/source/SourceSans3-Semibold.otf",
+      "title": "Adobe Source Sans 3 · Semibold",
+      "bytes": 339636,
+      "sha256": "36f1cd2c344aa3109e64429bce41a41e4b2b923beb2db19b8dbf9bb56f05a4f9"
+    },
+    {
+      "path": "lightroom/source/SourceSerif4-It.otf",
+      "title": "Adobe Source Serif 4 · Italic",
+      "bytes": 169132,
+      "sha256": "f8062257f4693e438a8e317c9fe2b4393f0d4eed84d897edcbfd733c30a1c1a1"
+    },
+    {
+      "path": "lightroom/source/SourceSerif4Display-It.otf",
+      "title": "Adobe Source Serif 4 Display · Italic",
+      "bytes": 175300,
+      "sha256": "653bba042213020d624a147c55d84662b3c20c1e12355bc691ae53c7051785ca"
+    },
+    {
+      "path": "lightroom/source/EscapeVelocity.mp3",
+      "title": "Scott Buckley · Escape Velocity",
+      "bytes": 10825384,
+      "sha256": "ce152c6a16b1ea8e12342783966df3be9b332ab713170b4e5c18f0245c609235"
+    },
+    {
+      "path": "lightroom/source/photo.ogg",
+      "title": "themightyglider · Camera",
+      "bytes": 20520,
+      "sha256": "029dfcb981fdf375fb0ae4657962b3d470e1a073932c3d3aefb15d3d9ba38670"
+    },
+    {
+      "path": "lightroom/source/park_ambience_river.wav",
+      "title": "Thimras · Park ambiences · River",
+      "bytes": 99072736,
+      "sha256": "da0c0c9b1249a83a1611cc116d5737b0864a8db9f45f1ae8dcc079d0f7c0bbbf"
+    },
+    {
+      "path": "lightroom/source/park_ambience_wind.wav",
+      "title": "Thimras · Park ambiences · Wind",
+      "bytes": 73960096,
+      "sha256": "5c381856745b4706e7eba55eb9271a61a530e90c05df8126adb2db89ecfa6c5a"
+    },
+    {
+      "path": "lightroom/source/splash1_0.wav",
+      "title": "Peludo · Water Splash and sand footsteps · Splash 1",
+      "bytes": 225378,
+      "sha256": "e45d466f7e63e5d566f8a822a7a1a3f7d5131319d17ca0436dcc615b251e9277"
+    },
+    {
+      "path": "lightroom/source/splash2_0.wav",
+      "title": "Peludo · Water Splash and sand footsteps · Splash 2",
+      "bytes": 150572,
+      "sha256": "ad9472b711666de2d43c3b102d155a5d1118b1fcd0ecd29cb63177256ab63f31"
+    },
+    {
+      "path": "assets/kenney-interface/bong_001.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 4848,
+      "sha256": "d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710"
+    },
+    {
+      "path": "assets/kenney-interface/click_001.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 4876,
+      "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9"
+    },
+    {
+      "path": "assets/kenney-interface/click_002.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 4275,
+      "sha256": "adcd1f4adc35f1b41bc1b5bbefeff7aa44f2f3f0d96d3199b544140c7c1e761c"
+    },
+    {
+      "path": "assets/kenney-interface/click_003.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 4371,
+      "sha256": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292"
+    },
+    {
+      "path": "assets/kenney-interface/click_005.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 4410,
+      "sha256": "a3ee7ebb036bc3cdc218ae52bb27548c4f49bcf07505274f8b61b1af8236acc2"
+    },
+    {
+      "path": "assets/kenney-interface/drop_004.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 7230,
+      "sha256": "10738707f9300f9b963ceba46d5da2ed4a221faf7d39484a643c2d3bc151c5f2"
+    },
+    {
+      "path": "assets/kenney-interface/glass_002.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 4917,
+      "sha256": "08e972c73e53c91d6d310e107e80db60edce78ae47225889a028e628a6f3da49"
+    },
+    {
+      "path": "assets/kenney-interface/glass_003.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 5732,
+      "sha256": "9a6f16e3c2eff6fe5d017a4755a28306b14555728831cd00d70308e8f9689566"
+    },
+    {
+      "path": "assets/kenney-interface/glass_006.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 6956,
+      "sha256": "840500be48078f1210f1fd7a9ac4e5665ed9b6f4a2b8dce91a237152a65e94cc"
+    },
+    {
+      "path": "assets/kenney-interface/maximize_006.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 11618,
+      "sha256": "f050b3bb77cb0b901bc8df43d2cc1872c353aebae10b4030cf8ae681726ad343"
+    },
+    {
+      "path": "assets/kenney-interface/scratch_002.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 9319,
+      "sha256": "2b07edafc1f3f49c4813f2b0ae9481c566c1f9962a22d5f5b79da7111e058e56"
+    },
+    {
+      "path": "assets/kenney-interface/scratch_004.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 16478,
+      "sha256": "26009c67ef90ee7a5a2bc458ef9e7f5a9da83da9397a830cff9e4a1813914687"
+    },
+    {
+      "path": "assets/kenney-interface/scratch_005.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 15824,
+      "sha256": "65742c15dca9853611e1c9e83bd04ac0d693f79896715cafa90bad39745d7a62"
+    },
+    {
+      "path": "assets/kenney-interface/scroll_001.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 21633,
+      "sha256": "320c6aafb2c7a503eae508dc443b72d7f7c0a317bfd16813157ed400cd04cf16"
+    },
+    {
+      "path": "assets/kenney-interface/select_002.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 5463,
+      "sha256": "4cc6ac5341b9b2c86fef80c347de028e9ab9f2e037586ac7d9fa59a403a1c012"
+    },
+    {
+      "path": "assets/kenney-interface/switch_002.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 7097,
+      "sha256": "6fc395be2ad1f99ce318a5d28f98fb76dbeb676d83a0b28239d8c1fb90736180"
+    },
+    {
+      "path": "assets/kenney-interface/switch_003.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 9653,
+      "sha256": "ca12dd32103f401481d5aff56d5e9831174e99bb577139c09b07d046eb8b837e"
+    },
+    {
+      "path": "assets/kenney-interface/switch_005.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 7814,
+      "sha256": "e94dfab6fd6558068ab3ea97e22e4b4f16b83ee440e6abf33ec4c4e9fbe8a70e"
+    },
+    {
+      "path": "assets/kenney-interface/switch_006.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 7873,
+      "sha256": "2676ddc4e341ee557b4d1dc8767ef8655540d66fb3ded6a1614080dbc4dc6f18"
+    },
+    {
+      "path": "assets/kenney-interface/switch_007.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 7921,
+      "sha256": "eeaf60c2abc7e1b715e2b032401bcbf6b3753b77f96b238f861a034a75515967"
+    },
+    {
+      "path": "assets/kenney-interface/tick_001.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 4497,
+      "sha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230"
+    },
+    {
+      "path": "assets/kenney-interface/tick_002.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 4514,
+      "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b"
+    },
+    {
+      "path": "assets/kenney-interface/tick_004.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 5031,
+      "sha256": "0253d5f7d8d2afbbc370eac2a4539bb844239f0c98343e516d376b137c06d27c"
+    },
+    {
+      "path": "assets/kenney-interface/toggle_001.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 7369,
+      "sha256": "ca1d2dde5f0b286abac4f070e23edab8f30927c8a533665cdf2ac6492a415e49"
+    },
+    {
+      "path": "assets/kenney-interface/toggle_004.ogg",
+      "title": "Kenney · Interface Sounds 1.0",
+      "bytes": 6695,
+      "sha256": "d7bf2236fc95a0fe1e3b278259392bcb062644e2d4ec5f9c96f7c09a9928262f"
+    }
+  ],
+  "python": "3.13.17"
+}

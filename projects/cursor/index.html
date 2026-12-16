@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jump</title>
+<style>
+@font-face { font-family: Onest; src: url("assets/onest.ttf") format("truetype"); font-weight: 100 900 }
+:root { background:#f7f7f4; color:#26251e; overflow:hidden }
+* { box-sizing:border-box }
+body { margin:0; display:grid; place-items:center; min-height:100vh; cursor:default; user-select:none }
+h1 { margin:0; white-space:nowrap; font:460 min(5.1388889vw,10vh)/1.2 Onest,sans-serif; letter-spacing:-.033em; position:relative }
+span,i { display:inline-block; font-style:normal }
+span { padding:0 .095em }
+i { margin:0 -.095em; padding:.13em 0; transition:opacity .15s ease-out }
+canvas { position:fixed; inset:0; width:100vw; height:100vh; pointer-events:none }
+.focus i:not(.selected) {opacity:0;pointer-events:none}
+.ink #jump {color:#f7f7f4}
+</style>
+<canvas aria-hidden="true"></canvas>
+<h1>Make the words jump over the cursor.</h1>
+<script src="jump.js"></script>
+<script src="surface.js"></script>
+<script>
+const heading = document.querySelector('h1')
+const words = heading.textContent.split(' ')
+const pigment = new Image()
+pigment.src = 'assets/wet-glaze.png'
+window.paintSplash = paintField.bind(document.querySelector('canvas'),heading,pigment)
+heading.replaceChildren()
+for(const name of words){
+  const outer=document.createElement('i'), inner=document.createElement('span')
+  inner.textContent=name
+  if(name==='jump'){
+    inner.id=name
+    outer.className='selected'
+  }
+  outer.appendChild(inner)
+  let busy=false
+  async function fly(){
+    if(busy || heading.classList.contains('focus'))return
+    busy=true
+    try { await jump(inner) } finally { busy=false }
+  }
+  outer.addEventListener('pointerenter',fly)
+  outer.addEventListener('pointerdown',fly)
+  if(heading.childElementCount)heading.append(' ')
+  heading.appendChild(outer)
+}
+</script>
+</html>

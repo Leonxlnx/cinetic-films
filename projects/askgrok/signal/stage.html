@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Grok Bot · Der Auftrag</title>
+<style>
+*{box-sizing:border-box}html{background:#090a0d;color:#eef3f8;color-scheme:dark;font:16px/1.35 "Segoe UI Variable","Segoe UI",Arial,sans-serif}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center}
+main{width:min(100vw - 48px, (100svh - 141px)*1.7778,1920px);min-width:min(100%,505px)}
+header,nav,footer{display:flex;align-items:center;gap:14px}
+header{margin-bottom:13px;font-size:14px;color:#aab1bf}header strong{color:#ebf1fa;font-weight:550;margin-right:auto}
+figure{margin:0;background:#07090c;position:relative;display:grid;place-items:center;aspect-ratio:16/9;overflow:hidden;border-radius:4px;cursor:pointer;isolation:isolate;outline:1px solid #ffffff0e}
+canvas{display:block;width:100%;height:auto;grid-area:1/1}
+output{grid-area:1/1;z-index:2;max-width:90%;font-size:14px;opacity:.73;white-space:pre-wrap;overflow-wrap:anywhere}
+nav{height:56px;gap:17px}
+input[type=range]{appearance:none;background:transparent;height:28px;cursor:pointer;min-width:40px;width:100%;margin:0;flex:1}
+input::-webkit-slider-runnable-track{background:linear-gradient(to right,#dbf8fc var(--pct,0%),#3e434e var(--pct,0%));height:3px;border-radius:4px}
+input::-webkit-slider-thumb{appearance:none;background:white;width:11px;height:11px;border-radius:100%;margin-top:-4px}
+button{color:#e4edf6;background:transparent;border:0;padding:4px;cursor:pointer;font:500 14px "Segoe UI",Arial;display:grid;grid-template-areas:'icon';align-items:center;justify-items:center;min-width:27px;height:33px;border-radius:6px;white-space:nowrap}button:hover{background:#ffffff17}
+button:disabled{opacity:.48;cursor:progress}button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid #6fcedc;outline-offset:3px}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;grid-area:icon}
+button.on .off,button:not(.on) .on{display:none}
+#play{min-width:91px;display:flex;gap:5px;flex-shrink:0;margin-left:-4px}#loop:not(.on){opacity:.49}
+time{font-size:13px;letter-spacing:.01em;font-variant-numeric:tabular-nums;color:#eff4f9;white-space:nowrap}
+footer{font-size:12px;color:#959ca9;align-items:baseline}summary{cursor:pointer;list-style-position:inside;text-align:right}details{margin-left:auto;max-width:62%}
+p{margin:5px 0 16px;max-width:650px}a{color:inherit;text-underline-offset:2px}
+main:fullscreen{background:#020304;width:100vw;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center}
+main:fullscreen figure{width:min(100vw,177.7778vh);outline:none;border-radius:0}
+main:fullscreen header,main:fullscreen footer{display:none}main:fullscreen nav{width:min(96vw,1200px);position:absolute;bottom:15px;z-index:1;padding:2px 18px;background:#0a0c11bf;border-radius:13px;transition:opacity .2s}
+main:fullscreen.idle{cursor:none}main:fullscreen.idle figure{cursor:none}main:fullscreen.idle nav{opacity:0}
+@media(max-width:680px){main{width:100%;min-width:0}header,nav,footer{padding:0 12px;gap:6px}header{font-size:12px}nav{height:48px}#play{min-width:33px}#play span,footer>span{display:none}time{font-size:11px}details{max-width:100%}footer{min-height:25px}button{font-size:12px}}
+</style>
+<main>
+<header><strong>Grok Bot</strong><span>Der Auftrag</span><span>@@SPAN@@ s</span><span>WebGL</span></header>
+<figure id="screen" role="button" aria-label="Wiedergabe starten oder anhalten"><canvas width="1120" height="630" aria-label="Grok Bot, Studienfassung"></canvas><output id="message">Licht und Ton werden geladen …</output></figure>
+<nav aria-label="Wiedergabe">
+<button disabled id="play" aria-label="Abspielen" title="Leertaste"><svg viewBox="0 0 24 24" class="off"><path d="M6 4v16l13-8Z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" class="on"><path d="M8 5v14m8-14v14" stroke-width="4"/></svg><span class="off">Abspielen</span><span class="on">Pause</span></button>
+<input id="track" disabled type="range" min="0" max="224" step="1" value="0" aria-label="Bildnummer">
+<time id="clock">0,00 / @@SPAN@@ s</time>
+<button id="loop" class="on" aria-label="Schleife" title="Schleife" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="m16 2 3 3-3 3 M19 5H8a5 5 0 0 0-5 5v3m5 9-3-3 3-3 M5 19h11a5 5 0 0 0 5-5v-3"/></svg></button>
+<button id="pace" aria-label="Geschwindigkeit" title="Geschwindigkeit">1×</button>
+<button id="mute" title="Ton" aria-label="Ton aus"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9Z" fill="currentColor"/><path class="off" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="on" d="m16 9 6 6m-6 0 6-6"/></svg></button>
+<button id="fit" title="Vollbild" aria-label="Vollbild"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></svg></button>
+</nav>
+<footer><span>Leertaste für Start und Pause · ← → für Einzelbilder</span><details><summary>Musik und Quellen</summary>
+<p>Unabhängige Designstudie zu <a target="_blank" rel="noopener" href="https://grok.com/product/bot">Grok Bot</a>. Logokonturen und Profile aus der Produktdarstellung. Nachgebaute Desktop-Oberfläche mit Symbolen aus der <a target="_blank" rel="noopener" href="https://docs.grok.com/grok-bot/overview">offiziellen Dokumentation</a>. Die Demo-Day-Einladung ist ein fiktives Beispiel. Schrift von <a target="_blank" rel="noopener" href="https://rsms.me/inter/">Rasmus Andersson</a>.</p>
+<p>Ein Ausschnitt aus „Black Light“ von <a target="_blank" rel="noopener" href="https://www.nihilore.com/house">Nihilore</a>, geschnitten und neu gemischt unter <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Studioaufnahmen von <a target="_blank" rel="noopener" href="https://bigsoundbank.com/">Joseph Sardin</a> unter CC0, mit eigenem Sounddesign bearbeitet.</p>
+</details></footer>
+</main>
+<script>const DATA=/*DATA*/null;
+/*REEL*/</script>
+</html>

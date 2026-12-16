@@ -1,0 +1,28 @@
+{
+  "name": "water-waves",
+  "url": "https://opengameart.org/content/water-waves",
+  "assets": [
+    "https://opengameart.org/sites/default/files/wave_01_cc0-11505__transitking__wavesound.flac",
+    "https://opengameart.org/sites/default/files/wave_02_cc0-11505__transitking__wavesound.flac",
+    "https://opengameart.org/sites/default/files/wave_03_cc0-11505__transitking__wavesound.flac",
+    "https://opengameart.org/sites/default/files/wave_04_cc0-11505__transitking__wavesound.flac"
+  ],
+  "description": " Favorites (Textures) ❤ Donate Search Water Waves Author: transitking (Submitted by qubodup ) Wednesday, July 4, 2012 - 10:25 Art Type: Sound Effect Tags: ocean water wave splash liquid License(s): CC0 Collections: AK Game Audio Assorted_Audio_Assets_Collection CC0 Sounds Library DnD Style Fantasy Game Sound Effects Elemental Verbs Tower Defense Horror game Legend of Rathnor Parts Library of Game Sounds Magic Sounds maybe assets for Treasure (+other) Music and Sound MySFX qubodup Audio (CC0) RPG Sound Archive - Attack, Movement, Hits SFX Sound Effect sound fx Water Sounds [USING] GAME ASSETS Favorites: 47 Preview: Extracted from http://www.freesound.org/people/transitking/sounds/11505/ File(s): wave_01_cc0-11505__transitking__wavesound.flac 265.3 Kb [ 4666 download(s)] wave_02_cc0-11505__transitking__wavesound.flac 583.2 Kb [ 3416 download(s)] wave_03_cc0-11505__transitking__wavesound.flac 402 Kb [ 3093 download(s)] wave_04_cc0-11505__transitking__wavesound.flac 339 Kb [ 3100 download(s)] Log in or register to post comments Comments supergamez2014 joined 12 years 4 days ago 12/11/2014 - 00:05 Thank you very much for making this Log in or register to post comments june91 joined 3 years 2 months ago 10/09/2023 - 06:25 thank u! Log in or register to post comments ",
+  "inventory": {
+    "water-waves-0.flac": {
+      "source": "https://opengameart.org/sites/default/files/wave_01_cc0-11505__transitking__wavesound.flac",
+      "sha256": "0bd84b2061a82c234470bd4e16efc6ab24851928d3f93e1757bfea048b2d7a33",
+      "size": 265335
+    },
+    "water-waves-1.flac": {
+      "source": "https://opengameart.org/sites/default/files/wave_02_cc0-11505__transitking__wavesound.flac",
+      "sha256": "afa112a66c4cafe06ef76d5e2d4d00a701d4520c58eef63b862afa771991d77a",
+      "size": 583157
+    },
+    "water-waves-3.flac": {
+      "source": "https://opengameart.org/sites/default/files/wave_04_cc0-11505__transitking__wavesound.flac",
+      "sha256": "6c5b59562bf9b00e77f7bd8d6550912b6326e190ce97e9b8c1a1faa887bb4fac",
+      "size": 338969
+    }
+  }
+}

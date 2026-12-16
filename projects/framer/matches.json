@@ -1,0 +1,702 @@
+[
+  {
+    "frame": 9,
+    "action": "I on the bed",
+    "delay_ms": 0.0,
+    "correlation": 0.786628,
+    "evidence": "match"
+  },
+  {
+    "frame": 9,
+    "action": "Leading edge",
+    "delay_ms": 0.0,
+    "correlation": 0.312442,
+    "evidence": "match"
+  },
+  {
+    "frame": 10,
+    "action": "I paper weight",
+    "delay_ms": -0.16667,
+    "correlation": 0.495834,
+    "evidence": "match"
+  },
+  {
+    "frame": 10,
+    "action": "I metal resonance",
+    "delay_ms": 0.0,
+    "correlation": 0.098494,
+    "evidence": "weak"
+  },
+  {
+    "frame": 29,
+    "action": "First slug lifts",
+    "delay_ms": 0.0,
+    "correlation": 0.47703,
+    "evidence": "match"
+  },
+  {
+    "frame": 51,
+    "action": "Second form descends",
+    "delay_ms": 0.0,
+    "correlation": 0.254726,
+    "evidence": "match"
+  },
+  {
+    "frame": 55,
+    "action": "came on the bed",
+    "delay_ms": 0.0,
+    "correlation": 0.63316,
+    "evidence": "match"
+  },
+  {
+    "frame": 55,
+    "action": "came paper weight",
+    "delay_ms": -0.0625,
+    "correlation": 0.339656,
+    "evidence": "weak"
+  },
+  {
+    "frame": 55,
+    "action": "came metal resonance",
+    "delay_ms": 0.0,
+    "correlation": 0.075821,
+    "evidence": "weak"
+  },
+  {
+    "frame": 76,
+    "action": "here on the bed",
+    "delay_ms": 0.0,
+    "correlation": 0.662234,
+    "evidence": "match"
+  },
+  {
+    "frame": 76,
+    "action": "here paper weight",
+    "delay_ms": 0.16667,
+    "correlation": 0.457459,
+    "evidence": "weak"
+  },
+  {
+    "frame": 76,
+    "action": "here metal resonance",
+    "delay_ms": 0.0,
+    "correlation": 0.102562,
+    "evidence": "weak"
+  },
+  {
+    "frame": 89,
+    "action": "Plate releases",
+    "delay_ms": 0.0,
+    "correlation": 0.601162,
+    "evidence": "match"
+  },
+  {
+    "frame": 151,
+    "action": "Bed becomes canvas",
+    "delay_ms": 0.0,
+    "correlation": 0.37886,
+    "evidence": "match"
+  },
+  {
+    "frame": 167,
+    "action": "Type t",
+    "delay_ms": 0.0,
+    "correlation": 0.344217,
+    "evidence": "match"
+  },
+  {
+    "frame": 174,
+    "action": "Type o",
+    "delay_ms": 0.0,
+    "correlation": 0.251966,
+    "evidence": "match"
+  },
+  {
+    "frame": 180,
+    "action": "Type space",
+    "delay_ms": 0.0,
+    "correlation": 0.409063,
+    "evidence": "match"
+  },
+  {
+    "frame": 185,
+    "action": "Type w",
+    "delay_ms": 0.0,
+    "correlation": 0.307828,
+    "evidence": "match"
+  },
+  {
+    "frame": 192,
+    "action": "Type r",
+    "delay_ms": 0.0,
+    "correlation": 0.27437,
+    "evidence": "match"
+  },
+  {
+    "frame": 197,
+    "action": "Type i",
+    "delay_ms": 0.0,
+    "correlation": 0.280384,
+    "evidence": "match"
+  },
+  {
+    "frame": 205,
+    "action": "Type t",
+    "delay_ms": 0.0,
+    "correlation": 0.326449,
+    "evidence": "match"
+  },
+  {
+    "frame": 211,
+    "action": "Type e",
+    "delay_ms": 0.0,
+    "correlation": 0.273153,
+    "evidence": "match"
+  },
+  {
+    "frame": 220,
+    "action": "Type .",
+    "delay_ms": 0.0,
+    "correlation": 0.251348,
+    "evidence": "match"
+  },
+  {
+    "frame": 246,
+    "action": "Select the text",
+    "delay_ms": 0.0,
+    "correlation": 0.409985,
+    "evidence": "match"
+  },
+  {
+    "frame": 276,
+    "action": "Zoom back",
+    "delay_ms": 0.0,
+    "correlation": 0.325535,
+    "evidence": "match"
+  },
+  {
+    "frame": 327,
+    "action": "Cross to inspector",
+    "delay_ms": 0.0,
+    "correlation": 0.408173,
+    "evidence": "match"
+  },
+  {
+    "frame": 364,
+    "action": "Font menu",
+    "delay_ms": 0.0,
+    "correlation": 0.234266,
+    "evidence": "match"
+  },
+  {
+    "frame": 434,
+    "action": "Choose Instrument Serif",
+    "delay_ms": 0.0,
+    "correlation": 0.637128,
+    "evidence": "match"
+  },
+  {
+    "frame": 441,
+    "action": "Lift the blue row",
+    "delay_ms": 0.0,
+    "correlation": 0.373548,
+    "evidence": "match"
+  },
+  {
+    "frame": 455,
+    "action": "Galley tooth 1",
+    "delay_ms": 0.0,
+    "correlation": 0.561365,
+    "evidence": "match"
+  },
+  {
+    "frame": 464,
+    "action": "Galley turns",
+    "delay_ms": 0.0,
+    "correlation": 0.612758,
+    "evidence": "match"
+  },
+  {
+    "frame": 469,
+    "action": "Galley tooth 2",
+    "delay_ms": 0.0,
+    "correlation": 0.527525,
+    "evidence": "match"
+  },
+  {
+    "frame": 477,
+    "action": "Galley tooth 3",
+    "delay_ms": 0.0,
+    "correlation": 0.690498,
+    "evidence": "match"
+  },
+  {
+    "frame": 483,
+    "action": "Moving weight",
+    "delay_ms": -0.14583,
+    "correlation": 0.181687,
+    "evidence": "weak"
+  },
+  {
+    "frame": 485,
+    "action": "Galley tooth 4",
+    "delay_ms": 0.0,
+    "correlation": 0.622521,
+    "evidence": "match"
+  },
+  {
+    "frame": 495,
+    "action": "Galley tooth 5",
+    "delay_ms": 0.0,
+    "correlation": 0.540751,
+    "evidence": "match"
+  },
+  {
+    "frame": 509,
+    "action": "Set the proof",
+    "delay_ms": 0.0,
+    "correlation": 0.658709,
+    "evidence": "match"
+  },
+  {
+    "frame": 532,
+    "action": "Snap to selection",
+    "delay_ms": 0.0,
+    "correlation": 0.300589,
+    "evidence": "match"
+  },
+  {
+    "frame": 572,
+    "action": "Lift out of article",
+    "delay_ms": 0.0,
+    "correlation": 0.501597,
+    "evidence": "match"
+  },
+  {
+    "frame": 662,
+    "action": "Up to toolbar",
+    "delay_ms": 0.0,
+    "correlation": 0.576732,
+    "evidence": "match"
+  },
+  {
+    "frame": 724,
+    "action": "Publish",
+    "delay_ms": 0.0,
+    "correlation": 0.530461,
+    "evidence": "match"
+  },
+  {
+    "frame": 727,
+    "action": "Panel opens",
+    "delay_ms": 0.0,
+    "correlation": 0.241199,
+    "evidence": "match"
+  },
+  {
+    "frame": 823,
+    "action": "Find Update",
+    "delay_ms": 0.0,
+    "correlation": 0.376279,
+    "evidence": "match"
+  },
+  {
+    "frame": 868,
+    "action": "Update",
+    "delay_ms": 0.0,
+    "correlation": 0.796332,
+    "evidence": "match"
+  },
+  {
+    "frame": 868,
+    "action": "Update contact",
+    "delay_ms": 0.0,
+    "correlation": 0.297337,
+    "evidence": "match"
+  },
+  {
+    "frame": 884,
+    "action": "Crease climbs",
+    "delay_ms": 0.0,
+    "correlation": 0.689054,
+    "evidence": "match"
+  },
+  {
+    "frame": 897,
+    "action": "Changes applied",
+    "delay_ms": 0.0,
+    "correlation": 0.62466,
+    "evidence": "match"
+  },
+  {
+    "frame": 908,
+    "action": "Fold catches the address",
+    "delay_ms": 0.0,
+    "correlation": 0.480622,
+    "evidence": "match"
+  },
+  {
+    "frame": 940,
+    "action": "Open site",
+    "delay_ms": 0.0,
+    "correlation": 0.285747,
+    "evidence": "match"
+  },
+  {
+    "frame": 943,
+    "action": "Lace opens",
+    "delay_ms": 0.0,
+    "correlation": 0.637606,
+    "evidence": "match"
+  },
+  {
+    "frame": 970,
+    "action": "Pleats unfold",
+    "delay_ms": 0.0,
+    "correlation": 0.875121,
+    "evidence": "match"
+  },
+  {
+    "frame": 980,
+    "action": "Leaves hit tension",
+    "delay_ms": 0.0,
+    "correlation": 0.761516,
+    "evidence": "match"
+  },
+  {
+    "frame": 1030,
+    "action": "Paper settles",
+    "delay_ms": 0.0,
+    "correlation": 0.410936,
+    "evidence": "match"
+  },
+  {
+    "frame": 1049,
+    "action": "Edge pull",
+    "delay_ms": 0.0,
+    "correlation": 0.567367,
+    "evidence": "match"
+  },
+  {
+    "frame": 1083,
+    "action": "Spine catches",
+    "delay_ms": 0.0,
+    "correlation": 0.444479,
+    "evidence": "match"
+  },
+  {
+    "frame": 1152,
+    "action": "Pages release",
+    "delay_ms": 0.0,
+    "correlation": 0.709114,
+    "evidence": "match"
+  },
+  {
+    "frame": 1153,
+    "action": "Hardback contact",
+    "delay_ms": 0.0,
+    "correlation": 0.174494,
+    "evidence": "match"
+  },
+  {
+    "frame": 1167,
+    "action": "Falling grit",
+    "delay_ms": 0.0,
+    "correlation": 0.568853,
+    "evidence": "match"
+  },
+  {
+    "frame": 1171,
+    "action": "Rock splits",
+    "delay_ms": -0.04167,
+    "correlation": 0.137223,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1214,
+    "action": "Canyon air",
+    "delay_ms": 0.0,
+    "correlation": 0.068558,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1295,
+    "action": "Abrasion on the turn",
+    "delay_ms": 0.0,
+    "correlation": 0.481625,
+    "evidence": "match"
+  },
+  {
+    "frame": 1341,
+    "action": "Under the arch",
+    "delay_ms": -0.02083,
+    "correlation": 0.208825,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1356,
+    "action": "Type meets the page",
+    "delay_ms": 0.0,
+    "correlation": 0.506945,
+    "evidence": "match"
+  },
+  {
+    "frame": 1375,
+    "action": "Dot locks",
+    "delay_ms": 0.0,
+    "correlation": 0.285708,
+    "evidence": "match"
+  },
+  {
+    "frame": 1409,
+    "action": "Image turns to ink",
+    "delay_ms": 0.0,
+    "correlation": 0.395499,
+    "evidence": "match"
+  },
+  {
+    "frame": 1447,
+    "action": "Page turn",
+    "delay_ms": 0.0,
+    "correlation": 0.352616,
+    "evidence": "match"
+  },
+  {
+    "frame": 1513,
+    "action": "Lower rule rolls away",
+    "delay_ms": 0.0,
+    "correlation": 0.204286,
+    "evidence": "match"
+  },
+  {
+    "frame": 1544,
+    "action": "Fore-edge rises",
+    "delay_ms": 0.0,
+    "correlation": 0.436104,
+    "evidence": "match"
+  },
+  {
+    "frame": 1565,
+    "action": "Signatures spring",
+    "delay_ms": 0.02083,
+    "correlation": 0.189396,
+    "evidence": "match"
+  },
+  {
+    "frame": 1589,
+    "action": "Gilt catches",
+    "delay_ms": 0.0,
+    "correlation": 0.653406,
+    "evidence": "match"
+  },
+  {
+    "frame": 1619,
+    "action": "Paint spreads",
+    "delay_ms": 0.0,
+    "correlation": 0.416154,
+    "evidence": "match"
+  },
+  {
+    "frame": 1659,
+    "action": "Stack settles",
+    "delay_ms": 0.0,
+    "correlation": 0.18752,
+    "evidence": "match"
+  },
+  {
+    "frame": 1711,
+    "action": "Edges flare again",
+    "delay_ms": 0.0,
+    "correlation": 0.749513,
+    "evidence": "match"
+  },
+  {
+    "frame": 1727,
+    "action": "Lifting the cover",
+    "delay_ms": 0.0,
+    "correlation": 0.128148,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1741,
+    "action": "Terraces crest",
+    "delay_ms": 0.0,
+    "correlation": 0.49356,
+    "evidence": "match"
+  },
+  {
+    "frame": 1780,
+    "action": "Top edges land",
+    "delay_ms": 0.0,
+    "correlation": 0.412724,
+    "evidence": "match"
+  },
+  {
+    "frame": 1802,
+    "action": "Tributary",
+    "delay_ms": 0.0,
+    "correlation": 0.16424,
+    "evidence": "match"
+  },
+  {
+    "frame": 1883,
+    "action": "First wave over the type",
+    "delay_ms": 0.0,
+    "correlation": 0.385542,
+    "evidence": "match"
+  },
+  {
+    "frame": 1905,
+    "action": "Foam under the lens",
+    "delay_ms": 0.0,
+    "correlation": 0.349617,
+    "evidence": "match"
+  },
+  {
+    "frame": 1918,
+    "action": "Stroke catches the sun",
+    "delay_ms": 5.52083,
+    "correlation": 0.082451,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1947,
+    "action": "First water contact",
+    "delay_ms": 0.0,
+    "correlation": 0.430046,
+    "evidence": "match"
+  },
+  {
+    "frame": 1949,
+    "action": "I returns",
+    "delay_ms": 0.0,
+    "correlation": 0.527301,
+    "evidence": "match"
+  },
+  {
+    "frame": 1949,
+    "action": "Ring above water",
+    "delay_ms": 0.0,
+    "correlation": 0.129164,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1986,
+    "action": "Water breaks around did",
+    "delay_ms": 0.0,
+    "correlation": 0.476496,
+    "evidence": "match"
+  },
+  {
+    "frame": 1987,
+    "action": "Second impression",
+    "delay_ms": 0.0,
+    "correlation": 0.628764,
+    "evidence": "match"
+  },
+  {
+    "frame": 2017,
+    "action": "Final full stop",
+    "delay_ms": 0.0,
+    "correlation": 0.598199,
+    "evidence": "match"
+  },
+  {
+    "frame": 2017,
+    "action": "Full stop rings",
+    "delay_ms": 0.0,
+    "correlation": 0.587173,
+    "evidence": "match"
+  },
+  {
+    "frame": 2033,
+    "action": "Paper absorbs water",
+    "delay_ms": 0.0,
+    "correlation": 0.326503,
+    "evidence": "match"
+  },
+  {
+    "frame": 2055,
+    "action": "Ink dries",
+    "delay_ms": 0.0,
+    "correlation": 0.420287,
+    "evidence": "match"
+  },
+  {
+    "frame": 2094,
+    "action": "Out from the period",
+    "delay_ms": 0.0,
+    "correlation": 0.301667,
+    "evidence": "match"
+  },
+  {
+    "frame": 2131,
+    "action": "Complete sentence",
+    "delay_ms": 0.0,
+    "correlation": 0.458338,
+    "evidence": "match"
+  },
+  {
+    "frame": 2209,
+    "action": "Browser bar",
+    "delay_ms": 0.0,
+    "correlation": 0.223404,
+    "evidence": "match"
+  },
+  {
+    "frame": 2238,
+    "action": "Narrow the window",
+    "delay_ms": 0.0,
+    "correlation": 0.387018,
+    "evidence": "match"
+  },
+  {
+    "frame": 2262,
+    "action": "Reading column moves",
+    "delay_ms": 0.0,
+    "correlation": 0.292284,
+    "evidence": "match"
+  },
+  {
+    "frame": 2282,
+    "action": "Picture drops in",
+    "delay_ms": 0.0,
+    "correlation": 0.56054,
+    "evidence": "match"
+  },
+  {
+    "frame": 2305,
+    "action": "Portrait settles",
+    "delay_ms": 0.0,
+    "correlation": 0.489072,
+    "evidence": "match"
+  },
+  {
+    "frame": 2371,
+    "action": "Film lifts",
+    "delay_ms": 0.0,
+    "correlation": 0.467768,
+    "evidence": "match"
+  },
+  {
+    "frame": 2383,
+    "action": "Copper backing turns",
+    "delay_ms": 0.02083,
+    "correlation": 0.106801,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2403,
+    "action": "Rolling the proof",
+    "delay_ms": 0.0,
+    "correlation": 0.958594,
+    "evidence": "match"
+  },
+  {
+    "frame": 2436,
+    "action": "Last corner lets go",
+    "delay_ms": 0.0,
+    "correlation": 0.392103,
+    "evidence": "match"
+  }
+]

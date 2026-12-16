@@ -1,0 +1,716 @@
+[
+  {
+    "id": 1486,
+    "action": "air over the limb",
+    "frame": 16,
+    "seconds": 0.2677,
+    "trim": [
+      0,
+      3.8
+    ],
+    "transient": 1.04,
+    "speed": 0.89,
+    "pan": -0.1,
+    "level": -26
+  },
+  {
+    "id": 1530,
+    "action": "prompt mask",
+    "frame": 48,
+    "seconds": 0.7938,
+    "trim": [
+      0.23,
+      0.49
+    ],
+    "transient": 0.355,
+    "speed": 0.79,
+    "pan": -0.08,
+    "level": -31
+  },
+  {
+    "id": 2384,
+    "action": "second mask",
+    "frame": 101,
+    "seconds": 1.68,
+    "trim": [
+      0.015,
+      0.29
+    ],
+    "transient": 0.103,
+    "speed": 0.88,
+    "pan": 0.13,
+    "level": -32
+  },
+  {
+    "id": 1482,
+    "action": "collapse into composer",
+    "frame": 200,
+    "seconds": 3.3369,
+    "trim": [
+      0.22,
+      1.6
+    ],
+    "transient": 0.96,
+    "speed": 1.07,
+    "pan": 0.2,
+    "level": -25
+  },
+  {
+    "id": 2070,
+    "action": "send circle catches",
+    "frame": 235,
+    "seconds": 3.9138,
+    "trim": [
+      0,
+      0.24
+    ],
+    "transient": 0.006,
+    "speed": 0.8,
+    "pan": 0.25,
+    "level": -26
+  },
+  {
+    "id": 1387,
+    "action": "typing",
+    "frame": 236,
+    "seconds": 3.9415,
+    "trim": [
+      4.812,
+      6.53
+    ],
+    "transient": 4.885,
+    "speed": 1.16,
+    "pan": -0.075,
+    "level": -25
+  },
+  {
+    "id": 2534,
+    "action": "key",
+    "frame": 243,
+    "seconds": 4.0569,
+    "trim": [
+      0.002,
+      0.139
+    ],
+    "transient": 0.011,
+    "speed": 0.91,
+    "pan": -0.17,
+    "level": -26
+  },
+  {
+    "id": 2534,
+    "action": "key",
+    "frame": 256,
+    "seconds": 4.26,
+    "trim": [
+      0.212,
+      0.349
+    ],
+    "transient": 0.221,
+    "speed": 1.0,
+    "pan": -0.04,
+    "level": -26
+  },
+  {
+    "id": 2534,
+    "action": "key",
+    "frame": 274,
+    "seconds": 4.56,
+    "trim": [
+      0.433,
+      0.57
+    ],
+    "transient": 0.442,
+    "speed": 1.09,
+    "pan": 0.07,
+    "level": -26
+  },
+  {
+    "id": 2534,
+    "action": "key",
+    "frame": 292,
+    "seconds": 4.8646,
+    "trim": [
+      0.212,
+      0.349
+    ],
+    "transient": 0.221,
+    "speed": 1.0,
+    "pan": 0.1,
+    "level": -26
+  },
+  {
+    "id": 2534,
+    "action": "key",
+    "frame": 312,
+    "seconds": 5.2015,
+    "trim": [
+      0.002,
+      0.139
+    ],
+    "transient": 0.011,
+    "speed": 0.91,
+    "pan": 0.13,
+    "level": -23
+  },
+  {
+    "id": 2534,
+    "action": "key",
+    "frame": 324,
+    "seconds": 5.3954,
+    "trim": [
+      0.433,
+      0.57
+    ],
+    "transient": 0.442,
+    "speed": 1.09,
+    "pan": 0.14,
+    "level": -23
+  },
+  {
+    "id": 2997,
+    "action": "open picker",
+    "frame": 334,
+    "seconds": 5.5615,
+    "trim": [
+      0,
+      0.226
+    ],
+    "transient": 0.001,
+    "speed": 0.854,
+    "pan": 0.26,
+    "level": -22
+  },
+  {
+    "id": 1530,
+    "action": "menu settles",
+    "frame": 344,
+    "seconds": 5.7369,
+    "trim": [
+      0.22,
+      0.53
+    ],
+    "transient": 0.356,
+    "speed": 1,
+    "pan": 0.16,
+    "level": -27
+  },
+  {
+    "id": 2585,
+    "action": "switch down",
+    "frame": 441,
+    "seconds": 7.3477,
+    "trim": [
+      0,
+      0.141
+    ],
+    "transient": 0.001,
+    "speed": 0.87,
+    "pan": 0.15,
+    "level": -20
+  },
+  {
+    "id": 2857,
+    "action": "switch catches",
+    "frame": 453,
+    "seconds": 7.5462,
+    "trim": [
+      0.0,
+      0.235
+    ],
+    "transient": 0.096,
+    "speed": 0.77,
+    "pan": 0.13,
+    "level": -19
+  },
+  {
+    "id": 563,
+    "action": "resonance",
+    "frame": 453,
+    "seconds": 7.5554,
+    "trim": [
+      0,
+      1.66
+    ],
+    "transient": 0.16,
+    "speed": 1.25,
+    "pan": 0,
+    "level": -23
+  },
+  {
+    "id": 1471,
+    "action": "macro lens",
+    "frame": 480,
+    "seconds": 8.0077,
+    "trim": [
+      0,
+      1.16
+    ],
+    "transient": 0.43,
+    "speed": 0.83,
+    "pan": -0.24,
+    "level": -25
+  },
+  {
+    "id": 1461,
+    "action": "rotate to title",
+    "frame": 552,
+    "seconds": 9.1985,
+    "trim": [
+      0,
+      0.45
+    ],
+    "transient": 0.16,
+    "speed": 0.86,
+    "pan": -0.38,
+    "level": -26
+  },
+  {
+    "id": 3124,
+    "action": "toggle seats",
+    "frame": 567,
+    "seconds": 9.4569,
+    "trim": [
+      0,
+      0.095
+    ],
+    "transient": 0.014,
+    "speed": 0.7,
+    "pan": -0.31,
+    "level": -25
+  },
+  {
+    "id": 2384,
+    "action": "name retracts",
+    "frame": 652,
+    "seconds": 10.86,
+    "trim": [
+      0,
+      0.326
+    ],
+    "transient": 0.106,
+    "speed": 0.77,
+    "pan": -0.28,
+    "level": -26
+  },
+  {
+    "id": 1117,
+    "action": "send",
+    "frame": 727,
+    "seconds": 12.1108,
+    "trim": [
+      0.081,
+      0.235
+    ],
+    "transient": 0.132,
+    "speed": 0.75,
+    "pan": 0.22,
+    "level": -20
+  },
+  {
+    "id": 2070,
+    "action": "handoff",
+    "frame": 740,
+    "seconds": 12.3277,
+    "trim": [
+      0,
+      0.225
+    ],
+    "transient": 0.005,
+    "speed": 0.7,
+    "pan": 0.12,
+    "level": -24
+  },
+  {
+    "id": 1049,
+    "action": "clock opening",
+    "frame": 783,
+    "seconds": 13.0523,
+    "trim": [
+      0,
+      0.308
+    ],
+    "transient": 0.081,
+    "speed": 0.72,
+    "pan": 0.01,
+    "level": -26
+  },
+  {
+    "id": 1063,
+    "action": "escapement",
+    "frame": 801,
+    "seconds": 13.3523,
+    "trim": [
+      0.089,
+      0.232
+    ],
+    "transient": 0.11,
+    "speed": 0.84,
+    "pan": 0.0,
+    "level": -28.0
+  },
+  {
+    "id": 1063,
+    "action": "escapement",
+    "frame": 817,
+    "seconds": 13.6246,
+    "trim": [
+      0.379,
+      0.522
+    ],
+    "transient": 0.4,
+    "speed": 0.892,
+    "pan": 0.18512361665773724,
+    "level": -27.36
+  },
+  {
+    "id": 1063,
+    "action": "escapement",
+    "frame": 831,
+    "seconds": 13.8508,
+    "trim": [
+      0.6789999999999999,
+      0.822
+    ],
+    "transient": 0.7,
+    "speed": 0.944,
+    "pan": 0.20004543390164997,
+    "level": -26.72
+  },
+  {
+    "id": 1063,
+    "action": "escapement",
+    "frame": 844,
+    "seconds": 14.0585,
+    "trim": [
+      0.979,
+      1.122
+    ],
+    "transient": 1.0,
+    "speed": 0.996,
+    "pan": 0.031046401773170786,
+    "level": -26.08
+  },
+  {
+    "id": 1063,
+    "action": "escapement",
+    "frame": 854,
+    "seconds": 14.2338,
+    "trim": [
+      0.089,
+      0.232
+    ],
+    "transient": 0.11,
+    "speed": 1.048,
+    "pan": -0.1664965489677442,
+    "level": -25.44
+  },
+  {
+    "id": 1063,
+    "action": "escapement",
+    "frame": 863,
+    "seconds": 14.3862,
+    "trim": [
+      0.379,
+      0.522
+    ],
+    "transient": 0.4,
+    "speed": 1.1,
+    "pan": -0.21096334042589046,
+    "level": -24.8
+  },
+  {
+    "id": 1063,
+    "action": "escapement",
+    "frame": 871,
+    "seconds": 14.5108,
+    "trim": [
+      0.6789999999999999,
+      0.822
+    ],
+    "transient": 0.7,
+    "speed": 1.152,
+    "pan": -0.06147140960376369,
+    "level": -24.16
+  },
+  {
+    "id": 1063,
+    "action": "escapement",
+    "frame": 877,
+    "seconds": 14.6123,
+    "trim": [
+      0.979,
+      1.122
+    ],
+    "transient": 1.0,
+    "speed": 1.204,
+    "pan": 0.1445370517181336,
+    "level": -23.52
+  },
+  {
+    "id": 1063,
+    "action": "escapement",
+    "frame": 882,
+    "seconds": 14.6954,
+    "trim": [
+      0.089,
+      0.232
+    ],
+    "transient": 0.11,
+    "speed": 1.256,
+    "pan": 0.217658814257144,
+    "level": -22.88
+  },
+  {
+    "id": 1482,
+    "action": "dial opens",
+    "frame": 952,
+    "seconds": 15.8677,
+    "trim": [
+      0.65,
+      1.88
+    ],
+    "transient": 0.96,
+    "speed": 1.24,
+    "pan": 0.14,
+    "level": -23
+  },
+  {
+    "id": 166,
+    "action": "surface resolves",
+    "frame": 1037,
+    "seconds": 17.2892,
+    "trim": [
+      0.14,
+      0.735
+    ],
+    "transient": 0.33,
+    "speed": 1.1,
+    "pan": 0.19,
+    "level": -26
+  },
+  {
+    "id": 3124,
+    "action": "preview",
+    "frame": 1103,
+    "seconds": 18.3785,
+    "trim": [
+      0,
+      0.08
+    ],
+    "transient": 0.013,
+    "speed": 0.9,
+    "pan": -0.21,
+    "level": -27
+  },
+  {
+    "id": 1130,
+    "action": "test catches",
+    "frame": 1142,
+    "seconds": 19.0385,
+    "trim": [
+      0.14,
+      0.34
+    ],
+    "transient": 0.209,
+    "speed": 0.63,
+    "pan": -0.23,
+    "level": -21
+  },
+  {
+    "id": 1530,
+    "action": "pull open diff",
+    "frame": 1228,
+    "seconds": 20.46,
+    "trim": [
+      0.19,
+      0.52
+    ],
+    "transient": 0.356,
+    "speed": 0.76,
+    "pan": -0.07,
+    "level": -24
+  },
+  {
+    "id": 2534,
+    "action": "old line",
+    "frame": 1244,
+    "seconds": 20.7415,
+    "trim": [
+      0.0,
+      0.43
+    ],
+    "transient": 0.01,
+    "speed": 1.2,
+    "pan": -0.16,
+    "level": -26
+  },
+  {
+    "id": 2534,
+    "action": "new line",
+    "frame": 1289,
+    "seconds": 21.4892,
+    "trim": [
+      0.19,
+      0.62
+    ],
+    "transient": 0.22,
+    "speed": 1.27,
+    "pan": 0.09,
+    "level": -24
+  },
+  {
+    "id": 1830,
+    "action": "apply",
+    "frame": 1322,
+    "seconds": 22.0292,
+    "trim": [
+      0.079,
+      0.26
+    ],
+    "transient": 0.109,
+    "speed": 0.68,
+    "pan": 0.13,
+    "level": -25
+  },
+  {
+    "id": 2384,
+    "action": "back to test",
+    "frame": 1386,
+    "seconds": 23.1046,
+    "trim": [
+      0,
+      0.33
+    ],
+    "transient": 0.105,
+    "speed": 0.62,
+    "pan": 0.25,
+    "level": -25
+  },
+  {
+    "id": 3124,
+    "action": "first pass",
+    "frame": 1413,
+    "seconds": 23.5431,
+    "trim": [
+      0,
+      0.138
+    ],
+    "transient": 0.013,
+    "speed": 0.8,
+    "pan": -0.25,
+    "level": -23
+  },
+  {
+    "id": 3124,
+    "action": "second pass",
+    "frame": 1438,
+    "seconds": 23.9677,
+    "trim": [
+      0,
+      0.138
+    ],
+    "transient": 0.013,
+    "speed": 1.03,
+    "pan": -0.21,
+    "level": -22
+  },
+  {
+    "id": 1461,
+    "action": "enter Atlas",
+    "frame": 1530,
+    "seconds": 25.5,
+    "trim": [
+      0,
+      0.47
+    ],
+    "transient": 0.16,
+    "speed": 0.8,
+    "pan": 0.18,
+    "level": -25
+  },
+  {
+    "id": 2997,
+    "action": "grab",
+    "frame": 1613,
+    "seconds": 26.8892,
+    "trim": [
+      0,
+      0.12
+    ],
+    "transient": 0.001,
+    "speed": 0.92,
+    "pan": -0.16,
+    "level": -22
+  },
+  {
+    "id": 1049,
+    "action": "slider ratchet",
+    "frame": 1664,
+    "seconds": 27.7385,
+    "trim": [
+      0.0,
+      0.241
+    ],
+    "transient": 0.05,
+    "speed": 0.5,
+    "pan": 0,
+    "level": -31
+  },
+  {
+    "id": 2579,
+    "action": "release",
+    "frame": 1710,
+    "seconds": 28.5046,
+    "trim": [
+      0.0,
+      0.18
+    ],
+    "transient": 0.063,
+    "speed": 0.88,
+    "pan": 0.18,
+    "level": -23
+  },
+  {
+    "id": 1486,
+    "action": "orbital dive",
+    "frame": 1776,
+    "seconds": 29.6031,
+    "trim": [
+      0.46,
+      4.26
+    ],
+    "transient": 1.04,
+    "speed": 0.94,
+    "pan": 0.06,
+    "level": -21
+  },
+  {
+    "id": 563,
+    "action": "orbital landing",
+    "frame": 1773,
+    "seconds": 29.5569,
+    "trim": [
+      0.0,
+      1.6
+    ],
+    "transient": 0.16,
+    "speed": 0.89,
+    "pan": 0.06,
+    "level": -26
+  },
+  {
+    "id": 1482,
+    "action": "dawn",
+    "frame": 1991,
+    "seconds": 33.1754,
+    "trim": [
+      0,
+      2.1
+    ],
+    "transient": 0.96,
+    "speed": 0.74,
+    "pan": -0.08,
+    "level": -27
+  }
+]

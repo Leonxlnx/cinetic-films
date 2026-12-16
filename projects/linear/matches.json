@@ -1,0 +1,205 @@
+[
+  {
+    "frame": 64,
+    "action": "The last carriage races through the middle of the opening.",
+    "delay_ms": 0.0,
+    "correlation": 0.5109,
+    "evidence": "match"
+  },
+  {
+    "frame": 72,
+    "action": "The Harbor badge breaks away from the carriage.",
+    "delay_ms": 0.0,
+    "correlation": 0.6032,
+    "evidence": "match"
+  },
+  {
+    "frame": 108,
+    "action": "The dot strikes the bottom of the question mark.",
+    "delay_ms": 0.0,
+    "correlation": 0.8546,
+    "evidence": "match"
+  },
+  {
+    "frame": 181,
+    "action": "The question parts like a set of train doors.",
+    "delay_ms": 0.0,
+    "correlation": 0.3143,
+    "evidence": "match"
+  },
+  {
+    "frame": 209,
+    "action": "The falling dot touches the missing stop.",
+    "delay_ms": 0.0,
+    "correlation": 0.4363,
+    "evidence": "weak"
+  },
+  {
+    "frame": 245,
+    "action": "Line 2 passes the gray stop.",
+    "delay_ms": 0.0,
+    "correlation": 0.6061,
+    "evidence": "match"
+  },
+  {
+    "frame": 284,
+    "action": "Annotate switches to Commenting in Browser.",
+    "delay_ms": 0.0,
+    "correlation": 0.6898,
+    "evidence": "match"
+  },
+  {
+    "frame": 303,
+    "action": "The selection is drawn around the missing stop.",
+    "delay_ms": 0.0,
+    "correlation": 0.7509,
+    "evidence": "match"
+  },
+  {
+    "frame": 319,
+    "action": "The numbered comment expands over Harbor.",
+    "delay_ms": 0.0,
+    "correlation": 0.6899,
+    "evidence": "match"
+  },
+  {
+    "frame": 377,
+    "action": "The marked stop travels toward the attachment near the upper right.",
+    "delay_ms": 0.0,
+    "correlation": 0.2079,
+    "evidence": "match"
+  },
+  {
+    "frame": 403,
+    "action": "The selected map fits into the attachment.",
+    "delay_ms": 0.0,
+    "correlation": 0.3004,
+    "evidence": "weak"
+  },
+  {
+    "frame": 612,
+    "action": "The pin brushes the distance between the station names.",
+    "delay_ms": 0.0,
+    "correlation": 0.1774,
+    "evidence": "match"
+  },
+  {
+    "frame": 679,
+    "action": "The annotation lands at the insertion sign.",
+    "delay_ms": 0.0,
+    "correlation": 0.7223,
+    "evidence": "match"
+  },
+  {
+    "frame": 698,
+    "action": "The new station enters the green row.",
+    "delay_ms": 0.0,
+    "correlation": 0.3673,
+    "evidence": "match"
+  },
+  {
+    "frame": 805,
+    "action": "The green selection narrows around the station literal.",
+    "delay_ms": 0.0,
+    "correlation": 0.7378,
+    "evidence": "match"
+  },
+  {
+    "frame": 912,
+    "action": "An underline grows under the expected station.",
+    "delay_ms": 0.0,
+    "correlation": 0.7153,
+    "evidence": "match"
+  },
+  {
+    "frame": 1032,
+    "action": "The test train settles on Harbor and the result turns green.",
+    "delay_ms": 0.0,
+    "correlation": 0.8732,
+    "evidence": "match"
+  },
+  {
+    "frame": 1130,
+    "action": "The moving test line crosses into the browser preview.",
+    "delay_ms": 0.0,
+    "correlation": 0.1908,
+    "evidence": "match"
+  },
+  {
+    "frame": 1315,
+    "action": "The repaired line lands on the Harbor station.",
+    "delay_ms": 0.0,
+    "correlation": 0.6398,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1608,
+    "action": "The miniature harbor replaces the map along its contours.",
+    "delay_ms": 0.0,
+    "correlation": 0.3617,
+    "evidence": "match"
+  },
+  {
+    "frame": 1936,
+    "action": "The articulated train reaches the bay platform.",
+    "delay_ms": 0.0,
+    "correlation": 0.9175,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2061,
+    "action": "The sail crosses the camera between the model and the print.",
+    "delay_ms": -0.021,
+    "correlation": 0.1311,
+    "evidence": "match"
+  },
+  {
+    "frame": 2237,
+    "action": "A pier crosses the train and restores the original illustration.",
+    "delay_ms": 0.0,
+    "correlation": 0.7865,
+    "evidence": "match"
+  },
+  {
+    "frame": 2306,
+    "action": "The new stop appears on the line above the train.",
+    "delay_ms": 0.0,
+    "correlation": 0.6958,
+    "evidence": "match"
+  },
+  {
+    "frame": 2345,
+    "action": "The front passenger door starts to open.",
+    "delay_ms": 0.0,
+    "correlation": 0.5261,
+    "evidence": "match"
+  },
+  {
+    "frame": 2368,
+    "action": "The sliding leaves reach their stops.",
+    "delay_ms": 0.0,
+    "correlation": 0.3847,
+    "evidence": "match"
+  },
+  {
+    "frame": 2443,
+    "action": "The doors meet before the train departs.",
+    "delay_ms": -0.021,
+    "correlation": 0.3106,
+    "evidence": "match"
+  },
+  {
+    "frame": 2492,
+    "action": "The train clears the sentence on its last pass.",
+    "delay_ms": 0.0,
+    "correlation": 0.6649,
+    "evidence": "match"
+  },
+  {
+    "frame": 2592,
+    "action": "The route resolves into the centered emblem.",
+    "delay_ms": 0.0,
+    "correlation": 0.3018,
+    "evidence": "match"
+  }
+]

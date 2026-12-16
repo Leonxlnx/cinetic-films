@@ -1,0 +1,27 @@
+[
+  {
+    "path": "LICENSE-GRAPHICS",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/v14.0.2/LICENSE-GRAPHICS",
+    "sha256": "8ae9438818c26e4873b91d8c6ad620526c011e27e125677f13031eda903f007c"
+  },
+  {
+    "path": "1f44d.svg",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/v14.0.2/assets/svg/1f44d.svg",
+    "sha256": "0f2b2ef249afadcfcd3cd9e1dcc7ba612f595135cd70c6663267380ea4d3331e"
+  },
+  {
+    "path": "2705.svg",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/v14.0.2/assets/svg/2705.svg",
+    "sha256": "1f026beb67630abcdbc341651b1c17591aa76261296a9fb118793765964eb4e9"
+  },
+  {
+    "path": "2764.svg",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/v14.0.2/assets/svg/2764.svg",
+    "sha256": "09a743ee0c32ca57c9be64b13b29c396310d1dd309cb4d7d3be722e47db95f27"
+  },
+  {
+    "path": "1f44f.svg",
+    "url": "https://raw.githubusercontent.com/twitter/twemoji/v14.0.2/assets/svg/1f44f.svg",
+    "sha256": "9c38198544d25668f7e68c0fbd77a35cb3dfa6ae38df6760ab7616c111a7e007"
+  }
+]

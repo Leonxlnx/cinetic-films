@@ -1,0 +1,15 @@
+{
+  "name": "large-wings-flap",
+  "url": "https://opengameart.org/content/large-wings-flap",
+  "assets": [
+    "https://opengameart.org/sites/default/files/wings_flap_large.zip"
+  ],
+  "description": "rites (Textures) ❤ Donate Search Large Wings Flap Author: AntumDeluge Monday, November 29, 2021 - 20:06 Art Type: Sound Effect Tags: Wings flap flapping flying ogg vorbis flac License(s): CC0 Collections: Animal Sounds Beans Farm float assets Impyrean options macis SFX - ok for commercial use Favorites: 5 Preview: Description: Sound of a pair of large wings flapping 3 times. Based on chop sound by dave.des . Details: Format: FLAC (lossless) OGG/Vorbis Bit rate (OGG): 96k Sample rate: 44100Hz Channels: 1 Amplitude: -6db max Licensing: Creative Commons Zero (CC0) Canonical link: https://opengameart.org/node/132702 File(s): wings_flap_large.zip 97.6 Kb [ 769 download(s)] Log in or register to post comments Comments michaelvanham joined 4 years 1 month ago 06/07/2024 - 13:51 Hi AntumDeluge, Thank you very much for sharing this asset! I have used your Large Wings Flap sound in the creation of a short game about a monarch butterfly migrating south for the winter. The game is released on itch @ https://michaelvanham.itch.io/float Log in or register to post comments ",
+  "inventory": {
+    "large-wings-flap-0.zip": {
+      "source": "https://opengameart.org/sites/default/files/wings_flap_large.zip",
+      "sha256": "f0907c3639f1cc828ac54c9527e8e458d0ca173626d050a8eb8df54a9e36c1b5",
+      "size": 97610
+    }
+  }
+}

@@ -1,0 +1,317 @@
+[
+  {
+    "frame": 1,
+    "action": "The insertion point opens",
+    "delay_ms": 0.0,
+    "correlation": 0.7966,
+    "evidence": "match"
+  },
+  {
+    "frame": 9,
+    "action": "The impressions meet inside Talk",
+    "delay_ms": 0.0,
+    "correlation": 0.9993,
+    "evidence": "match"
+  },
+  {
+    "frame": 43,
+    "action": "Type lands at the moving caret",
+    "delay_ms": 0.0,
+    "correlation": 0.8903,
+    "evidence": "match"
+  },
+  {
+    "frame": 119,
+    "action": "The ink blade turns the line over",
+    "delay_ms": 0.0,
+    "correlation": 0.7359,
+    "evidence": "match"
+  },
+  {
+    "frame": 232,
+    "action": "Mae speaks on the left",
+    "delay_ms": 0.0,
+    "correlation": 0.5511,
+    "evidence": "match"
+  },
+  {
+    "frame": 246,
+    "action": "Ravi answers on the right",
+    "delay_ms": 0.0,
+    "correlation": 0.5,
+    "evidence": "match"
+  },
+  {
+    "frame": 350,
+    "action": "Click the headphones in the channel",
+    "delay_ms": 0.0,
+    "correlation": 0.8968,
+    "evidence": "match"
+  },
+  {
+    "frame": 387,
+    "action": "Ravi joins Mae in the huddle",
+    "delay_ms": 0.0,
+    "correlation": 0.5302,
+    "evidence": "match"
+  },
+  {
+    "frame": 456,
+    "action": "Select the AI notes control",
+    "delay_ms": 0.0,
+    "correlation": 0.4679,
+    "evidence": "match"
+  },
+  {
+    "frame": 490,
+    "action": "Choose Start AI notes",
+    "delay_ms": 0.0,
+    "correlation": 0.8598,
+    "evidence": "match"
+  },
+  {
+    "frame": 544,
+    "action": "Confirm Start for everyone",
+    "delay_ms": 0.0,
+    "correlation": 0.3174,
+    "evidence": "match"
+  },
+  {
+    "frame": 552,
+    "action": "The status changes to AI notes on",
+    "delay_ms": 0.0,
+    "correlation": 0.1077,
+    "evidence": "match"
+  },
+  {
+    "frame": 632,
+    "action": "Mae sends the warm pulse",
+    "delay_ms": -0.021,
+    "correlation": 0.5808,
+    "evidence": "match"
+  },
+  {
+    "frame": 647,
+    "action": "Ravi sends the cool pulse",
+    "delay_ms": 0.0,
+    "correlation": 0.4637,
+    "evidence": "match"
+  },
+  {
+    "frame": 691,
+    "action": "Warm ridges begin to turn",
+    "delay_ms": 0.0,
+    "correlation": 0.3424,
+    "evidence": "match"
+  },
+  {
+    "frame": 710,
+    "action": "The blue artwork curls inward",
+    "delay_ms": 0.0,
+    "correlation": 0.2938,
+    "evidence": "match"
+  },
+  {
+    "frame": 749,
+    "action": "The two covers settle side by side",
+    "delay_ms": 0.0,
+    "correlation": 0.6076,
+    "evidence": "match"
+  },
+  {
+    "frame": 894,
+    "action": "The same pair enters the screen share",
+    "delay_ms": 0.0,
+    "correlation": 0.3806,
+    "evidence": "match"
+  },
+  {
+    "frame": 1020,
+    "action": "Choose the screen share pencil",
+    "delay_ms": 0.0,
+    "correlation": 0.5429,
+    "evidence": "match"
+  },
+  {
+    "frame": 1053,
+    "action": "The first D draws itself",
+    "delay_ms": 0.0,
+    "correlation": 0.8363,
+    "evidence": "match"
+  },
+  {
+    "frame": 1086,
+    "action": "Loop once around the blue cover",
+    "delay_ms": 0.0,
+    "correlation": 0.9339,
+    "evidence": "match"
+  },
+  {
+    "frame": 1198,
+    "action": "The two ends of the annotation unfold",
+    "delay_ms": 0.0,
+    "correlation": 0.3113,
+    "evidence": "match"
+  },
+  {
+    "frame": 1228,
+    "action": "Ravi says Blue",
+    "delay_ms": 0.0,
+    "correlation": 0.5735,
+    "evidence": "match"
+  },
+  {
+    "frame": 1258,
+    "action": "Mae agrees",
+    "delay_ms": 0.0,
+    "correlation": 0.7085,
+    "evidence": "match"
+  },
+  {
+    "frame": 1382,
+    "action": "Ravi leaves the call",
+    "delay_ms": 0.0,
+    "correlation": 0.4308,
+    "evidence": "match"
+  },
+  {
+    "frame": 1467,
+    "action": "Leave the huddle",
+    "delay_ms": 0.0,
+    "correlation": 0.9799,
+    "evidence": "match"
+  },
+  {
+    "frame": 1548,
+    "action": "The printed texture travels across decision",
+    "delay_ms": 0.0,
+    "correlation": 0.1442,
+    "evidence": "match"
+  },
+  {
+    "frame": 1622,
+    "action": "A fresh strip of ink reveals Slack AI",
+    "delay_ms": 0.0,
+    "correlation": 0.6618,
+    "evidence": "match"
+  },
+  {
+    "frame": 1740,
+    "action": "Sheets open as notes becomes next steps",
+    "delay_ms": 0.0,
+    "correlation": 0.3757,
+    "evidence": "match"
+  },
+  {
+    "frame": 1851,
+    "action": "The thread rises below the words",
+    "delay_ms": 0.0,
+    "correlation": 0.2774,
+    "evidence": "match"
+  },
+  {
+    "frame": 1878,
+    "action": "The notes land in the thread",
+    "delay_ms": 0.0,
+    "correlation": 0.363,
+    "evidence": "match"
+  },
+  {
+    "frame": 1949,
+    "action": "Open the notes in the huddle thread",
+    "delay_ms": 0.0,
+    "correlation": 0.3471,
+    "evidence": "match"
+  },
+  {
+    "frame": 1961,
+    "action": "The notes open on a page",
+    "delay_ms": 0.0,
+    "correlation": 0.1707,
+    "evidence": "match"
+  },
+  {
+    "frame": 2117,
+    "action": "Mae passes the orange ridge to Kit",
+    "delay_ms": 0.0,
+    "correlation": 0.164,
+    "evidence": "match"
+  },
+  {
+    "frame": 2159,
+    "action": "Ravi passes the blue ridge to Kit",
+    "delay_ms": 0.0,
+    "correlation": 0.2271,
+    "evidence": "match"
+  },
+  {
+    "frame": 2209,
+    "action": "Kit receives the written decision",
+    "delay_ms": 0.0,
+    "correlation": 0.4994,
+    "evidence": "match"
+  },
+  {
+    "frame": 2281,
+    "action": "The line about sending the cover lifts",
+    "delay_ms": 0.0,
+    "correlation": 0.2999,
+    "evidence": "match"
+  },
+  {
+    "frame": 2334,
+    "action": "Print is stamped into the new line",
+    "delay_ms": 0.0,
+    "correlation": 0.1359,
+    "evidence": "match"
+  },
+  {
+    "frame": 2387,
+    "action": "The press engages under print",
+    "delay_ms": 0.0,
+    "correlation": 0.3529,
+    "evidence": "match"
+  },
+  {
+    "frame": 2415,
+    "action": "The remaining process inks roll on",
+    "delay_ms": 0.0,
+    "correlation": 0.2216,
+    "evidence": "match"
+  },
+  {
+    "frame": 2447,
+    "action": "Paper feeds through the turning rollers",
+    "delay_ms": 0.0,
+    "correlation": 0.272,
+    "evidence": "match"
+  },
+  {
+    "frame": 2475,
+    "action": "The print slips free at its crop marks",
+    "delay_ms": 0.0,
+    "correlation": 0.2947,
+    "evidence": "match"
+  },
+  {
+    "frame": 2549,
+    "action": "The cover comes up to the title",
+    "delay_ms": 0.0,
+    "correlation": 0.1513,
+    "evidence": "match"
+  },
+  {
+    "frame": 2582,
+    "action": "Ravi answers as the title settles",
+    "delay_ms": 0.0,
+    "correlation": 0.1528,
+    "evidence": "match"
+  },
+  {
+    "frame": 2595,
+    "action": "Mae echoes in the end chord",
+    "delay_ms": -0.062,
+    "correlation": 0.5117,
+    "evidence": "match"
+  }
+]

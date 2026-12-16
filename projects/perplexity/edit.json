@@ -1,0 +1,254 @@
+[
+  {
+    "frame": 0,
+    "kind": "effect",
+    "label": "A dark patch lets one word through",
+    "carry": "the unlit patch of soap",
+    "motion": "reveal",
+    "readable": 13,
+    "sample": 24
+  },
+  {
+    "frame": 43,
+    "kind": "copy",
+    "label": "The bubble completes the question",
+    "carry": "Why keeps its screen position",
+    "motion": "reflow",
+    "readable": 64,
+    "sample": 95
+  },
+  {
+    "frame": 129,
+    "kind": "action",
+    "label": "The subject becomes the attached image",
+    "carry": "the same moving bubble",
+    "motion": "crop",
+    "readable": 167,
+    "sample": 202,
+    "feature": "Image upload"
+  },
+  {
+    "frame": 254,
+    "kind": "action",
+    "label": "Send the question to Search",
+    "carry": "the exact question line",
+    "motion": "submit",
+    "readable": 282,
+    "sample": 293,
+    "feature": "Web search",
+    "read_until": 488
+  },
+  {
+    "frame": 303,
+    "kind": "result",
+    "label": "Find the explanation and its citation",
+    "carry": "the web activity under the question",
+    "motion": "answer",
+    "readable": 347,
+    "sample": 374,
+    "feature": "Cited answers",
+    "read_until": 495
+  },
+  {
+    "frame": 390,
+    "kind": "action",
+    "label": "Check the selected claim",
+    "carry": "the complete answer sentence",
+    "motion": "select",
+    "readable": 435,
+    "sample": 473,
+    "feature": "Check sources"
+  },
+  {
+    "frame": 488,
+    "kind": "result",
+    "label": "Read the supporting passage",
+    "carry": "the citation expands beneath the claim",
+    "motion": "expand",
+    "readable": 525,
+    "sample": 577,
+    "feature": "Supporting sources",
+    "read_until": 648
+  },
+  {
+    "frame": 608,
+    "kind": "effect",
+    "label": "The same quotation leaves the page",
+    "carry": "the highlighted quotation",
+    "motion": "release",
+    "sample": 632
+  },
+  {
+    "frame": 643,
+    "kind": "effect",
+    "label": "A silver film grows from the word darkest",
+    "carry": "the source highlight",
+    "motion": "spread",
+    "readable": 659,
+    "sample": 697
+  },
+  {
+    "frame": 709,
+    "kind": "effect",
+    "label": "The dark letters open onto thinnest",
+    "carry": "the disappearing reflection",
+    "motion": "drain",
+    "readable": 744,
+    "sample": 765,
+    "read_until": 819
+  },
+  {
+    "frame": 800,
+    "kind": "product",
+    "label": "The remaining line opens into a follow-up",
+    "carry": "the last narrow strip of liquid",
+    "motion": "open",
+    "readable": 833,
+    "sample": 844,
+    "feature": "Follow-up questions"
+  },
+  {
+    "frame": 852,
+    "kind": "action",
+    "label": "Ask Computer to show the answer in 3D",
+    "carry": "the prompt line stays registered",
+    "motion": "switch",
+    "readable": 902,
+    "sample": 953,
+    "feature": "Computer"
+  },
+  {
+    "frame": 1028,
+    "kind": "result",
+    "label": "Computer presents the 3D bubble",
+    "carry": "the request for a 3D view",
+    "motion": "show",
+    "readable": 1028,
+    "sample": 1047,
+    "feature": "Inline visualizations"
+  },
+  {
+    "frame": 1062,
+    "kind": "effect",
+    "label": "The front of the sphere falls away",
+    "carry": "the same entire bubble",
+    "motion": "slice",
+    "readable": 1119,
+    "sample": 1129
+  },
+  {
+    "frame": 1186,
+    "kind": "effect",
+    "label": "Enter the cut edge and follow the light",
+    "carry": "the wet crest lands on the same axis",
+    "motion": "trace",
+    "readable": 1272,
+    "sample": 1309
+  },
+  {
+    "frame": 1355,
+    "kind": "effect",
+    "label": "Light splits at the outside face",
+    "carry": "the leading edge of the light",
+    "motion": "reflect",
+    "readable": 1363,
+    "sample": 1375
+  },
+  {
+    "frame": 1387,
+    "kind": "effect",
+    "label": "The inner reflection takes the longer path",
+    "carry": "the moving point inside the liquid",
+    "motion": "return",
+    "readable": 1423,
+    "sample": 1444
+  },
+  {
+    "frame": 1482,
+    "kind": "result",
+    "label": "See both reflections together",
+    "carry": "the two outgoing paths",
+    "motion": "separate",
+    "readable": 1532,
+    "sample": 1568,
+    "feature": "Inline 3D explanation",
+    "read_until": 1637
+  },
+  {
+    "frame": 1588,
+    "kind": "action",
+    "label": "Thin the liquid and bring the paths together",
+    "carry": "the control first seen below the bubble",
+    "motion": "drag",
+    "readable": 1603,
+    "sample": 1670,
+    "feature": "Generated thickness control",
+    "read_until": 1804
+  },
+  {
+    "frame": 1698,
+    "kind": "result",
+    "label": "The two reflections can cancel",
+    "carry": "the reflected light beside the final words",
+    "motion": "extinguish",
+    "readable": 1803,
+    "sample": 1838,
+    "feature": "Inline 3D explanation",
+    "read_until": 1903
+  },
+  {
+    "frame": 1862,
+    "kind": "product",
+    "label": "Follow the explanation back to its answer",
+    "carry": "the sentence holds its position across the cut",
+    "motion": "reflow",
+    "readable": 1923,
+    "sample": 1985,
+    "feature": "Computer thread"
+  },
+  {
+    "frame": 2052,
+    "kind": "effect",
+    "label": "Watch the words pass into the dark spot",
+    "carry": "the words from the answer",
+    "motion": "invert",
+    "readable": 2070,
+    "sample": 2159
+  },
+  {
+    "frame": 2199,
+    "kind": "effect",
+    "label": "The dark spot is still changing",
+    "carry": "the spot occupies the place of the words",
+    "motion": "thin",
+    "readable": 2199,
+    "sample": 2260
+  },
+  {
+    "frame": 2326,
+    "kind": "context",
+    "label": "Return to the entire bubble",
+    "carry": "the patch on the upper surface",
+    "motion": "cut",
+    "readable": 2326,
+    "sample": 2380
+  },
+  {
+    "frame": 2420,
+    "kind": "effect",
+    "label": "The wet rim draws away from the puncture",
+    "carry": "the first dark patch tears",
+    "motion": "rupture",
+    "readable": 2430,
+    "sample": 2454
+  },
+  {
+    "frame": 2505,
+    "kind": "brand",
+    "label": "The last film retracts past the Perplexity symbol",
+    "carry": "the path of the tear",
+    "motion": "uncover",
+    "readable": 2584,
+    "sample": 2640
+  }
+]

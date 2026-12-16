@@ -1,0 +1,15 @@
+{
+  "title": "Dub Techno Groove",
+  "artist": "Alejandro Magaña (A. M.)",
+  "bpm": 123.0,
+  "grid_start_s": 0.09,
+  "tags": "dub techno, propulsive, minimal, restless",
+  "audio": {
+    "codec_name": "mp3",
+    "sample_rate": "48000",
+    "channels": 2
+  },
+  "seconds": 101.544,
+  "sha256": "6c0ce7af5afa2e983340d74cda85e93b18a62d1af99ee5f2ebb42a5f7348a536",
+  "license": "Mixkit Stock Music Free License"
+}

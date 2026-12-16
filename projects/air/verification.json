@@ -1,0 +1,503 @@
+{
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "width": 1920,
+    "height": 1080,
+    "coded_width": 1920,
+    "coded_height": 1080,
+    "has_b_frames": 2,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "16:9",
+    "pix_fmt": "yuv420p",
+    "level": 42,
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "refs": 1,
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/60000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 2700000,
+    "duration": "45.000000",
+    "bit_rate": "9574386",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "2700",
+    "extradata_size": 51,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "vendor_id": "[0][0][0][0]",
+      "encoder": "Lavc62.11.100 libx264"
+    }
+  },
+  "audio": {
+    "index": 1,
+    "codec_name": "aac",
+    "codec_long_name": "AAC (Advanced Audio Coding)",
+    "profile": "LC",
+    "codec_type": "audio",
+    "codec_tag_string": "mp4a",
+    "codec_tag": "0x6134706d",
+    "sample_fmt": "fltp",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "bits_per_sample": 0,
+    "initial_padding": 0,
+    "id": "0x2",
+    "r_frame_rate": "0/0",
+    "avg_frame_rate": "0/0",
+    "time_base": "1/48000",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 2160000,
+    "duration": "45.000000",
+    "bit_rate": "268905",
+    "nb_frames": "2111",
+    "extradata_size": 5,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "SoundHandler",
+      "vendor_id": "[0][0][0][0]"
+    }
+  },
+  "comment": "Independent editorial motion study. Music by Ketsa.uk • Too Fly by Ketsa • https://freemusicarchive.org/music/Ketsa/cc-by-free-to-use-for-anything/too-fly/ • https://creativecommons.org/licenses/by/4.0/ • Edited, sped up, mixed and synchronized.",
+  "faststart": true,
+  "packet_pts_ticks": [
+    0,
+    2699000
+  ],
+  "packet_dts_ticks": [
+    -2000,
+    2697000
+  ],
+  "step_ticks": 1000,
+  "aac_priming_samples": 1024,
+  "aac_packet_count": 2111,
+  "presented_stereo_samples": 2160000,
+  "keyframe_count": 48,
+  "h264_extradata": {
+    "air-01-screen-00.mp4": "SHA256:441bac3d540ac0e5426706c518f3eff9e5f3eb7ebde2ff7157fb1868b1585f7e",
+    "air-01-p1-00-video.mp4": "SHA256:441bac3d540ac0e5426706c518f3eff9e5f3eb7ebde2ff7157fb1868b1585f7e",
+    "air-01-p2-00-video.mp4": "SHA256:441bac3d540ac0e5426706c518f3eff9e5f3eb7ebde2ff7157fb1868b1585f7e",
+    "air-01-p3-00-video.mp4": "SHA256:441bac3d540ac0e5426706c518f3eff9e5f3eb7ebde2ff7157fb1868b1585f7e"
+  },
+  "config_identical": true,
+  "strict_decode": "-xerror -err_detect explode",
+  "stereo_correlation": 0.88741,
+  "first_5ms_peak_dbfs": -104.73,
+  "last_5ms_peak_dbfs": -133.99,
+  "integrated_lufs": -14.6,
+  "true_peak_dbtp": -3.7,
+  "audio_matches": {
+    "match": 37,
+    "weak": 5,
+    "ambiguous": 4
+  },
+  "correlation_review": [
+    {
+      "frame": 356,
+      "action": "Select Pearl in Gallery",
+      "delay_ms": 23.104,
+      "correlation": 0.239,
+      "next_peak": 0.2109,
+      "evidence": "match"
+    }
+  ],
+  "supplemental_music_subtraction_test": "proof/air-01/matches-with-music-removed.json",
+  "matches_sha256": "b1b37888a90276a4c4382028d8ed54dd8b57f3e56e5115f38e846f0a8d070c6c",
+  "bytes": 55441410,
+  "sha256": "7e62038fb7805d8c07d77f250e166e0086f3025cb2ba2e9c5c5c3eb46ce83a7d",
+  "poster_sha256": "4963f2097dfe4c50cbcb5770f4876db70f129a73ce88086df88ed1d34c6c4f56",
+  "decode": {
+    "frames": 2700,
+    "decoded_posters": [
+      82,
+      94,
+      105,
+      1093,
+      1852,
+      2028,
+      2149,
+      2166,
+      2304,
+      2434,
+      2548,
+      2678
+    ],
+    "poster": 94,
+    "strip_centers": [
+      [
+        149,
+        923,
+        508
+      ],
+      [
+        245,
+        619,
+        427
+      ],
+      [
+        383,
+        1196,
+        621
+      ],
+      [
+        451,
+        939,
+        547
+      ],
+      [
+        625,
+        393,
+        646
+      ],
+      [
+        743,
+        1568,
+        592
+      ],
+      [
+        939,
+        995,
+        660
+      ],
+      [
+        961,
+        777,
+        501
+      ],
+      [
+        1034,
+        1064,
+        708
+      ],
+      [
+        1199,
+        945,
+        576
+      ],
+      [
+        1387,
+        815,
+        449
+      ],
+      [
+        1510,
+        523,
+        743
+      ],
+      [
+        1527,
+        1360,
+        383
+      ],
+      [
+        1607,
+        1194,
+        375
+      ],
+      [
+        1796,
+        1151,
+        786
+      ]
+    ],
+    "exact_repeats": [],
+    "least_motion": [
+      [
+        2698,
+        0.8963619,
+        0.0019475
+      ],
+      [
+        2697,
+        0.8963595,
+        0.0026032
+      ],
+      [
+        2694,
+        0.8963628,
+        0.00271701
+      ],
+      [
+        836,
+        0.8879293,
+        0.00277794
+      ],
+      [
+        2699,
+        0.8963577,
+        0.00316229
+      ],
+      [
+        452,
+        0.4795432,
+        0.00476723
+      ],
+      [
+        2695,
+        0.8963637,
+        0.00481385
+      ],
+      [
+        1459,
+        0.4605885,
+        0.00650752
+      ],
+      [
+        2696,
+        0.8963554,
+        0.00769467
+      ],
+      [
+        1458,
+        0.4605804,
+        0.00843863
+      ]
+    ],
+    "largest_changes": [
+      [
+        124,
+        0.2394695,
+        152.00639484
+      ],
+      [
+        1053,
+        0.7376206,
+        150.98406491
+      ],
+      [
+        930,
+        0.3650676,
+        139.85675363
+      ],
+      [
+        1294,
+        0.1719661,
+        128.61143695
+      ],
+      [
+        150,
+        0.662249,
+        128.18818978
+      ],
+      [
+        1800,
+        0.5234254,
+        120.97723155
+      ],
+      [
+        454,
+        0.849488,
+        114.66259693
+      ],
+      [
+        1529,
+        0.5412907,
+        112.90477849
+      ],
+      [
+        1467,
+        0.2488816,
+        112.5193451
+      ],
+      [
+        436,
+        0.5293193,
+        106.81861336
+      ],
+      [
+        1262,
+        0.6031165,
+        102.60351145
+      ],
+      [
+        1126,
+        0.2568053,
+        97.33092432
+      ]
+    ],
+    "mean_luma_min_max": [
+      0.1312014,
+      0.9499182
+    ]
+  },
+  "verified_utc": "2026-12-13T00:17:05+00:00",
+  "render": {
+    "utc": "2026-12-13T00:12:25+00:00",
+    "file": "air-01-screen-00.mp4",
+    "parts": [
+      {
+        "start": 0,
+        "end": 608,
+        "width": 1920,
+        "quality": 3,
+        "seconds": 461.63,
+        "date": "2026-12-12T22:57:09+00:00",
+        "sha256": "951d20fa7763acd55c022922d28bd9ec54dd834a2a7ec42967effc6849b007a8",
+        "info": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080,
+              "color_range": "tv",
+              "color_space": "bt709",
+              "color_transfer": "bt709",
+              "color_primaries": "bt709",
+              "avg_frame_rate": "60/1",
+              "duration": "10.133333",
+              "nb_frames": "608"
+            }
+          ],
+          "format": {
+            "duration": "10.133333",
+            "size": "12142044"
+          }
+        },
+        "file": "air-01-p1-00-video.mp4",
+        "visual_key": "3d15f71f0f09a3df768240381d8ef11b1d018bb15f09705d8000cfb301d4c438"
+      },
+      {
+        "start": 608,
+        "end": 1200,
+        "width": 1920,
+        "quality": 3,
+        "seconds": 440.163,
+        "date": "2026-12-13T00:04:28+00:00",
+        "sha256": "8af30f8efe95b0840b2dae85548daeeba35db665adaa76fc8ee81b95e2351e3a",
+        "info": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080,
+              "color_range": "tv",
+              "color_space": "bt709",
+              "color_transfer": "bt709",
+              "color_primaries": "bt709",
+              "avg_frame_rate": "60/1",
+              "duration": "9.866667",
+              "nb_frames": "592"
+            }
+          ],
+          "format": {
+            "duration": "9.866667",
+            "size": "10700474"
+          }
+        },
+        "file": "air-01-p2-00-video.mp4",
+        "visual_key": "3d15f71f0f09a3df768240381d8ef11b1d018bb15f09705d8000cfb301d4c438"
+      },
+      {
+        "start": 1200,
+        "end": 2700,
+        "width": 1920,
+        "quality": 3,
+        "seconds": 456.239,
+        "date": "2026-12-13T00:12:09+00:00",
+        "sha256": "46d082f0d78a96b6eee18e850a95dc5ad83e7ae81265af86ac6407cfc09ea357",
+        "info": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080,
+              "color_range": "tv",
+              "color_space": "bt709",
+              "color_transfer": "bt709",
+              "color_primaries": "bt709",
+              "avg_frame_rate": "60/1",
+              "duration": "25.000000",
+              "nb_frames": "1500"
+            }
+          ],
+          "format": {
+            "duration": "25.000000",
+            "size": "31045708"
+          }
+        },
+        "file": "air-01-p3-00-video.mp4",
+        "visual_key": "3d15f71f0f09a3df768240381d8ef11b1d018bb15f09705d8000cfb301d4c438"
+      }
+    ],
+    "visual_key": "3d15f71f0f09a3df768240381d8ef11b1d018bb15f09705d8000cfb301d4c438",
+    "originals": {
+      "too-fly.mp3": "ed8b973cc1f87f586b25ba85563f0dbd2317dde4c3f4a52587ef011cd836bcd8",
+      "1727.wav": "821d4d02b2f986113fdf9cf0abe1a8f5bf2903ffd87b5a132487c7f929520f6b",
+      "1738.wav": "095a8dd391651e62f69d3c9feb9de45c97fe7f8731bca8b449b801d659107d79",
+      "2891.wav": "5ec60d7de3e085642484a0aefdc75d0d7932cd3009a23395d6d1ef19a51ebd2f"
+    },
+    "source_wav_sha256": "ef927c81053ac1f9f5d275d5b374ed5af02010ed4bec8a82c1870e9348d92c1a",
+    "mix_code": {
+      "score": "04e39b9e57f0f324b2a306c3f2bef16746651d6bce78cef09daf4cf92334bf82",
+      "audio": "a0b209b7b81a3abb2f72e4dddde867b3ba2e6cec9048a0ec84d0a42a52044c87",
+      "musicstudy": "3a6202c3e50a9d9dbbc73851878ec6c3b06427c975e1cd595368a7c6b5d04fd7"
+    }
+  },
+  "python": "3.13.17",
+  "ffmpeg": "ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers"
+}

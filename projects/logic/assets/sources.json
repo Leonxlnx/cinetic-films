@@ -1,0 +1,32 @@
+{
+  "bell.mp3": {
+    "url": "https://cdn.freesound.org/previews/267/267900_59530-hq.mp3",
+    "source": "https://freesound.org/people/ChemiCatz/sounds/267900/",
+    "sha256": "86ab685a947b33bffff81412e79076959c103f602e8505a37fea2a0cec194bcb"
+  },
+  "gear.mp3": {
+    "url": "https://cdn.freesound.org/previews/494/494328_470543-hq.mp3",
+    "source": "https://freesound.org/people/stib/sounds/494328/",
+    "sha256": "a61a7a02bf37490cc0977552877d5fb4bcfc5255027ef46e4ff93dbe8a76cbbe"
+  },
+  "gear2.mp3": {
+    "url": "https://cdn.freesound.org/previews/433/433861_7872308-hq.mp3",
+    "source": "https://freesound.org/people/jodybruchon/sounds/433861/",
+    "sha256": "acdafe0f4c8604facad38320b8c4c98bd8c360d6081f299dc7b9d75139c9f699"
+  },
+  "this.mp3": {
+    "url": "https://www.nihilore.com/s/This-Time-is-Precious.mp3",
+    "source": "https://www.nihilore.com/edm",
+    "sha256": "cc9add6227c236bdedc946b9128642dfa8a894faa3e66c31a347cedbc0b9f5d6"
+  },
+  "OFL.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/figtree/OFL.txt",
+    "source": "https://github.com/google/fonts/tree/main/ofl/figtree",
+    "sha256": "140d37233e7f3ce7313798befa9600893bcceaf41a55fa0fa5ad52f7f657a268"
+  },
+  "Figtree.ttf": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/figtree/Figtree%5Bwght%5D.ttf",
+    "source": "https://github.com/google/fonts/tree/main/ofl/figtree",
+    "sha256": "26ad3db9b31ff7dde67a91ff515d022d2f495cd506590699cf264f0bfe6fb714"
+  }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "files": [
+      {
+        "path": "src/motion.js",
+        "plus": 10,
+        "minus": 0,
+        "diff": [
+          "--- src/motion.js",
+          "+++ src/motion.js",
+          "@@ -1,2 +1,12 @@",
+          " const mark = document.querySelector(\"#symbol\");",
+          " const logo = mountSymbol(mark);",
+          "+",
+          "+if (matchMedia(\"(hover: hover)\").matches) {",
+          "+  mark.onpointerenter = logo.open;",
+          "+  mark.onpointerleave = logo.close;",
+          "+  mark.onpointermove = logo.follow;",
+          "+  mark.onfocus = () => {",
+          "+    if (mark.matches(\":focus-visible\")) logo.open();",
+          "+  };",
+          "+  mark.onblur = logo.close;",
+          "+}"
+        ]
+      },
+      {
+        "path": "src/aster.css",
+        "plus": 6,
+        "minus": 0,
+        "diff": [
+          "--- src/aster.css",
+          "+++ src/aster.css",
+          "@@ -21,3 +21,9 @@",
+          "   nav.expanded a { display:block; font-size:12px }",
+          "   nav.expanded { gap:14px }",
+          " }",
+          "+",
+          "+#symbol:focus-visible {",
+          "+  outline: 2px solid #3377d0;",
+          "+  outline-offset: 6px;",
+          "+  border-radius: 12px;",
+          "+}"
+        ]
+      }
+    ],
+    "values": [
+      10,
+      0,
+      6,
+      0
+    ]
+  },
+  {
+    "files": [
+      {
+        "path": "src/motion.js",
+        "plus": 8,
+        "minus": 0,
+        "diff": [
+          "--- src/motion.js",
+          "+++ src/motion.js",
+          "@@ -10,3 +10,11 @@",
+          "   };",
+          "   mark.onblur = logo.close;",
+          " }",
+          "+",
+          "+if (matchMedia(\"(hover: none)\").matches) {",
+          "+  mark.setAttribute(\"aria-pressed\", \"false\");",
+          "+  mark.onclick = () => {",
+          "+    const open = logo.toggle();",
+          "+    mark.setAttribute(\"aria-pressed\", String(open));",
+          "+  };",
+          "+}"
+        ]
+      },
+      {
+        "path": "src/aster.css",
+        "plus": 5,
+        "minus": 0,
+        "diff": [
+          "--- src/aster.css",
+          "+++ src/aster.css",
+          "@@ -27,3 +27,8 @@",
+          "   outline-offset: 6px;",
+          "   border-radius: 12px;",
+          " }",
+          "+",
+          "+#symbol[aria-pressed] {",
+          "+  touch-action: manipulation;",
+          "+  -webkit-tap-highlight-color: transparent;",
+          "+}"
+        ]
+      }
+    ],
+    "values": [
+      8,
+      0,
+      5,
+      0
+    ]
+  }
+]

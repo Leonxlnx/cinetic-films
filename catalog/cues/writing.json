@@ -1,0 +1,306 @@
+[
+  {
+    "frame": 0,
+    "action": "Waiting TTTT · the first six seconds"
+  },
+  {
+    "frame": 3,
+    "action": "A line winds up"
+  },
+  {
+    "frame": 33,
+    "action": "First optical pass"
+  },
+  {
+    "frame": 43,
+    "action": "Spill from the O"
+  },
+  {
+    "frame": 56,
+    "action": "A moment of hesitation"
+  },
+  {
+    "frame": 68,
+    "action": "A moment of hesitation"
+  },
+  {
+    "frame": 79,
+    "action": "A moment of hesitation"
+  },
+  {
+    "frame": 107,
+    "action": "Back to the line"
+  },
+  {
+    "frame": 132,
+    "action": "The dots drop a line"
+  },
+  {
+    "frame": 165,
+    "action": "Backward ink rush"
+  },
+  {
+    "frame": 172,
+    "action": "Negative relief"
+  },
+  {
+    "frame": 180,
+    "action": "Face of back"
+  },
+  {
+    "frame": 221,
+    "action": "Reversing the marker"
+  },
+  {
+    "frame": 262,
+    "action": "Forward paper rush"
+  },
+  {
+    "frame": 266,
+    "action": "Positive relief"
+  },
+  {
+    "frame": 279,
+    "action": "Face of forth"
+  },
+  {
+    "frame": 341,
+    "action": "A phrase in the page"
+  },
+  {
+    "frame": 360,
+    "action": "The hats continue under Notes"
+  },
+  {
+    "frame": 368,
+    "action": "First screening · slate"
+  },
+  {
+    "frame": 450,
+    "action": "Selection begins"
+  },
+  {
+    "frame": 489,
+    "action": "The text selection travels up"
+  },
+  {
+    "frame": 535,
+    "action": "Selection ends"
+  },
+  {
+    "frame": 542,
+    "action": "Writing Tools indicator"
+  },
+  {
+    "frame": 630,
+    "action": "Writing Tools · release"
+  },
+  {
+    "frame": 638,
+    "action": "Menu pressure"
+  },
+  {
+    "frame": 717,
+    "action": "Reading down the choices"
+  },
+  {
+    "frame": 741,
+    "action": "Key Points takes focus"
+  },
+  {
+    "frame": 900,
+    "action": "Key Points · release"
+  },
+  {
+    "frame": 917,
+    "action": "Key Points · middle of three contacts"
+  },
+  {
+    "frame": 932,
+    "action": "Into the three dots"
+  },
+  {
+    "frame": 956,
+    "action": "Bars open to the actual lines"
+  },
+  {
+    "frame": 992,
+    "action": "The note sweeps in"
+  },
+  {
+    "frame": 1072,
+    "action": "Friday lifts off the baseline"
+  },
+  {
+    "frame": 1072,
+    "action": "Edge of the paper"
+  },
+  {
+    "frame": 1080,
+    "action": "Friday takes focus"
+  },
+  {
+    "frame": 1080,
+    "action": "Friday punctuation"
+  },
+  {
+    "frame": 1223,
+    "action": "Pressure returns to the note"
+  },
+  {
+    "frame": 1252,
+    "action": "5 PM lifts off the baseline"
+  },
+  {
+    "frame": 1252,
+    "action": "Edge of the paper"
+  },
+  {
+    "frame": 1260,
+    "action": "5 PM takes focus"
+  },
+  {
+    "frame": 1260,
+    "action": "5 PM punctuation"
+  },
+  {
+    "frame": 1350,
+    "action": "On to the last line"
+  },
+  {
+    "frame": 1387,
+    "action": "Studio B lifts off the baseline"
+  },
+  {
+    "frame": 1387,
+    "action": "Edge of the paper"
+  },
+  {
+    "frame": 1395,
+    "action": "Studio B takes focus"
+  },
+  {
+    "frame": 1395,
+    "action": "Studio B punctuation"
+  },
+  {
+    "frame": 1440,
+    "action": "A longer synth phrase for three short answers"
+  },
+  {
+    "frame": 1524,
+    "action": "Flattening back into type"
+  },
+  {
+    "frame": 1619,
+    "action": "Paper gathering 1"
+  },
+  {
+    "frame": 1634,
+    "action": "Paper gathering 2"
+  },
+  {
+    "frame": 1649,
+    "action": "Paper gathering 3"
+  },
+  {
+    "frame": 1672,
+    "action": "Triplet expansion"
+  },
+  {
+    "frame": 1726,
+    "action": "A dot enters d"
+  },
+  {
+    "frame": 1748,
+    "action": "A dot enters P"
+  },
+  {
+    "frame": 1755,
+    "action": "Bullet 1 settles"
+  },
+  {
+    "frame": 1755,
+    "action": "Paper under the bullet"
+  },
+  {
+    "frame": 1771,
+    "action": "A dot enters B"
+  },
+  {
+    "frame": 1778,
+    "action": "Bullet 2 settles"
+  },
+  {
+    "frame": 1778,
+    "action": "Paper under the bullet"
+  },
+  {
+    "frame": 1800,
+    "action": "Bullet 3 settles"
+  },
+  {
+    "frame": 1800,
+    "action": "Paper under the bullet"
+  },
+  {
+    "frame": 1874,
+    "action": "Returning to Notes"
+  },
+  {
+    "frame": 1901,
+    "action": "First screening · slate returns"
+  },
+  {
+    "frame": 2020,
+    "action": "Read all three"
+  },
+  {
+    "frame": 2050,
+    "action": "Only the points remain"
+  },
+  {
+    "frame": 2086,
+    "action": "Three into one line"
+  },
+  {
+    "frame": 2149,
+    "action": "The dot in Right."
+  },
+  {
+    "frame": 2160,
+    "action": "The ending of Waiting TTTT"
+  },
+  {
+    "frame": 2171,
+    "action": "The dot in point"
+  },
+  {
+    "frame": 2183,
+    "action": "Pencil catches the last word"
+  },
+  {
+    "frame": 2194,
+    "action": "The dot in the final stop"
+  },
+  {
+    "frame": 2307,
+    "action": "Set the type"
+  },
+  {
+    "frame": 2329,
+    "action": "A last optical pass"
+  },
+  {
+    "frame": 2359,
+    "action": "Writing Tools in place"
+  },
+  {
+    "frame": 2377,
+    "action": "The i in Intelligence"
+  },
+  {
+    "frame": 2519,
+    "action": "The pen closes"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "path": "assets/icons/bbtSettings-off.png",
+  "url": "https://raw.githubusercontent.com/Stellarium/stellarium/v26.3/data/gui/bbtSettings-off.png",
+  "source": "https://github.com/Stellarium/stellarium/blob/v26.3/data/gui/bbtSettings-off.png",
+  "kind": "interface reference",
+  "bytes": 5907,
+  "sha256": "b076fb7d961bc38bedffe02bdff5b477f0a5005460404ff36e8a43f4f51a5184"
+}

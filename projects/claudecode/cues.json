@@ -1,0 +1,98 @@
+[
+  {
+    "frame": 75,
+    "action": "The two banks of peaks close over the name."
+  },
+  {
+    "frame": 209,
+    "action": "The first request is fully typed."
+  },
+  {
+    "frame": 292,
+    "action": "Return sends the waveform request."
+  },
+  {
+    "frame": 319,
+    "action": "The insertion point catches on the player ruler."
+  },
+  {
+    "frame": 397,
+    "action": "The pointer reaches the playing waveform."
+  },
+  {
+    "frame": 444,
+    "action": "The waveform strokes resolve into rows of code."
+  },
+  {
+    "frame": 552,
+    "action": "Claude finishes reading player.js."
+  },
+  {
+    "frame": 596,
+    "action": "Claude finishes reading waveform.js."
+  },
+  {
+    "frame": 699,
+    "action": "The source opens below the preview call."
+  },
+  {
+    "frame": 855,
+    "action": "The proposed seek call settles in the added line."
+  },
+  {
+    "frame": 1109,
+    "action": "The user approves the edit once."
+  },
+  {
+    "frame": 1232,
+    "action": "The follow-up asking for edge tests is complete."
+  },
+  {
+    "frame": 1313,
+    "action": "Return sends the request to test both ends."
+  },
+  {
+    "frame": 1394,
+    "action": "The user allows the test command."
+  },
+  {
+    "frame": 1472,
+    "action": "The drag before the track stops at zero."
+  },
+  {
+    "frame": 1543,
+    "action": "The playhead reaches the halfway test point."
+  },
+  {
+    "frame": 1604,
+    "action": "The far edge stops the final test drag."
+  },
+  {
+    "frame": 1666,
+    "action": "The terminal reports three passing tests."
+  },
+  {
+    "frame": 1860,
+    "action": "The player starts the five-bar excerpt."
+  },
+  {
+    "frame": 2063,
+    "action": "The playhead reaches the pickup."
+  },
+  {
+    "frame": 2098,
+    "action": "The pointer grabs the playhead."
+  },
+  {
+    "frame": 2171,
+    "action": "The playhead is released and normal playback resumes."
+  },
+  {
+    "frame": 2295,
+    "action": "The same pickup plays again after the rewind."
+  },
+  {
+    "frame": 2557,
+    "action": "The product name resolves beside the mark."
+  }
+]

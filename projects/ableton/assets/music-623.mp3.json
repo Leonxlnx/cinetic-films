@@ -1,0 +1,15 @@
+{
+  "title": "Deep Urban",
+  "artist": "Eugenio Mininni",
+  "bpm": 124.0,
+  "grid_start_s": 0.48,
+  "tags": "driving, hypnotic, minimal, confident",
+  "audio": {
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 2
+  },
+  "seconds": 288.69229,
+  "sha256": "ac7e28f0cdd6c607df199c759f34ca66cfebd881ea61c26473fb4cecebe64fa8",
+  "license": "Mixkit Stock Music Free License"
+}

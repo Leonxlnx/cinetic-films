@@ -1,0 +1,370 @@
+[
+  {
+    "frame": 36,
+    "action": "Hinge begins to open",
+    "delay_ms": 0.0,
+    "correlation": 0.1032,
+    "next_peak": 0.0487,
+    "evidence": "match"
+  },
+  {
+    "frame": 77,
+    "action": "The forewings spread",
+    "delay_ms": 0.0,
+    "correlation": 0.1902,
+    "next_peak": 0.033,
+    "evidence": "match"
+  },
+  {
+    "frame": 149,
+    "action": "Spotlight key makes contact",
+    "delay_ms": 4.667,
+    "correlation": 0.5543,
+    "next_peak": 0.1094,
+    "evidence": "match"
+  },
+  {
+    "frame": 155,
+    "action": "Spotlight key rebounds",
+    "delay_ms": 0.0,
+    "correlation": 0.1694,
+    "next_peak": 0.156,
+    "evidence": "ambiguous"
+  },
+  {
+    "frame": 205,
+    "action": "Type “M” in Spotlight",
+    "delay_ms": 3.0,
+    "correlation": 0.2992,
+    "next_peak": 0.1223,
+    "evidence": "match"
+  },
+  {
+    "frame": 213,
+    "action": "Type “o” in Spotlight",
+    "delay_ms": 3.0,
+    "correlation": 0.6836,
+    "next_peak": 0.0765,
+    "evidence": "match"
+  },
+  {
+    "frame": 220,
+    "action": "Type “r” in Spotlight",
+    "delay_ms": 3.0,
+    "correlation": 0.5249,
+    "next_peak": 0.078,
+    "evidence": "match"
+  },
+  {
+    "frame": 228,
+    "action": "Type “p” in Spotlight",
+    "delay_ms": 3.0,
+    "correlation": 0.5039,
+    "next_peak": 0.071,
+    "evidence": "match"
+  },
+  {
+    "frame": 237,
+    "action": "Type “h” in Spotlight",
+    "delay_ms": 3.0,
+    "correlation": 0.5881,
+    "next_peak": 0.0483,
+    "evidence": "match"
+  },
+  {
+    "frame": 245,
+    "action": "Type “o” in Spotlight",
+    "delay_ms": 3.0,
+    "correlation": 0.3711,
+    "next_peak": 0.0419,
+    "evidence": "match"
+  },
+  {
+    "frame": 281,
+    "action": "Press the Morpho search result",
+    "delay_ms": 0.0,
+    "correlation": 0.2282,
+    "next_peak": 0.1691,
+    "evidence": "match"
+  },
+  {
+    "frame": 291,
+    "action": "Second press opens the folder",
+    "delay_ms": 0.0,
+    "correlation": 0.2492,
+    "next_peak": 0.0846,
+    "evidence": "match"
+  },
+  {
+    "frame": 356,
+    "action": "Select Pearl in Gallery",
+    "delay_ms": 23.104,
+    "correlation": 0.239,
+    "next_peak": 0.2109,
+    "evidence": "match"
+  },
+  {
+    "frame": 383,
+    "action": "Preview Detail in Gallery",
+    "delay_ms": 0.0,
+    "correlation": 0.3247,
+    "next_peak": 0.0388,
+    "evidence": "match"
+  },
+  {
+    "frame": 411,
+    "action": "Select Azure in Gallery",
+    "delay_ms": 0.0,
+    "correlation": 0.3696,
+    "next_peak": 0.0959,
+    "evidence": "match"
+  },
+  {
+    "frame": 451,
+    "action": "Press Space to start Quick Look",
+    "delay_ms": 1.833,
+    "correlation": 0.6192,
+    "next_peak": 0.0592,
+    "evidence": "match"
+  },
+  {
+    "frame": 460,
+    "action": "Quick Look opens the movie",
+    "delay_ms": 0.0,
+    "correlation": 0.2019,
+    "next_peak": 0.0618,
+    "evidence": "match"
+  },
+  {
+    "frame": 562,
+    "action": "Choose Trim in Quick Look",
+    "delay_ms": 0.0,
+    "correlation": 0.2776,
+    "next_peak": 0.0765,
+    "evidence": "match"
+  },
+  {
+    "frame": 600,
+    "action": "Take the leading handle",
+    "delay_ms": 3.167,
+    "correlation": 0.4487,
+    "next_peak": 0.0713,
+    "evidence": "match"
+  },
+  {
+    "frame": 654,
+    "action": "Release at 1 second",
+    "delay_ms": 0.0,
+    "correlation": 0.375,
+    "next_peak": 0.1494,
+    "evidence": "match"
+  },
+  {
+    "frame": 712,
+    "action": "Take the trailing handle",
+    "delay_ms": 1.833,
+    "correlation": 0.2266,
+    "next_peak": 0.0709,
+    "evidence": "match"
+  },
+  {
+    "frame": 769,
+    "action": "Release at 6 seconds",
+    "delay_ms": 0.0,
+    "correlation": 0.115,
+    "next_peak": 0.1073,
+    "evidence": "ambiguous"
+  },
+  {
+    "frame": 824,
+    "action": "Choose Done",
+    "delay_ms": 1.229,
+    "correlation": 0.4595,
+    "next_peak": 0.0791,
+    "evidence": "match"
+  },
+  {
+    "frame": 908,
+    "action": "Pick up the trimmed movie",
+    "delay_ms": 0.0,
+    "correlation": 0.5989,
+    "next_peak": 0.0618,
+    "evidence": "match"
+  },
+  {
+    "frame": 939,
+    "action": "Hold Command",
+    "delay_ms": 3.5,
+    "correlation": 0.249,
+    "next_peak": 0.1072,
+    "evidence": "match"
+  },
+  {
+    "frame": 961,
+    "action": "Press Tab",
+    "delay_ms": 1.333,
+    "correlation": 0.8791,
+    "next_peak": 0.1936,
+    "evidence": "match"
+  },
+  {
+    "frame": 1034,
+    "action": "Snap Azure to the end of Detail",
+    "delay_ms": 0.0,
+    "correlation": 0.2666,
+    "next_peak": 0.1366,
+    "evidence": "match"
+  },
+  {
+    "frame": 1110,
+    "action": "Set the playhead for Amber",
+    "delay_ms": 0.0,
+    "correlation": 0.2728,
+    "next_peak": 0.1878,
+    "evidence": "match"
+  },
+  {
+    "frame": 1137,
+    "action": "Drag the Amber range",
+    "delay_ms": 2.167,
+    "correlation": 0.5536,
+    "next_peak": 0.2453,
+    "evidence": "match"
+  },
+  {
+    "frame": 1175,
+    "action": "Finish the range",
+    "delay_ms": 30.896,
+    "correlation": 0.092,
+    "next_peak": 0.0915,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1199,
+    "action": "Press Q to connect Amber",
+    "delay_ms": 2.792,
+    "correlation": 0.273,
+    "next_peak": 0.1225,
+    "evidence": "match"
+  },
+  {
+    "frame": 1256,
+    "action": "Set the next connection point",
+    "delay_ms": 28.708,
+    "correlation": 0.1996,
+    "next_peak": 0.1876,
+    "evidence": "ambiguous"
+  },
+  {
+    "frame": 1321,
+    "action": "Pick up Pearl in the browser",
+    "delay_ms": 1.396,
+    "correlation": 0.5977,
+    "next_peak": 0.0739,
+    "evidence": "match"
+  },
+  {
+    "frame": 1387,
+    "action": "Release Pearl above Amber",
+    "delay_ms": 0.0,
+    "correlation": 0.1331,
+    "next_peak": 0.1156,
+    "evidence": "ambiguous"
+  },
+  {
+    "frame": 1442,
+    "action": "Stop the playhead on the composite",
+    "delay_ms": 0.0,
+    "correlation": 0.1778,
+    "next_peak": 0.0572,
+    "evidence": "match"
+  },
+  {
+    "frame": 1485,
+    "action": "Select Amber",
+    "delay_ms": 0.0,
+    "correlation": 0.1781,
+    "next_peak": 0.1295,
+    "evidence": "match"
+  },
+  {
+    "frame": 1510,
+    "action": "Hold Command",
+    "delay_ms": 0.542,
+    "correlation": 0.6667,
+    "next_peak": 0.0662,
+    "evidence": "match"
+  },
+  {
+    "frame": 1527,
+    "action": "Press 6 to open the Color inspector",
+    "delay_ms": 2.167,
+    "correlation": 0.5454,
+    "next_peak": 0.0562,
+    "evidence": "match"
+  },
+  {
+    "frame": 1575,
+    "action": "Take the saturation slider",
+    "delay_ms": 0.0,
+    "correlation": 0.2546,
+    "next_peak": 0.1119,
+    "evidence": "match"
+  },
+  {
+    "frame": 1650,
+    "action": "Release the saturation slider",
+    "delay_ms": 0.0,
+    "correlation": 0.2293,
+    "next_peak": 0.119,
+    "evidence": "match"
+  },
+  {
+    "frame": 1730,
+    "action": "Set the playhead at the start",
+    "delay_ms": 0.0,
+    "correlation": 0.1445,
+    "next_peak": 0.0874,
+    "evidence": "match"
+  },
+  {
+    "frame": 1796,
+    "action": "Choose Play Full Screen",
+    "delay_ms": 2.0,
+    "correlation": 0.3424,
+    "next_peak": 0.094,
+    "evidence": "match"
+  },
+  {
+    "frame": 1875,
+    "action": "Azure opens into view",
+    "delay_ms": 62.542,
+    "correlation": 0.0904,
+    "next_peak": 0.0832,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1936,
+    "action": "Amber crosses the right frame edge",
+    "delay_ms": -52.688,
+    "correlation": 0.0691,
+    "next_peak": 0.0439,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1988,
+    "action": "Pearl crosses the left frame edge",
+    "delay_ms": 9.917,
+    "correlation": 0.1066,
+    "next_peak": 0.0838,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2130,
+    "action": "The display comes back into view",
+    "delay_ms": -23.625,
+    "correlation": 0.0827,
+    "next_peak": 0.0783,
+    "evidence": "weak"
+  }
+]

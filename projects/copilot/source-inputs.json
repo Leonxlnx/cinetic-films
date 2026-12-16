@@ -1,0 +1,346 @@
+{
+  "mona": {
+    "title": "Mona Sans variable 2.0.27",
+    "creator": "The Mona Sans Project Authors",
+    "page": "https://github.com/github/mona-sans/releases/tag/v2.0.27",
+    "source": "https://github.com/github/mona-sans/releases/download/v2.0.27/mona-sans-variable-v2.0.27.zip",
+    "license": "https://openfontlicense.org/open-font-license-official-text/",
+    "changes": "Optical instances and pair spacing.",
+    "files": [
+      {
+        "path": "copilot/source/MonaSansVF[wdth,opsz,wght].ttf",
+        "sha256": "9d96bf1303b964cc9101ea2419de780204cb6ace16375b017b66d1fe98a3a435",
+        "size": 774188
+      }
+    ]
+  },
+  "codicons": {
+    "title": "Codicons for Visual Studio Code",
+    "creator": "Microsoft",
+    "page": "https://github.com/microsoft/vscode-codicons",
+    "source": "https://registry.npmjs.org/@vscode/codicons/-/codicons-0.0.46-24.tgz",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Scale and color changes. The engraved Tab is a distance field based on its silhouette.",
+    "files": [
+      {
+        "path": "copilot/source/codicons/account.svg",
+        "sha256": "dcc60807438a20e22df9f3175487190c3a12a1b14f8f57abafdb91a57c0dc01e",
+        "size": 660
+      },
+      {
+        "path": "copilot/source/codicons/arrow-down.svg",
+        "sha256": "f94113b5bcc60685eb4fe87927b6249e3640c6db406bb936d56b230957f41135",
+        "size": 526
+      },
+      {
+        "path": "copilot/source/codicons/check.svg",
+        "sha256": "58e1762d74142ee78ee2422ae46498c1059e4f4812f9c7514e422a1f8d80235d",
+        "size": 438
+      },
+      {
+        "path": "copilot/source/codicons/chevron-down.svg",
+        "sha256": "d98010cf4a4a2f830da7d7686535295fe224b8d5e4c1e92fb79913329af4e47b",
+        "size": 435
+      },
+      {
+        "path": "copilot/source/codicons/chevron-right.svg",
+        "sha256": "f57be224b89aab6a03908b726ffa643f32e6709119b780eba486005180772bf2",
+        "size": 437
+      },
+      {
+        "path": "copilot/source/codicons/close.svg",
+        "sha256": "4018c01e5d50c8ec061fb71781f5f7140433a96e0d02f23a4ce7c627589b5d24",
+        "size": 713
+      },
+      {
+        "path": "copilot/source/codicons/collapse-all.svg",
+        "sha256": "5e61ec6c422a69d4073a4844847aaa770f39a0e19f902aa65a9f824a82e894d8",
+        "size": 652
+      },
+      {
+        "path": "copilot/source/codicons/comment.svg",
+        "sha256": "1a3a9e749deaf48bcc0a17b6647fd2dc70bf689cba58eee80e469c447f2f9d22",
+        "size": 475
+      },
+      {
+        "path": "copilot/source/codicons/debug-alt.svg",
+        "sha256": "d04c26f5a4637e7921bd44eacfc186cfe00feb09012dd38f2718ec5c094e3883",
+        "size": 1775
+      },
+      {
+        "path": "copilot/source/codicons/ellipsis.svg",
+        "sha256": "e993dba6f9d71feb33e85400ce881822559b435f002abe0254358923a8cf1cf3",
+        "size": 433
+      },
+      {
+        "path": "copilot/source/codicons/extensions.svg",
+        "sha256": "d69ffbb60b33ff0d9b47ae4560ce487dcd042288f18f5aec401108a795939274",
+        "size": 1339
+      },
+      {
+        "path": "copilot/source/codicons/files.svg",
+        "sha256": "0dd44db0b3d654216ab9ac7130e55dc9113bffad4d8debfdb25f80e556d9f1e6",
+        "size": 663
+      },
+      {
+        "path": "copilot/source/codicons/keyboard-tab.svg",
+        "sha256": "265b5ed1589ef140e8fd3445b443dd99e4261ac11a374845abdc0731600e1638",
+        "size": 1361
+      },
+      {
+        "path": "copilot/source/codicons/play.svg",
+        "sha256": "e492d76f76d2afb3c2de962656f04dcb5b1cc09dc0920672435ce80d7bca3379",
+        "size": 477
+      },
+      {
+        "path": "copilot/source/codicons/python.svg",
+        "sha256": "172daa0cee304c5d4d8f067f9c21432e0d11a68f04fec094ddc7582d59c039dd",
+        "size": 2733
+      },
+      {
+        "path": "copilot/source/codicons/search.svg",
+        "sha256": "ea26083bb6dd49a42a1a6fe13cd9613022442a002f11c8247476c32b7eab7dfe",
+        "size": 542
+      },
+      {
+        "path": "copilot/source/codicons/settings-gear.svg",
+        "sha256": "fc7d0ccb2d7a74e74e37ce1ba833e31fef326f9e07ce5f74bc17acb64c087669",
+        "size": 3674
+      },
+      {
+        "path": "copilot/source/codicons/source-control.svg",
+        "sha256": "c713daf14e7ce871e0d80f7c1ad6732aa14b3a57dcfa02a294fc7d30ece800ba",
+        "size": 1116
+      },
+      {
+        "path": "copilot/source/codicons/split-horizontal.svg",
+        "sha256": "329ac127b76c970e283e8c573b71e6cafd8f555c9198d9b41ab2cb99ad88d9bc",
+        "size": 395
+      },
+      {
+        "path": "copilot/source/codicons/symbol-namespace.svg",
+        "sha256": "599119a929d894146c16ad07bda6ed053b53deef86825b368ba6f863ceee2f92",
+        "size": 1501
+      }
+    ]
+  },
+  "music": {
+    "title": "Wallpaper",
+    "creator": "Kevin MacLeod",
+    "isrc": "USUAN1100843",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100843",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Excerpt, fades, stereo mix and synchronization to the film.",
+    "files": [
+      {
+        "path": "copilot/source/Wallpaper.mp3",
+        "sha256": "9fa810e5193c88f1b360537366f210f16c2588106d5292f0659e9957fa274f96",
+        "size": 8804339
+      }
+    ]
+  },
+  "interface": {
+    "title": "Interface Sounds",
+    "creator": "Kenney",
+    "page": "https://opengameart.org/content/interface-sounds",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Trim, filtering, speed, stereo placement and layering.",
+    "files": [
+      {
+        "path": "assets/kenney-interface/bong_001.ogg",
+        "sha256": "d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710",
+        "size": 4848
+      },
+      {
+        "path": "assets/kenney-interface/click_001.ogg",
+        "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+        "size": 4876
+      },
+      {
+        "path": "assets/kenney-interface/click_002.ogg",
+        "sha256": "adcd1f4adc35f1b41bc1b5bbefeff7aa44f2f3f0d96d3199b544140c7c1e761c",
+        "size": 4275
+      },
+      {
+        "path": "assets/kenney-interface/click_003.ogg",
+        "sha256": "2fa929138bc3a0f432696588f66eac94b8f6d463905ec8808c6461ce4b054292",
+        "size": 4371
+      },
+      {
+        "path": "assets/kenney-interface/click_004.ogg",
+        "sha256": "09e2c1b643b71b9aff9932b4e02d78db116446b9a14b00a5b2a9b28d2668fd8e",
+        "size": 4486
+      },
+      {
+        "path": "assets/kenney-interface/click_005.ogg",
+        "sha256": "a3ee7ebb036bc3cdc218ae52bb27548c4f49bcf07505274f8b61b1af8236acc2",
+        "size": 4410
+      },
+      {
+        "path": "assets/kenney-interface/maximize_007.ogg",
+        "sha256": "3400931f3f3a1e9cf253efef9069bcdf053edd2234e4ee9bf88977c389943484",
+        "size": 8097
+      },
+      {
+        "path": "assets/kenney-interface/scratch_004.ogg",
+        "sha256": "26009c67ef90ee7a5a2bc458ef9e7f5a9da83da9397a830cff9e4a1813914687",
+        "size": 16478
+      },
+      {
+        "path": "assets/kenney-interface/scroll_003.ogg",
+        "sha256": "c2fecaa6e37c73d7141d0bd303d1c2231428d97c19ce83d50236a56804818643",
+        "size": 29488
+      },
+      {
+        "path": "assets/kenney-interface/switch_004.ogg",
+        "sha256": "541c19cc1ab712a9efc5765df602e7d0da09d9cafdd297ce1e19b092289fd62f",
+        "size": 7248
+      },
+      {
+        "path": "assets/kenney-interface/switch_005.ogg",
+        "sha256": "e94dfab6fd6558068ab3ea97e22e4b4f16b83ee440e6abf33ec4c4e9fbe8a70e",
+        "size": 7814
+      },
+      {
+        "path": "assets/kenney-interface/switch_006.ogg",
+        "sha256": "2676ddc4e341ee557b4d1dc8767ef8655540d66fb3ded6a1614080dbc4dc6f18",
+        "size": 7873
+      },
+      {
+        "path": "assets/kenney-interface/switch_007.ogg",
+        "sha256": "eeaf60c2abc7e1b715e2b032401bcbf6b3753b77f96b238f861a034a75515967",
+        "size": 7921
+      },
+      {
+        "path": "assets/kenney-interface/tick_001.ogg",
+        "sha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230",
+        "size": 4497
+      },
+      {
+        "path": "assets/kenney-interface/tick_002.ogg",
+        "sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b",
+        "size": 4514
+      },
+      {
+        "path": "assets/kenney-interface/tick_004.ogg",
+        "sha256": "0253d5f7d8d2afbbc370eac2a4539bb844239f0c98343e516d376b137c06d27c",
+        "size": 5031
+      },
+      {
+        "path": "assets/kenney-interface/toggle_004.ogg",
+        "sha256": "d7bf2236fc95a0fe1e3b278259392bcb062644e2d4ec5f9c96f7c09a9928262f",
+        "size": 6695
+      }
+    ]
+  },
+  "paper": {
+    "title": "10 Book Page Flips",
+    "creator": "StarNinjas",
+    "page": "https://opengameart.org/content/10-book-page-flips",
+    "source": "https://opengameart.org/sites/default/files/book_flips_-_starninjas.zip",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Trim, filtering, speed, stereo placement and layering.",
+    "files": [
+      {
+        "path": "copilot/source/book_flip.4.ogg",
+        "sha256": "4b66e2f2222ad5365f417cdb66a14c81254f4ccac59598e2b9cf334cbca136c4",
+        "size": 11763
+      },
+      {
+        "path": "copilot/source/book_flip.5.ogg",
+        "sha256": "3fd510b29e52ea6f47a87472707d1e159b09dfeada5ae9e25a3525071ecc2a6a",
+        "size": 14801
+      },
+      {
+        "path": "copilot/source/book_flip.6.ogg",
+        "sha256": "f8ce9310329ca2134ce95226feb6aada0b577c55d0fc0a05155d6f9da628d41b",
+        "size": 12248
+      },
+      {
+        "path": "copilot/source/book_flip.8.ogg",
+        "sha256": "0a39301fbbd9cf422148bebab3c1c8b5bd9eaf08dd780d98832d0ebacbefb35e",
+        "size": 11818
+      }
+    ]
+  },
+  "keys": {
+    "title": "Keyboard Soundpack #1 [Typing and Single Keystrokes]",
+    "creator": "unicaegames",
+    "page": "https://opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes",
+    "source": "https://opengameart.org/sites/default/files/unicae_games_keyboard_soundpack_1_0.zip",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Trim, filtering, speed, stereo placement and layering.",
+    "files": [
+      {
+        "path": "copilot/source/keypress-002.wav",
+        "sha256": "f58f93430c1ad434feb341a89b89740ccad75e7a775d778d91b7f206e0acbe8e",
+        "size": 25260
+      },
+      {
+        "path": "copilot/source/keypress-003.wav",
+        "sha256": "d67cf9547d99fc65c815c4c68fa9181e0af71419761cbb1d1f0a10eb8491a8d2",
+        "size": 25260
+      },
+      {
+        "path": "copilot/source/keypress-006.wav",
+        "sha256": "419bde001e7ed1cae63b84f60c803fb024a0254e1afe65e59d8c6d8ad4196eb7",
+        "size": 25260
+      },
+      {
+        "path": "copilot/source/keypress-007.wav",
+        "sha256": "522834f471e6c2935fd1e6a28042c0864925556efbec32c36d7c7a98026d4bfc",
+        "size": 25260
+      },
+      {
+        "path": "copilot/source/keypress-009.wav",
+        "sha256": "25595c1d1e0e18aada04dce3a651dc2c499f1fbc2647c1ab0b3c4e718275b16b",
+        "size": 25260
+      },
+      {
+        "path": "copilot/source/keypress-010.wav",
+        "sha256": "3a65bf93ec554b068b0a64d11d2bb521cd54e7a9e7ef3362a670efb1e410f0dc",
+        "size": 25260
+      },
+      {
+        "path": "copilot/source/keypress-012.wav",
+        "sha256": "79de7a9cc035ca4204600a52281129be9f258b1d903c88279b1e7128e57ba86c",
+        "size": 25260
+      },
+      {
+        "path": "copilot/source/keypress-020.wav",
+        "sha256": "056b14dea2cc590e817851d93f910b0ba918cd9179bbb4d2b39b4db92c0d505f",
+        "size": 25260
+      },
+      {
+        "path": "copilot/source/keypress-025.wav",
+        "sha256": "bd3f9c7f28df223592fd6b3ae3c8c6f6f0fa5d899e66492825ee7b5dd4a3a9dc",
+        "size": 25260
+      },
+      {
+        "path": "copilot/source/keypress-028.wav",
+        "sha256": "a324dd279d5422bc2328e49122cdd39d071faccaf109332602f6ede13686ada7",
+        "size": 25260
+      },
+      {
+        "path": "copilot/source/keypress-030.wav",
+        "sha256": "355fb80cc1a40165de17c7653eed643da30afbb87f444d74c2eb0119adeec4f5",
+        "size": 25260
+      }
+    ]
+  },
+  "map": {
+    "title": "Opening and Closing a Map Sounds",
+    "creator": "Julie Damsgaard/Spring Spring/Spring Enterprises",
+    "page": "https://opengameart.org/content/opening-and-closing-a-map-sounds",
+    "source": "https://opengameart.org/sites/default/files/snd_close_map.wav",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Trim, filtering, speed, stereo placement and layering.",
+    "files": [
+      {
+        "path": "copilot/source/snd_close_map.wav",
+        "sha256": "cf0f53aa3ce6ff522527bbdffa610f56bbcdc91d1b93dc7541ff3c279d34c4d1",
+        "size": 623978
+      }
+    ]
+  }
+}

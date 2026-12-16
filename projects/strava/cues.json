@@ -1,0 +1,1333 @@
+[
+  {
+    "frame": 0,
+    "beat": 0.0,
+    "action": "Distant valley bells",
+    "bus": "air",
+    "source": "wind.wav",
+    "source_s": 3.3,
+    "source_duration": 9.3,
+    "source_sync_s": 0.0,
+    "source_reverse": false,
+    "rate": 1.0,
+    "timeline_s": 0.0,
+    "peak_dB": -25.5,
+    "hp_hz": 125,
+    "lp_hz": 6000,
+    "fade_s": [
+      0.38,
+      0.75
+    ],
+    "pan": -0.16,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 1,
+    "beat": 0.04,
+    "action": "Rear hub winds up",
+    "bus": "wheel",
+    "source": "freewheel.mp3",
+    "source_s": 2.45,
+    "source_duration": 1.22,
+    "source_sync_s": 0.0,
+    "source_reverse": false,
+    "rate": 0.84,
+    "timeline_s": 0.016667,
+    "peak_dB": -14.5,
+    "hp_hz": 680,
+    "lp_hz": 14600,
+    "fade_s": [
+      0.045,
+      0.26
+    ],
+    "pan": [
+      -0.26,
+      0.11
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 23,
+    "beat": 0.83,
+    "action": "Ratchet catches",
+    "bus": "contact",
+    "source": "fx-2857.wav",
+    "source_s": 0.0,
+    "source_duration": 0.26,
+    "source_sync_s": 0.0143,
+    "source_reverse": false,
+    "rate": 0.87,
+    "timeline_s": 0.366897,
+    "peak_dB": -9.6,
+    "hp_hz": 180,
+    "lp_hz": 10200,
+    "fade_s": [
+      0.001,
+      0.036
+    ],
+    "pan": 0.1,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 23,
+    "beat": 0.84,
+    "action": "Cadence downstroke",
+    "bus": "contact",
+    "source": "fx-563.wav",
+    "source_s": 0.078,
+    "source_duration": 0.69,
+    "source_sync_s": 0.082,
+    "source_reverse": false,
+    "rate": 1.11,
+    "timeline_s": 0.309459,
+    "peak_dB": -16.3,
+    "hp_hz": 55,
+    "lp_hz": 320,
+    "fade_s": [
+      0.018,
+      0.26
+    ],
+    "pan": 0.0,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 31,
+    "beat": 1.13,
+    "action": "Steel links under load",
+    "bus": "wheel",
+    "source": "pedal.mp3",
+    "source_s": 3.61,
+    "source_duration": 0.91,
+    "source_sync_s": 0.107,
+    "source_reverse": false,
+    "rate": 0.97,
+    "timeline_s": 0.406357,
+    "peak_dB": -15.8,
+    "hp_hz": 360,
+    "lp_hz": 11900,
+    "fade_s": [
+      0.035,
+      0.2
+    ],
+    "pan": 0.04,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 52,
+    "beat": 1.89,
+    "action": "Road under the wheel",
+    "bus": "wheel",
+    "source": "road.wav",
+    "source_s": 8.4,
+    "source_duration": 1.31,
+    "source_sync_s": 0.0,
+    "source_reverse": false,
+    "rate": 1.0,
+    "timeline_s": 0.866667,
+    "peak_dB": -19.05,
+    "hp_hz": 182,
+    "lp_hz": 1850,
+    "fade_s": [
+      0.11,
+      0.25
+    ],
+    "pan": [
+      0.22,
+      -0.23
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 55,
+    "beat": 2.0,
+    "action": "Music enters under the tyre",
+    "bus": "music",
+    "source": "music-620.mp3",
+    "source_s": 0.002663,
+    "source_duration": 30.909091,
+    "timeline_s": 0.909091
+  },
+  {
+    "frame": 56,
+    "beat": 2.06,
+    "action": "Tyre sweeps across lens",
+    "bus": "motion",
+    "source": "fx-166.wav",
+    "source_s": 0.04,
+    "source_duration": 0.62,
+    "source_sync_s": 0.29,
+    "source_reverse": false,
+    "rate": 0.9,
+    "timeline_s": 0.611111,
+    "peak_dB": -19.35,
+    "hp_hz": 145,
+    "lp_hz": 6200,
+    "fade_s": [
+      0.04,
+      0.25
+    ],
+    "pan": [
+      -0.3,
+      0.3
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 88,
+    "beat": 3.21,
+    "action": "Short intake of breath",
+    "bus": "breath",
+    "source": "breath.mp3",
+    "source_s": 2.81,
+    "source_duration": 0.61,
+    "source_sync_s": 0.215,
+    "source_reverse": false,
+    "rate": 0.91,
+    "timeline_s": 1.230403,
+    "peak_dB": -17.9,
+    "hp_hz": 134,
+    "lp_hz": 7000,
+    "fade_s": [
+      0.045,
+      0.16
+    ],
+    "pan": 0.07,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 109,
+    "beat": 4.0,
+    "action": "The first ridge",
+    "bus": "motion",
+    "source": "fx-1482.wav",
+    "source_s": 0.19,
+    "source_duration": 2.06,
+    "source_sync_s": 0.77,
+    "source_reverse": false,
+    "rate": 1.19,
+    "timeline_s": 1.169608,
+    "peak_dB": -14.1,
+    "hp_hz": 80,
+    "lp_hz": 8200,
+    "fade_s": [
+      0.17,
+      0.48
+    ],
+    "pan": [
+      -0.17,
+      0.15
+    ],
+    "duck_dB": 1.15,
+    "gainshape": null
+  },
+  {
+    "frame": 143,
+    "beat": 5.25,
+    "action": "Open air",
+    "bus": "air",
+    "source": "wind.wav",
+    "source_s": 31.7,
+    "source_duration": 3.54,
+    "source_sync_s": 0.0,
+    "source_reverse": false,
+    "rate": 1.0,
+    "timeline_s": 2.383333,
+    "peak_dB": -23.1,
+    "hp_hz": 96,
+    "lp_hz": 6100,
+    "fade_s": [
+      0.36,
+      0.71
+    ],
+    "pan": 0.0,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 217,
+    "beat": 7.96,
+    "action": "Shifting under load",
+    "bus": "wheel",
+    "source": "pedal.mp3",
+    "source_s": 13.99,
+    "source_duration": 1.79,
+    "source_sync_s": 0.294,
+    "source_reverse": false,
+    "rate": 0.78,
+    "timeline_s": 3.239744,
+    "peak_dB": -13.6,
+    "hp_hz": 306,
+    "lp_hz": 10500,
+    "fade_s": [
+      0.18,
+      0.24
+    ],
+    "pan": [
+      0.15,
+      -0.21
+    ],
+    "duck_dB": 1.35,
+    "gainshape": null
+  },
+  {
+    "frame": 222,
+    "beat": 8.14,
+    "action": "Freehub pawl",
+    "bus": "contact",
+    "source": "fx-2857.wav",
+    "source_s": 0,
+    "source_duration": 0.24,
+    "source_sync_s": 0.0143,
+    "source_reverse": false,
+    "rate": 1.37,
+    "timeline_s": 3.689562,
+    "peak_dB": -14.9,
+    "hp_hz": 390,
+    "lp_hz": 13700,
+    "fade_s": [
+      0.002,
+      0.048
+    ],
+    "pan": -0.17,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 268,
+    "beat": 9.84,
+    "action": "Breath at the crank",
+    "bus": "breath",
+    "source": "breath.mp3",
+    "source_s": 3.28,
+    "source_duration": 0.96,
+    "source_sync_s": 0.37,
+    "source_reverse": false,
+    "rate": 0.86,
+    "timeline_s": 4.036434,
+    "peak_dB": -17.2,
+    "hp_hz": 105,
+    "lp_hz": 5500,
+    "fade_s": [
+      0.12,
+      0.32
+    ],
+    "pan": 0.0,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 286,
+    "beat": 10.49,
+    "action": "Crank rolls past",
+    "bus": "motion",
+    "source": "fx-166.wav",
+    "source_s": 0,
+    "source_duration": 0.66,
+    "source_sync_s": 0.33,
+    "source_reverse": false,
+    "rate": 1.38,
+    "timeline_s": 4.527536,
+    "peak_dB": -17.2,
+    "hp_hz": 99,
+    "lp_hz": 7100,
+    "fade_s": [
+      0.015,
+      0.057
+    ],
+    "pan": [
+      0.35,
+      -0.3
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 325,
+    "beat": 11.9,
+    "action": "Switchback wide",
+    "bus": "motion",
+    "source": "fx-1471.wav",
+    "source_s": 0.07,
+    "source_duration": 1.48,
+    "source_sync_s": 0.36,
+    "source_reverse": false,
+    "rate": 1.31,
+    "timeline_s": 5.141858,
+    "peak_dB": -17.0,
+    "hp_hz": 83,
+    "lp_hz": 5300,
+    "fade_s": [
+      0.015,
+      0.057
+    ],
+    "pan": [
+      -0.2,
+      0.21
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 331,
+    "beat": 12.13,
+    "action": "Forty-eight",
+    "bus": "contact",
+    "source": "fx-563.wav",
+    "source_s": 0.005,
+    "source_duration": 1.82,
+    "source_sync_s": 0.155,
+    "source_reverse": false,
+    "rate": 0.99,
+    "timeline_s": 5.360101,
+    "peak_dB": -14.35,
+    "hp_hz": 52,
+    "lp_hz": 1220,
+    "fade_s": [
+      0.06,
+      0.56
+    ],
+    "pan": 0.0,
+    "duck_dB": 1.32,
+    "gainshape": null
+  },
+  {
+    "frame": 367,
+    "beat": 13.45,
+    "action": "Resting wind",
+    "bus": "air",
+    "source": "wind.wav",
+    "source_s": 58.8,
+    "source_duration": 7.88,
+    "source_sync_s": 0.0,
+    "source_reverse": false,
+    "rate": 1.0,
+    "timeline_s": 6.116667,
+    "peak_dB": -27.9,
+    "hp_hz": 105,
+    "lp_hz": 5700,
+    "fade_s": [
+      0.25,
+      1.38
+    ],
+    "pan": 0.0,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 436,
+    "beat": 16.0,
+    "action": "The ride appears",
+    "bus": "motion",
+    "source": "fx-1486.wav",
+    "source_s": 0.09,
+    "source_duration": 2.37,
+    "source_sync_s": 0.95,
+    "source_reverse": false,
+    "rate": 1.28,
+    "timeline_s": 6.524479,
+    "peak_dB": -19.65,
+    "hp_hz": 114,
+    "lp_hz": 7150,
+    "fade_s": [
+      0.24,
+      0.49
+    ],
+    "pan": [
+      0.33,
+      -0.18
+    ],
+    "duck_dB": 1.1,
+    "gainshape": null
+  },
+  {
+    "frame": 498,
+    "beat": 18.26,
+    "action": "Distance comes into focus",
+    "bus": "contact",
+    "source": "fx-1830.wav",
+    "source_s": 0.021,
+    "source_duration": 0.276,
+    "source_sync_s": 0.0876,
+    "source_reverse": false,
+    "rate": 0.89,
+    "timeline_s": 8.201573,
+    "peak_dB": -19.2,
+    "hp_hz": 230,
+    "lp_hz": 3400,
+    "fade_s": [
+      0.029,
+      0.11
+    ],
+    "pan": -0.16,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 536,
+    "beat": 19.67,
+    "action": "Pan through the ride",
+    "bus": "motion",
+    "source": "fx-166.wav",
+    "source_s": 0.03,
+    "source_duration": 0.61,
+    "source_sync_s": 0.3,
+    "source_reverse": false,
+    "rate": 1.53,
+    "timeline_s": 8.737255,
+    "peak_dB": -17.65,
+    "hp_hz": 123,
+    "lp_hz": 7600,
+    "fade_s": [
+      0.034,
+      0.095
+    ],
+    "pan": [
+      -0.42,
+      0.37
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 556,
+    "beat": 20.37,
+    "action": "Elevation lands",
+    "bus": "contact",
+    "source": "fx-563.wav",
+    "source_s": 0.012,
+    "source_duration": 1.2,
+    "source_sync_s": 0.148,
+    "source_reverse": false,
+    "rate": 1.34,
+    "timeline_s": 9.156219,
+    "peak_dB": -19.3,
+    "hp_hz": 65,
+    "lp_hz": 480,
+    "fade_s": [
+      0.038,
+      0.33
+    ],
+    "pan": 0.13,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 626,
+    "beat": 22.94,
+    "action": "Pull back to the route",
+    "bus": "motion",
+    "source": "fx-1482.wav",
+    "source_s": 0.027,
+    "source_duration": 1.59,
+    "source_sync_s": 0.933,
+    "source_reverse": false,
+    "rate": 1.54,
+    "timeline_s": 9.827489,
+    "peak_dB": -19.33,
+    "hp_hz": 176,
+    "lp_hz": 8800,
+    "fade_s": [
+      0.094,
+      0.25
+    ],
+    "pan": [
+      0.19,
+      -0.24
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 708,
+    "beat": 25.97,
+    "action": "Touch the activity map",
+    "bus": "contact",
+    "source": "fx-1830.wav",
+    "source_s": 0.027,
+    "source_duration": 0.29,
+    "source_sync_s": 0.0816,
+    "source_reverse": false,
+    "rate": 1.24,
+    "timeline_s": 11.734194,
+    "peak_dB": -12.9,
+    "hp_hz": 120,
+    "lp_hz": 5900,
+    "fade_s": [
+      0.013,
+      0.064
+    ],
+    "pan": 0.0,
+    "duck_dB": 1.6,
+    "gainshape": null
+  },
+  {
+    "frame": 733,
+    "beat": 26.87,
+    "action": "Map unfolds",
+    "bus": "motion",
+    "source": "fx-166.wav",
+    "source_s": 0,
+    "source_duration": 0.76,
+    "source_sync_s": 0.33,
+    "source_reverse": false,
+    "rate": 0.82,
+    "timeline_s": 11.814228,
+    "peak_dB": -17.65,
+    "hp_hz": 132,
+    "lp_hz": 6100,
+    "fade_s": [
+      0.047,
+      0.18
+    ],
+    "pan": [
+      -0.18,
+      0.14
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 880,
+    "beat": 32.27,
+    "action": "Find Play",
+    "bus": "motion",
+    "source": "fx-1471.wav",
+    "source_s": 0.11,
+    "source_duration": 1.21,
+    "source_sync_s": 0.32,
+    "source_reverse": false,
+    "rate": 0.92,
+    "timeline_s": 14.318841,
+    "peak_dB": -21.0,
+    "hp_hz": 132,
+    "lp_hz": 4700,
+    "fade_s": [
+      0.14,
+      0.42
+    ],
+    "pan": [
+      0.15,
+      -0.19
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 981,
+    "beat": 35.98,
+    "action": "Play Flyover",
+    "bus": "contact",
+    "source": "fx-1830.wav",
+    "source_s": 0.015,
+    "source_duration": 0.345,
+    "source_sync_s": 0.0936,
+    "source_reverse": false,
+    "rate": 0.94,
+    "timeline_s": 16.250426,
+    "peak_dB": -11.33,
+    "hp_hz": 130,
+    "lp_hz": 7430,
+    "fade_s": [
+      0.033,
+      0.1
+    ],
+    "pan": 0.0,
+    "duck_dB": 2.35,
+    "gainshape": null
+  },
+  {
+    "frame": 983,
+    "beat": 36.03,
+    "action": "Glass contact",
+    "bus": "contact",
+    "source": "fx-2857.wav",
+    "source_s": 0.0,
+    "source_duration": 0.17,
+    "source_sync_s": 0.0143,
+    "source_reverse": false,
+    "rate": 1.6,
+    "timeline_s": 16.374396,
+    "peak_dB": -17.95,
+    "hp_hz": 990,
+    "lp_hz": 12700,
+    "fade_s": [
+      0.002,
+      0.06
+    ],
+    "pan": 0.0,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 1018,
+    "beat": 37.32,
+    "action": "Screen opens",
+    "bus": "motion",
+    "source": "fx-1486.wav",
+    "source_s": 0.0,
+    "source_duration": 2.46,
+    "source_sync_s": 1.04,
+    "source_reverse": false,
+    "rate": 0.95,
+    "timeline_s": 15.87193,
+    "peak_dB": -18.45,
+    "hp_hz": 101,
+    "lp_hz": 9000,
+    "fade_s": [
+      0.18,
+      0.64
+    ],
+    "pan": [
+      -0.35,
+      0.3
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 1081,
+    "beat": 39.62,
+    "action": "Flyover title",
+    "bus": "contact",
+    "source": "fx-563.wav",
+    "source_s": 0.04,
+    "source_duration": 1.3,
+    "source_sync_s": 0.12,
+    "source_reverse": false,
+    "rate": 1.24,
+    "timeline_s": 17.919892,
+    "peak_dB": -18.8,
+    "hp_hz": 45,
+    "lp_hz": 665,
+    "fade_s": [
+      0.03,
+      0.39
+    ],
+    "pan": 0.0,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 1150,
+    "beat": 42.15,
+    "action": "Air returns",
+    "bus": "air",
+    "source": "wind.wav",
+    "source_s": 31.0,
+    "source_duration": 9.26,
+    "source_sync_s": 0.0,
+    "source_reverse": false,
+    "rate": 1.0,
+    "timeline_s": 19.166667,
+    "peak_dB": -22.67,
+    "hp_hz": 175,
+    "lp_hz": 7100,
+    "fade_s": [
+      1.74,
+      1.36
+    ],
+    "pan": 0.15,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 1323,
+    "beat": 48.5,
+    "action": "Cross the glass",
+    "bus": "motion",
+    "source": "fx-1482.wav",
+    "source_s": 0.035,
+    "source_duration": 2.08,
+    "source_sync_s": 0.925,
+    "source_reverse": false,
+    "rate": 1.22,
+    "timeline_s": 21.291803,
+    "peak_dB": -14.1,
+    "hp_hz": 94,
+    "lp_hz": 12100,
+    "fade_s": [
+      0.17,
+      0.41
+    ],
+    "pan": [
+      -0.31,
+      0.26
+    ],
+    "duck_dB": 1.25,
+    "gainshape": null
+  },
+  {
+    "frame": 1364,
+    "beat": 50.0,
+    "action": "Full frame flight",
+    "bus": "contact",
+    "source": "fx-563.wav",
+    "source_s": 0.0,
+    "source_duration": 2.5,
+    "source_sync_s": 0.16,
+    "source_reverse": false,
+    "rate": 0.88,
+    "timeline_s": 22.551515,
+    "peak_dB": -15.5,
+    "hp_hz": 37,
+    "lp_hz": 1440,
+    "fade_s": [
+      0.065,
+      0.81
+    ],
+    "pan": 0.0,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 1553,
+    "beat": 56.96,
+    "action": "Hairpin reverse",
+    "bus": "motion",
+    "source": "fx-1471.wav",
+    "source_s": 0.0,
+    "source_duration": 1.62,
+    "source_sync_s": 0.43,
+    "source_reverse": false,
+    "rate": 1.05,
+    "timeline_s": 25.47381,
+    "peak_dB": -17.2,
+    "hp_hz": 136,
+    "lp_hz": 7900,
+    "fade_s": [
+      0.015,
+      0.057
+    ],
+    "pan": [
+      0.33,
+      -0.34
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 1617,
+    "beat": 59.3,
+    "action": "Close chain memory",
+    "bus": "wheel",
+    "source": "wheel.wav",
+    "source_s": 15.84,
+    "source_duration": 2.84,
+    "source_sync_s": 0.0,
+    "source_reverse": false,
+    "rate": 1.12,
+    "timeline_s": 26.95,
+    "peak_dB": -20.4,
+    "hp_hz": 310,
+    "lp_hz": 11500,
+    "fade_s": [
+      0.34,
+      0.53
+    ],
+    "pan": [
+      0.09,
+      -0.13
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 1688,
+    "beat": 61.89,
+    "action": "The face of the mountain",
+    "bus": "motion",
+    "source": "fx-166.wav",
+    "source_s": 0.07,
+    "source_duration": 0.63,
+    "source_sync_s": 0.26,
+    "source_reverse": false,
+    "rate": 0.8,
+    "timeline_s": 27.808333,
+    "peak_dB": -16.45,
+    "hp_hz": 135,
+    "lp_hz": 6200,
+    "fade_s": [
+      0.015,
+      0.057
+    ],
+    "pan": [
+      -0.35,
+      0.18
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 1757,
+    "beat": 64.42,
+    "action": "Ease off",
+    "bus": "air",
+    "source": "wind.wav",
+    "source_s": 9.4,
+    "source_duration": 4.35,
+    "source_sync_s": 0.0,
+    "source_reverse": false,
+    "rate": 1.0,
+    "timeline_s": 29.283333,
+    "peak_dB": -21.6,
+    "hp_hz": 67,
+    "lp_hz": 5700,
+    "fade_s": [
+      0.62,
+      0.72
+    ],
+    "pan": 0.13,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 1800,
+    "beat": 66.0,
+    "action": "Road again",
+    "bus": "wheel",
+    "source": "road.wav",
+    "source_s": 20.3,
+    "source_duration": 1.2,
+    "source_sync_s": 0.0,
+    "source_reverse": false,
+    "rate": 1.0,
+    "timeline_s": 30.0,
+    "peak_dB": -16.7,
+    "hp_hz": 118,
+    "lp_hz": 2460,
+    "fade_s": [
+      0.048,
+      0.36
+    ],
+    "pan": -0.18,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 1828,
+    "beat": 67.04,
+    "action": "The last breath",
+    "bus": "breath",
+    "source": "breath.mp3",
+    "source_s": 4.61,
+    "source_duration": 1.72,
+    "source_sync_s": 0.4,
+    "source_reverse": false,
+    "rate": 0.951,
+    "timeline_s": 30.046057,
+    "peak_dB": -11.2,
+    "hp_hz": 137,
+    "lp_hz": 6500,
+    "fade_s": [
+      0.12,
+      0.31
+    ],
+    "pan": 0.0,
+    "duck_dB": 1.48,
+    "gainshape": null
+  },
+  {
+    "frame": 1858,
+    "beat": 68.12,
+    "action": "Wheel unloads",
+    "bus": "wheel",
+    "source": "freewheel.mp3",
+    "source_s": 3.34,
+    "source_duration": 1.12,
+    "source_sync_s": 0.138,
+    "source_reverse": false,
+    "rate": 1.13,
+    "timeline_s": 30.844543,
+    "peak_dB": -17.45,
+    "hp_hz": 370,
+    "lp_hz": 10600,
+    "fade_s": [
+      0.09,
+      0.24
+    ],
+    "pan": [
+      -0.19,
+      0.25
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 1898,
+    "beat": 69.6,
+    "action": "Sun clears the rim",
+    "bus": "motion",
+    "source": "fx-1482.wav",
+    "source_s": 0.2,
+    "source_duration": 1.84,
+    "source_sync_s": 0.68,
+    "source_reverse": false,
+    "rate": 1.38,
+    "timeline_s": 31.14058,
+    "peak_dB": -16.95,
+    "hp_hz": 105,
+    "lp_hz": 7900,
+    "fade_s": [
+      0.23,
+      0.31
+    ],
+    "pan": [
+      -0.21,
+      0.2
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 1909,
+    "beat": 70.0,
+    "action": "Lift into the final turns",
+    "bus": "contact",
+    "source": "fx-563.wav",
+    "source_s": 0.0,
+    "source_duration": 2.58,
+    "source_sync_s": 0.16,
+    "source_reverse": false,
+    "rate": 0.82,
+    "timeline_s": 31.621545,
+    "peak_dB": -12.7,
+    "hp_hz": 39,
+    "lp_hz": 1750,
+    "fade_s": [
+      0.035,
+      0.7
+    ],
+    "pan": 0.0,
+    "duck_dB": 1.4,
+    "gainshape": null
+  },
+  {
+    "frame": 1909,
+    "beat": 70.0,
+    "action": "Final phrase at the summit",
+    "bus": "music",
+    "source": "music-620.mp3",
+    "source_s": 198.184481,
+    "source_duration": 12.727273,
+    "timeline_s": 31.818182
+  },
+  {
+    "frame": 1916,
+    "beat": 70.24,
+    "action": "Summit light",
+    "bus": "motion",
+    "source": "fx-1486.wav",
+    "source_s": 0.0,
+    "source_duration": 2.42,
+    "source_sync_s": 1.04,
+    "source_reverse": false,
+    "rate": 0.79,
+    "timeline_s": 30.616878,
+    "peak_dB": -18.48,
+    "hp_hz": 150,
+    "lp_hz": 7500,
+    "fade_s": [
+      0.23,
+      0.65
+    ],
+    "pan": 0.0,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 1964,
+    "beat": 72.0,
+    "action": "Open valley stereo",
+    "bus": "air",
+    "source": "wind.wav",
+    "source_s": 76.25,
+    "source_duration": 9.14,
+    "source_sync_s": 0.0,
+    "source_reverse": false,
+    "rate": 1.0,
+    "timeline_s": 32.733333,
+    "peak_dB": -23.72,
+    "hp_hz": 84,
+    "lp_hz": 8200,
+    "fade_s": [
+      0.63,
+      1.31
+    ],
+    "pan": 0.0,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 2093,
+    "beat": 76.75,
+    "action": "Widening valley",
+    "bus": "motion",
+    "source": "fx-1471.wav",
+    "source_s": 0.01,
+    "source_duration": 1.76,
+    "source_sync_s": 0.42,
+    "source_reverse": false,
+    "rate": 0.8,
+    "timeline_s": 34.358333,
+    "peak_dB": -21.0,
+    "hp_hz": 91,
+    "lp_hz": 6000,
+    "fade_s": [
+      0.14,
+      0.67
+    ],
+    "pan": [
+      -0.31,
+      0.17
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 2201,
+    "beat": 80.7,
+    "action": "Lift into the light",
+    "bus": "motion",
+    "source": "fx-1482.wav",
+    "source_s": 0.104,
+    "source_duration": 2.11,
+    "source_sync_s": 0.856,
+    "source_reverse": false,
+    "rate": 1.15,
+    "timeline_s": 35.938986,
+    "peak_dB": -19.86,
+    "hp_hz": 110,
+    "lp_hz": 6910,
+    "fade_s": [
+      0.28,
+      0.65
+    ],
+    "pan": [
+      0.19,
+      -0.18
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 2224,
+    "beat": 81.56,
+    "action": "Last few metres",
+    "bus": "wheel",
+    "source": "freewheel.mp3",
+    "source_s": 10.87,
+    "source_duration": 2.04,
+    "source_sync_s": 0.17,
+    "source_reverse": false,
+    "rate": 0.94,
+    "timeline_s": 36.885816,
+    "peak_dB": -17.61,
+    "hp_hz": 520,
+    "lp_hz": 10600,
+    "fade_s": [
+      0.13,
+      0.47
+    ],
+    "pan": 0.09,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 2229,
+    "beat": 81.74,
+    "action": "Breath at the pass",
+    "bus": "breath",
+    "source": "breath.mp3",
+    "source_s": 7.29,
+    "source_duration": 1.03,
+    "source_sync_s": 0.41,
+    "source_reverse": false,
+    "rate": 0.77,
+    "timeline_s": 36.617532,
+    "peak_dB": -17.12,
+    "hp_hz": 115,
+    "lp_hz": 5300,
+    "fade_s": [
+      0.14,
+      0.46
+    ],
+    "pan": -0.065,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 2240,
+    "beat": 82.14,
+    "action": "Pass marker",
+    "bus": "contact",
+    "source": "fx-1830.wav",
+    "source_s": 0.014,
+    "source_duration": 0.327,
+    "source_sync_s": 0.0946,
+    "source_reverse": false,
+    "rate": 1.11,
+    "timeline_s": 37.248108,
+    "peak_dB": -13.32,
+    "hp_hz": 140,
+    "lp_hz": 6920,
+    "fade_s": [
+      0.036,
+      0.11
+    ],
+    "pan": 0.0,
+    "duck_dB": 1.86,
+    "gainshape": null
+  },
+  {
+    "frame": 2281,
+    "beat": 83.62,
+    "action": "The road opens out",
+    "bus": "motion",
+    "source": "fx-1471.wav",
+    "source_s": 0.1,
+    "source_duration": 1.43,
+    "source_sync_s": 0.33,
+    "source_reverse": false,
+    "rate": 1.32,
+    "timeline_s": 37.766667,
+    "peak_dB": -19.81,
+    "hp_hz": 164,
+    "lp_hz": 7560,
+    "fade_s": [
+      0.15,
+      0.38
+    ],
+    "pan": [
+      -0.22,
+      0.19
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 2299,
+    "beat": 84.31,
+    "action": "Ride it",
+    "bus": "contact",
+    "source": "fx-563.wav",
+    "source_s": 0.02,
+    "source_duration": 1.12,
+    "source_sync_s": 0.14,
+    "source_reverse": false,
+    "rate": 1.28,
+    "timeline_s": 38.207292,
+    "peak_dB": -16.78,
+    "hp_hz": 58,
+    "lp_hz": 490,
+    "fade_s": [
+      0.016,
+      0.26
+    ],
+    "pan": 0.0,
+    "duck_dB": 0.98,
+    "gainshape": null
+  },
+  {
+    "frame": 2335,
+    "beat": 85.63,
+    "action": "Air under the mark",
+    "bus": "air",
+    "source": "wind.wav",
+    "source_s": 46.1,
+    "source_duration": 6.35,
+    "source_sync_s": 0.0,
+    "source_reverse": false,
+    "rate": 1.0,
+    "timeline_s": 38.916667,
+    "peak_dB": -27.1,
+    "hp_hz": 136,
+    "lp_hz": 6500,
+    "fade_s": [
+      0.88,
+      0.75
+    ],
+    "pan": 0.0,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 2446,
+    "beat": 89.67,
+    "action": "Orange floods the frame",
+    "bus": "motion",
+    "source": "fx-166.wav",
+    "source_s": 0.0,
+    "source_duration": 0.74,
+    "source_sync_s": 0.33,
+    "source_reverse": false,
+    "rate": 1.13,
+    "timeline_s": 40.474631,
+    "peak_dB": -15.4,
+    "hp_hz": 168,
+    "lp_hz": 6290,
+    "fade_s": [
+      0.015,
+      0.057
+    ],
+    "pan": [
+      0.29,
+      -0.16
+    ],
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 2455,
+    "beat": 90.0,
+    "action": "Strava",
+    "bus": "contact",
+    "source": "fx-2857.wav",
+    "source_s": 0.0,
+    "source_duration": 0.26,
+    "source_sync_s": 0.0143,
+    "source_reverse": false,
+    "rate": 0.78,
+    "timeline_s": 40.898333,
+    "peak_dB": -14.82,
+    "hp_hz": 173,
+    "lp_hz": 11240,
+    "fade_s": [
+      0.002,
+      0.06
+    ],
+    "pan": 0.0,
+    "duck_dB": 0.0,
+    "gainshape": null
+  },
+  {
+    "frame": 2455,
+    "beat": 90.03,
+    "action": "Logo with natural score tail",
+    "bus": "contact",
+    "source": "fx-563.wav",
+    "source_s": 0.02,
+    "source_duration": 2.37,
+    "source_sync_s": 0.14,
+    "source_reverse": false,
+    "rate": 0.97,
+    "timeline_s": 40.772337,
+    "peak_dB": -16.2,
+    "hp_hz": 45,
+    "lp_hz": 971,
+    "fade_s": [
+      0.06,
+      0.68
+    ],
+    "pan": 0.0,
+    "duck_dB": 0.0,
+    "gainshape": null
+  }
+]

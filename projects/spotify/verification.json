@@ -1,0 +1,140 @@
+{
+  "bytes": 50330082,
+  "sha256": "2534da0b2c47e4b3697fdad5c6d7f9d0d6720557b33cf0aa7b376be2427410c7",
+  "boxes": [
+    "ftyp",
+    "moov",
+    "free",
+    "mdat"
+  ],
+  "video": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "sample_aspect_ratio": "1:1",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "field_order": "progressive",
+    "nb_frames": "2700",
+    "duration": "45.000000",
+    "start_time": "0.000000",
+    "time_base": "1/15360",
+    "bit_rate": "8628923",
+    "profile": "High"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "duration": "45.000000",
+    "duration_ts": 2160000,
+    "bit_rate": "305615",
+    "profile": "LC",
+    "start_time": "0.000000"
+  },
+  "presentation_timestamps": 2700,
+  "presentation_step": 256,
+  "movie_tags": {
+    "major_brand": "isom",
+    "minor_version": "512",
+    "compatible_brands": "isomiso2avc1mp41",
+    "title": "Night Swim",
+    "composer": "KV",
+    "album": "Independent motion study",
+    "encoder": "Lavf62.3.100",
+    "comment": "Night Swim · Spotify · Independent motion study\n\nMix on Premium, reconstructed for mobile. Original cover and Canvas illustrations. No affiliation with Spotify or KV.\n\nPool by KV | https://www.youtube.com/c/KVmusicprod\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons / Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/\n\nArena by KV | https://www.youtube.com/c/KVmusicprod\nRoyalty Free Music by https://www.free-stock-music.com\nCreative Commons / Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/\n\nBoth recordings were excerpted, synchronized, tempo-aligned, filtered and mixed for this film. CC0 field recordings by Joseph SARDIN and Axeline T. via BigSoundBank."
+  },
+  "temporal_samples": 3020,
+  "film": "final.mp4",
+  "meter": {
+    "input_i": -14.59,
+    "input_tp": -3.25,
+    "input_lra": 4.4,
+    "input_thresh": -24.88
+  },
+  "poster": {
+    "frame": 2398,
+    "bytes": 937896,
+    "sha256": "c8e83e8531490cd4816e55964e158a2273495df234ab2ba2b864d5d4033a13d6",
+    "points": [
+      [
+        254,
+        297,
+        512
+      ],
+      [
+        422,
+        1353,
+        528
+      ],
+      [
+        747,
+        934,
+        514
+      ],
+      [
+        928,
+        1351,
+        908
+      ],
+      [
+        1041,
+        1347,
+        537
+      ],
+      [
+        1125,
+        423,
+        457
+      ],
+      [
+        1350,
+        903,
+        441
+      ],
+      [
+        1434,
+        1143,
+        913
+      ],
+      [
+        1575,
+        960,
+        534
+      ],
+      [
+        1856,
+        1067,
+        529
+      ],
+      [
+        2025,
+        806,
+        181
+      ],
+      [
+        2250,
+        605,
+        540
+      ]
+    ]
+  },
+  "evidence": {
+    "contacts": {
+      "match": 13,
+      "weak": 14,
+      "ambiguous": 4
+    },
+    "music": {
+      "match": 9,
+      "weak": 1,
+      "ambiguous": 0
+    }
+  }
+}

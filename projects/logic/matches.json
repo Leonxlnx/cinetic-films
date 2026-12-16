@@ -1,0 +1,331 @@
+[
+  {
+    "frame": 28,
+    "action": "The hammer strikes the red enamel for the first time",
+    "delay_ms": 0.0,
+    "correlation": 0.9794,
+    "evidence": "weak"
+  },
+  {
+    "frame": 43,
+    "action": "The spring returns for the second physical strike",
+    "delay_ms": -2.375,
+    "correlation": 0.9937,
+    "evidence": "weak"
+  },
+  {
+    "frame": 180,
+    "action": "The trim head leaves the left handle and previews one strike",
+    "delay_ms": 0.0,
+    "correlation": 0.9544,
+    "evidence": "weak"
+  },
+  {
+    "frame": 217,
+    "action": "The red F4 key compresses as its clapper lands",
+    "delay_ms": 0.0,
+    "correlation": 0.9629,
+    "evidence": "weak"
+  },
+  {
+    "frame": 255,
+    "action": "The pink key answers a fourth above on B♭4",
+    "delay_ms": 0.0,
+    "correlation": 0.9365,
+    "evidence": "weak"
+  },
+  {
+    "frame": 293,
+    "action": "The blue D5 completes the ascending line",
+    "delay_ms": 0.0,
+    "correlation": 0.9427,
+    "evidence": "weak"
+  },
+  {
+    "frame": 331,
+    "action": "The three keys play B♭ major together",
+    "delay_ms": 2.625,
+    "correlation": 0.8679,
+    "evidence": "weak"
+  },
+  {
+    "frame": 388,
+    "action": "All three keys change to A4, D5 and F5",
+    "delay_ms": -0.021,
+    "correlation": 0.8638,
+    "evidence": "weak"
+  },
+  {
+    "frame": 426,
+    "action": "A repeated D minor chord launches the arrangement",
+    "delay_ms": -1.75,
+    "correlation": 0.8846,
+    "evidence": "weak"
+  },
+  {
+    "frame": 483,
+    "action": "The first D minor group in bar two fills with color",
+    "delay_ms": -4.396,
+    "correlation": 0.856,
+    "evidence": "weak"
+  },
+  {
+    "frame": 540,
+    "action": "The fifth stack of three notes sounds",
+    "delay_ms": -7.021,
+    "correlation": 0.8724,
+    "evidence": "weak"
+  },
+  {
+    "frame": 577,
+    "action": "The sixth stack lands as the score starts to curl",
+    "delay_ms": 7.875,
+    "correlation": 0.8826,
+    "evidence": "weak"
+  },
+  {
+    "frame": 596,
+    "action": "The first short C chord lights on the curved strip",
+    "delay_ms": 7.021,
+    "correlation": 0.8748,
+    "evidence": "weak"
+  },
+  {
+    "frame": 615,
+    "action": "The second C chord closes the printed pattern",
+    "delay_ms": 6.125,
+    "correlation": 0.4094,
+    "evidence": "weak"
+  },
+  {
+    "frame": 634,
+    "action": "The beater hits the skin inside the rolled score",
+    "delay_ms": 5.271,
+    "correlation": 0.9296,
+    "evidence": "match"
+  },
+  {
+    "frame": 672,
+    "action": "A red stick lands on the snare",
+    "delay_ms": 3.521,
+    "correlation": 0.9971,
+    "evidence": "match"
+  },
+  {
+    "frame": 691,
+    "action": "The cut back to the kick meets a second impact",
+    "delay_ms": 2.646,
+    "correlation": 0.9603,
+    "evidence": "weak"
+  },
+  {
+    "frame": 729,
+    "action": "The kick fires in the left half of the two-drum view",
+    "delay_ms": 0.896,
+    "correlation": 0.967,
+    "evidence": "weak"
+  },
+  {
+    "frame": 748,
+    "action": "The snare answers on the right",
+    "delay_ms": 0.0,
+    "correlation": 0.9667,
+    "evidence": "match"
+  },
+  {
+    "frame": 786,
+    "action": "The kick lands again as the three pieces take their places",
+    "delay_ms": -1.729,
+    "correlation": 0.9519,
+    "evidence": "match"
+  },
+  {
+    "frame": 937,
+    "action": "A downbeat restarts the two-bar guide under the kit",
+    "delay_ms": 7.896,
+    "correlation": 0.927,
+    "evidence": "match"
+  },
+  {
+    "frame": 956,
+    "action": "The hi-hat closes and stamps its first small pink note",
+    "delay_ms": 7.021,
+    "correlation": 0.8443,
+    "evidence": "match"
+  },
+  {
+    "frame": 975,
+    "action": "The snare contacts while moving into its score lane",
+    "delay_ms": 6.125,
+    "correlation": 0.9952,
+    "evidence": "match"
+  },
+  {
+    "frame": 1089,
+    "action": "The playhead begins the second bar on the kick",
+    "delay_ms": 0.875,
+    "correlation": 0.9511,
+    "evidence": "match"
+  },
+  {
+    "frame": 1108,
+    "action": "The pink hi-hat closes on the first offbeat in bar two",
+    "delay_ms": -0.021,
+    "correlation": 0.9851,
+    "evidence": "match"
+  },
+  {
+    "frame": 1127,
+    "action": "The snare symbol expands under the playhead",
+    "delay_ms": -0.875,
+    "correlation": 0.9848,
+    "evidence": "match"
+  },
+  {
+    "frame": 1146,
+    "action": "The kick and hat meet under a D minor chord",
+    "delay_ms": -1.771,
+    "correlation": 0.9393,
+    "evidence": "match"
+  },
+  {
+    "frame": 1184,
+    "action": "A short D minor stack pulses over the next kick",
+    "delay_ms": -3.5,
+    "correlation": 0.8151,
+    "evidence": "match"
+  },
+  {
+    "frame": 1203,
+    "action": "The snare and first C chord meet before the score departs",
+    "delay_ms": -4.396,
+    "correlation": 0.9886,
+    "evidence": "match"
+  },
+  {
+    "frame": 1241,
+    "action": "The pink D5 closes into the vowel of “note”",
+    "delay_ms": -6.146,
+    "correlation": 0.3795,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1354,
+    "action": "The blue F5 opens over a two-beat span",
+    "delay_ms": 5.271,
+    "correlation": 0.6326,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1544,
+    "action": "The two sustained loops resolve as tires in the break",
+    "delay_ms": -3.5,
+    "correlation": 0.9581,
+    "evidence": "match"
+  },
+  {
+    "frame": 1598,
+    "action": "A ratchet tooth catches as the handlebar fitting appears",
+    "delay_ms": 0.0,
+    "correlation": 0.7877,
+    "evidence": "match"
+  },
+  {
+    "frame": 1657,
+    "action": "The first horn note opens the high edge of the sky",
+    "delay_ms": 9.417,
+    "correlation": 0.951,
+    "evidence": "ambiguous"
+  },
+  {
+    "frame": 1669,
+    "action": "The second horn note lifts the waterfront into view",
+    "delay_ms": 7.896,
+    "correlation": 0.9422,
+    "evidence": "match"
+  },
+  {
+    "frame": 1678,
+    "action": "The low horn note introduces the road below the front wheel",
+    "delay_ms": 7.896,
+    "correlation": 0.9666,
+    "evidence": "match"
+  },
+  {
+    "frame": 1695,
+    "action": "The rider takes the downbeat in the open daylight shot",
+    "delay_ms": 6.125,
+    "correlation": 0.87,
+    "evidence": "match"
+  },
+  {
+    "frame": 1752,
+    "action": "A second bridge lamp picks out the next chord",
+    "delay_ms": 3.5,
+    "correlation": 0.9553,
+    "evidence": "match"
+  },
+  {
+    "frame": 1847,
+    "action": "The cut to the crank lands on the next bar",
+    "delay_ms": -0.875,
+    "correlation": 0.9739,
+    "evidence": "match"
+  },
+  {
+    "frame": 1942,
+    "action": "The portrait takes over from the moving crank",
+    "delay_ms": -5.25,
+    "correlation": 0.9838,
+    "evidence": "match"
+  },
+  {
+    "frame": 1999,
+    "action": "The first portal lights beyond the foreground pier",
+    "delay_ms": -7.875,
+    "correlation": 0.9577,
+    "evidence": "match"
+  },
+  {
+    "frame": 2055,
+    "action": "Three voice contours pick out the following arch",
+    "delay_ms": 6.125,
+    "correlation": 0.8413,
+    "evidence": "match"
+  },
+  {
+    "frame": 2150,
+    "action": "The rider breaks clear onto the curved red bridge",
+    "delay_ms": 1.75,
+    "correlation": 0.8908,
+    "evidence": "match"
+  },
+  {
+    "frame": 2302,
+    "action": "The wheels crest the road as the square cover locks into place",
+    "delay_ms": -5.271,
+    "correlation": 0.9139,
+    "evidence": "match"
+  },
+  {
+    "frame": 2453,
+    "action": "The curved road closes into a red cap on the final production hit",
+    "delay_ms": 4.396,
+    "correlation": 0.8822,
+    "evidence": "match"
+  },
+  {
+    "frame": 2512,
+    "action": "The real hammer strikes again on the returned bicycle",
+    "delay_ms": 0.0,
+    "correlation": 0.9841,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2527,
+    "action": "Its rebound sounds the final bell before the mark",
+    "delay_ms": -2.375,
+    "correlation": 0.9826,
+    "evidence": "weak"
+  }
+]

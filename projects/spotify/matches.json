@@ -1,0 +1,250 @@
+[
+  {
+    "frame": 28,
+    "action": "Open Search",
+    "delay_ms": 0.0,
+    "correlation": 0.2578,
+    "next_peak": 0.059,
+    "evidence": "match"
+  },
+  {
+    "frame": 42,
+    "action": "Enter K",
+    "delay_ms": 0.0,
+    "correlation": 0.0899,
+    "next_peak": 0.0696,
+    "evidence": "weak"
+  },
+  {
+    "frame": 56,
+    "action": "Enter V",
+    "delay_ms": 0.0,
+    "correlation": 0.2545,
+    "next_peak": 0.1061,
+    "evidence": "match"
+  },
+  {
+    "frame": 84,
+    "action": "Filter for songs",
+    "delay_ms": 0.0,
+    "correlation": 0.1851,
+    "next_peak": 0.088,
+    "evidence": "match"
+  },
+  {
+    "frame": 225,
+    "action": "Play Pool",
+    "delay_ms": 0.0,
+    "correlation": 0.183,
+    "next_peak": 0.068,
+    "evidence": "match"
+  },
+  {
+    "frame": 253,
+    "action": "Open the player",
+    "delay_ms": 4.042,
+    "correlation": 0.0834,
+    "next_peak": 0.0716,
+    "evidence": "weak"
+  },
+  {
+    "frame": 318,
+    "action": "Fill Now Playing with the pool",
+    "delay_ms": 0.0,
+    "correlation": 0.0444,
+    "next_peak": 0.0156,
+    "evidence": "weak"
+  },
+  {
+    "frame": 422,
+    "action": "Keep Pool in Liked Songs",
+    "delay_ms": -81.521,
+    "correlation": 0.0605,
+    "next_peak": 0.0433,
+    "evidence": "weak"
+  },
+  {
+    "frame": 506,
+    "action": "Open Add to playlist",
+    "delay_ms": 0.0,
+    "correlation": 0.1672,
+    "next_peak": 0.1339,
+    "evidence": "match"
+  },
+  {
+    "frame": 591,
+    "action": "Check Night Swim",
+    "delay_ms": 0.0,
+    "correlation": 0.1429,
+    "next_peak": 0.0684,
+    "evidence": "match"
+  },
+  {
+    "frame": 619,
+    "action": "Confirm the selection",
+    "delay_ms": -2.688,
+    "correlation": 0.1382,
+    "next_peak": 0.0521,
+    "evidence": "match"
+  },
+  {
+    "frame": 675,
+    "action": "Open Your Library",
+    "delay_ms": 0.0,
+    "correlation": 0.117,
+    "next_peak": 0.0927,
+    "evidence": "match"
+  },
+  {
+    "frame": 731,
+    "action": "Open Night Swim",
+    "delay_ms": 5.646,
+    "correlation": 0.1547,
+    "next_peak": 0.1509,
+    "evidence": "ambiguous"
+  },
+  {
+    "frame": 747,
+    "action": "Light rolls across the Night Swim artwork",
+    "delay_ms": 0.0,
+    "correlation": 0.1017,
+    "next_peak": 0.0842,
+    "evidence": "ambiguous"
+  },
+  {
+    "frame": 872,
+    "action": "Turn on Mix",
+    "delay_ms": 6.438,
+    "correlation": 0.0656,
+    "next_peak": 0.0631,
+    "evidence": "weak"
+  },
+  {
+    "frame": 928,
+    "action": "The two keys settle beside the durations",
+    "delay_ms": 52.729,
+    "correlation": 0.1079,
+    "next_peak": 0.0886,
+    "evidence": "ambiguous"
+  },
+  {
+    "frame": 984,
+    "action": "Edit the mixed playlist",
+    "delay_ms": 14.792,
+    "correlation": 0.0543,
+    "next_peak": 0.0501,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1041,
+    "action": "Take the Pool drag handle",
+    "delay_ms": 0.0,
+    "correlation": 0.0913,
+    "next_peak": 0.0585,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1125,
+    "action": "Settle Pool before Arena",
+    "delay_ms": 0.0,
+    "correlation": 0.2152,
+    "next_peak": 0.0546,
+    "evidence": "match"
+  },
+  {
+    "frame": 1153,
+    "action": "Save the new order",
+    "delay_ms": 8.021,
+    "correlation": 0.0846,
+    "next_peak": 0.0827,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1209,
+    "action": "Open the transition row",
+    "delay_ms": -83.458,
+    "correlation": 0.0681,
+    "next_peak": 0.0572,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1294,
+    "action": "Move the incoming waveform",
+    "delay_ms": -1.583,
+    "correlation": 0.119,
+    "next_peak": 0.0658,
+    "evidence": "match"
+  },
+  {
+    "frame": 1350,
+    "action": "Snap Arena into alignment",
+    "delay_ms": 0.0,
+    "correlation": 0.1734,
+    "next_peak": 0.0588,
+    "evidence": "match"
+  },
+  {
+    "frame": 1434,
+    "action": "Choose the Rise preset",
+    "delay_ms": 57.021,
+    "correlation": 0.0749,
+    "next_peak": 0.0675,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1575,
+    "action": "Preview the transition",
+    "delay_ms": 0.0,
+    "correlation": 0.1905,
+    "next_peak": 0.0767,
+    "evidence": "match"
+  },
+  {
+    "frame": 1884,
+    "action": "Open the two recordings into one waterline",
+    "delay_ms": 0.0,
+    "correlation": 0.0705,
+    "next_peak": 0.0324,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1913,
+    "action": "A drop disturbs the stadium reflection",
+    "delay_ms": -0.021,
+    "correlation": 0.0624,
+    "next_peak": 0.0577,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2025,
+    "action": "Arrive at Arena on the bass swap",
+    "delay_ms": 2.354,
+    "correlation": 0.0914,
+    "next_peak": 0.0798,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2110,
+    "action": "Save the transition",
+    "delay_ms": -5.354,
+    "correlation": 0.0841,
+    "next_peak": 0.0706,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2194,
+    "action": "Play Arena in the finished mix",
+    "delay_ms": 0.021,
+    "correlation": 0.1235,
+    "next_peak": 0.1059,
+    "evidence": "ambiguous"
+  },
+  {
+    "frame": 2250,
+    "action": "Open Now Playing",
+    "delay_ms": 2.438,
+    "correlation": 0.1143,
+    "next_peak": 0.0786,
+    "evidence": "match"
+  }
+]

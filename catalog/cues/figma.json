@@ -1,0 +1,298 @@
+[
+  {
+    "frame": 0,
+    "action": "Music"
+  },
+  {
+    "frame": 18,
+    "action": "Far stand"
+  },
+  {
+    "frame": 19,
+    "action": "Ball rolls into focus"
+  },
+  {
+    "frame": 57,
+    "action": "Baseline contact"
+  },
+  {
+    "frame": 58,
+    "action": "Near baseline"
+  },
+  {
+    "frame": 58,
+    "action": "Court body"
+  },
+  {
+    "frame": 112,
+    "action": "Select ball"
+  },
+  {
+    "frame": 113,
+    "action": "Freeze frame"
+  },
+  {
+    "frame": 150,
+    "action": "Pull back to poster"
+  },
+  {
+    "frame": 281,
+    "action": "Inspector push"
+  },
+  {
+    "frame": 314,
+    "action": "Prototype tab"
+  },
+  {
+    "frame": 373,
+    "action": "Connection point"
+  },
+  {
+    "frame": 422,
+    "action": "Drag starts"
+  },
+  {
+    "frame": 475,
+    "action": "Draw wire"
+  },
+  {
+    "frame": 518,
+    "action": "Snap destination"
+  },
+  {
+    "frame": 519,
+    "action": "Release destination"
+  },
+  {
+    "frame": 553,
+    "action": "Poster pair"
+  },
+  {
+    "frame": 637,
+    "action": "Interaction inspector"
+  },
+  {
+    "frame": 759,
+    "action": "Open animation picker"
+  },
+  {
+    "frame": 781,
+    "action": "Dissolve row"
+  },
+  {
+    "frame": 795,
+    "action": "Smart animate row"
+  },
+  {
+    "frame": 844,
+    "action": "Smart animate"
+  },
+  {
+    "frame": 844,
+    "action": "Transition catch"
+  },
+  {
+    "frame": 845,
+    "action": "Transition engages"
+  },
+  {
+    "frame": 918,
+    "action": "Select duration"
+  },
+  {
+    "frame": 932,
+    "action": "Duration key"
+  },
+  {
+    "frame": 940,
+    "action": "Duration key"
+  },
+  {
+    "frame": 946,
+    "action": "Duration key"
+  },
+  {
+    "frame": 963,
+    "action": "Duration key"
+  },
+  {
+    "frame": 1030,
+    "action": "Pan to play"
+  },
+  {
+    "frame": 1069,
+    "action": "Present"
+  },
+  {
+    "frame": 1076,
+    "action": "Presentation cut"
+  },
+  {
+    "frame": 1181,
+    "action": "Trigger hotspot"
+  },
+  {
+    "frame": 1182,
+    "action": "First serve"
+  },
+  {
+    "frame": 1183,
+    "action": "Ball changes ends"
+  },
+  {
+    "frame": 1200,
+    "action": "Follow Smart animate"
+  },
+  {
+    "frame": 1233,
+    "action": "Ace lands"
+  },
+  {
+    "frame": 1279,
+    "action": "First cheer"
+  },
+  {
+    "frame": 1344,
+    "action": "Cut through felt"
+  },
+  {
+    "frame": 1366,
+    "action": "Ride over net"
+  },
+  {
+    "frame": 1422,
+    "action": "Tape passes below lens"
+  },
+  {
+    "frame": 1478,
+    "action": "Sideline cut"
+  },
+  {
+    "frame": 1519,
+    "action": "Line call"
+  },
+  {
+    "frame": 1520,
+    "action": "Felt under pressure"
+  },
+  {
+    "frame": 1520,
+    "action": "Low court impact"
+  },
+  {
+    "frame": 1536,
+    "action": "Match applause"
+  },
+  {
+    "frame": 1632,
+    "action": "Hard court"
+  },
+  {
+    "frame": 1632,
+    "action": "Game"
+  },
+  {
+    "frame": 1632,
+    "action": "Print flex"
+  },
+  {
+    "frame": 1678,
+    "action": "Game turns"
+  },
+  {
+    "frame": 1717,
+    "action": "Hard court"
+  },
+  {
+    "frame": 1717,
+    "action": "Set"
+  },
+  {
+    "frame": 1717,
+    "action": "Print flex"
+  },
+  {
+    "frame": 1787,
+    "action": "Set turns"
+  },
+  {
+    "frame": 1825,
+    "action": "Hard court"
+  },
+  {
+    "frame": 1825,
+    "action": "Match"
+  },
+  {
+    "frame": 1825,
+    "action": "Print flex"
+  },
+  {
+    "frame": 1898,
+    "action": "Pull out to the print"
+  },
+  {
+    "frame": 1997,
+    "action": "Cursor racquet"
+  },
+  {
+    "frame": 2034,
+    "action": "Return volley"
+  },
+  {
+    "frame": 2035,
+    "action": "String bed"
+  },
+  {
+    "frame": 2035,
+    "action": "Strings tighten"
+  },
+  {
+    "frame": 2077,
+    "action": "Crowd breaks"
+  },
+  {
+    "frame": 2099,
+    "action": "Full stop"
+  },
+  {
+    "frame": 2204,
+    "action": "Dot bounce"
+  },
+  {
+    "frame": 2242,
+    "action": "Dot bounce"
+  },
+  {
+    "frame": 2250,
+    "action": "Music"
+  },
+  {
+    "frame": 2262,
+    "action": "Dot bounce"
+  },
+  {
+    "frame": 2296,
+    "action": "Final prototype click"
+  },
+  {
+    "frame": 2296,
+    "action": "Catch the dot"
+  },
+  {
+    "frame": 2312,
+    "action": "Rally slides in"
+  },
+  {
+    "frame": 2349,
+    "action": "Punctuation settles"
+  },
+  {
+    "frame": 2437,
+    "action": "Period arc"
+  },
+  {
+    "frame": 2445,
+    "action": "Signature"
+  }
+]

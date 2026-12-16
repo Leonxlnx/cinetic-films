@@ -1,0 +1,345 @@
+[
+  {
+    "frame": 10,
+    "action": "The first tom opens the moving shot in video",
+    "delay_ms": 6.104,
+    "correlation": 0.9996,
+    "evidence": "match"
+  },
+  {
+    "frame": 37,
+    "action": "The first picture settles at the second drum",
+    "delay_ms": 2.0,
+    "correlation": 0.9994,
+    "evidence": "match"
+  },
+  {
+    "frame": 64,
+    "action": "The shot inside video parts at its center",
+    "delay_ms": 0.0,
+    "correlation": 0.5714,
+    "evidence": "match"
+  },
+  {
+    "frame": 92,
+    "action": "The first word opens a slot for by",
+    "delay_ms": 0.0,
+    "correlation": 0.9987,
+    "evidence": "match"
+  },
+  {
+    "frame": 114,
+    "action": "The final word enters on its baseline",
+    "delay_ms": 0.0,
+    "correlation": 0.9992,
+    "evidence": "match"
+  },
+  {
+    "frame": 185,
+    "action": "The selected word opens into the title field",
+    "delay_ms": 0.0,
+    "correlation": 0.4054,
+    "evidence": "match"
+  },
+  {
+    "frame": 191,
+    "action": "The selected word becomes the Descript field",
+    "delay_ms": 1.729,
+    "correlation": 0.7602,
+    "evidence": "match"
+  },
+  {
+    "frame": 289,
+    "action": "The first colored front enters the measured waveform",
+    "delay_ms": -2.146,
+    "correlation": 0.9827,
+    "evidence": "match"
+  },
+  {
+    "frame": 319,
+    "action": "Spoken waveform gives way to letters",
+    "delay_ms": 0.0,
+    "correlation": 0.1122,
+    "evidence": "match"
+  },
+  {
+    "frame": 443,
+    "action": "The first spoken count-in enters the rehearsal",
+    "delay_ms": -4.792,
+    "correlation": 0.9999,
+    "evidence": "match"
+  },
+  {
+    "frame": 481,
+    "action": "The second vocal pickup cues two lamps",
+    "delay_ms": -1.667,
+    "correlation": 0.9998,
+    "evidence": "match"
+  },
+  {
+    "frame": 524,
+    "action": "The single red lamp follows the repeated pickup",
+    "delay_ms": 0.0,
+    "correlation": 0.9999,
+    "evidence": "match"
+  },
+  {
+    "frame": 545,
+    "action": "The word two lights the blue pair",
+    "delay_ms": 2.333,
+    "correlation": 0.9999,
+    "evidence": "match"
+  },
+  {
+    "frame": 561,
+    "action": "The script reaches three amber beams",
+    "delay_ms": -6.25,
+    "correlation": 0.9997,
+    "evidence": "match"
+  },
+  {
+    "frame": 581,
+    "action": "Four green beams finish the source clip",
+    "delay_ms": -3.75,
+    "correlation": 0.9998,
+    "evidence": "match"
+  },
+  {
+    "frame": 612,
+    "action": "Brass returns as the deletion prompt takes over",
+    "delay_ms": 0.479,
+    "correlation": 0.9983,
+    "evidence": "match"
+  },
+  {
+    "frame": 678,
+    "action": "Four is selected above the four-light clip",
+    "delay_ms": 0.0,
+    "correlation": 0.1285,
+    "evidence": "match"
+  },
+  {
+    "frame": 720,
+    "action": "Delete removes the last word and its light cue",
+    "delay_ms": 0.0,
+    "correlation": 0.2318,
+    "evidence": "match"
+  },
+  {
+    "frame": 847,
+    "action": "The right trim opens the sentence at cut",
+    "delay_ms": 0.0,
+    "correlation": 0.3388,
+    "evidence": "match"
+  },
+  {
+    "frame": 918,
+    "action": "The peach selection begins inside count-in",
+    "delay_ms": 2.875,
+    "correlation": 0.9826,
+    "evidence": "match"
+  },
+  {
+    "frame": 936,
+    "action": "The second selection closes across the w of Now",
+    "delay_ms": -0.167,
+    "correlation": 0.986,
+    "evidence": "match"
+  },
+  {
+    "frame": 964,
+    "action": "The two raised selections pass above and below count",
+    "delay_ms": 0.0,
+    "correlation": 0.2106,
+    "evidence": "match"
+  },
+  {
+    "frame": 973,
+    "action": "The ribbons clear the insertion points for the new letters",
+    "delay_ms": -4.688,
+    "correlation": 0.983,
+    "evidence": "match"
+  },
+  {
+    "frame": 991,
+    "action": "The highlights clear the finished word countdown",
+    "delay_ms": -8.479,
+    "correlation": 0.9817,
+    "evidence": "match"
+  },
+  {
+    "frame": 1116,
+    "action": "The repeated pickup leaves the script",
+    "delay_ms": 0.0,
+    "correlation": 0.2093,
+    "evidence": "match"
+  },
+  {
+    "frame": 1188,
+    "action": "The enlarged transcript changes to the cut and paste instruction",
+    "delay_ms": 0.188,
+    "correlation": 0.9624,
+    "evidence": "match"
+  },
+  {
+    "frame": 1246,
+    "action": "Three leaves its shot slot",
+    "delay_ms": 0.0,
+    "correlation": 0.3172,
+    "evidence": "match"
+  },
+  {
+    "frame": 1287,
+    "action": "Three is pasted before one",
+    "delay_ms": 0.0,
+    "correlation": 0.2364,
+    "evidence": "match"
+  },
+  {
+    "frame": 1405,
+    "action": "The blue take passes over the red take",
+    "delay_ms": 0.0,
+    "correlation": 0.3274,
+    "evidence": "match"
+  },
+  {
+    "frame": 1459,
+    "action": "The center of the waveform takes over the reordered shots",
+    "delay_ms": -5.042,
+    "correlation": 0.9905,
+    "evidence": "match"
+  },
+  {
+    "frame": 1620,
+    "action": "Captions opens beside the canvas",
+    "delay_ms": 0.0,
+    "correlation": 0.1338,
+    "evidence": "match"
+  },
+  {
+    "frame": 1674,
+    "action": "The green active-word style is applied",
+    "delay_ms": 0.0,
+    "correlation": 0.2435,
+    "evidence": "match"
+  },
+  {
+    "frame": 1694,
+    "action": "The active caption reaches the preview",
+    "delay_ms": -3.062,
+    "correlation": 0.994,
+    "evidence": "match"
+  },
+  {
+    "frame": 1854,
+    "action": "The two blue beams begin to travel apart",
+    "delay_ms": 3.75,
+    "correlation": 0.9742,
+    "evidence": "match"
+  },
+  {
+    "frame": 1913,
+    "action": "The count-in audition starts on one",
+    "delay_ms": 0.0,
+    "correlation": 0.9999,
+    "evidence": "match"
+  },
+  {
+    "frame": 1934,
+    "action": "The two-light shot plays second in the count-in",
+    "delay_ms": 2.333,
+    "correlation": 0.9999,
+    "evidence": "match"
+  },
+  {
+    "frame": 1950,
+    "action": "The count-in audition finishes on three",
+    "delay_ms": -6.25,
+    "correlation": 0.9998,
+    "evidence": "match"
+  },
+  {
+    "frame": 1980,
+    "action": "The instrumental pickup opens three strips of time",
+    "delay_ms": -0.146,
+    "correlation": 0.9765,
+    "evidence": "match"
+  },
+  {
+    "frame": 2016,
+    "action": "The two outside surfaces turn through their shared seam",
+    "delay_ms": -0.542,
+    "correlation": 0.9891,
+    "evidence": "match"
+  },
+  {
+    "frame": 2060,
+    "action": "The same amber clip now starts the countdown",
+    "delay_ms": -6.25,
+    "correlation": 0.9997,
+    "evidence": "match"
+  },
+  {
+    "frame": 2080,
+    "action": "The two-light shot and syllable stay together",
+    "delay_ms": 2.333,
+    "correlation": 0.9999,
+    "evidence": "match"
+  },
+  {
+    "frame": 2093,
+    "action": "The red shot and its one close the countdown",
+    "delay_ms": 0.0,
+    "correlation": 0.9999,
+    "evidence": "match"
+  },
+  {
+    "frame": 2124,
+    "action": "The brass returns on the first frame of the opener",
+    "delay_ms": 0.562,
+    "correlation": 0.9929,
+    "evidence": "match"
+  },
+  {
+    "frame": 2131,
+    "action": "Applause rises under the finished opener",
+    "delay_ms": 0.0,
+    "correlation": 0.3605,
+    "evidence": "match"
+  },
+  {
+    "frame": 2232,
+    "action": "The projected light pools converge into paper",
+    "delay_ms": -0.708,
+    "correlation": 0.986,
+    "evidence": "match"
+  },
+  {
+    "frame": 2388,
+    "action": "The conclusion rolls over on its baseline",
+    "delay_ms": 0.0,
+    "correlation": 0.1068,
+    "evidence": "match"
+  },
+  {
+    "frame": 2520,
+    "action": "Only the recorded word one remains centered",
+    "delay_ms": 4.521,
+    "correlation": 0.9805,
+    "evidence": "match"
+  },
+  {
+    "frame": 2537,
+    "action": "The last syllable opens into the closing waveform",
+    "delay_ms": 0.0,
+    "correlation": 0.1214,
+    "evidence": "match"
+  },
+  {
+    "frame": 2556,
+    "action": "The last chord begins the editorial signature",
+    "delay_ms": 0.167,
+    "correlation": 0.9901,
+    "evidence": "match"
+  }
+]

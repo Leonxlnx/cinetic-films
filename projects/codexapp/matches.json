@@ -1,0 +1,268 @@
+[
+  {
+    "frame": 17,
+    "action": "The cursor wakes the flat mark",
+    "delay_ms": 0.0,
+    "correlation": 0.653883,
+    "evidence": "match"
+  },
+  {
+    "frame": 73,
+    "action": "The six surfaces open around the first line",
+    "delay_ms": 0.0,
+    "correlation": 0.343426,
+    "evidence": "match"
+  },
+  {
+    "frame": 211,
+    "action": "The word Codex settles into the project sidebar",
+    "delay_ms": 0.0,
+    "correlation": 0.134355,
+    "evidence": "match"
+  },
+  {
+    "frame": 326,
+    "action": "Press Annotate",
+    "delay_ms": 0.0,
+    "correlation": 0.735875,
+    "evidence": "match"
+  },
+  {
+    "frame": 345,
+    "action": "Blue corners trace the browser selection",
+    "delay_ms": 0.0,
+    "correlation": 0.231562,
+    "evidence": "match"
+  },
+  {
+    "frame": 394,
+    "action": "Click the mark to comment",
+    "delay_ms": 0.0,
+    "correlation": 0.760233,
+    "evidence": "match"
+  },
+  {
+    "frame": 405,
+    "action": "A single numbered comment opens",
+    "delay_ms": 0.0,
+    "correlation": 0.136718,
+    "evidence": "match"
+  },
+  {
+    "frame": 431,
+    "action": "Type Make it bloom on hover.",
+    "delay_ms": 0.0,
+    "correlation": 0.766509,
+    "evidence": "match"
+  },
+  {
+    "frame": 529,
+    "action": "Save the comment",
+    "delay_ms": 0.0,
+    "correlation": 0.492801,
+    "evidence": "match"
+  },
+  {
+    "frame": 545,
+    "action": "The blue one reaches the composer",
+    "delay_ms": 0.0,
+    "correlation": 0.48369,
+    "evidence": "match"
+  },
+  {
+    "frame": 549,
+    "action": "Type Apply this.",
+    "delay_ms": 0.0,
+    "correlation": 0.813869,
+    "evidence": "match"
+  },
+  {
+    "frame": 635,
+    "action": "Press Send",
+    "delay_ms": 0.0,
+    "correlation": 0.821673,
+    "evidence": "match"
+  },
+  {
+    "frame": 649,
+    "action": "The up arrow becomes the added line count",
+    "delay_ms": 0.0,
+    "correlation": 0.203301,
+    "evidence": "match"
+  },
+  {
+    "frame": 722,
+    "action": "Open the two changed files",
+    "delay_ms": 0.0,
+    "correlation": 0.248232,
+    "evidence": "match"
+  },
+  {
+    "frame": 957,
+    "action": "The added source lines fold into the live mark",
+    "delay_ms": 0.0,
+    "correlation": 0.366067,
+    "evidence": "match"
+  },
+  {
+    "frame": 1056,
+    "action": "Leave the symbol and return to the desktop",
+    "delay_ms": 0.0,
+    "correlation": 0.227419,
+    "evidence": "match"
+  },
+  {
+    "frame": 1184,
+    "action": "Hover over the mark in the browser",
+    "delay_ms": 0.0,
+    "correlation": 0.182566,
+    "evidence": "match"
+  },
+  {
+    "frame": 1260,
+    "action": "The light follows the pointer across the open mark",
+    "delay_ms": 0.0,
+    "correlation": 0.13291,
+    "evidence": "match"
+  },
+  {
+    "frame": 1352,
+    "action": "The pointer leaves and the mark closes",
+    "delay_ms": 0.0,
+    "correlation": 0.228071,
+    "evidence": "match"
+  },
+  {
+    "frame": 1420,
+    "action": "Focus the follow-up field",
+    "delay_ms": 0.0,
+    "correlation": 0.568739,
+    "evidence": "match"
+  },
+  {
+    "frame": 1457,
+    "action": "Type On tap, too.",
+    "delay_ms": 0.0,
+    "correlation": 0.318836,
+    "evidence": "match"
+  },
+  {
+    "frame": 1543,
+    "action": "Send the follow-up",
+    "delay_ms": 0.0,
+    "correlation": 0.448634,
+    "evidence": "match"
+  },
+  {
+    "frame": 1636,
+    "action": "Open the updated source",
+    "delay_ms": 0.0,
+    "correlation": 0.747012,
+    "evidence": "match"
+  },
+  {
+    "frame": 1694,
+    "action": "Grab the browser divider",
+    "delay_ms": 0.0,
+    "correlation": 0.887568,
+    "evidence": "match"
+  },
+  {
+    "frame": 1738,
+    "action": "The divider crosses the new click handler",
+    "delay_ms": 0.0,
+    "correlation": 0.478388,
+    "evidence": "match"
+  },
+  {
+    "frame": 1786,
+    "action": "Release the divider",
+    "delay_ms": 0.0,
+    "correlation": 0.928968,
+    "evidence": "match"
+  },
+  {
+    "frame": 1877,
+    "action": "The narrow page comes into focus",
+    "delay_ms": 0.0,
+    "correlation": 0.569783,
+    "evidence": "match"
+  },
+  {
+    "frame": 1928,
+    "action": "Touch the closed symbol",
+    "delay_ms": 0.0,
+    "correlation": 0.83332,
+    "evidence": "match"
+  },
+  {
+    "frame": 1937,
+    "action": "Release to open the touch version",
+    "delay_ms": 0.0,
+    "correlation": 0.522562,
+    "evidence": "match"
+  },
+  {
+    "frame": 2044,
+    "action": "The click handler comes into focus in the glass",
+    "delay_ms": 0.0,
+    "correlation": 0.753551,
+    "evidence": "match"
+  },
+  {
+    "frame": 2118,
+    "action": "Pull back from the reflected line",
+    "delay_ms": 0.0,
+    "correlation": 0.197271,
+    "evidence": "match"
+  },
+  {
+    "frame": 2201,
+    "action": "Touch the open symbol again",
+    "delay_ms": 0.0,
+    "correlation": 0.510194,
+    "evidence": "match"
+  },
+  {
+    "frame": 2211,
+    "action": "Release to close the touch version",
+    "delay_ms": 0.0,
+    "correlation": 0.619509,
+    "evidence": "match"
+  },
+  {
+    "frame": 2349,
+    "action": "The composer rises from the finished page",
+    "delay_ms": 0.0,
+    "correlation": 0.212364,
+    "evidence": "match"
+  },
+  {
+    "frame": 2439,
+    "action": "Focus the composer again",
+    "delay_ms": 0.0,
+    "correlation": 0.803447,
+    "evidence": "match"
+  },
+  {
+    "frame": 2486,
+    "action": "The insertion point turns toward the underscore",
+    "delay_ms": 0.0,
+    "correlation": 0.519747,
+    "evidence": "match"
+  },
+  {
+    "frame": 2503,
+    "action": "The caret settles into the app icon",
+    "delay_ms": 0.0,
+    "correlation": 0.740502,
+    "evidence": "match"
+  },
+  {
+    "frame": 2556,
+    "action": "The Codex name joins the app icon",
+    "delay_ms": 0.0,
+    "correlation": 0.492855,
+    "evidence": "match"
+  }
+]

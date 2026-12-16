@@ -1,0 +1,184 @@
+[
+  {
+    "frame": 0,
+    "kind": "result",
+    "label": "Kīlauea in eruption, January 22, 2025",
+    "motion": "field motion",
+    "carry": "The incandescent jet against cool vapor",
+    "readable": 43
+  },
+  {
+    "frame": 95,
+    "kind": "effect",
+    "label": "The cloud separates into slate and copper",
+    "motion": "ink separation",
+    "carry": "The actual heat and luminance contours",
+    "readable": 145
+  },
+  {
+    "frame": 175,
+    "kind": "copy",
+    "label": "How high?",
+    "motion": "word lift",
+    "carry": "An ember lands in the question mark",
+    "readable": 221
+  },
+  {
+    "frame": 278,
+    "kind": "context",
+    "label": "Locate episode 5 in the first observations of 2025",
+    "motion": "rule spread",
+    "carry": "The question mark points to the 41 m reading",
+    "readable": 335
+  },
+  {
+    "frame": 386,
+    "kind": "effect",
+    "label": "Gather the annual observations into a CSV",
+    "motion": "profile compression",
+    "carry": "The 41 m reading releases 36 heights that gather above the file",
+    "readable": 447
+  },
+  {
+    "frame": 487,
+    "kind": "action",
+    "label": "Ask Claude to plot fountain height by episode",
+    "motion": "phrase assembly",
+    "carry": "The compressed heights enter the point at the end of the user request",
+    "readable": 526,
+    "feature": "CSV input"
+  },
+  {
+    "frame": 612,
+    "kind": "product",
+    "label": "All 36 episodes take their places in the reply",
+    "motion": "chart growth",
+    "carry": "Each observed height ends at the top of its own column",
+    "readable": 739,
+    "feature": "Custom visuals in chat"
+  },
+  {
+    "frame": 786,
+    "kind": "effect",
+    "label": "A year of peaks becomes the episode selector",
+    "motion": "profile compression",
+    "carry": "The same 36 columns carry the same order",
+    "feature": "Interactive controls"
+  },
+  {
+    "frame": 861,
+    "kind": "context",
+    "label": "An engraved close view returns to episode 5",
+    "motion": "cut on an ember",
+    "carry": "One fragment lifts off at the selected point",
+    "readable": 885
+  },
+  {
+    "frame": 967,
+    "kind": "result",
+    "label": "41 m on the full height scale",
+    "motion": "material cut",
+    "carry": "The tiny January fountain shares the same zero",
+    "readable": 975,
+    "feature": "Interactive visual"
+  },
+  {
+    "frame": 1074,
+    "kind": "action",
+    "label": "Select episode 16 for a 326 m peak",
+    "motion": "selection and rise",
+    "carry": "A pressure mark travels from the selected bar to the vent",
+    "readable": 1159,
+    "feature": "Episode selection"
+  },
+  {
+    "frame": 1274,
+    "kind": "action",
+    "label": "Select episode 35 for a 479 m peak",
+    "motion": "selection and rise",
+    "carry": "The base holds while the October column gains height",
+    "readable": 1356,
+    "feature": "Episode selection"
+  },
+  {
+    "frame": 1445,
+    "kind": "action",
+    "label": "Add the Eiffel Tower for scale",
+    "motion": "phrase separation",
+    "carry": "A single point travels from the last bar to the i in Eiffel",
+    "readable": 1554,
+    "feature": "Follow-up request"
+  },
+  {
+    "frame": 1605,
+    "kind": "effect",
+    "label": "The words Eiffel Tower release the trusses",
+    "motion": "projected assembly",
+    "carry": "Two early tips lift from the letters before the entire phrase becomes ironwork"
+  },
+  {
+    "frame": 1714,
+    "kind": "result",
+    "label": "330 m to the antenna tip",
+    "motion": "negative print",
+    "carry": "The new elevation captures the point from the letter i",
+    "readable": 1804,
+    "feature": "Updated visual"
+  },
+  {
+    "frame": 1828,
+    "kind": "effect",
+    "label": "The elevation opens onto a shared zero",
+    "motion": "scale change",
+    "carry": "The measurement line opens the new sheet"
+  },
+  {
+    "frame": 1911,
+    "kind": "result",
+    "label": "The October fountain rises beside the tower",
+    "motion": "jet growth",
+    "carry": "Both heights now use a common unit",
+    "readable": 2017,
+    "feature": "Scale comparison"
+  },
+  {
+    "frame": 2040,
+    "kind": "effect",
+    "label": "Mark the vertical interval",
+    "motion": "line transfer",
+    "carry": "The lower guide departs from the antenna"
+  },
+  {
+    "frame": 2132,
+    "kind": "result",
+    "label": "About 149 m higher",
+    "motion": "label reveal",
+    "carry": "The copper point stops level with the October peak",
+    "readable": 2182,
+    "feature": "Difference in height"
+  },
+  {
+    "frame": 2290,
+    "kind": "effect",
+    "label": "The two measured levels release the picture",
+    "motion": "opposing shutters",
+    "carry": "The upper guide frees one warm point"
+  },
+  {
+    "frame": 2360,
+    "kind": "product",
+    "label": "Custom visuals in Claude",
+    "motion": "text lift",
+    "carry": "The same point sits over a small i",
+    "readable": 2419,
+    "feature": "Custom visuals"
+  },
+  {
+    "frame": 2492,
+    "kind": "brand",
+    "label": "The point resolves into the centered Claude symbol",
+    "motion": "masked reveal",
+    "carry": "The last point gives the mark its center",
+    "readable": 2592
+  }
+]

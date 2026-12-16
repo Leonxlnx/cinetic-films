@@ -1,0 +1,33 @@
+{
+  "airpods-pro.usdz": {
+    "source": "https://www.apple.com/airpods-pro/",
+    "url": "https://www.apple.com/105/media/us/airpods-pro/2025/7acffb13-4adb-40b1-9393-8f1c99bc6c90/ar/airpods-pro.usdz",
+    "sha256": "e39e77471fb84c60c12d14f5449df4f0f4a0dffc281ba3f7ab1068db13164f2a"
+  },
+  "ios-panel.png": {
+    "source": "https://support.apple.com/en-us/108918",
+    "url": "https://cdsassets.apple.com/live/7WUAS350/images/airpods/ios-27-iphone-17-pro-control-center-volume-airpods-listening-mode-adaptive-slider.png",
+    "sha256": "c24455eb18461a184be41f41eebb30a0f93372e6db3e59a146a52a2d62a6d254"
+  },
+  "music.svg": {
+    "source": "https://music.apple.com/us/new",
+    "url": "https://music.apple.com/assets/favicon/favicon.svg",
+    "sha256": "b6c462e14e66ee1a29165bc7b4b08a3b103e33e525dc16944046ec9703738e4b"
+  },
+  "apple-white.svg": {
+    "source": "Cinetic local logo collection, apple.dark.svg",
+    "sha256": "4d52c6bc5d5f2cfc26f3803d2124a00e1af3170997d0df2e60d10a6b3b0e1031"
+  },
+  "Book.ttf": {
+    "source": "Inter, project text instance",
+    "sha256": "5f62aa28795ffedd936e1f96595724952575421f74536cace14e0341326970d3"
+  },
+  "Text.ttf": {
+    "source": "Inter, project text instance",
+    "sha256": "21989814093edd2bdc788644c4c157a276a534d650a7eca9a93ac5771cdc843a"
+  },
+  "Semibold.ttf": {
+    "source": "Inter, project semibold instance",
+    "sha256": "ade2bb74b1ccc6cabcb542879052b39e6ee5a8f22121f0bc6ed1b51a39514e17"
+  }
+}

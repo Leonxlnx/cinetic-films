@@ -1,0 +1,100 @@
+{
+  "assets/Inter.ttf": {
+    "notes": "Inter, unmodified, SIL OFL 1.1.",
+    "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+    "size": 876576,
+    "source": "https://github.com/google/fonts/tree/main/ofl/inter",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/Inter%5Bopsz,wght%5D.ttf"
+  },
+  "assets/OFL.txt": {
+    "notes": "Inter, unmodified, SIL OFL 1.1.",
+    "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+    "size": 4377,
+    "source": "https://github.com/google/fonts/tree/main/ofl/inter",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt"
+  },
+  "assets/raycast-logo-dark.svg": {
+    "notes": "Raycast Press and Media Kit. SVGs intact. PNGs for private measurement only.",
+    "sha256": "4c2d5420937bf52a2e1013cc2fa3ecf7b5bd84d7d66dae8dbbc6d70a721f385b",
+    "size": 936,
+    "source": "https://www.raycast.com/press",
+    "url": "https://fz1sd71lwhbqy6sh.public.blob.vercel-storage.com/press/images/logo/raycast-logo-dark.svg?download=1"
+  },
+  "assets/raycast-wordmark-dark.svg": {
+    "notes": "Raycast Press and Media Kit. SVGs intact. PNGs for private measurement only.",
+    "sha256": "9cde1177a84e58e066d3dc232d84eff58c9c42719248bba7e736c6e225d3e916",
+    "size": 3400,
+    "source": "https://www.raycast.com/press",
+    "url": "https://fz1sd71lwhbqy6sh.public.blob.vercel-storage.com/press/images/logo/raycast-wordmark-dark.svg?download=1"
+  },
+  "audio/cloud-11.mp3": {
+    "notes": "Cloud 11 by 1000 Handz. https://creativecommons.org/licenses/by/4.0 . FMA track #287815. Private audition.",
+    "sha256": "35f91e40f19c39ac0ce55f1c0d0933051821eb427e212ea1d39f356aa60c0283",
+    "size": 7145011,
+    "source": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-drum-bass-instrumentals/cloud-11/",
+    "url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/W4uVommSxg2vHjDABxyJkQv8nmStpoHv1urJV7rD.mp3"
+  },
+  "audio/master-key.mp3": {
+    "notes": "Master Key by 1000 Handz. https://creativecommons.org/licenses/by/4.0 . FMA track #278523. Private audition.",
+    "sha256": "4f6686d073a4b4bcaa9ed8254af37204eaee56b3067e738724ef44aff1181125",
+    "size": 8366497,
+    "source": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-drum-bass-instrumentals/master-key/",
+    "url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/B8BH4rNWLiUFV7w4xakq0JVT5IgQwSK7wRIJ4mlK.mp3"
+  },
+  "audio/page.mp3": {
+    "notes": "Pages that Turn #9 by Joseph SARDIN. CC0. https://bigsoundbank.com/licenses.html",
+    "sha256": "527b3e2ea48486864a42be592e24ec1fb3bf90fb4225a898634744e87e554613",
+    "size": 51104,
+    "source": "https://bigsoundbank.com/pages-that-turn-9-s2216.html",
+    "url": "https://bigsoundbank.com/UPLOAD/mp3/2216.mp3?v=d"
+  },
+  "audio/relativity.mp3": {
+    "notes": "Relativity by 1000 Handz. https://creativecommons.org/licenses/by/4.0 . FMA track #276099. Private audition.",
+    "sha256": "30a9e7381995cd3a34befde59fb5ac133e15a80814d8e199ad09b095943e20c8",
+    "size": 7981974,
+    "source": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-drum-bass-instrumentals/relativity/",
+    "url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/w1379O3bAcSfMzXMpceOK3QVaHRgiSoSfG9ydQT8.mp3"
+  },
+  "audio/sticks.mp3": {
+    "notes": "Drumsticks #1 by Joseph SARDIN. CC0. https://bigsoundbank.com/licenses.html",
+    "sha256": "c8fea5aaa71c6aea68c9f333b17e6c6f1ece8ec9871c8789af9a9be3ff6f28fd",
+    "size": 81828,
+    "source": "https://bigsoundbank.com/drumsticks-1-s1488.html",
+    "url": "https://bigsoundbank.com/UPLOAD/mp3/1488.mp3?v=d"
+  },
+  "audio/superwave.mp3": {
+    "notes": "Superwave by 1000 Handz. https://creativecommons.org/licenses/by/4.0 . FMA track #276061. Private audition.",
+    "sha256": "384a582debbe5047bae7366a7745f8b4c8d55f6ca0f004079ebb9c48d307b009",
+    "size": 8198268,
+    "source": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-drum-bass-instrumentals/superwave/",
+    "url": "https://files.freemusicarchive.org/storage-freemusicarchive-org/tracks/s1QvXM9YkZghSGINK1nPIBQSTHZT9gMRD5XpPurb.mp3"
+  },
+  "ref/new-features.png": {
+    "notes": "Official v2 root field for independent UI measurement.",
+    "sha256": "eb9fa630e95702763aabcd985dd3a02191056d673d36726d2f899ab347bfb0a6",
+    "size": 1017850,
+    "source": "https://www.raycast.com/blog/the-new-raycast",
+    "url": "https://www.raycast.com/uploads/blog-new-raycast/new-features.png"
+  },
+  "ref/raycast-mac-clipboard-history-dark.png": {
+    "notes": "Raycast Press and Media Kit. SVGs intact. PNGs for private measurement only.",
+    "sha256": "eefd7e8df9eeaad5ecee2ecb902037e3be29b0e1ae3a8e476690cefeee0ee798",
+    "size": 3180467,
+    "source": "https://www.raycast.com/press",
+    "url": "https://fz1sd71lwhbqy6sh.public.blob.vercel-storage.com/press/images/mac-v2/raycast-mac-clipboard-history-dark.png?download=1"
+  },
+  "ref/raycast-mac-root-search-dark.png": {
+    "notes": "Raycast Press and Media Kit. SVGs intact. PNGs for private measurement only.",
+    "sha256": "1c746f775cdca0745dd2d68c50ab539607e9f197c4b64e0acb6db04edd0c430b",
+    "size": 2934106,
+    "source": "https://www.raycast.com/press",
+    "url": "https://fz1sd71lwhbqy6sh.public.blob.vercel-storage.com/press/images/mac-v2/raycast-mac-root-search-dark.png?download=1"
+  },
+  "ref/snippet.png": {
+    "notes": "Current manual editor example for private measurement only.",
+    "sha256": "ecc80becaf7aef184068af4603ed02cb811913441d82e8a1815d7e654d18578f",
+    "size": 1977979,
+    "source": "https://manual.raycast.com/snippets",
+    "url": "https://fz1sd71lwhbqy6sh.public.blob.vercel-storage.com/raycast/images/app/basics/mac-snippets.png"
+  }
+}

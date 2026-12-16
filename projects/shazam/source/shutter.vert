@@ -1,0 +1,46 @@
+in vec3 p;
+in vec2 n;
+in vec2 uv;
+in vec4 band;
+in vec4 motion;
+out vec3 world;
+out vec3 normal;
+out vec3 flatN;
+out vec2 st;
+out vec2 faceUV;
+out float lip;
+out float roll;
+flat out int surface;
+uniform float progress;
+uniform float spread;
+uniform float bands;
+void main(){
+    float W=32./9.;
+    float pitch=W/bands;
+    float x=band.x;
+    float height=p.y*1.72;
+    float t=band.y+band.z*height*.42;
+    float bow=motion.z;
+    vec2 axis=rotated(p.xz,-t)*pitch*1.004;
+    float warp=sin(x*4.25+.75*height+progress*2.35);
+    float midX=x*W*(1.+spread*.84)+band.w+bow*.12*height*height;
+    float midY=height+motion.x;
+    float midZ=motion.y+bow*height+.016*warp*spread;
+    midX+=motion.w*(.68*sin(x*6.+height*3.4));
+    midZ-=motion.w*.76*cos(x*3.01+height*4.25);
+    world=vec3(midX+axis.x,midY,midZ+axis.y);
+    vec2 across=rotated(n,-t);
+    vec2 front=rotated(vec2(.0,1.),-t-uv.y*2.*PI/3.);
+    vec3 vertical=vec3(.24*height*bow+motion.w*2.312*cos(x*6.+height*3.4),1.,
+                 bow+motion.w*3.23*sin(x*3.01+height*4.25));
+    vec3 right=vec3(across.y,0.,-across.x);
+    vec3 basis=vec3(front.y,0.,-front.x);
+    normal=norm(cross(right,vertical));
+    flatN=norm(cross(basis,vertical));
+    st=vec2(.5+band.x+(uv.x-.5)/bands,.5-height*.5);
+    faceUV=vec2(uv.x,height*.5);
+    lip=1.-smoothstep(.0,.021,min(uv.x,1.-uv.x));
+    roll=t;
+    surface=int(uv.y+.1);
+    gl_Position=project(world);
+}

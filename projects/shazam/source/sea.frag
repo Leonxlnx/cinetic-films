@@ -1,0 +1,54 @@
+in vec3 world;
+in vec3 normal;
+in float foam;
+uniform sampler2D mirror;
+uniform float shade;
+uniform float splash;
+out vec4 color;
+void main(){
+    vec2 x=world.xz;
+    vec3 view=eye-world;
+    float dist=length(view);
+    vec3 r=-view/dist;
+    vec4 lo=texture(fields,x*.266+vec2(.053,-.08)*sec);
+    vec4 mi=texture(fields,rotated(x,1.2)*.79+vec2(-.079,.057)*sec);
+    vec4 hi=texture(fields,x*vec2(1.97,2.82)+vec2(.079,-.18)*sec);
+    vec2 slope=(lo.rg-.5)*.49+(mi.rb-.5)*.33+(hi.bg-.5)*.29;
+    vec3 N=norm(normal+vec3(slope.x,0.,slope.y));
+    float nd=sat(-dot(N,r));
+    vec3 R=reflect(r,N);
+    float a=pow(1.-nd,4.);
+    float f=.035+.92*a;
+    float sun=pow(sat(dot(R,light)),440.);
+    float gloss=pow(sat(dot(R,light)),27.);
+    float depth=exp(-dist*.036);
+    float occ=exp(-sq(x.x*.348)-sq((x.y+6.12*warmth)*1.28))*shade;
+    float toe=0.,shadow=0.;
+    for(int k=0;k<4;k++){
+        vec4 foot=feet[k];
+        vec2 delta=x-foot.xy;
+        toe=max(toe,exp(-sq(delta.x*1.68)-sq(delta.y*3.4))*foot.z);
+        vec2 castpos=delta+light.xz*.52;
+        shadow=max(shadow,exp(-sq(castpos.x*1.28)-sq(castpos.y*1.25))*foot.z);
+    }
+    float b=pow(sat(.48+world.y*2.7+.35*lo.g+normal.z*.55),2.25);
+    vec3 clear=mix(vec3(.008,.144,.276),vec3(.003,.35,.42),warmth);
+    vec3 deep=mix(vec3(.002,.012,.061),vec3(.002,.032,.087),warmth);
+    vec3 sub=mix(deep,clear,b*.58+.078*lo.z);
+    sub*=1.-occ*.64;
+    vec2 p=gl_FragCoord.xy/size;
+    vec2 m=p+(1.-abs(r.y))*(N.xz*vec2(.14,.29)+vec2(.006,world.y*.34));
+    vec3 reflected=texture(mirror,clamp(m,.001,.999)).rgb;
+    vec3 sky=heavens(R,1.9);
+    float smoothness=.84*smoothstep(.8,2.3,abs(eye.z+6.12*warmth));
+    vec3 environment=mix(sky,reflected,smoothness);
+    vec3 c=mix(sub,environment,f);
+    c+=(sun*4.4+gloss*.10)*mix(pearl,vec3(1.,.79,.43),warmth);
+    c*=1.-sat(.73*toe+.58*shadow)*.85;
+    c+=toe*warmth*vec3(.115,.012,.002);
+    float lace=smoothstep(.042,.23,foam*.21+(lo.b*.45+mi.r*.37+hi.g*.18)-.63);
+    float seafoam=sat((foam*.84+lo.r-.58)*lace*1.54);
+    c=mix(c,vec3(.42,.82,1.02)*(1.-.44*occ),seafoam);
+    c=mix(mix(vec3(.017,.046,.128),vec3(.53,.48,.38),warmth),c,.80+.20*depth);
+    color=vec4(c,1.);
+}

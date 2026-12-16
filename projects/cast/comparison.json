@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-12-14T03:41:58+00:00",
+  "approved": "650fc482fef2d52528a987ec85ab4f6a7b814d8dfd7cae666d074af5d708ec1e",
+  "final": "a0c05782b2142c5875677d36b6f91743ed35bcb97a1d6fd77de8b97a06a49228",
+  "source": {
+    "first": 1653,
+    "last": 1754,
+    "affected": 102,
+    "outside": 0,
+    "identical": 2598
+  },
+  "video_packets": {
+    "first": 1618,
+    "last": 1846,
+    "affected": 229,
+    "outside": 0,
+    "identical": 2471
+  },
+  "native_planes": {
+    "first": 1618,
+    "last": 1846,
+    "affected": 229,
+    "outside": 0,
+    "identical": 2471
+  },
+  "protected_frames": 2471,
+  "replaced_groups": [
+    [
+      1618,
+      1727
+    ],
+    [
+      1727,
+      1847
+    ]
+  ],
+  "poster": {
+    "frame": 976,
+    "position": 976,
+    "crc32": "bd52f92c",
+    "bytes": 165849,
+    "sha256": "3f55d1e0411d8cb7cbeb5cd043718b003369d57af6b6e98e3d0fe979da609dbb",
+    "file": "poster.jpg",
+    "source_sha256": "a0c05782b2142c5875677d36b6f91743ed35bcb97a1d6fd77de8b97a06a49228"
+  },
+  "music_hashes": {
+    "encoded": "37656554b5aacd87fc9355d4f0bc165e72ee6b2f3aef828f85e11ba8b2355ced",
+    "decoded_f32": "04eacf6129186fec3ede9704fda80b0fdc18db5474f0dee5dee157f68f6af08c"
+  },
+  "original_contacts": 40,
+  "additional_contact": {
+    "frame": 1670,
+    "action": "The fi from fill lands in first",
+    "delay_ms": -1.0,
+    "correlation": 0.9808,
+    "evidence": "match"
+  },
+  "references": {
+    "credits.md": "03c08095b4caeb29a563f12f4e53ff5c11d4edc245d4c60f7572a2138182a712",
+    "public.txt": "b7462284751379ce1514d4e93f6279e4426550b31cc99abfb193e0f830068231",
+    "review/preview.mp4": "59f1c93a2677a1858f79a92f602a929d340109940c892b2a317a8fc92668b972"
+  }
+}

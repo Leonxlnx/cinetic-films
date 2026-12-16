@@ -1,0 +1,38 @@
+{
+  "beta.html": {
+    "url": "https://www.ableton.com/en/release-notes/live-13-beta/",
+    "sha256": "2a137c111fe5a0be2235c5bd7d3d734dabcf06bd5a9db55a6554115d7320daf7"
+  },
+  "live13_008_drum_synth.png": {
+    "url": "https://cdn-resources.ableton.com/resources/unsorted-uploads/live13_008_drum_synth.png",
+    "sha256": "37b934e87c4e3f13b0b39a24c8e4572757fd5aac82d11c3bd5fef450126c7450"
+  },
+  "live13_020_step_sequencer_1.png": {
+    "url": "https://cdn-resources.ableton.com/resources/unsorted-uploads/live13_020_step_sequencer_1.png",
+    "sha256": "b46fb3a32c8c02f4e4b408eb91fc922c5080e4d3a2f8ac8725cf52504a48f46d"
+  },
+  "live13_021_step_sequencer_2.png": {
+    "url": "https://cdn-resources.ableton.com/resources/unsorted-uploads/live13_021_step_sequencer_2.png",
+    "sha256": "c96a70352f351e2da22f814cd4fb43db439fb8e981554b3ff3dbb874249e5375"
+  },
+  "live13_022_step_sequencer_3.png": {
+    "url": "https://cdn-resources.ableton.com/resources/unsorted-uploads/live13_022_step_sequencer_3.png",
+    "sha256": "8941b6c8aaf2b206514b1266f13a0ce5d5c8dc134ee9c640e88f812a56c2eef3"
+  },
+  "live13_023_step_sequencer_4.png": {
+    "url": "https://cdn-resources.ableton.com/resources/unsorted-uploads/live13_023_step_sequencer_4.png",
+    "sha256": "0cbad472cc98fe57808ea0239f585fa19a2a6b79c0a6fb388456ffd70f02b902"
+  },
+  "live13_024_step_sequencer_5.png": {
+    "url": "https://cdn-resources.ableton.com/resources/unsorted-uploads/live13_024_step_sequencer_5.png",
+    "sha256": "0e5f9cab9bfc5ca5e8951802c11d13d86046eab09eb93acd052a60fc4b523473"
+  },
+  "mark.svg": {
+    "url": "https://www.ableton.com/en/release-notes/live-13-beta/",
+    "sha256": "6459b057dbb56f59aed338ac0ac08f3b5889bb187e974f5c65a29299591fa2a0"
+  },
+  "press.jpg": {
+    "url": "https://cdn-resources.ableton.com/resources/press/press-releases/ableton_live13_press_kit_en.zip",
+    "sha256": "735d24dbf1b19b840ec00041cf091535caaf0fb0da65d80fd1a11055040d324a"
+  }
+}

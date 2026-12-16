@@ -1,0 +1,282 @@
+[
+  {
+    "frame": 6,
+    "action": "The loaded brush pulls the name into view",
+    "delay_ms": 0.0,
+    "correlation": 0.8772,
+    "next_peak": 0.0659,
+    "evidence": "match"
+  },
+  {
+    "frame": 46,
+    "action": "The brush lifts across the name",
+    "delay_ms": 0.0,
+    "correlation": 0.6514,
+    "next_peak": 0.0776,
+    "evidence": "match"
+  },
+  {
+    "frame": 133,
+    "action": "The selection closes at the left edge",
+    "delay_ms": 0.0,
+    "correlation": 0.4057,
+    "next_peak": 0.0718,
+    "evidence": "match"
+  },
+  {
+    "frame": 209,
+    "action": "The monospaced phrase completes on a snare",
+    "delay_ms": -10.333,
+    "correlation": 0.9908,
+    "next_peak": 0.2686,
+    "evidence": "match"
+  },
+  {
+    "frame": 282,
+    "action": "The caret pulls a fresh sheet across the line",
+    "delay_ms": 0.0,
+    "correlation": 0.778,
+    "next_peak": 0.3233,
+    "evidence": "match"
+  },
+  {
+    "frame": 336,
+    "action": "The request settles as the bass steps down",
+    "delay_ms": -6.917,
+    "correlation": 0.9991,
+    "next_peak": 0.5241,
+    "evidence": "match"
+  },
+  {
+    "frame": 412,
+    "action": "New Chat takes its final dimensions",
+    "delay_ms": -12.021,
+    "correlation": 0.9979,
+    "next_peak": 0.2624,
+    "evidence": "match"
+  },
+  {
+    "frame": 479,
+    "action": "The send button depresses under the arrow",
+    "delay_ms": 0.0,
+    "correlation": 0.5306,
+    "next_peak": 0.0364,
+    "evidence": "match"
+  },
+  {
+    "frame": 558,
+    "action": "The file underline reaches jump.js",
+    "delay_ms": 0.0,
+    "correlation": 0.4756,
+    "next_peak": 0.0547,
+    "evidence": "match"
+  },
+  {
+    "frame": 615,
+    "action": "The source starts to write its first movement",
+    "delay_ms": -6.083,
+    "correlation": 0.9984,
+    "next_peak": 0.2311,
+    "evidence": "match"
+  },
+  {
+    "frame": 754,
+    "action": "The first word settles behind the pointer",
+    "delay_ms": 0.0,
+    "correlation": 0.4292,
+    "next_peak": 0.06,
+    "evidence": "match"
+  },
+  {
+    "frame": 793,
+    "action": "The bright phrase reaches the central word",
+    "delay_ms": 4.292,
+    "correlation": 0.9994,
+    "next_peak": 0.4267,
+    "evidence": "weak"
+  },
+  {
+    "frame": 817,
+    "action": "The word jump lands on the first pass",
+    "delay_ms": 0.0,
+    "correlation": 0.5212,
+    "next_peak": 0.0693,
+    "evidence": "match"
+  },
+  {
+    "frame": 1020,
+    "action": "The editor returns on a downbeat",
+    "delay_ms": 10.25,
+    "correlation": 0.9977,
+    "next_peak": 0.1958,
+    "evidence": "match"
+  },
+  {
+    "frame": 1097,
+    "action": "The typed height is complete",
+    "delay_ms": 0.0,
+    "correlation": 0.6454,
+    "next_peak": 0.0496,
+    "evidence": "match"
+  },
+  {
+    "frame": 1224,
+    "action": "Accept the matching value in the return line",
+    "delay_ms": 0.0,
+    "correlation": 0.6016,
+    "next_peak": 0.07,
+    "evidence": "match"
+  },
+  {
+    "frame": 1300,
+    "action": "The taller word returns to its baseline",
+    "delay_ms": 0.0,
+    "correlation": 0.58,
+    "next_peak": 0.0662,
+    "evidence": "match"
+  },
+  {
+    "frame": 1401,
+    "action": "Local focus reaches the word eye",
+    "delay_ms": 8.812,
+    "correlation": 0.9998,
+    "next_peak": 0.3662,
+    "evidence": "match"
+  },
+  {
+    "frame": 1502,
+    "action": "The Design pen is pressed",
+    "delay_ms": 0.0,
+    "correlation": 0.7286,
+    "next_peak": 0.0327,
+    "evidence": "match"
+  },
+  {
+    "frame": 1629,
+    "action": "The crosshair selects the span",
+    "delay_ms": 0.0,
+    "correlation": 0.6025,
+    "next_peak": 0.1303,
+    "evidence": "match"
+  },
+  {
+    "frame": 1705,
+    "action": "A stroke runs below the word paint",
+    "delay_ms": 0.0,
+    "correlation": 0.6992,
+    "next_peak": 0.0733,
+    "evidence": "match"
+  },
+  {
+    "frame": 1760,
+    "action": "The last word of the instruction lands",
+    "delay_ms": 0.0,
+    "correlation": 0.1717,
+    "next_peak": 0.1371,
+    "evidence": "match"
+  },
+  {
+    "frame": 1831,
+    "action": "Send the visual request",
+    "delay_ms": 0.0,
+    "correlation": 0.5761,
+    "next_peak": 0.0952,
+    "evidence": "match"
+  },
+  {
+    "frame": 1984,
+    "action": "The selected word returns to paper",
+    "delay_ms": 5.688,
+    "correlation": 0.9895,
+    "next_peak": 0.3496,
+    "evidence": "match"
+  },
+  {
+    "frame": 1999,
+    "action": "The selected word takes off",
+    "delay_ms": 0.0,
+    "correlation": 0.5161,
+    "next_peak": 0.0644,
+    "evidence": "match"
+  },
+  {
+    "frame": 2034,
+    "action": "The printed letters land and eject paint",
+    "delay_ms": 0.0,
+    "correlation": 0.967,
+    "next_peak": 0.0665,
+    "evidence": "match"
+  },
+  {
+    "frame": 2076,
+    "action": "The arrow falls back into the wet edge",
+    "delay_ms": 0.0,
+    "correlation": 0.7393,
+    "next_peak": 0.0519,
+    "evidence": "match"
+  },
+  {
+    "frame": 2118,
+    "action": "The wet word passes into the added line",
+    "delay_ms": 0.0,
+    "correlation": 0.6638,
+    "next_peak": 0.0503,
+    "evidence": "match"
+  },
+  {
+    "frame": 2136,
+    "action": "The dark editor fills the frame",
+    "delay_ms": 0.188,
+    "correlation": 0.9969,
+    "next_peak": 0.1606,
+    "evidence": "match"
+  },
+  {
+    "frame": 2339,
+    "action": "Keep the added line",
+    "delay_ms": 0.0,
+    "correlation": 0.5331,
+    "next_peak": 0.0708,
+    "evidence": "match"
+  },
+  {
+    "frame": 2391,
+    "action": "The next line rises onto paper",
+    "delay_ms": 0.0,
+    "correlation": 0.3223,
+    "next_peak": 0.0453,
+    "evidence": "match"
+  },
+  {
+    "frame": 2460,
+    "action": "The brush draws the closing line",
+    "delay_ms": 0.0,
+    "correlation": 0.8256,
+    "next_peak": 0.0756,
+    "evidence": "match"
+  },
+  {
+    "frame": 2527,
+    "action": "The returning brush covers the word write",
+    "delay_ms": 0.0,
+    "correlation": 0.8466,
+    "next_peak": 0.2905,
+    "evidence": "match"
+  },
+  {
+    "frame": 2542,
+    "action": "The final chord lands on the fully loaded brush",
+    "delay_ms": 11.979,
+    "correlation": 0.932,
+    "next_peak": 0.3544,
+    "evidence": "match"
+  },
+  {
+    "frame": 2566,
+    "action": "The dry edge uncovers the signature",
+    "delay_ms": 0.0,
+    "correlation": 0.9529,
+    "next_peak": 0.0831,
+    "evidence": "match"
+  }
+]

@@ -1,0 +1,206 @@
+[
+  {
+    "frame": 16,
+    "action": "air over the limb"
+  },
+  {
+    "frame": 48,
+    "action": "prompt mask"
+  },
+  {
+    "frame": 101,
+    "action": "second mask"
+  },
+  {
+    "frame": 200,
+    "action": "collapse into composer"
+  },
+  {
+    "frame": 235,
+    "action": "send circle catches"
+  },
+  {
+    "frame": 236,
+    "action": "typing"
+  },
+  {
+    "frame": 243,
+    "action": "key"
+  },
+  {
+    "frame": 256,
+    "action": "key"
+  },
+  {
+    "frame": 274,
+    "action": "key"
+  },
+  {
+    "frame": 292,
+    "action": "key"
+  },
+  {
+    "frame": 312,
+    "action": "key"
+  },
+  {
+    "frame": 324,
+    "action": "key"
+  },
+  {
+    "frame": 334,
+    "action": "open picker"
+  },
+  {
+    "frame": 344,
+    "action": "menu settles"
+  },
+  {
+    "frame": 441,
+    "action": "switch down"
+  },
+  {
+    "frame": 453,
+    "action": "switch catches"
+  },
+  {
+    "frame": 453,
+    "action": "resonance"
+  },
+  {
+    "frame": 480,
+    "action": "macro lens"
+  },
+  {
+    "frame": 552,
+    "action": "rotate to title"
+  },
+  {
+    "frame": 567,
+    "action": "toggle seats"
+  },
+  {
+    "frame": 652,
+    "action": "name retracts"
+  },
+  {
+    "frame": 727,
+    "action": "send"
+  },
+  {
+    "frame": 740,
+    "action": "handoff"
+  },
+  {
+    "frame": 783,
+    "action": "clock opening"
+  },
+  {
+    "frame": 801,
+    "action": "escapement"
+  },
+  {
+    "frame": 817,
+    "action": "escapement"
+  },
+  {
+    "frame": 831,
+    "action": "escapement"
+  },
+  {
+    "frame": 844,
+    "action": "escapement"
+  },
+  {
+    "frame": 854,
+    "action": "escapement"
+  },
+  {
+    "frame": 863,
+    "action": "escapement"
+  },
+  {
+    "frame": 871,
+    "action": "escapement"
+  },
+  {
+    "frame": 877,
+    "action": "escapement"
+  },
+  {
+    "frame": 882,
+    "action": "escapement"
+  },
+  {
+    "frame": 952,
+    "action": "dial opens"
+  },
+  {
+    "frame": 1037,
+    "action": "surface resolves"
+  },
+  {
+    "frame": 1103,
+    "action": "preview"
+  },
+  {
+    "frame": 1142,
+    "action": "test catches"
+  },
+  {
+    "frame": 1228,
+    "action": "pull open diff"
+  },
+  {
+    "frame": 1244,
+    "action": "old line"
+  },
+  {
+    "frame": 1289,
+    "action": "new line"
+  },
+  {
+    "frame": 1322,
+    "action": "apply"
+  },
+  {
+    "frame": 1386,
+    "action": "back to test"
+  },
+  {
+    "frame": 1413,
+    "action": "first pass"
+  },
+  {
+    "frame": 1438,
+    "action": "second pass"
+  },
+  {
+    "frame": 1530,
+    "action": "enter Atlas"
+  },
+  {
+    "frame": 1613,
+    "action": "grab"
+  },
+  {
+    "frame": 1664,
+    "action": "slider ratchet"
+  },
+  {
+    "frame": 1710,
+    "action": "release"
+  },
+  {
+    "frame": 1773,
+    "action": "orbital landing"
+  },
+  {
+    "frame": 1776,
+    "action": "orbital dive"
+  },
+  {
+    "frame": 1991,
+    "action": "dawn"
+  }
+]

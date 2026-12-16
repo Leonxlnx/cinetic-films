@@ -1,0 +1,402 @@
+[
+  {
+    "frame": 9,
+    "action": "I on the bed"
+  },
+  {
+    "frame": 9,
+    "action": "Leading edge"
+  },
+  {
+    "frame": 10,
+    "action": "I paper weight"
+  },
+  {
+    "frame": 10,
+    "action": "I metal resonance"
+  },
+  {
+    "frame": 29,
+    "action": "First slug lifts"
+  },
+  {
+    "frame": 51,
+    "action": "Second form descends"
+  },
+  {
+    "frame": 55,
+    "action": "came on the bed"
+  },
+  {
+    "frame": 55,
+    "action": "came paper weight"
+  },
+  {
+    "frame": 55,
+    "action": "came metal resonance"
+  },
+  {
+    "frame": 76,
+    "action": "here on the bed"
+  },
+  {
+    "frame": 76,
+    "action": "here paper weight"
+  },
+  {
+    "frame": 76,
+    "action": "here metal resonance"
+  },
+  {
+    "frame": 89,
+    "action": "Plate releases"
+  },
+  {
+    "frame": 151,
+    "action": "Bed becomes canvas"
+  },
+  {
+    "frame": 167,
+    "action": "Type t"
+  },
+  {
+    "frame": 174,
+    "action": "Type o"
+  },
+  {
+    "frame": 180,
+    "action": "Type space"
+  },
+  {
+    "frame": 185,
+    "action": "Type w"
+  },
+  {
+    "frame": 192,
+    "action": "Type r"
+  },
+  {
+    "frame": 197,
+    "action": "Type i"
+  },
+  {
+    "frame": 205,
+    "action": "Type t"
+  },
+  {
+    "frame": 211,
+    "action": "Type e"
+  },
+  {
+    "frame": 220,
+    "action": "Type ."
+  },
+  {
+    "frame": 246,
+    "action": "Select the text"
+  },
+  {
+    "frame": 276,
+    "action": "Zoom back"
+  },
+  {
+    "frame": 327,
+    "action": "Cross to inspector"
+  },
+  {
+    "frame": 364,
+    "action": "Font menu"
+  },
+  {
+    "frame": 434,
+    "action": "Choose Instrument Serif"
+  },
+  {
+    "frame": 441,
+    "action": "Lift the blue row"
+  },
+  {
+    "frame": 455,
+    "action": "Galley tooth 1"
+  },
+  {
+    "frame": 464,
+    "action": "Galley turns"
+  },
+  {
+    "frame": 469,
+    "action": "Galley tooth 2"
+  },
+  {
+    "frame": 477,
+    "action": "Galley tooth 3"
+  },
+  {
+    "frame": 483,
+    "action": "Moving weight"
+  },
+  {
+    "frame": 485,
+    "action": "Galley tooth 4"
+  },
+  {
+    "frame": 495,
+    "action": "Galley tooth 5"
+  },
+  {
+    "frame": 509,
+    "action": "Set the proof"
+  },
+  {
+    "frame": 532,
+    "action": "Snap to selection"
+  },
+  {
+    "frame": 572,
+    "action": "Lift out of article"
+  },
+  {
+    "frame": 662,
+    "action": "Up to toolbar"
+  },
+  {
+    "frame": 724,
+    "action": "Publish"
+  },
+  {
+    "frame": 727,
+    "action": "Panel opens"
+  },
+  {
+    "frame": 823,
+    "action": "Find Update"
+  },
+  {
+    "frame": 868,
+    "action": "Update"
+  },
+  {
+    "frame": 868,
+    "action": "Update contact"
+  },
+  {
+    "frame": 884,
+    "action": "Crease climbs"
+  },
+  {
+    "frame": 897,
+    "action": "Changes applied"
+  },
+  {
+    "frame": 908,
+    "action": "Fold catches the address"
+  },
+  {
+    "frame": 940,
+    "action": "Open site"
+  },
+  {
+    "frame": 943,
+    "action": "Lace opens"
+  },
+  {
+    "frame": 970,
+    "action": "Pleats unfold"
+  },
+  {
+    "frame": 980,
+    "action": "Leaves hit tension"
+  },
+  {
+    "frame": 1030,
+    "action": "Paper settles"
+  },
+  {
+    "frame": 1049,
+    "action": "Edge pull"
+  },
+  {
+    "frame": 1083,
+    "action": "Spine catches"
+  },
+  {
+    "frame": 1152,
+    "action": "Pages release"
+  },
+  {
+    "frame": 1153,
+    "action": "Hardback contact"
+  },
+  {
+    "frame": 1167,
+    "action": "Falling grit"
+  },
+  {
+    "frame": 1171,
+    "action": "Rock splits"
+  },
+  {
+    "frame": 1214,
+    "action": "Canyon air"
+  },
+  {
+    "frame": 1295,
+    "action": "Abrasion on the turn"
+  },
+  {
+    "frame": 1341,
+    "action": "Under the arch"
+  },
+  {
+    "frame": 1356,
+    "action": "Type meets the page"
+  },
+  {
+    "frame": 1375,
+    "action": "Dot locks"
+  },
+  {
+    "frame": 1409,
+    "action": "Image turns to ink"
+  },
+  {
+    "frame": 1447,
+    "action": "Page turn"
+  },
+  {
+    "frame": 1513,
+    "action": "Lower rule rolls away"
+  },
+  {
+    "frame": 1544,
+    "action": "Fore-edge rises"
+  },
+  {
+    "frame": 1565,
+    "action": "Signatures spring"
+  },
+  {
+    "frame": 1589,
+    "action": "Gilt catches"
+  },
+  {
+    "frame": 1619,
+    "action": "Paint spreads"
+  },
+  {
+    "frame": 1659,
+    "action": "Stack settles"
+  },
+  {
+    "frame": 1711,
+    "action": "Edges flare again"
+  },
+  {
+    "frame": 1727,
+    "action": "Lifting the cover"
+  },
+  {
+    "frame": 1741,
+    "action": "Terraces crest"
+  },
+  {
+    "frame": 1780,
+    "action": "Top edges land"
+  },
+  {
+    "frame": 1802,
+    "action": "Tributary"
+  },
+  {
+    "frame": 1883,
+    "action": "First wave over the type"
+  },
+  {
+    "frame": 1905,
+    "action": "Foam under the lens"
+  },
+  {
+    "frame": 1918,
+    "action": "Stroke catches the sun"
+  },
+  {
+    "frame": 1947,
+    "action": "First water contact"
+  },
+  {
+    "frame": 1949,
+    "action": "I returns"
+  },
+  {
+    "frame": 1949,
+    "action": "Ring above water"
+  },
+  {
+    "frame": 1986,
+    "action": "Water breaks around did"
+  },
+  {
+    "frame": 1987,
+    "action": "Second impression"
+  },
+  {
+    "frame": 2017,
+    "action": "Final full stop"
+  },
+  {
+    "frame": 2017,
+    "action": "Full stop rings"
+  },
+  {
+    "frame": 2033,
+    "action": "Paper absorbs water"
+  },
+  {
+    "frame": 2055,
+    "action": "Ink dries"
+  },
+  {
+    "frame": 2094,
+    "action": "Out from the period"
+  },
+  {
+    "frame": 2131,
+    "action": "Complete sentence"
+  },
+  {
+    "frame": 2209,
+    "action": "Browser bar"
+  },
+  {
+    "frame": 2238,
+    "action": "Narrow the window"
+  },
+  {
+    "frame": 2262,
+    "action": "Reading column moves"
+  },
+  {
+    "frame": 2282,
+    "action": "Picture drops in"
+  },
+  {
+    "frame": 2305,
+    "action": "Portrait settles"
+  },
+  {
+    "frame": 2371,
+    "action": "Film lifts"
+  },
+  {
+    "frame": 2383,
+    "action": "Copper backing turns"
+  },
+  {
+    "frame": 2403,
+    "action": "Rolling the proof"
+  },
+  {
+    "frame": 2436,
+    "action": "Last corner lets go"
+  }
+]

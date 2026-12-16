@@ -1,0 +1,177 @@
+[
+  {
+    "frame": 22,
+    "action": "The two wet petal edges separate.",
+    "delay_ms": 0.0,
+    "correlation": 0.3853,
+    "evidence": "match"
+  },
+  {
+    "frame": 61,
+    "action": "A drop forms the dot of the question mark.",
+    "delay_ms": 0.0,
+    "correlation": 0.5091,
+    "evidence": "match"
+  },
+  {
+    "frame": 128,
+    "action": "“Build” takes the place of “Can”.",
+    "delay_ms": 0.0,
+    "correlation": 0.9477,
+    "evidence": "match"
+  },
+  {
+    "frame": 362,
+    "action": "Send the first v0 prompt.",
+    "delay_ms": 0.0,
+    "correlation": 0.8828,
+    "evidence": "match"
+  },
+  {
+    "frame": 455,
+    "action": "The script rolls onto a single petal.",
+    "delay_ms": 0.0,
+    "correlation": 0.2032,
+    "evidence": "match"
+  },
+  {
+    "frame": 522,
+    "action": "The veins wash over the function.",
+    "delay_ms": 0.0,
+    "correlation": 0.3696,
+    "evidence": "match"
+  },
+  {
+    "frame": 596,
+    "action": "The upright blade becomes a botanical print.",
+    "delay_ms": 0.0,
+    "correlation": 0.7563,
+    "evidence": "match"
+  },
+  {
+    "frame": 801,
+    "action": "Play the first version in Preview.",
+    "delay_ms": 0.0,
+    "correlation": 0.3727,
+    "evidence": "match"
+  },
+  {
+    "frame": 855,
+    "action": "Petals open around the yellow center.",
+    "delay_ms": 0.0,
+    "correlation": 0.226,
+    "evidence": "match"
+  },
+  {
+    "frame": 994,
+    "action": "Select the Play button in Edit.",
+    "delay_ms": 0.0,
+    "correlation": 0.5594,
+    "evidence": "match"
+  },
+  {
+    "frame": 1057,
+    "action": "Enter the revision in Instructions.",
+    "delay_ms": 0.0,
+    "correlation": 0.9404,
+    "evidence": "match"
+  },
+  {
+    "frame": 1182,
+    "action": "Apply the slider change.",
+    "delay_ms": 0.0,
+    "correlation": 0.7059,
+    "evidence": "match"
+  },
+  {
+    "frame": 1316,
+    "action": "The letter o closes into the slider grip.",
+    "delay_ms": 0.0,
+    "correlation": 0.4241,
+    "evidence": "match"
+  },
+  {
+    "frame": 1365,
+    "action": "Press the new control.",
+    "delay_ms": 0.0,
+    "correlation": 0.505,
+    "evidence": "match"
+  },
+  {
+    "frame": 1498,
+    "action": "Reverse the test drag in Preview.",
+    "delay_ms": 0.0,
+    "correlation": 0.231,
+    "evidence": "match"
+  },
+  {
+    "frame": 1710,
+    "action": "Publish Changes in the staged project.",
+    "delay_ms": 0.0,
+    "correlation": 0.4769,
+    "evidence": "match"
+  },
+  {
+    "frame": 1796,
+    "action": "The deployment preview changes to Ready.",
+    "delay_ms": 0.0,
+    "correlation": 0.1913,
+    "evidence": "match"
+  },
+  {
+    "frame": 1985,
+    "action": "The live flower crosses the portrait edge.",
+    "delay_ms": 0.0,
+    "correlation": 0.336,
+    "evidence": "match"
+  },
+  {
+    "frame": 2079,
+    "action": "The pond spreads across the wide screen.",
+    "delay_ms": 0.0,
+    "correlation": 0.1427,
+    "evidence": "match"
+  },
+  {
+    "frame": 2193,
+    "action": "Reverse the slider to open the flower again.",
+    "delay_ms": 0.0,
+    "correlation": 0.1994,
+    "evidence": "match"
+  },
+  {
+    "frame": 2301,
+    "action": "Drag the flower into an overhead view.",
+    "delay_ms": 0.0,
+    "correlation": 0.4342,
+    "evidence": "match"
+  },
+  {
+    "frame": 2353,
+    "action": "The open flower becomes a print.",
+    "delay_ms": 0.0,
+    "correlation": 0.5944,
+    "evidence": "match"
+  },
+  {
+    "frame": 2420,
+    "action": "The petals collect along a diagonal.",
+    "delay_ms": 0.0,
+    "correlation": 0.3997,
+    "evidence": "match"
+  },
+  {
+    "frame": 2526,
+    "action": "The diagonal exposes the stroke of the mark.",
+    "delay_ms": 0.0,
+    "correlation": 0.1578,
+    "evidence": "weak"
+  },
+  {
+    "frame": 2567,
+    "action": "The two edges part for the complete mark.",
+    "delay_ms": 0.0,
+    "correlation": 0.3096,
+    "evidence": "match"
+  }
+]

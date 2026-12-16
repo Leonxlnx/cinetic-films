@@ -1,0 +1,112 @@
+[
+  {
+    "frame": 0,
+    "action": "Pool enters below the opening icon",
+    "track": "Pool",
+    "source_bar": 54,
+    "source_seconds": 100.515116,
+    "delay_ms": 0.0,
+    "correlation": 0.8678,
+    "next_peak": 0.3254,
+    "evidence": "match"
+  },
+  {
+    "frame": 225,
+    "action": "First full beat of Pool",
+    "track": "Pool",
+    "source_bar": 56,
+    "source_seconds": 104.236047,
+    "delay_ms": 0.0,
+    "correlation": 0.9864,
+    "next_peak": 0.241,
+    "evidence": "match"
+  },
+  {
+    "frame": 1125,
+    "action": "Pool hits the beat as its row settles",
+    "track": "Pool",
+    "source_bar": 64,
+    "source_seconds": 119.119767,
+    "delay_ms": 0.0,
+    "correlation": 0.9809,
+    "next_peak": 0.21,
+    "evidence": "match"
+  },
+  {
+    "frame": 1575,
+    "action": "Start the four-bar overlap on Pool",
+    "track": "Pool",
+    "source_bar": 68,
+    "source_seconds": 126.561628,
+    "delay_ms": 0.0,
+    "correlation": 0.9809,
+    "next_peak": 0.1655,
+    "evidence": "match"
+  },
+  {
+    "frame": 1575,
+    "action": "The incoming Arena recording enters under the filter",
+    "track": "Arena",
+    "source_bar": 4,
+    "source_seconds": 7.55,
+    "delay_ms": -20.625,
+    "correlation": 0.0968,
+    "next_peak": 0.0536,
+    "evidence": "weak"
+  },
+  {
+    "frame": 1800,
+    "action": "Second half of the overlap, outgoing Pool recording",
+    "track": "Pool",
+    "source_bar": 70,
+    "source_seconds": 130.282558,
+    "delay_ms": 0.0,
+    "correlation": 0.8953,
+    "next_peak": 0.1523,
+    "evidence": "match"
+  },
+  {
+    "frame": 1800,
+    "action": "Second half of the overlap, incoming Arena recording",
+    "track": "Arena",
+    "source_bar": 6,
+    "source_seconds": 11.3,
+    "delay_ms": -0.021,
+    "correlation": 0.3105,
+    "next_peak": 0.097,
+    "evidence": "match"
+  },
+  {
+    "frame": 2025,
+    "action": "Arena takes the bass on the skyline cut",
+    "track": "Arena",
+    "source_bar": 8,
+    "source_seconds": 15.05,
+    "delay_ms": 0.0,
+    "correlation": 0.9836,
+    "next_peak": 0.0677,
+    "evidence": "match"
+  },
+  {
+    "frame": 2250,
+    "action": "Arena continues into Now Playing",
+    "track": "Arena",
+    "source_bar": 10,
+    "source_seconds": 18.8,
+    "delay_ms": -0.021,
+    "correlation": 0.9836,
+    "next_peak": 0.0726,
+    "evidence": "match"
+  },
+  {
+    "frame": 2475,
+    "action": "Cut to the original Arena release",
+    "track": "Arena",
+    "source_bar": 55,
+    "source_seconds": 103.175,
+    "delay_ms": 0.0,
+    "correlation": 0.7513,
+    "next_peak": 0.2999,
+    "evidence": "match"
+  }
+]

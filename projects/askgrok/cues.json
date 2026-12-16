@@ -1,0 +1,1226 @@
+[
+  {
+    "frame": 0,
+    "action": "The leading edge of the Bot mark catches the light",
+    "sourcePeak": -10.8,
+    "pan": 0
+  },
+  {
+    "frame": 6,
+    "action": "The camera clears the first plane",
+    "sourcePeak": -19.1,
+    "pan": 0
+  },
+  {
+    "frame": 11,
+    "action": "The near edge passes the lens",
+    "sourcePeak": -14.9,
+    "pan": 0
+  },
+  {
+    "frame": 21,
+    "action": "Light sweeps across the cutouts",
+    "sourcePeak": -14.9,
+    "pan": 0
+  },
+  {
+    "frame": 26,
+    "action": "Glint on the rim",
+    "sourcePeak": -14.6,
+    "pan": 0.35
+  },
+  {
+    "frame": 31,
+    "action": "The mark settles",
+    "sourcePeak": -14.8,
+    "pan": 0
+  },
+  {
+    "frame": 54,
+    "action": "The mark slides left",
+    "sourcePeak": -17.9,
+    "pan": 0
+  },
+  {
+    "frame": 60,
+    "action": "Grok comes into focus",
+    "sourcePeak": -13.7,
+    "pan": -0.25
+  },
+  {
+    "frame": 67,
+    "action": "Bot settles beside it",
+    "sourcePeak": -12.6,
+    "pan": 0.19
+  },
+  {
+    "frame": 100,
+    "action": "The name folds back",
+    "sourcePeak": -17.6,
+    "pan": -0.04
+  },
+  {
+    "frame": 109,
+    "action": "The mark changes ink",
+    "sourcePeak": -10.5,
+    "pan": 0
+  },
+  {
+    "frame": 115,
+    "action": "Profile pass 1",
+    "sourcePeak": -20.0,
+    "pan": -0.76
+  },
+  {
+    "frame": 116,
+    "action": "The top row arcs into view",
+    "sourcePeak": -15.4,
+    "pan": 0
+  },
+  {
+    "frame": 117,
+    "action": "Profile pass 2",
+    "sourcePeak": -22.1,
+    "pan": -0.55
+  },
+  {
+    "frame": 119,
+    "action": "Profile pass 3",
+    "sourcePeak": -22.5,
+    "pan": -0.34
+  },
+  {
+    "frame": 122,
+    "action": "Profile pass 4",
+    "sourcePeak": -20.1,
+    "pan": -0.13
+  },
+  {
+    "frame": 125,
+    "action": "Profile pass 5",
+    "sourcePeak": -21.7,
+    "pan": 0.08
+  },
+  {
+    "frame": 126,
+    "action": "The lower row follows",
+    "sourcePeak": -18.8,
+    "pan": 0.08
+  },
+  {
+    "frame": 127,
+    "action": "Profile pass 6",
+    "sourcePeak": -22.8,
+    "pan": 0.29
+  },
+  {
+    "frame": 129,
+    "action": "Profile pass 7",
+    "sourcePeak": -20.2,
+    "pan": 0.51
+  },
+  {
+    "frame": 130,
+    "action": "Profile highlight 1",
+    "sourcePeak": -20.0,
+    "pan": -0.54
+  },
+  {
+    "frame": 132,
+    "action": "Profile pass 8",
+    "sourcePeak": -20.6,
+    "pan": 0.72
+  },
+  {
+    "frame": 135,
+    "action": "Profile highlight 2",
+    "sourcePeak": -21.0,
+    "pan": 0.23
+  },
+  {
+    "frame": 138,
+    "action": "Profile highlight 3",
+    "sourcePeak": -17.0,
+    "pan": -0.27
+  },
+  {
+    "frame": 143,
+    "action": "Profile highlight 4",
+    "sourcePeak": -20.4,
+    "pan": 0.45
+  },
+  {
+    "frame": 144,
+    "action": "The second half of the title arrives",
+    "sourcePeak": -19.8,
+    "pan": 0
+  },
+  {
+    "frame": 151,
+    "action": "The phrase resolves",
+    "sourcePeak": -12.0,
+    "pan": 0.26
+  },
+  {
+    "frame": 189,
+    "action": "The profiles peel away",
+    "sourcePeak": -17.8,
+    "pan": 0
+  },
+  {
+    "frame": 195,
+    "action": "Three stay in the shot",
+    "sourcePeak": -17.2,
+    "pan": 0
+  },
+  {
+    "frame": 203,
+    "action": "The three marks line up vertically",
+    "sourcePeak": -18.3,
+    "pan": -0.28
+  },
+  {
+    "frame": 213,
+    "action": "Media Bot slides into position",
+    "sourcePeak": -19.2,
+    "pan": 0.09
+  },
+  {
+    "frame": 226,
+    "action": "The selected Bot comes forward",
+    "sourcePeak": -12.7,
+    "pan": 0
+  },
+  {
+    "frame": 231,
+    "action": "The grouped list comes into focus",
+    "sourcePeak": -17.5,
+    "pan": -0.18
+  },
+  {
+    "frame": 241,
+    "action": "The selection takes its full width",
+    "sourcePeak": -14.6,
+    "pan": -0.37
+  },
+  {
+    "frame": 269,
+    "action": "Space opens on the right",
+    "sourcePeak": -13.1,
+    "pan": 0
+  },
+  {
+    "frame": 282,
+    "action": "Demo Day art clears the edge",
+    "sourcePeak": -14.5,
+    "pan": 0.18
+  },
+  {
+    "frame": 288,
+    "action": "The invitation question becomes sharp",
+    "sourcePeak": -18.3,
+    "pan": 0.14
+  },
+  {
+    "frame": 322,
+    "action": "Move into the active field",
+    "sourcePeak": -15.4,
+    "pan": 0
+  },
+  {
+    "frame": 340,
+    "action": "The insertion point",
+    "sourcePeak": -16.1,
+    "pan": -0.53
+  },
+  {
+    "frame": 341,
+    "action": "The brief starts",
+    "sourcePeak": -13.7,
+    "pan": 0
+  },
+  {
+    "frame": 360,
+    "action": "Type across the line",
+    "sourcePeak": -26.3,
+    "pan": 0
+  },
+  {
+    "frame": 378,
+    "action": "Last keystroke",
+    "sourcePeak": -14.4,
+    "pan": 0.26
+  },
+  {
+    "frame": 406,
+    "action": "Focus on the up arrow",
+    "sourcePeak": -24.3,
+    "pan": 0.54
+  },
+  {
+    "frame": 413,
+    "action": "Send presses in",
+    "sourcePeak": -10.5,
+    "pan": 0.73
+  },
+  {
+    "frame": 418,
+    "action": "The field clears",
+    "sourcePeak": -13.1,
+    "pan": 0.72
+  },
+  {
+    "frame": 428,
+    "action": "Reply moves into the transcript",
+    "sourcePeak": -16.0,
+    "pan": 0
+  },
+  {
+    "frame": 437,
+    "action": "The sent bubble fills the frame",
+    "sourcePeak": -17.9,
+    "pan": 0.16
+  },
+  {
+    "frame": 449,
+    "action": "One task at the center",
+    "sourcePeak": -9.5,
+    "pan": 0
+  },
+  {
+    "frame": 454,
+    "action": "The task breaks into tiny squares",
+    "sourcePeak": -15.1,
+    "pan": 0
+  },
+  {
+    "frame": 463,
+    "action": "The squares shear left for Data Bot",
+    "sourcePeak": -15.5,
+    "pan": 0
+  },
+  {
+    "frame": 470,
+    "action": "The banks fan open in stereo",
+    "sourcePeak": -22.6,
+    "pan": 0
+  },
+  {
+    "frame": 474,
+    "action": "The right half turns towards Media Bot",
+    "sourcePeak": -14.9,
+    "pan": 0
+  },
+  {
+    "frame": 493,
+    "action": "Data Bot comes into focus",
+    "sourcePeak": -10.4,
+    "pan": -0.56
+  },
+  {
+    "frame": 496,
+    "action": "Media Bot takes shape",
+    "sourcePeak": -12.4,
+    "pan": 0.52
+  },
+  {
+    "frame": 505,
+    "action": "The two marks press into place",
+    "sourcePeak": -11.4,
+    "pan": 0
+  },
+  {
+    "frame": 511,
+    "action": "The soft shadows settle",
+    "sourcePeak": -17.0,
+    "pan": 0
+  },
+  {
+    "frame": 529,
+    "action": "Data Bot label arrives",
+    "sourcePeak": -17.1,
+    "pan": -0.66
+  },
+  {
+    "frame": 532,
+    "action": "Media Bot label arrives",
+    "sourcePeak": -17.5,
+    "pan": 0.62
+  },
+  {
+    "frame": 542,
+    "action": "The middle line extends",
+    "sourcePeak": -14.8,
+    "pan": 0
+  },
+  {
+    "frame": 557,
+    "action": "The two roles hold",
+    "sourcePeak": -17.0,
+    "pan": 0
+  },
+  {
+    "frame": 572,
+    "action": "Bot names lift",
+    "sourcePeak": -17.6,
+    "pan": 0
+  },
+  {
+    "frame": 582,
+    "action": "Waitlist row 1 rises",
+    "sourcePeak": -17.4,
+    "pan": -0.72
+  },
+  {
+    "frame": 587,
+    "action": "Waitlist row 2 rises",
+    "sourcePeak": -18.2,
+    "pan": -0.67
+  },
+  {
+    "frame": 591,
+    "action": "Waitlist row 3 rises",
+    "sourcePeak": -17.3,
+    "pan": -0.63
+  },
+  {
+    "frame": 595,
+    "action": "Waitlist row 4 rises",
+    "sourcePeak": -16.8,
+    "pan": -0.58
+  },
+  {
+    "frame": 598,
+    "action": "Waitlist row 5 rises",
+    "sourcePeak": -17.1,
+    "pan": -0.54
+  },
+  {
+    "frame": 599,
+    "action": "The list settles",
+    "sourcePeak": -16.8,
+    "pan": -0.32
+  },
+  {
+    "frame": 601,
+    "action": "Waitlist row 6 rises",
+    "sourcePeak": -18.9,
+    "pan": -0.49
+  },
+  {
+    "frame": 608,
+    "action": "Artwork strips tighten",
+    "sourcePeak": -17.7,
+    "pan": 0.51
+  },
+  {
+    "frame": 609,
+    "action": "An edge passes over the type",
+    "sourcePeak": -24.1,
+    "pan": 0.38
+  },
+  {
+    "frame": 619,
+    "action": "The artwork locks together",
+    "sourcePeak": -11.8,
+    "pan": 0.34
+  },
+  {
+    "frame": 638,
+    "action": "Data Bot finds a match",
+    "sourcePeak": -15.7,
+    "pan": -0.51
+  },
+  {
+    "frame": 643,
+    "action": "The second address lights up",
+    "sourcePeak": -15.1,
+    "pan": -0.47
+  },
+  {
+    "frame": 660,
+    "action": "Focus crosses to the two matching rows",
+    "sourcePeak": -13.0,
+    "pan": -0.08
+  },
+  {
+    "frame": 674,
+    "action": "The pair floats clear of the list",
+    "sourcePeak": -17.3,
+    "pan": 0
+  },
+  {
+    "frame": 690,
+    "action": "Duplicate rows come together",
+    "sourcePeak": -15.0,
+    "pan": 0
+  },
+  {
+    "frame": 699,
+    "action": "Single contact",
+    "sourcePeak": -10.8,
+    "pan": -0.05
+  },
+  {
+    "frame": 703,
+    "action": "A highlight travels to the initials",
+    "sourcePeak": -13.4,
+    "pan": -0.25
+  },
+  {
+    "frame": 714,
+    "action": "Contact leaves the row",
+    "sourcePeak": -16.2,
+    "pan": -0.12
+  },
+  {
+    "frame": 727,
+    "action": "The field fills with registrations",
+    "sourcePeak": -21.0,
+    "pan": 0
+  },
+  {
+    "frame": 731,
+    "action": "Drop to the surface of the list",
+    "sourcePeak": -13.7,
+    "pan": 0
+  },
+  {
+    "frame": 744,
+    "action": "Focus travels across the badges",
+    "sourcePeak": -15.0,
+    "pan": 0
+  },
+  {
+    "frame": 751,
+    "action": "The matches join",
+    "sourcePeak": -20.4,
+    "pan": 0
+  },
+  {
+    "frame": 759,
+    "action": "The duplicate count becomes clear",
+    "sourcePeak": -13.6,
+    "pan": -0.24
+  },
+  {
+    "frame": 782,
+    "action": "The last column lights up",
+    "sourcePeak": -23.2,
+    "pan": 0.43
+  },
+  {
+    "frame": 799,
+    "action": "Tilt to the dark side of the list",
+    "sourcePeak": -14.7,
+    "pan": 0
+  },
+  {
+    "frame": 814,
+    "action": "The final count comes into focus",
+    "sourcePeak": -12.6,
+    "pan": 0
+  },
+  {
+    "frame": 822,
+    "action": "Guests in the light",
+    "sourcePeak": -18.6,
+    "pan": 0
+  },
+  {
+    "frame": 835,
+    "action": "Rows roll across the horizon",
+    "sourcePeak": -18.8,
+    "pan": 0
+  },
+  {
+    "frame": 851,
+    "action": "First edge catches the light",
+    "sourcePeak": -21.5,
+    "pan": -0.34
+  },
+  {
+    "frame": 877,
+    "action": "The count clears the upper edge",
+    "sourcePeak": -16.5,
+    "pan": 0
+  },
+  {
+    "frame": 893,
+    "action": "Initials turn to rays",
+    "sourcePeak": -16.2,
+    "pan": 0
+  },
+  {
+    "frame": 901,
+    "action": "The illuminated edge appears",
+    "sourcePeak": -12.2,
+    "pan": 0
+  },
+  {
+    "frame": 916,
+    "action": "Media Bot enters in pink",
+    "sourcePeak": -15.8,
+    "pan": -0.24
+  },
+  {
+    "frame": 936,
+    "action": "The verb slides into the gap",
+    "sourcePeak": -19.2,
+    "pan": 0.09
+  },
+  {
+    "frame": 951,
+    "action": "The invitation line settles",
+    "sourcePeak": -19.8,
+    "pan": 0.29
+  },
+  {
+    "frame": 997,
+    "action": "The headline slips below the horizon",
+    "sourcePeak": -17.4,
+    "pan": 0
+  },
+  {
+    "frame": 1017,
+    "action": "Type emerges from the light",
+    "sourcePeak": -12.2,
+    "pan": -0.13
+  },
+  {
+    "frame": 1033,
+    "action": "Pass through the bowl of the letter",
+    "sourcePeak": -11.9,
+    "pan": 0
+  },
+  {
+    "frame": 1044,
+    "action": "Camera clears the o",
+    "sourcePeak": -12.2,
+    "pan": 0.12
+  },
+  {
+    "frame": 1057,
+    "action": "Demo Day comes into register",
+    "sourcePeak": -11.6,
+    "pan": 0
+  },
+  {
+    "frame": 1075,
+    "action": "The date prints below the title",
+    "sourcePeak": -15.5,
+    "pan": 0.18
+  },
+  {
+    "frame": 1127,
+    "action": "The paper edge crosses the picture",
+    "sourcePeak": -15.1,
+    "pan": -0.27
+  },
+  {
+    "frame": 1141,
+    "action": "Pull back to the full invitation",
+    "sourcePeak": -14.3,
+    "pan": 0
+  },
+  {
+    "frame": 1151,
+    "action": "The greeting rises from the paper",
+    "sourcePeak": -14.1,
+    "pan": 0
+  },
+  {
+    "frame": 1166,
+    "action": "The button arrives underneath",
+    "sourcePeak": -14.3,
+    "pan": 0
+  },
+  {
+    "frame": 1181,
+    "action": "Step into the address line",
+    "sourcePeak": -12.2,
+    "pan": 0
+  },
+  {
+    "frame": 1194,
+    "action": "Slide the address for Mia",
+    "sourcePeak": -22.1,
+    "pan": 0.19
+  },
+  {
+    "frame": 1200,
+    "action": "The greeting changes to Mia",
+    "sourcePeak": -11.6,
+    "pan": 0.17
+  },
+  {
+    "frame": 1229,
+    "action": "Slide the address for Theo",
+    "sourcePeak": -22.1,
+    "pan": 0.19
+  },
+  {
+    "frame": 1235,
+    "action": "The greeting changes to Theo",
+    "sourcePeak": -14.0,
+    "pan": 0.15
+  },
+  {
+    "frame": 1256,
+    "action": "Slide the address for Nora",
+    "sourcePeak": -22.1,
+    "pan": 0.19
+  },
+  {
+    "frame": 1262,
+    "action": "The greeting changes to Nora",
+    "sourcePeak": -13.2,
+    "pan": 0.12
+  },
+  {
+    "frame": 1281,
+    "action": "The greeting changes to Izzy",
+    "sourcePeak": -14.0,
+    "pan": 0.1
+  },
+  {
+    "frame": 1290,
+    "action": "Slide the address for Jack",
+    "sourcePeak": -22.1,
+    "pan": 0.19
+  },
+  {
+    "frame": 1296,
+    "action": "The greeting changes to Jack",
+    "sourcePeak": -13.4,
+    "pan": 0.07
+  },
+  {
+    "frame": 1309,
+    "action": "The greeting changes to Jules",
+    "sourcePeak": -14.0,
+    "pan": 0.04
+  },
+  {
+    "frame": 1322,
+    "action": "The greeting changes to Ana",
+    "sourcePeak": -13.8,
+    "pan": 0.02
+  },
+  {
+    "frame": 1338,
+    "action": "The recipient rail drops away",
+    "sourcePeak": -17.8,
+    "pan": 0.1
+  },
+  {
+    "frame": 1351,
+    "action": "The first new copies unfold",
+    "sourcePeak": -10.3,
+    "pan": 0
+  },
+  {
+    "frame": 1379,
+    "action": "Sheets sweep across the frame",
+    "sourcePeak": -16.3,
+    "pan": 0
+  },
+  {
+    "frame": 1392,
+    "action": "The surface rolls under the lens",
+    "sourcePeak": -13.0,
+    "pan": 0
+  },
+  {
+    "frame": 1407,
+    "action": "The last row opens the space above",
+    "sourcePeak": -17.3,
+    "pan": 0
+  },
+  {
+    "frame": 1419,
+    "action": "One for every guest",
+    "sourcePeak": -15.7,
+    "pan": 0
+  },
+  {
+    "frame": 1446,
+    "action": "The blue light crosses the copies",
+    "sourcePeak": -20.4,
+    "pan": 0
+  },
+  {
+    "frame": 1487,
+    "action": "One invitation breaks from the group",
+    "sourcePeak": -16.5,
+    "pan": -0.31
+  },
+  {
+    "frame": 1504,
+    "action": "The invitation moves into the chat",
+    "sourcePeak": -15.3,
+    "pan": 0
+  },
+  {
+    "frame": 1518,
+    "action": "The thumbnail takes its place",
+    "sourcePeak": -12.7,
+    "pan": -0.28
+  },
+  {
+    "frame": 1530,
+    "action": "The approval options open",
+    "sourcePeak": -15.0,
+    "pan": -0.16
+  },
+  {
+    "frame": 1549,
+    "action": "Move closer to the decision",
+    "sourcePeak": -16.2,
+    "pan": 0
+  },
+  {
+    "frame": 1571,
+    "action": "Edit first highlights",
+    "sourcePeak": -17.9,
+    "pan": 0.13
+  },
+  {
+    "frame": 1582,
+    "action": "Press Edit first",
+    "sourcePeak": -10.4,
+    "pan": 0.12
+  },
+  {
+    "frame": 1587,
+    "action": "Release Edit first",
+    "sourcePeak": -13.3,
+    "pan": 0.12
+  },
+  {
+    "frame": 1595,
+    "action": "Slide to the message field",
+    "sourcePeak": -18.1,
+    "pan": 0
+  },
+  {
+    "frame": 1603,
+    "action": "Launch Bot asks for the change",
+    "sourcePeak": -17.6,
+    "pan": -0.5
+  },
+  {
+    "frame": 1608,
+    "action": "Type the change to the button",
+    "sourcePeak": -12.6,
+    "pan": -0.13
+  },
+  {
+    "frame": 1636,
+    "action": "The last period is typed",
+    "sourcePeak": -18.0,
+    "pan": 0.09
+  },
+  {
+    "frame": 1668,
+    "action": "Press the second send arrow",
+    "sourcePeak": -11.2,
+    "pan": 0.56
+  },
+  {
+    "frame": 1673,
+    "action": "The second send arrow releases",
+    "sourcePeak": -13.6,
+    "pan": 0.53
+  },
+  {
+    "frame": 1681,
+    "action": "The brief moves into the chat",
+    "sourcePeak": -16.1,
+    "pan": 0
+  },
+  {
+    "frame": 1691,
+    "action": "The message lifts out",
+    "sourcePeak": -15.3,
+    "pan": 0.09
+  },
+  {
+    "frame": 1706,
+    "action": "The message comes into focus",
+    "sourcePeak": -14.6,
+    "pan": 0.15
+  },
+  {
+    "frame": 1716,
+    "action": "Blue becomes the ink",
+    "sourcePeak": -14.1,
+    "pan": 0.3
+  },
+  {
+    "frame": 1724,
+    "action": "The first blade turns",
+    "sourcePeak": -14.2,
+    "pan": 0.71
+  },
+  {
+    "frame": 1733,
+    "action": "Sixty-one blades turn right to left",
+    "sourcePeak": -12.9,
+    "pan": 0
+  },
+  {
+    "frame": 1739,
+    "action": "Sapphire crosses the button",
+    "sourcePeak": -17.1,
+    "pan": 0
+  },
+  {
+    "frame": 1751,
+    "action": "The lettering comes through",
+    "sourcePeak": -17.4,
+    "pan": -0.41
+  },
+  {
+    "frame": 1761,
+    "action": "The last blade falls into place",
+    "sourcePeak": -12.1,
+    "pan": -0.27
+  },
+  {
+    "frame": 1779,
+    "action": "Reveal the whole message",
+    "sourcePeak": -16.2,
+    "pan": 0
+  },
+  {
+    "frame": 1790,
+    "action": "The name returns",
+    "sourcePeak": -16.7,
+    "pan": 0.22
+  },
+  {
+    "frame": 1805,
+    "action": "The button lets go",
+    "sourcePeak": -14.8,
+    "pan": 0
+  },
+  {
+    "frame": 1815,
+    "action": "You stays on the baseline",
+    "sourcePeak": -13.6,
+    "pan": -0.33
+  },
+  {
+    "frame": 1829,
+    "action": "Make the call comes into focus",
+    "sourcePeak": -15.1,
+    "pan": 0.18
+  },
+  {
+    "frame": 1863,
+    "action": "The blue selection opens",
+    "sourcePeak": -17.1,
+    "pan": -0.34
+  },
+  {
+    "frame": 1871,
+    "action": "Selection passes over You",
+    "sourcePeak": -22.8,
+    "pan": -0.16
+  },
+  {
+    "frame": 1877,
+    "action": "The third letter is selected",
+    "sourcePeak": -16.8,
+    "pan": -0.21
+  },
+  {
+    "frame": 1895,
+    "action": "The word changes into the button",
+    "sourcePeak": -16.1,
+    "pan": -0.13
+  },
+  {
+    "frame": 1908,
+    "action": "The updated approval returns",
+    "sourcePeak": -12.9,
+    "pan": 0
+  },
+  {
+    "frame": 1923,
+    "action": "The changed invite is ready",
+    "sourcePeak": -23.0,
+    "pan": -0.24
+  },
+  {
+    "frame": 1951,
+    "action": "The cursor enters the shot",
+    "sourcePeak": -23.8,
+    "pan": 0.5
+  },
+  {
+    "frame": 1971,
+    "action": "Cut to the decision",
+    "sourcePeak": -17.2,
+    "pan": 0
+  },
+  {
+    "frame": 2003,
+    "action": "The pointer enters Schedule it",
+    "sourcePeak": -21.5,
+    "pan": -0.25
+  },
+  {
+    "frame": 2016,
+    "action": "The button settles under the pointer",
+    "sourcePeak": -27.9,
+    "pan": -0.19
+  },
+  {
+    "frame": 2024,
+    "action": "Press Schedule it",
+    "sourcePeak": -7.7,
+    "pan": -0.17
+  },
+  {
+    "frame": 2029,
+    "action": "The schedule button springs back",
+    "sourcePeak": -12.8,
+    "pan": -0.18
+  },
+  {
+    "frame": 2036,
+    "action": "The approval card slides away",
+    "sourcePeak": -17.2,
+    "pan": 0
+  },
+  {
+    "frame": 2046,
+    "action": "Launch Bot confirms Thursday",
+    "sourcePeak": -12.7,
+    "pan": -0.23
+  },
+  {
+    "frame": 2099,
+    "action": "The sentence falls out of focus",
+    "sourcePeak": -17.6,
+    "pan": 0
+  },
+  {
+    "frame": 2115,
+    "action": "The name of the day stays sharp",
+    "sourcePeak": -15.5,
+    "pan": -0.22
+  },
+  {
+    "frame": 2128,
+    "action": "The first time appears",
+    "sourcePeak": -12.9,
+    "pan": 0.27
+  },
+  {
+    "frame": 2144,
+    "action": "8:58 on the morning clock",
+    "sourcePeak": -13.5,
+    "pan": 0.28
+  },
+  {
+    "frame": 2159,
+    "action": "8:59 on the morning clock",
+    "sourcePeak": -13.2,
+    "pan": 0.23
+  },
+  {
+    "frame": 2174,
+    "action": "Ones on the morning clock",
+    "sourcePeak": -14.4,
+    "pan": 0.17
+  },
+  {
+    "frame": 2177,
+    "action": "Tens on the morning clock",
+    "sourcePeak": -16.6,
+    "pan": 0.12
+  },
+  {
+    "frame": 2180,
+    "action": "Nine on the morning clock",
+    "sourcePeak": -11.8,
+    "pan": 0.06
+  },
+  {
+    "frame": 2184,
+    "action": "The final zero settles",
+    "sourcePeak": -13.2,
+    "pan": 0
+  },
+  {
+    "frame": 2194,
+    "action": "The light breaks over the edge",
+    "sourcePeak": -13.8,
+    "pan": 0
+  },
+  {
+    "frame": 2212,
+    "action": "The time clears the horizon",
+    "sourcePeak": -17.3,
+    "pan": 0.15
+  },
+  {
+    "frame": 2227,
+    "action": "The edge becomes a fold",
+    "sourcePeak": -13.3,
+    "pan": 0
+  },
+  {
+    "frame": 2241,
+    "action": "One envelope seals",
+    "sourcePeak": -12.7,
+    "pan": 0
+  },
+  {
+    "frame": 2250,
+    "action": "The leading edge releases",
+    "sourcePeak": -12.5,
+    "pan": 0.33
+  },
+  {
+    "frame": 2263,
+    "action": "The fan of letters sweeps to the right",
+    "sourcePeak": -16.2,
+    "pan": 0.22
+  },
+  {
+    "frame": 2275,
+    "action": "Twelve hundred letters in flight",
+    "sourcePeak": -16.2,
+    "pan": 0
+  },
+  {
+    "frame": 2285,
+    "action": "The nearest row passes the lens",
+    "sourcePeak": -13.1,
+    "pan": -0.16
+  },
+  {
+    "frame": 2307,
+    "action": "The last columns close up",
+    "sourcePeak": -17.6,
+    "pan": 0.14
+  },
+  {
+    "frame": 2316,
+    "action": "The ink closes on digit 1",
+    "sourcePeak": -15.1,
+    "pan": -0.53
+  },
+  {
+    "frame": 2322,
+    "action": "The ink closes on digit 2",
+    "sourcePeak": -15.4,
+    "pan": -0.21
+  },
+  {
+    "frame": 2327,
+    "action": "The ink closes on digit 3",
+    "sourcePeak": -15.4,
+    "pan": 0.12
+  },
+  {
+    "frame": 2333,
+    "action": "The ink closes on digit 4",
+    "sourcePeak": -13.6,
+    "pan": 0.44
+  },
+  {
+    "frame": 2349,
+    "action": "The number moves to the start of the line",
+    "sourcePeak": -13.6,
+    "pan": -0.14
+  },
+  {
+    "frame": 2363,
+    "action": "The invitations line resolves",
+    "sourcePeak": -15.6,
+    "pan": 0.08
+  },
+  {
+    "frame": 2371,
+    "action": "Sent becomes sharp",
+    "sourcePeak": -13.6,
+    "pan": 0.4
+  },
+  {
+    "frame": 2407,
+    "action": "The last light recedes",
+    "sourcePeak": -20.2,
+    "pan": 0
+  },
+  {
+    "frame": 2419,
+    "action": "Cut back to the three teammates",
+    "sourcePeak": -10.5,
+    "pan": 0
+  },
+  {
+    "frame": 2429,
+    "action": "Pull back from the profiles",
+    "sourcePeak": -15.3,
+    "pan": 0
+  },
+  {
+    "frame": 2440,
+    "action": "The first words arrive",
+    "sourcePeak": -17.6,
+    "pan": -0.36
+  },
+  {
+    "frame": 2449,
+    "action": "The team fits in the line",
+    "sourcePeak": -13.6,
+    "pan": -0.13
+  },
+  {
+    "frame": 2463,
+    "action": "The words one chat settle",
+    "sourcePeak": -16.6,
+    "pan": 0.4
+  },
+  {
+    "frame": 2515,
+    "action": "The two profiles recede",
+    "sourcePeak": -20.4,
+    "pan": 0
+  },
+  {
+    "frame": 2527,
+    "action": "The center profile turns to silver",
+    "sourcePeak": -15.4,
+    "pan": 0
+  },
+  {
+    "frame": 2535,
+    "action": "The last reflection leaves the mark",
+    "sourcePeak": -15.5,
+    "pan": -0.31
+  },
+  {
+    "frame": 2549,
+    "action": "Grok in black ink",
+    "sourcePeak": -15.5,
+    "pan": -0.09
+  },
+  {
+    "frame": 2560,
+    "action": "Bot in black ink",
+    "sourcePeak": -15.7,
+    "pan": 0.26
+  },
+  {
+    "frame": 2588,
+    "action": "The Grok Bot lockup holds",
+    "sourcePeak": -11.7,
+    "pan": 0
+  }
+]

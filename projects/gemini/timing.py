@@ -1,0 +1,28 @@
+"""Shared positions for every visual action and its sound."""
+FPS=60
+LENGTH=45.2
+N=round(LENGTH*FPS)
+BREAK=8.114
+TYPE=10.461
+PRESS=879/FPS
+RANK=15.679
+ORDER_IN=16.2533333333
+ANSWER=ORDER_IN+3.68
+EXPORT=1468/FPS
+LIFT=(.624,1.951)
+OPEN=1588/FPS
+TRANSIT=OPEN+.122
+ARRIVAL=31.37
+CHOOSE=2086/FPS
+REPRISE=2157/FPS
+FLIP=37.217
+TITLE=38.722
+BOW=41.87
+SEAL=42.849
+
+# Frame numbers, nearest to each moving field's visual center. strike.py
+# reprojects these independently from the wipe and fold equations.
+INPUT_NOTES=(600,607,614)
+ORDER_NOTES=((1029,1043,1054),(1109,1123,1134))
+REPLY_NOTES=(1175,1180,1186)
+PRINT_NOTES=(1755,1765,1776)

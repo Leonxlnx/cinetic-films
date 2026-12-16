@@ -1,0 +1,41 @@
+{
+  "clap": {
+    "author": "Sorinious_Genious",
+    "title": "Clap 1.wav",
+    "record": "https://freesound.org/people/Sorinious_Genious/sounds/561089/",
+    "version": "https://cdn.freesound.org/previews/561/561089_12517458-hq.mp3",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "c842384f30d06f12103aeae4d736bccab74530a58ce8296fc4b15d6f903f01f9"
+  },
+  "cloth": {
+    "author": "nincamindza07",
+    "title": "sheets sound",
+    "record": "https://freesound.org/people/nincamindza07/sounds/843001/",
+    "version": "https://cdn.freesound.org/previews/843/843001_17462872-hq.mp3",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "8df4455e338254b707e34db3df0586586cd1c8f1a48216536f0616c92db51cd2"
+  },
+  "kick": {
+    "author": "Renovatio871",
+    "title": "Kick_Soft & bright_#3.wav",
+    "record": "https://freesound.org/people/Renovatio871/sounds/192556/",
+    "version": "https://cdn.freesound.org/previews/192/192556_2511427-hq.mp3",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "61c1a2c4a8e1ce915db373ead9bf4b674c789e65a0c15bd70bb4e2b0e873cbc8"
+  },
+  "designed": {
+    "author": "KV",
+    "title": "Designed",
+    "record": "https://www.youtube.com/watch?v=cHMAFXzvgxA",
+    "download": "https://www.free-stock-music.com/kv-designed.html",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "02a63bbe1bcf95f90c0500e531b9a15ed1139dca8a89a07d640d9bb9d554f8c2"
+  },
+  "Onest": {
+    "author": "The Onest Project Authors",
+    "record": "https://github.com/google/fonts/tree/main/ofl/onest",
+    "download": "https://raw.githubusercontent.com/google/fonts/main/ofl/onest/Onest%5Bwght%5D.ttf",
+    "license": "SIL Open Font License 1.1, assets/OFL.txt",
+    "sha256": "966c5c29b4755da84b6854d5c21dd4eaa2420225d0e9874de602de176d4a9f31"
+  }
+}
